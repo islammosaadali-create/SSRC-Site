@@ -249,6 +249,9 @@ def build_legal():
 LESSONS = [l for m in COURSE["modules"] for l in m["lessons"]]
 NOINDEX = '<meta name="robots" content="noindex">\n'
 
+def lhref(l):
+    return l["page"] or f'{l["slug"]}.html'
+
 def course_outline(link=False):
     out = []
     for m in COURSE["modules"]:
@@ -256,7 +259,7 @@ def course_outline(link=False):
         for l in m["lessons"]:
             t = E(l["title"])
             if link:
-                t = f'<a href="{l["slug"]}.html">{t}</a>'
+                t = f'<a href="{lhref(l)}">{t}</a>'
             mins = f' <span>{l["minutes"]} min</span>' if l["minutes"] else ""
             items += f"<li>{t}{mins}</li>"
         out.append(f'<div class="mod"><h3>{E(m["title"])}</h3><ol>{items}</ol></div>')
@@ -298,8 +301,8 @@ def build_access():
     return page("course-access.html", "Access your course | SSRC", "Sign in to the SSRC online course.", body, "course.html", NOINDEX)
 
 def lesson_nav(i):
-    prev = f'<a href="{LESSONS[i-1]["slug"]}.html">← {E(LESSONS[i-1]["title"])}</a>' if i > 0 else "<span></span>"
-    nxt = f'<a href="{LESSONS[i+1]["slug"]}.html">{E(LESSONS[i+1]["title"])} →</a>' if i + 1 < len(LESSONS) else '<a href="index.html">Back to course home</a>'
+    prev = f'<a href="{lhref(LESSONS[i-1])}">← {E(LESSONS[i-1]["title"])}</a>' if i > 0 else "<span></span>"
+    nxt = f'<a href="{lhref(LESSONS[i+1])}">{E(LESSONS[i+1]["title"])} →</a>' if i + 1 < len(LESSONS) else '<a href="index.html">Back to course home</a>'
     return f'<nav class="lnav">{prev}{nxt}</nav>'
 
 def build_learn_home():
@@ -333,7 +336,10 @@ write("legal.html", build_legal())
 write("course.html", build_course())
 write("course-access.html", build_access())
 write("learn/index.html", build_learn_home())
+shutil.copytree(os.path.join(os.path.dirname(__file__), "learn"), os.path.join(OUT, "learn"), dirs_exist_ok=True)
 for i, l in enumerate(LESSONS):
+    if l["page"]:
+        continue
     write(f"learn/{l['slug']}.html", build_lesson(i, l))
 for k, v in CATEGORIES.items():
     write(f"topics/{k}.html", build_topic(k, v))

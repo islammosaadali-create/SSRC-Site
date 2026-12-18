@@ -35,6 +35,7 @@ The site runs as a Cloudflare Worker with static assets (`wrangler.toml`, `worke
 The Worker takes payments through Stripe Checkout and only lets paying students open `/learn/`.
 
 - Course title, price text, outline and lessons: `source/course.py`, then rebuild.
+- Hand-built lessons (like Module 1, with narration audio) live in `source/learn/` and are copied into `site/learn/` as they are. Point a lesson to one with `page=` in `source/course.py`.
 - Lesson videos: put an embed URL (YouTube unlisted, Vimeo or Cloudflare Stream) in each lesson's `video` field.
 
 ### One-time setup

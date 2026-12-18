@@ -7,8 +7,9 @@
 #
 # DRAFT v1: proposed title, price and outline, waiting for approval.
 
-def L(slug, title, minutes=0, video=""):
-    return {"slug": slug, "title": title, "minutes": minutes, "video": video}
+def L(slug, title, minutes=0, video="", page=""):
+    # page: a hand-built lesson under source/learn/, used instead of a generated page.
+    return {"slug": slug, "title": title, "minutes": minutes, "video": video, "page": page}
 
 COURSE = {
     "id": "fitness-foundations",  # must match COURSE_ID in wrangler.toml
@@ -28,10 +29,10 @@ COURSE = {
     ],
     "modules": [
         {"title": "Module 1: Fitness, explained by science", "lessons": [
-            L("m1-l1", "What physical fitness really means: the five components"),
-            L("m1-l2", "How the body adapts to training"),
-            L("m1-l3", "Fitness myths the research has disproved"),
-            L("m1-l4", "Test your starting point at home"),
+            L("m1-l1", page="module-1/m1-l1.html", title="What physical fitness really means: the five components"),
+            L("m1-l2", page="module-1/m1-l2.html", title="How the body adapts to training"),
+            L("m1-l3", page="module-1/m1-l3.html", title="Fitness myths the research has disproved"),
+            L("m1-l4", page="module-1/m1-l4.html", title="Test your starting point at home"),
         ]},
         {"title": "Module 2: Strength training", "lessons": [
             L("m2-l1", "Progressive overload: the one rule that matters most"),

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fitness myths the research has disproved | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="index.html" style="color:inherit"><span class="ar">أساسيات اللياقة المبنية على العلم · الوحدة 1 · الدرس 3</span><span class="en">Evidence-Based Fitness Foundations · Module 1 · Lesson 3</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button id="l-ar" aria-pressed="true">العربية</button><button id="l-en" aria-pressed="false">English</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">خرافات اللياقة التي نفاها العلم</span><span class="en">Fitness myths the research has disproved</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> دقيقتين</span><span class="en"><b>Motion-graphics video</b> 2 minutes</span>
+      <span class="ar"><b>قراءة</b> 6 دقائق</span><span class="en"><b>Reading</b> 6 minutes</span>
+      <span class="ar"><b>نشاط</b> لعبة "خرافة أم حقيقة؟"</span><span class="en"><b>Activity</b> "Myth or fact?" game</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">لماذا تنتشر الخرافات؟</span><span class="en">Why myths spread</span></h2>
+    <p class="ar">كثير من نصائح اللياقة تنتقل من شخص لآخر في الجيم أو على السوشيال ميديا دون أن يختبرها أحد. بعضها كان منطقيًا في وقته، وبعضها مجرد تسويق. في هذا الدرس نراجع ست خرافات شائعة، ولكل واحدة الدراسة التي تكشفها.</p>
+    <p class="en">A lot of fitness advice passes from person to person in the gym or on social media without anyone testing it. Some of it made sense once; some is just marketing. This lesson checks six common myths against the study that answers each one.</p>
+    <div id="myths"></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>لا يمكنك حرق الدهون من منطقة واحدة بتمرينها.</li><li>تمارين الأثقال مفيدة للنساء ولكبار السن، وآمنة مع التدرج.</li><li>تمارين القوة تحمي من الإصابات أكثر بكثير من الإطالة وحدها.</li><li>الجمع بين الكارديو والأثقال لا يقلل نمو العضلات.</li><li>كل خطوة تفرق، حتى لو لم تصل إلى 10,000.</li></ul>
+      <ul class="en"><li>You cannot burn fat from one spot by training it.</li><li>Strength training benefits women and older adults and is safe when progressed gradually.</li><li>Strength training prevents injuries far better than stretching alone.</li><li>Combining cardio and lifting does not reduce muscle growth.</li><li>Every step counts, even if you never reach 10,000.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/7</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <div class="tf" id="tf"></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Vispute SS, et al. The effect of abdominal exercise on abdominal fat. <i>J Strength Cond Res</i>. 2011;25(9):2559–2564. <a href="https://doi.org/10.1519/JSC.0b013e3181fb4a46">doi:10.1519/JSC.0b013e3181fb4a46</a></li>
+      <li>Roberts BM, Nuckols G, Krieger JW. Sex differences in resistance training: a systematic review and meta-analysis. <i>J Strength Cond Res</i>. 2020;34(5):1448–1460. <a href="https://doi.org/10.1519/JSC.0000000000003521">doi:10.1519/JSC.0000000000003521</a></li>
+      <li>Lauersen JB, Bertelsen DM, Andersen LB. The effectiveness of exercise interventions to prevent sports injuries: a systematic review and meta-analysis of randomised controlled trials. <i>Br J Sports Med</i>. 2014;48(11):871–877. <a href="https://doi.org/10.1136/bjsports-2013-092538">doi:10.1136/bjsports-2013-092538</a></li>
+      <li>Schumann M, et al. Compatibility of concurrent aerobic and strength training for skeletal muscle size and function: an updated systematic review and meta-analysis. <i>Sports Med</i>. 2022;52(3):601–612. <a href="https://doi.org/10.1007/s40279-021-01587-7">doi:10.1007/s40279-021-01587-7</a></li>
+      <li>Paluch AE, et al. Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts. <i>Lancet Public Health</i>. 2022;7(3):e219–e228. <a href="https://doi.org/10.1016/S2468-2667(21)00302-9">doi:10.1016/S2468-2667(21)00302-9</a></li>
+      <li>Fragala MS, et al. Resistance training for older adults: position statement from the National Strength and Conditioning Association. <i>J Strength Cond Res</i>. 2019;33(8):2019–2052. <a href="https://pubmed.ncbi.nlm.nih.gov/31343601/">PubMed 31343601</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn ghost" href="m1-l2.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a>
+      <a class="btn" href="m1-l4.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي: اختبر مستواك في البيت ←</span><span class="en">Next: test your starting point at home →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">المحتوى والموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي، والمراجعة العلمية من فريق SSRC. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Content, motion graphics and voice-over (ElevenLabs voices) are AI-produced and scientifically reviewed by the SSRC team. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/kit.js"></script>
+<script>
+const {L2,svg,ico}=SSRC;
+const T=(l,a,e)=>l=='ar'?a:e;
+const M=[
+ {m:L2('تمارين البطن تحرق دهون البطن','Crunches burn belly fat'),f:L2('لا يمكن حرق الدهون من مكان واحد. ستة أسابيع من تمارين البطن لم تقلل دهون البطن في تجربة عشوائية، لكنها قوّت عضلات البطن.','You cannot burn fat from one spot. In a randomised trial, six weeks of ab exercises did not reduce belly fat, though they did make the abs stronger.'),s:L2('0','0'),sl:L2('تغيير في دهون البطن بعد 6 أسابيع','change in belly fat after 6 weeks'),src:'Vispute 2011'},
+ {m:L2('الأثقال تجعل المرأة ضخمة','Lifting makes women bulky'),f:L2('النساء يكتسبن العضلات بنسبة مشابهة للرجال عند اتباع نفس البرنامج، لكن من نقطة بداية أقل. النتيجة قوة أكبر، وليست ضخامة مفاجئة.','Women gain muscle at a similar relative rate to men on the same programme, from a smaller starting point. The result is more strength, not sudden bulk.'),s:L2('≈','≈'),sl:L2('نسبة نمو العضلات متقاربة بين الجنسين','similar relative muscle growth in both sexes'),src:'Roberts 2020'},
+ {m:L2('الإطالة قبل التمرين تمنع الإصابات','Stretching before exercise prevents injuries'),f:L2('في تحليل لـ25 تجربة، الإطالة وحدها لم تقلل الإصابات، بينما تمارين القوة خفضتها إلى أقل من الثلث.','In an analysis of 25 trials, stretching alone did not reduce injuries, while strength training cut them to less than a third.'),s:L2('⅓','⅓'),sl:L2('الإصابات مع تمارين القوة مقارنة بدونها','injuries with strength training versus without'),src:'Lauersen 2014'},
+ {m:L2('الكارديو يقتل العضلات','Cardio kills your gains'),f:L2('تحليل لـ43 دراسة: الجمع بين الكارديو والأثقال لم يقلل نمو العضلات ولا القوة القصوى. فقط القوة الانفجارية قلت قليلًا، خاصة عند أدائهما في نفس الحصة.','An analysis of 43 studies found combining cardio and lifting did not reduce muscle growth or maximal strength. Only explosive strength dipped a little, mostly when both were done in the same session.'),s:L2('43','43'),sl:L2('دراسة في التحليل','studies analysed'),src:'Schumann 2022'},
+ {m:L2('أقل من 10,000 خطوة لا فائدة منه','Under 10,000 steps is pointless'),f:L2('كل زيادة في الخطوات ارتبطت بخطر وفاة أقل، وتوقفت الفائدة الإضافية عند 6,000 إلى 8,000 خطوة لمن فوق 60 عامًا، وعند 8,000 إلى 10,000 للأصغر سنًا.','More steps were linked to lower risk of death, with the extra benefit levelling off at 6,000–8,000 steps for people over 60 and 8,000–10,000 for younger adults.'),s:L2('6–8k','6–8k'),sl:L2('خطوة يوميًا تكفي لمن فوق 60','steps a day is enough for over-60s'),src:'Paluch 2022'},
+ {m:L2('كبار السن لا يجب أن يرفعوا أثقالًا','Older adults should not lift weights'),f:L2('الجمعية الوطنية للقوة واللياقة الأمريكية توصي بتمارين القوة لكبار السن، لأنها آمنة مع الإشراف والتدرج، وتحافظ على القوة والحركة والاستقلالية.','The US National Strength and Conditioning Association recommends strength training for older adults: it is safe with supervision and gradual progress, and it keeps strength, mobility and independence.'),s:L2('60+','60+'),sl:L2('تمارين القوة موصى بها','strength training recommended'),src:'Fragala 2019'}
+];
+document.getElementById('myths').innerHTML=M.map((x,i)=>`<div class="q" style="margin:14px 0"><p style="margin:0 0 6px"><span class="pill r">${'✗ '}<span class="ar">خرافة</span><span class="en">Myth</span></span> <b><span class="ar">${x.m.ar}</span><span class="en">${x.m.en}</span></b></p><p style="margin:0"><span class="pill g">✓ <span class="ar">الحقيقة</span><span class="en">Fact</span></span> <span class="ar">${x.f.ar}</span><span class="en">${x.f.en}</span> <span class="note">(${x.src})</span></p></div>`).join('');
+const mythArt=(i)=>l=>{const x=M[i];return `<div class="sm in" style="left:7%;top:8%">${T(l,'خرافة ','Myth ')}${i+1}/6</div>
+ <div class="ico pop d1" style="left:7%;top:20%;width:9cqw;height:9cqw;background:var(--coral);color:#fff">${svg('x')}</div>
+ <div class="mid in d1" style="left:19%;top:22%;width:72cqw;text-decoration:line-through;text-decoration-color:var(--coral);text-decoration-thickness:.5cqw">${x.m[l]}</div>
+ <div class="ico pop d4" style="left:7%;top:48%;width:9cqw;height:9cqw;background:var(--lime);color:#0d1020">${svg('check')}</div>
+ <div class="big in d4 lime" style="left:19%;top:46%"><bdi dir="ltr">${x.s[l]}</bdi></div>
+ <div class="sm in d5" style="left:19%;top:64%;width:66cqw">${x.sl[l]} · ${x.src}</div>`};
+window.LESSON={
+id:'m1-l3',
+scenes:[
+ {dur:9,cap:L2('في عالم اللياقة، نصائح كثيرة تنتشر دون أي دليل. هيا نختبر ست خرافات مشهورة أمام الأبحاث العلمية.','In fitness, a lot of advice spreads with no evidence behind it. Let us put six famous myths up against the research.'),
+  art:l=>`<div class="big in d1" style="left:7%;top:14%">${T(l,'6 خرافات','6 myths')}</div><div class="big in d3 lime" style="left:7%;top:34%">${T(l,'× العلم','vs the science')}</div>${ico('x','#ff5a36','70%','14%',14,'pop d2')}${ico('check','#c8f031;color:#0d1020','78%','42%',14,'pop d4')}`},
+ {dur:13,cap:L2('خرافة: تمارين البطن تحرق دهون البطن. في تجربة عشوائية، ستة أسابيع من تمارين البطن لم تقلل دهون البطن، لكنها قوّت العضلات.','Myth: crunches burn belly fat. In a randomised trial, six weeks of ab exercises did not reduce belly fat, though they made the muscles stronger.'),art:mythArt(0)},
+ {dur:13,cap:L2('خرافة: الأثقال تجعل المرأة ضخمة. التحليلات تُظهر أن النساء يكتسبن العضلات بنسبة مشابهة للرجال، من نقطة بداية أقل. النتيجة قوة أكبر، وليست ضخامة مفاجئة.','Myth: lifting makes women bulky. Analyses show women gain muscle at a similar relative rate to men, from a smaller starting point. The result is more strength, not sudden bulk.'),art:mythArt(1)},
+ {dur:13,cap:L2('خرافة: الإطالة قبل التمرين تمنع الإصابات. في تحليل لـ25 تجربة، الإطالة وحدها لم تقلل الإصابات، بينما تمارين القوة خفضتها إلى أقل من الثلث.','Myth: stretching before exercise prevents injuries. In an analysis of 25 trials, stretching alone did not reduce injuries, while strength training cut them to less than a third.'),say:L2('خرافة: الإطالة قبل التمرين تمنع الإصابات. في تحليل لخمس وعشرين تجربة، الإطالة وحدها لم تقلل الإصابات، بينما تمارين القوة خفضتها إلى أقل من الثلث.','Myth: stretching before exercise prevents injuries. In an analysis of twenty-five trials, stretching alone did not reduce injuries, while strength training cut them to less than a third.'),art:mythArt(2)},
+ {dur:13,cap:L2('خرافة: الكارديو يقتل العضلات. تحليل لـ43 دراسة وجد أن الجمع بينهما لم يقلل نمو العضلات ولا القوة القصوى.','Myth: cardio kills your gains. An analysis of 43 studies found combining the two did not reduce muscle growth or maximal strength.'),say:L2('خرافة: الكارديو يقتل العضلات. تحليل لثلاث وأربعين دراسة وجد أن الجمع بينهما لم يقلل نمو العضلات ولا القوة القصوى.','Myth: cardio kills your gains. An analysis of forty-three studies found combining the two did not reduce muscle growth or maximal strength.'),art:mythArt(3)},
+ {dur:14,cap:L2('خرافة: أقل من 10,000 خطوة لا فائدة منه. كل زيادة في الخطوات ارتبطت بخطر أقل، وتوقفت الفائدة الإضافية عند 6,000 إلى 8,000 خطوة لمن فوق الستين.','Myth: under 10,000 steps is pointless. More steps were linked to lower risk, and the extra benefit levelled off at 6,000 to 8,000 steps for people over sixty.'),say:L2('خرافة: أقل من عشرة آلاف خطوة لا فائدة منه. كل زيادة في الخطوات ارتبطت بخطر أقل، وتوقفت الفائدة الإضافية عند ستة إلى ثمانية آلاف خطوة لمن فوق الستين.','Myth: under ten thousand steps is pointless. More steps were linked to lower risk, and the extra benefit levelled off at six to eight thousand steps for people over sixty.'),art:mythArt(4)},
+ {dur:13,cap:L2('خرافة: كبار السن لا يجب أن يرفعوا أثقالًا. الجمعية الوطنية للقوة واللياقة توصي بها لكبار السن، لأنها آمنة مع التدرج وتحافظ على الحركة والاستقلالية.','Myth: older adults should not lift weights. The National Strength and Conditioning Association recommends it for older adults: it is safe when progressed gradually and protects mobility and independence.'),art:mythArt(5)},
+ {dur:10,cap:L2('القاعدة الذهبية: اسأل دائمًا، أين الدليل؟ في الدرس القادم، ستقيس مستواك الحالي في البيت بخمسة اختبارات بسيطة.','The golden rule: always ask, where is the evidence? Next lesson, you will measure your starting point at home with five simple tests.'),
+  art:l=>`<div class="big in" style="left:0;right:0;top:22%;text-align:center">${T(l,'أين الدليل؟','Where is the evidence?')}</div><div class="sm in d4" style="left:0;right:0;top:56%;text-align:center;color:var(--lime)">${T(l,'التالي: اختبر مستواك في البيت','Next: test your starting point at home')}</div>`}
+],
+quiz:[
+ {q:L2('شخص يعمل 100 تمرين بطن يوميًا ليتخلص من دهون البطن. ماذا تقول له الأبحاث؟','Someone does 100 crunches a day to lose belly fat. What does research tell them?'),o:[L2('سيخسر دهون البطن بسرعة','They will lose belly fat fast'),L2('تمارين البطن تقوي العضلات لكنها لا تحرق الدهون من البطن تحديدًا','Ab exercises strengthen the muscles but do not burn fat from the belly specifically'),L2('يجب أن يزيدها إلى 500','They should do 500'),L2('تمارين البطن تضر الظهر دائمًا','Ab exercises always harm the back')],a:1,w:L2('الدهون تقل من الجسم كله مع النشاط والتغذية، وليس من المكان الذي تمرّنه.','Fat drops across the whole body with activity and diet, not from the spot you train.')},
+ {q:L2('ماذا وجد تحليل Roberts وزملائه عن النساء وتمارين المقاومة؟','What did the analysis by Roberts and colleagues find about women and resistance training?'),o:[L2('النساء لا يكتسبن عضلات أبدًا','Women never gain muscle'),L2('النساء يكتسبن العضلات بنسبة مشابهة للرجال','Women gain muscle at a similar relative rate to men'),L2('النساء يصبحن أضخم من الرجال','Women get bigger than men'),L2('الأثقال خطيرة على النساء','Lifting is dangerous for women')],a:1,w:L2('نسبة النمو متقاربة، بل كانت زيادة قوة الجزء العلوي النسبية أكبر عند النساء.','Relative growth was similar, and relative upper-body strength gains were actually larger in women.')},
+ {q:L2('أي نوع من التمارين قلل الإصابات الرياضية أكثر في تحليل Lauersen؟','Which type of exercise reduced sports injuries the most in the Lauersen analysis?'),o:[L2('الإطالة الثابتة','Static stretching'),L2('تمارين القوة','Strength training'),L2('المشي','Walking'),L2('لا شيء منها','None of them')],a:1,w:L2('تمارين القوة خفضت الإصابات لأقل من الثلث، والإطالة وحدها لم يكن لها تأثير واضح.','Strength training cut injuries to under a third; stretching alone showed no clear effect.')},
+ {q:L2('تريد بناء العضلات وتحسين لياقة القلب. ماذا تقول الأدلة عن الجمع بينهما؟','You want to build muscle and improve heart fitness. What does the evidence say about combining them?'),o:[L2('مستحيل، اختر واحدًا فقط','Impossible, pick one'),L2('الجمع لا يقلل نمو العضلات ولا القوة القصوى','Combining them does not reduce muscle growth or maximal strength'),L2('الكارديو يحرق العضلات دائمًا','Cardio always burns muscle'),L2('الأثقال تضر القلب','Lifting harms the heart')],a:1,w:L2('فقط القوة الانفجارية قد تقل قليلًا، خاصة لو في نفس الحصة. افصل بينهما بعدة ساعات لو كان ذلك مهمًا لك.','Only explosive strength may dip slightly, mostly in the same session. Separate them by a few hours if that matters to you.')},
+ {q:L2('جدتك عمرها 68 سنة وتمشي 6,500 خطوة يوميًا. حسب Paluch وزملائه:','Your grandmother is 68 and walks 6,500 steps a day. According to Paluch and colleagues:'),o:[L2('هذا بلا فائدة لأنه أقل من 10,000','It is useless because it is under 10,000'),L2('هي في النطاق الذي ارتبط بأكبر فائدة لعمرها','She is in the range linked to most of the benefit for her age'),L2('يجب أن تمشي 20,000','She should walk 20,000'),L2('المشي لا يحسب كنشاط','Walking does not count as activity')],a:1,w:L2('لمن فوق 60، الفائدة الإضافية توقفت تقريبًا عند 6,000 إلى 8,000 خطوة.','For people over 60, the extra benefit levelled off at around 6,000–8,000 steps.')},
+ {q:L2('ما موقف الجمعية الوطنية للقوة واللياقة من تمارين القوة لكبار السن؟','What is the NSCA position on strength training for older adults?'),o:[L2('ممنوعة بعد سن الستين','Forbidden after 60'),L2('موصى بها، وآمنة مع الإشراف والتدرج','Recommended, and safe with supervision and gradual progress'),L2('مسموحة للرجال فقط','Only allowed for men'),L2('بالأوزان الخفيفة جدًا فقط وبدون تقدم','Only very light weights with no progression')],a:1,w:L2('تمارين القوة تساعد كبار السن على الحفاظ على القوة والحركة والاستقلالية.','Strength training helps older adults keep strength, mobility and independence.')},
+ {q:L2('ما أفضل سؤال تسأله عند سماع نصيحة لياقة جديدة؟','What is the best question to ask when you hear new fitness advice?'),o:[L2('كم شخصًا شارك المنشور؟','How many people shared the post?'),L2('أين الدليل، وما نوع الدراسة؟','Where is the evidence, and what kind of study is it?'),L2('هل المدرب عضلاته كبيرة؟','Does the coach have big muscles?'),L2('هل المنتج غالي؟','Is the product expensive?')],a:1,w:L2('التحليلات المجمعة والتجارب العشوائية أقوى من التجارب الشخصية والشهادات.','Meta-analyses and randomised trials beat personal stories and testimonials.')}
+],
+match:{prompt:L2('اضغط على خرافة، ثم اضغط على الدليل الذي ينفيها.','Tap a myth, then tap the evidence that disproves it.'),
+ left:M.map((x,i)=>({t:x.m,c:i})),
+ right:[L2('6 أسابيع تمارين بطن بدون تغير في دهون البطن','6 weeks of ab work, no change in belly fat'),L2('نسبة نمو عضلي متقاربة بين الجنسين','Similar relative muscle growth in both sexes'),L2('تمارين القوة خفضت الإصابات لأقل من الثلث','Strength training cut injuries to under a third'),L2('43 دراسة: لا تأثير على نمو العضلات','43 studies: no effect on muscle growth'),L2('الفائدة تثبت عند 6,000 إلى 8,000 لمن فوق 60','Benefit levels off at 6,000–8,000 for over-60s'),L2('تمارين القوة موصى بها لكبار السن','Strength training recommended for older adults')],
+ order:[3,0,5,1,4,2],doneMsg:L2('ممتاز، أصبحت صائد خرافات.','Great, you are now a myth buster.')},
+cards:M.map(x=>({f:L2('خرافة: '+x.m.ar,'Myth: '+x.m.en),b:x.f})),
+activity:{tab:L2('خرافة أم حقيقة؟','Myth or fact?'),doneLabel:L2('لعبت التحدي','Challenge played'),
+ init(H){
+  const B=H.B,el=document.getElementById('tf');
+  const ST=[
+   [L2('تمارين البطن تحرق دهون البطن تحديدًا.','Ab exercises burn belly fat specifically.'),0],
+   [L2('تمارين القوة تقلل خطر الإصابات الرياضية.','Strength training lowers the risk of sports injuries.'),1],
+   [L2('المرأة تصبح ضخمة جدًا بسرعة مع الأثقال.','Women get very bulky very fast from lifting.'),0],
+   [L2('يمكنك الحفاظ على قوتك بحصة واحدة أسبوعيًا إذا حافظت على الشدة.','You can keep your strength with one session a week if you keep the intensity.'),1],
+   [L2('الكارديو يمنع نمو العضلات.','Cardio stops muscle growth.'),0],
+   [L2('المشي يُحسب كنشاط بدني مفيد.','Walking counts as useful physical activity.'),1],
+   [L2('الإطالة وحدها قبل التمرين تمنع معظم الإصابات.','Stretching alone before exercise prevents most injuries.'),0],
+   [L2('تمارين القوة آمنة ومفيدة لكبار السن مع التدرج.','Strength training is safe and useful for older adults when progressed gradually.'),1],
+   [L2('كلما عرقت أكثر، حرقت دهونًا أكثر.','The more you sweat, the more fat you burn.'),0],
+   [L2('نفس البرنامج قد يعطي نتائج مختلفة لأشخاص مختلفين.','The same programme can give different results in different people.'),1]
+  ];
+  const WHY=[L2('الدهون تقل من الجسم كله.','Fat comes off the whole body.'),L2('خفضتها لأقل من الثلث.','Cut them to under a third.'),L2('النمو تدريجي ومتقارب بين الجنسين.','Growth is gradual and similar between sexes.'),L2('بشرط الحفاظ على الشدة.','As long as intensity is kept.'),L2('لا يقلل نمو العضلات.','It does not reduce muscle growth.'),L2('كل خطوة تفرق.','Every step counts.'),L2('الإطالة وحدها لم تقلل الإصابات.','Stretching alone did not reduce injuries.'),L2('توصي بها الجمعيات العلمية.','Scientific bodies recommend it.'),L2('العرق وسيلة تبريد، وكميته لا تقيس حرق الدهون.','Sweat is for cooling; its amount does not measure fat burned.'),L2('هذا مبدأ الفروق الفردية.','That is individuality.')];
+  let i=0,score=0,last=null,best=H.store.get('best',0);
+  const draw=()=>{
+   if(i>=ST.length){el.innerHTML=`<p class="st">${B(L2(`نتيجتك ${score} من ${ST.length}`,`You scored ${score} of ${ST.length}`))}</p><p>${B(L2(`أفضل نتيجة: ${Math.max(best,score)}`,`Best score: ${Math.max(best,score)}`))}</p><button class="btn" id="tfa">${B(L2('العب مرة أخرى','Play again'))}</button>`;return}
+   el.innerHTML=`<p class="note">${i+1} / ${ST.length} · ${B(L2('النقاط','Score'))}: ${score}</p>${last?`<p>${last}</p>`:''}<p class="st">${B(ST[i][0])}</p><div class="row"><button class="btn" data-v="0">✗ ${B(L2('خرافة','Myth'))}</button><button class="btn blue" data-v="1">✓ ${B(L2('حقيقة','Fact'))}</button></div>`;
+  };
+  el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+   if(b.id=='tfa'){i=0;score=0;last=null;draw();return}
+   const ok=+b.dataset.v==ST[i][1];if(ok)score++;
+   last=`<span class="pill ${ok?'g':'r'}">${ok?B(L2('صح','Right')):B(L2('خطأ','Wrong'))}</span> ${B(WHY[i])}`;
+   i++;if(i>=ST.length){best=Math.max(best,score);H.store.set('best',best);H.done()}draw()});
+  this.draw=draw;draw();
+ },
+ onLang(){this.draw()}
+}
+};
+
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>
