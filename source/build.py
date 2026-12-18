@@ -10,7 +10,7 @@ BY = {s["slug"]: s for s in STUDIES}
 def fdate(d):
     return datetime.date.fromisoformat(d).strftime("%-d %b %Y")
 
-LOGO = """<svg viewBox="0 0 40 40" aria-hidden="true" class="mark"><rect width="40" height="40" rx="10" fill="currentColor"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="var(--logo-ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>"""
+LOGO = '<img src="{r}brand/ssrc-logo-96.png" srcset="{r}brand/ssrc-logo-96.png 1x, {r}brand/ssrc-logo-192.png 2x" width="48" height="48" alt="" class="mark">'
 
 NAV = [("index.html", "Home"), ("research.html", "Latest research"), ("topics.html", "Topics"),
        ("ai-in-sport.html", "AI in sport"), ("about.html", "About")]
@@ -29,20 +29,24 @@ def page(path, title, desc, body, active=""):
 <meta name="description" content="{E(desc)}">
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}">
+<meta property="og:image" content="https://ssrcenter.com/brand/ssrc-logo-512.png">
+<link rel="icon" href="{r}brand/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="{r}brand/favicon-32.png">
+<link rel="apple-touch-icon" href="{r}brand/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="{r}styles.css">
 </head>
 <body>
 <header class="top"><div class="wrap bar">
-<a class="brand" href="{r}index.html">{LOGO}<span><b>SSRC</b><small>Sports Science &amp; Research Center</small></span></a>
+<a class="brand" href="{r}index.html">{LOGO.format(r=r)}<span><b>SSRC</b><small>Sports Science &amp; Research Center</small></span></a>
 <nav class="nav scroll">{nav}<a class="cta" href="{r}index.html#newsletter">Subscribe</a></nav>
 </div></header>
 <main>
 {body}
 </main>
 <footer class="foot"><div class="wrap fgrid">
-<div><a class="brand" href="{r}index.html">{LOGO}<span><b>SSRC</b><small>Sports Science &amp; Research Center</small></span></a>
+<div><a class="brand" href="{r}index.html">{LOGO.format(r=r)}<span><b>SSRC</b><small>Sports Science &amp; Research Center</small></span></a>
 <p>An AI-first, scientist-reviewed knowledge hub that brings the latest sport-science research to coaches, athletes and clinicians, in minutes and, soon, in their own language.</p></div>
 <div><h4>Explore</h4>{"".join(f'<a href="{r}topics/{k}.html">{E(v["name"])}</a>' for k, v in CATEGORIES.items())}</div>
 <div><h4>SSRC</h4><a href="{r}about.html">About &amp; mission</a><a href="{r}about.html#board">Scientific Advisory Board</a><a href="{r}about.html#method">How we summarise</a><a href="{r}legal.html">Privacy &amp; disclaimer</a></div>
@@ -262,4 +266,6 @@ for s in STUDIES:
 here = os.path.dirname(__file__)
 for f in ("styles.css", "app.js", "_headers"):
     shutil.copy(os.path.join(here, f), os.path.join(OUT, f))
+shutil.copytree(os.path.join(here, "brand"), os.path.join(OUT, "brand"), dirs_exist_ok=True)
+shutil.copy(os.path.join(here, "brand", "favicon.ico"), os.path.join(OUT, "favicon.ico"))
 print("pages:", 6 + len(CATEGORIES) + len(STUDIES))
