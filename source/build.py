@@ -264,8 +264,8 @@ for k, v in CATEGORIES.items():
 for s in STUDIES:
     write(f"studies/{s['slug']}.html", build_study(s))
 here = os.path.dirname(__file__)
-for f in ("styles.css", "app.js", "_headers"):
-    shutil.copy(os.path.join(here, f), os.path.join(OUT, f))
 shutil.copytree(os.path.join(here, "brand"), os.path.join(OUT, "brand"), dirs_exist_ok=True)
 shutil.copy(os.path.join(here, "brand", "favicon.ico"), os.path.join(OUT, "favicon.ico"))
+for f in ("styles.css", "app.js", "_headers"):
+    shutil.copy(os.path.join(here, f), os.path.join(OUT, f))
 print("pages:", 6 + len(CATEGORIES) + len(STUDIES))
