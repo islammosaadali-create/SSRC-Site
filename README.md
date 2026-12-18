@@ -29,6 +29,34 @@ python3 -m http.server 8000 --directory site
 
 and open http://localhost:8000.
 
+## Paid course (Stripe)
+
+The site runs as a Cloudflare Worker with static assets (`wrangler.toml`, `worker/index.js`).
+The Worker takes payments through Stripe Checkout and only lets paying students open `/learn/`.
+
+- Course title, price text, outline and lessons: `source/course.py`, then rebuild.
+- Lesson videos: put an embed URL (YouTube unlisted, Vimeo or Cloudflare Stream) in each lesson's `video` field.
+
+### One-time setup
+
+1. In Stripe, create a Product for the course with a one-time Price. Copy its Price ID (`price_...`) into `STRIPE_PRICE_ID` in `wrangler.toml`.
+2. Set the secrets (they are never stored in this repository):
+
+   ```bash
+   npx wrangler secret put STRIPE_SECRET_KEY   # sk_live_... (or sk_test_... to test first)
+   npx wrangler secret put SESSION_SECRET      # any random string of 32+ characters
+   npx wrangler secret put RESEND_API_KEY      # optional: emails sign-in links to returning students
+   ```
+
+   Or in the Cloudflare dashboard: Workers & Pages > ssrc-site > Settings > Variables and Secrets.
+3. Deploy with `npx wrangler deploy` (the settings in `wrangler.toml` replace `--assets=./site`).
+
+### How access works
+
+After paying, Stripe sends the student back to `/api/verify`, which checks the payment with Stripe and sets a signed cookie for 365 days.
+On a new device the student enters their email on `course-access.html`; if Stripe has a paid checkout for that email, they get a 30-minute sign-in link by email (needs `RESEND_API_KEY` and `EMAIL_FROM`).
+Stripe is the only record of who paid; there is no separate database.
+
 ## Hosting on Cloudflare Pages
 
 Connect this repository in Cloudflare Pages with these settings:
