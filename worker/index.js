@@ -90,7 +90,7 @@ async function magic(url, env) {
 }
 
 // Free sample: lesson 1 of module 1 (with its assets and audio) is open to everyone.
-const FREE = /^\/learn\/module-1\/(m1-l1\.html|assets\/|audio\/m1-l1\/)/;
+const FREE = /^\/learn\/module-1\/(m1-l1(\.html)?$|assets\/|audio\/m1-l1\/)/;
 
 async function learn(request, url, env) {
   if (FREE.test(url.pathname)) return env.ASSETS.fetch(request);

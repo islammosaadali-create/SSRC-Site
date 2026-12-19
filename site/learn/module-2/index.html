@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 2: Strength training | SSRC course</title>
+<meta name="claude:search" content="Module overview page of a bilingual Arabic and English evidence-based fitness course: five lessons with motion-graphics videos, professional voice-over, quizzes and hands-on activities, with progress tracking. Blue and coral sport-science styling.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+<style>.exstrip{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:18px 0 6px;max-width:760px}.exstrip img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block}@media(max-width:640px){.exstrip{grid-template-columns:repeat(3,1fr)}}</style>
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><span class="ar">أساسيات اللياقة المبنية على العلم</span><span class="en">Evidence-Based Fitness Foundations</span></span>
+    <div class="lang" role="group" aria-label="Language"><button id="l-ar" aria-pressed="true">العربية</button><button id="l-en" aria-pressed="false">English</button></div>
+  </div>
+  <div class="wrap hero">
+    <h1><span class="ar">الوحدة 2: تمارين القوة</span><span class="en">Module 2: Strength training</span></h1>
+    <p style="max-width:760px;color:#dfe5ff;font-size:18px"><span class="ar">خمسة دروس تعلمك تمارين القوة صح من أول يوم: قاعدة الحمل المتزايد، والحركات الست الأساسية، وعدد المجموعات والتكرارات والمجهود المناسب، والتمرين في البيت أو النادي، وفي الآخر تبني برنامجك الأول. كل درس فيه فيديو موشن جرافيك بصوت احترافي، وكويز، ونشاط عملي، وصور توضح الأداء الصحيح.</span><span class="en">Five lessons that teach you to strength-train properly from day one: progressive overload, the six basic movements, the right sets, reps and effort, training at home or in the gym, and finally building your first programme. Each lesson has a narrated motion-graphics video, a quiz, a hands-on activity and photos that show correct form.</span></p>
+    <div class="exstrip"><img src="img/goblet.jpg" alt=""><img src="img/rdl.jpg" alt=""><img src="img/pushup.jpg" alt=""><img src="img/dbrow.jpg" alt=""><img src="img/lunge.jpg" alt=""><img src="img/farmer.jpg" alt=""></div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+<main>
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">الدروس</span><span class="en">Lessons</span></h2>
+    <div class="mods" id="mods"></div>
+    <p class="note"><span class="ar">تقدمك محفوظ على هذا الجهاز. الدرس يكتمل لما تشوف الفيديو وتنجح في الكويز (70% أو أكثر) وتكمل التوصيل والنشاط.</span><span class="en">Your progress is saved on this device. A lesson is complete when you watch the video, pass the quiz (70% or more), and finish the matching and the activity.</span></p>
+  </div>
+</section>
+</main>
+<script>
+const LES=[
+ ['m2-l1','الحمل المتزايد: القاعدة الأهم في التمرين','Progressive overload: the one rule that matters most','النشاط: مدرب الحصة القادمة','Activity: next-session coach'],
+ ['m2-l2','أنماط الحركة الستة: سكوات، انحناء الورك، دفع، سحب، طعن، حمل','The six movement patterns: squat, hinge, push, pull, lunge, carry','النشاط: ابنِ حصة متوازنة','Activity: build a balanced session'],
+ ['m2-l3','المجموعات والتكرارات والمجهود: ما مدى صعوبة التمرين؟','Sets, reps and effort: how hard to train','النشاط: عدّاد المجموعات الأسبوعية','Activity: weekly set counter'],
+ ['m2-l4','التمرين في البيت أم في النادي؟','Training at home or in the gym','النشاط: اعرف بدائلك حسب معداتك','Activity: find swaps for your equipment'],
+ ['m2-l5','حصص القوة للمبتدئين خطوة بخطوة','Strength sessions for beginners, step by step','النشاط: اصنع برنامجك الأول','Activity: build your first programme']
+];
+const B=(a,e)=>`<span class="ar">${a}</span><span class="en">${e}</span>`;
+let done={};try{done=JSON.parse(localStorage.getItem('ssrc-done')||'{}')}catch(e){}
+document.getElementById('mods').innerHTML=LES.map(([id,ta,te,aa,ae],i)=>`<a href="${id}.html"><span class="n">${i+1}</span><span><b>${B(ta,te)}</b><small>${B('فيديو دقيقتين · قراءة 5 دقائق · '+aa,'2-minute video · 5-minute read · '+ae)}</small></span>${done[id]?`<span class="pill g" style="margin-inline-start:auto;flex:none">✓ ${B('مكتمل','Done')}</span>`:''}</a>`).join('');
+const n=LES.filter(l=>done[l[0]]).length;
+document.getElementById('prog').innerHTML=`<span class="${n==5?'y':''}">${B(`${n} من 5 دروس مكتملة`,`${n} of 5 lessons complete`)}</span>`;
+function setLang(l){try{localStorage.setItem('ssrc-lang',l)}catch(e){}const r=document.documentElement;r.lang=l;r.dir=l=='ar'?'rtl':'ltr';r.dataset.lang=l;
+document.getElementById('l-ar').setAttribute('aria-pressed',l=='ar');document.getElementById('l-en').setAttribute('aria-pressed',l=='en');}
+document.getElementById('l-ar').onclick=()=>setLang('ar');document.getElementById('l-en').onclick=()=>setLang('en');
+let L0='ar';try{L0=localStorage.getItem('ssrc-lang')||'ar'}catch(e){}setLang(L0);
+</script>
+</body>
+</html>

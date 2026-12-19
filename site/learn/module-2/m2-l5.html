@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strength sessions for beginners, step by step | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="index.html" style="color:inherit"><span class="ar">أساسيات اللياقة المبنية على العلم · الوحدة 2 · الدرس 5</span><span class="en">Evidence-Based Fitness Foundations · Module 2 · Lesson 5</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button id="l-ar" aria-pressed="true">العربية</button><button id="l-en" aria-pressed="false">English</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">حصص القوة للمبتدئين خطوة بخطوة</span><span class="en">Strength sessions for beginners, step by step</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> دقيقتين</span><span class="en"><b>Motion-graphics video</b> 2 minutes</span>
+      <span class="ar"><b>قراءة</b> 5 دقائق</span><span class="en"><b>Reading</b> 5 minutes</span>
+      <span class="ar"><b>نشاط</b> اصنع برنامجك الأول</span><span class="en"><b>Activity</b> build your first programme</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">شكل الحصة</span><span class="en">What a session looks like</span></h2>
+    <p class="ar">حصة القوة الجيدة للمبتدئ لا تحتاج أكثر من 45 دقيقة، ولها ثلاثة أجزاء:</p>
+    <p class="en">A good beginner strength session needs no more than 45 minutes, in three parts:</p>
+    <div class="comps" id="parts"></div>
+    <h2 style="margin-top:28px"><span class="ar">كم مرة في الأسبوع؟</span><span class="en">How often?</span></h2>
+    <p class="ar">الكلية الأمريكية للطب الرياضي توصي المبتدئين بيومين إلى ثلاثة أيام أسبوعيًا. الأسهل أن تكون كل حصة <b>للجسم كله</b>، وتغطي الحركات الستة، مع يوم راحة بين الحصص. بهذا تدرب كل عضلة مرتين أو ثلاثًا في الأسبوع.</p>
+    <p class="en">The American College of Sports Medicine suggests <bdi dir="ltr">2–3</bdi> days a week for beginners. The simplest approach is a <b>full-body</b> session each time, covering the six patterns, with a rest day between sessions. That trains every muscle two or three times a week.</p>
+    <h2 style="margin-top:28px"><span class="ar">ماذا تقول الأبحاث؟</span><span class="en">What the research says</span></h2>
+    <div class="stat">
+      <div><b>79%</b><span class="ar">من مقاييس الأداء تحسنت بعد الإحماء، في تحليل لـ32 دراسة</span><span class="en">of performance measures improved after a warm-up, in an analysis of 32 studies</span></div>
+      <div><b>2×</b><span class="ar">تدريب العضلة مرتين أسبوعيًا أعطى نموًا أكبر من مرة واحدة بنفس الحجم الكلي</span><span class="en">training a muscle twice a week gave more growth than once, at the same total volume</span></div>
+      <div><b>=</b><span class="ar">عندما تساوى الحجم الأسبوعي، لم يؤثر عدد الحصص وحده على زيادة القوة. المهم إجمالي العمل</span><span class="en">when weekly volume was equal, session count alone did not change strength gains. Total work is what counts</span></div>
+    </div>
+    <h2 style="margin-top:28px"><span class="ar">هل تمارين الأثقال خطيرة؟</span><span class="en">Is lifting dangerous?</span></h2>
+    <p class="ar">مراجعة لرياضات الأوزان وجدت أن معدلات الإصابة فيها منخفضة نسبيًا مقارنة بالرياضات الجماعية الشائعة، حتى عند المتسابقين الذين يرفعون أوزانًا ضخمة. أنت كمبتدئ تقلل الخطر أكثر عندما تتعلم الأداء بوزن خفيف أولًا، وتزيد الحمل تدريجيًا، وتتوقف عند الألم الحاد.</p>
+    <p class="en">A review of weight-training sports found relatively low injury rates compared with common team sports, even among competitors lifting very heavy loads. As a beginner you lower the risk further by learning technique with light loads first, progressing gradually, and stopping at sharp pain.</p>
+    <div class="warn"><span class="ar"><b>تنبيه:</b> إذا كان عندك مرض في القلب أو ضغط غير منتظم أو إصابة، أو أجبت بنعم على أي سؤال في استبيان الجاهزية (PAR-Q+) في الوحدة الأولى، استشر طبيبًا قبل البدء.</span><span class="en"><b>Safety:</b> if you have heart disease, uncontrolled blood pressure or an injury, or answered yes to any PAR-Q+ question in Module 1, check with a doctor before starting.</span></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>الحصة: إحماء 5 إلى 10 دقائق، ثم 4 إلى 6 تمارين، ثم تهدئة.</li><li>يومان إلى ثلاثة أسبوعيًا للجسم كله، مع يوم راحة بينها.</li><li>2 إلى 3 مجموعات، 8 إلى 12 تكرارًا، وتوقف قبل الفشل بـ2 إلى 3.</li><li>ابدأ بالتمارين الكبيرة، وتعلم الأداء بوزن خفيف.</li><li>سجّل كل حصة وزد الحمل تدريجيًا.</li></ul>
+      <ul class="en"><li>A session: a <bdi dir="ltr">5–10</bdi> minute warm-up, then <bdi dir="ltr">4–6</bdi> exercises, then a cool-down.</li><li>Two to three full-body days a week, with a rest day between.</li><li><bdi dir="ltr">2–3</bdi> sets of <bdi dir="ltr">8–12</bdi> reps, stopping <bdi dir="ltr">2–3</bdi> reps short of failure.</li><li>Start with the big lifts, and learn technique with light loads.</li><li>Log every session and progress gradually.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/7</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <p><span class="ar">اختر أيامك ومكانك ووقتك، وسنصنع لك برنامجًا من حصتين (أ و ب) تتبادل بينهما.</span><span class="en">Choose your days, place and time, and we will build a two-workout programme (A and B) that you alternate.</span></p>
+      <div class="fgrid">
+        <div class="field"><label for="days"><span class="ar">أيام في الأسبوع</span><span class="en">Days per week</span></label><select id="days"><option value="2">2</option><option value="3" selected>3</option></select></div>
+        <div class="field"><label for="place"><span class="ar">المكان</span><span class="en">Place</span></label><select id="place"><option value="home">🏠 البيت / Home</option><option value="gym">🏋️ النادي / Gym</option></select></div>
+        <div class="field"><label for="mins"><span class="ar">وقت الحصة</span><span class="en">Session length</span></label><select id="mins"><option value="30">30</option><option value="45" selected>45</option><option value="60">60</option></select></div>
+      </div>
+      <button class="btn blue" id="mk"><span class="ar">اصنع برنامجي</span><span class="en">Build my programme</span></button>
+      <div id="prog2" style="margin-top:18px"></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>American College of Sports Medicine. Position stand: progression models in resistance training for healthy adults. <i>Med Sci Sports Exerc</i>. 2009;41(3):<bdi dir="ltr">687–708</bdi>. <a href="https://doi.org/10.1249/MSS.0b013e3181915670">doi:10.1249/MSS.0b013e3181915670</a></li>
+      <li>Fradkin AJ, Zazryn TR, Smoliga JM. Effects of warming-up on physical performance: a systematic review with meta-analysis. <i>J Strength Cond Res</i>. 2010;24(1):<bdi dir="ltr">140–148</bdi>. <a href="https://doi.org/10.1519/JSC.0b013e3181c643a0">doi:10.1519/JSC.0b013e3181c643a0</a></li>
+      <li>Schoenfeld BJ, Ogborn D, Krieger JW. Effects of resistance training frequency on measures of muscle hypertrophy: a systematic review and meta-analysis. <i>Sports Med</i>. 2016;46(11):<bdi dir="ltr">1689–1697</bdi>. <a href="https://doi.org/10.1007/s40279-016-0543-8">doi:10.1007/s40279-016-0543-8</a></li>
+      <li>Grgic J, Schoenfeld BJ, Davies TB, et al. Effect of resistance training frequency on gains in muscular strength: a systematic review and meta-analysis. <i>Sports Med</i>. 2018;48(5):<bdi dir="ltr">1207–1220</bdi>. <a href="https://doi.org/10.1007/s40279-018-0872-x">doi:10.1007/s40279-018-0872-x</a></li>
+      <li>Keogh JWL, Winwood PW. The epidemiology of injuries across the weight-training sports. <i>Sports Med</i>. 2017;47(3):<bdi dir="ltr">479–501</bdi>. <a href="https://doi.org/10.1007/s40279-016-0575-0">doi:10.1007/s40279-016-0575-0</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn ghost" href="m2-l4.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a>
+      <a class="btn" href="index.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">أنهيت الوحدة 2 ←</span><span class="en">Finish Module 2 →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">المحتوى والموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي، والمراجعة العلمية من فريق SSRC. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Content, motion graphics and voice-over (ElevenLabs voices) are AI-produced and scientifically reviewed by the SSRC team. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/kit.js"></script>
+<script>
+const {L2,svg,ico,fig}=SSRC;
+const T=(l,a,e)=>l=='ar'?a:e;
+const PT=[
+ {k:'fire',c:'#ff5a36',t:L2('1. الإحماء (5–10 دقائق)','1. Warm-up (5–10 min)'),d:L2('حركة خفيفة ترفع النبض، ثم مجموعة أو اثنتان خفيفتان من أول تمرين.','Easy movement to raise your heart rate, then one or two light sets of your first exercise.')},
+ {k:'strength',c:'#1638d8',t:L2('2. التمارين الرئيسية (25–40 دقيقة)','2. Main work (25–40 min)'),d:L2('4 إلى 6 تمارين تغطي الحركات الست. ابدأ بالكبيرة مثل السكوات والانحناء.','<bdi dir="ltr">4–6</bdi> exercises covering the six patterns. Start with the big ones like squats and hinges.')},
+ {k:'bed',c:'#0d8f74',t:L2('3. التهدئة (5 دقائق)','3. Cool-down (5 min)'),d:L2('مشي خفيف وتنفس هادئ، وسجّل ما فعلته في دفترك.','Easy walking and slow breathing, then log what you did.')}
+];
+document.getElementById('parts').innerHTML=PT.map(c=>`<div class="comp"><div class="ci" style="background:${c.c}">${svg(c.k)}</div><h3><span class="ar">${c.t.ar}</span><span class="en">${c.t.en}</span></h3><p><span class="ar">${c.d.ar}</span><span class="en">${c.d.en}</span></p></div>`).join('');
+window.LESSON={
+id:'m2-l5',
+scenes:[
+ {dur:10,cap:L2('جمعنا كل ما تعلمته في هذه الوحدة. الآن نبني حصتك الأولى، خطوة بخطوة.','We have put together everything from this module. Now let us build your first session, step by step.'),
+  art:l=>`<div class="big in" style="left:7%;top:14%">${T(l,'حصتك الأولى','Your first session')}</div>${['squat','hinge','push','pull','lunge','carry'].map((k,i)=>fig(k,(8+i*14)+'%','44%',12,'pop d'+(i+1))).join('')}`},
+ {dur:12,cap:L2('كل حصة لها ثلاثة أجزاء: إحماء من خمس إلى عشر دقائق، ثم التمارين الرئيسية، ثم تهدئة قصيرة.','Every session has three parts: a five-to-ten-minute warm-up, then the main work, then a short cool-down.'),
+  art:l=>`<div class="mid in" style="left:7%;top:10%">${T(l,'45 دقيقة','45 minutes')}</div><div class="barbox in d1" style="left:7%;top:34%;width:86cqw;height:9cqw;display:flex;border-radius:1.5cqw"><i style="--w:18%;background:var(--coral);border-radius:0"></i><i style="--w:70%;background:#fff;border-radius:0;transition-delay:1s"></i><i style="--w:12%;background:var(--lime);border-radius:0;transition-delay:2s"></i></div>
+  <div class="sm in d2" style="left:7%;top:58%">${T(l,'إحماء','Warm-up')}</div><div class="sm in d3" style="left:40%;top:58%">${T(l,'التمارين الرئيسية','Main work')}</div><div class="sm in d4" style="left:82%;top:58%">${T(l,'تهدئة','Cool-down')}</div>`},
+ {dur:12,cap:L2('هل الإحماء مهم؟ في تحليل لاثنتين وثلاثين دراسة، تحسن الأداء بعد الإحماء في 79 بالمئة من المقاييس.','Does the warm-up matter? In an analysis of thirty-two studies, performance improved after a warm-up in 79 percent of measures.'),say:L2('هل الإحماء مهم؟ في تحليل لاثنتين وثلاثين دراسة، تحسن الأداء بعد الإحماء في تسعة وسبعين بالمئة من المقاييس.','Does the warm-up matter? In an analysis of thirty-two studies, performance improved after a warm-up in seventy-nine percent of measures.'),
+  art:l=>`${ico('fire','#ff5a36','8%','18%',18,'pop d1')}<div class="big in d2" style="left:34%;top:20%"><span data-count="79">0</span>%</div><div class="sm in d3" style="left:34%;top:40%;width:56cqw">${T(l,'من مقاييس الأداء تحسنت بعد الإحماء','of performance measures improved after warming up')}</div><div class="sm in d4" style="left:34%;top:56%">${T(l,'32 دراسة','32 studies')}</div>`},
+ {dur:13,cap:L2('كم مرة؟ يومان إلى ثلاثة أسبوعيًا للجسم كله، مع يوم راحة بينها. هذه توصية الكلية الأمريكية للطب الرياضي للمبتدئين.','How often? Two to three full-body days a week, with a rest day between. That is the ACSM recommendation for beginners.'),
+  art:l=>{const d=T(l,['س','ح','ن','ث','ر','خ','ج'],['M','T','W','T','F','S','S']),on=[0,2,4];return `<div class="mid in" style="left:7%;top:10%">${T(l,'3 أيام للجسم كله','3 full-body days')}</div>`+d.map((x,i)=>`<div class="pop d${i+1}" style="position:absolute;left:${7+i*12.4}%;top:32%;width:10cqw;height:14cqw;border-radius:1.4cqw;display:grid;place-items:center;font:800 3.4cqw Archivo,Cairo;background:${on.includes(i)?'var(--lime)':'#ffffff22'};color:${on.includes(i)?'#0d1020':'#fff'}">${x}</div>`).join('')+`<div class="sm in d7" style="left:7%;top:60%">${T(l,'حصة ← راحة ← حصة','Train → rest → train')}</div>`}},
+ {dur:13,cap:L2('تدريب العضلة مرتين أسبوعيًا أعطى نموًا أكبر من مرة واحدة. لكن عندما تساوى الحجم، تشابهت القوة. المهم إجمالي العمل في الأسبوع.','Training a muscle twice a week gave more growth than once. But when volume was equal, strength gains were similar. Total weekly work is what counts.'),
+  art:l=>`<div class="mid in" style="left:7%;top:10%">${T(l,'مرة أم مرتين؟','Once or twice?')}</div>
+  <div class="sm in d1" style="left:7%;top:30%">${T(l,'مرة أسبوعيًا','Once a week')}</div><div class="barbox in d1" style="left:30%;top:29%;width:56cqw;height:4.5cqw"><i style="--w:55%;background:#fff"></i></div>
+  <div class="sm in d2" style="left:7%;top:44%">${T(l,'مرتين أسبوعيًا','Twice a week')}</div><div class="barbox in d2" style="left:30%;top:43%;width:56cqw;height:4.5cqw"><i style="--w:88%;background:var(--lime)"></i></div>
+  <div class="sm in d4" style="left:7%;top:62%">${T(l,'نمو العضلة · نفس الحجم الكلي','Muscle growth · same total volume')}</div>`},
+ {dur:14,cap:L2('برنامجك: حصتان، أ و ب، تتبادل بينهما. كل حصة فيها حركة ركبة، وحركة ورك، ودفع، وسحب، وتمرين للجذع.','Your plan: two workouts, A and B, that you alternate. Each one has a knee move, a hip move, a push, a pull and a core exercise.'),
+  art:l=>`<div class="pop d1" style="position:absolute;left:7%;top:12%;width:40cqw;height:46cqw;border-radius:2cqw;background:#ffffff1a;border-top:1cqw solid var(--lime)"></div><div class="pop d2" style="position:absolute;left:53%;top:12%;width:40cqw;height:46cqw;border-radius:2cqw;background:#ffffff1a;border-top:1cqw solid var(--coral)"></div>
+  <div class="mid in d2" style="left:10%;top:16%">${T(l,'الحصة أ','Workout A')}</div><div class="mid in d3" style="left:56%;top:16%">${T(l,'الحصة ب','Workout B')}</div>
+  <div class="sm in d3" style="left:10%;top:30%;width:34cqw">${T(l,'سكوات · جسر الأرداف · ضغط · تجديف · بلانك','Squat · glute bridge · push-up · row · plank')}</div>
+  <div class="sm in d4" style="left:56%;top:30%;width:34cqw">${T(l,'طعن · رومانيان ديدلفت · ضغط كتف · سحب · حمل','Lunge · Romanian deadlift · shoulder press · pull · carry')}</div>`},
+ {dur:14,cap:L2('هل الأثقال خطيرة؟ مراجعة وجدت أن إصاباتها منخفضة نسبيًا مقارنة بالرياضات الجماعية. تعلم الأداء بوزن خفيف أولًا، وتوقف عند الألم الحاد.','Is lifting dangerous? A review found its injury rates relatively low compared with team sports. Learn technique with light weights first, and stop at sharp pain.'),
+  art:l=>`${ico('shield','#0d8f74','8%','16%',18,'pop d1')}<div class="mid in d2" style="left:34%;top:16%">${T(l,'إصابات منخفضة نسبيًا','Relatively low injury rates')}</div><div class="sm in d3" style="left:34%;top:32%">✓ ${T(l,'تعلم الأداء بوزن خفيف','Learn technique with light weight')}</div><div class="sm in d4" style="left:34%;top:44%">✓ ${T(l,'زد الحمل تدريجيًا','Progress gradually')}</div><div class="sm in d5 coral" style="left:34%;top:56%">✗ ${T(l,'توقف عند الألم الحاد','Stop at sharp pain')}</div>`},
+ {dur:11,cap:L2('أنهيت وحدة تمارين القوة. اصنع برنامجك في النشاط، وابدأ هذا الأسبوع. الوحدة القادمة: الكارديو والتحمل.','You have finished the strength module. Build your plan in the activity and start this week. Next module: cardio and endurance.'),
+  art:l=>`<div class="big in" style="left:0;right:0;top:18%;text-align:center">${T(l,'ابدأ','Start')}</div><div class="big in d3 lime" style="left:0;right:0;top:40%;text-align:center">${T(l,'هذا الأسبوع','this week')}</div><div class="sm in d6" style="left:0;right:0;top:68%;text-align:center">${T(l,'التالي: الوحدة 3، الكارديو والتحمل','Next: Module 3, cardio and endurance')}</div>`}
+],
+quiz:[
+ {q:L2('ما الترتيب الصحيح لأجزاء الحصة؟','What is the right order for a session?'),o:[L2('إحماء ← تمارين رئيسية ← تهدئة','Warm-up → main work → cool-down'),L2('تمارين رئيسية ← إحماء ← تهدئة','Main work → warm-up → cool-down'),L2('تهدئة ← إحماء ← تمارين','Cool-down → warm-up → main work'),L2('لا يهم الترتيب','Order does not matter')],a:0,w:L2('الإحماء يجهز الجسم، والتهدئة تنهي الحصة بهدوء.','The warm-up prepares the body; the cool-down ends the session calmly.')},
+ {q:L2('ماذا وجد تحليل Fradkin وزملائه عن الإحماء؟','What did the Fradkin analysis find about warming up?'),o:[L2('يضر الأداء','It harms performance'),L2('حسّن الأداء في 79% من المقاييس','It improved performance in 79% of measures'),L2('لا تأثير','No effect'),L2('مفيد للرياضيين المحترفين فقط','Only for professional athletes')],a:1,w:L2('الإحماء حسّن الأداء في أغلب المقاييس، وكان ضرره نادرًا.','The warm-up improved most measures, with little evidence of harm.')},
+ {q:L2('كم يومًا أسبوعيًا يُنصح به المبتدئ؟','How many days a week are suggested for a beginner?'),o:[L2('يوم كل أسبوعين','One day every two weeks'),L2('2 إلى 3 أيام للجسم كله','<bdi dir="ltr">2–3</bdi> full-body days'),L2('7 أيام لنفس العضلة','7 days on the same muscle'),L2('يوم واحد لكل عضلة في الأسبوع فقط','Only one day per muscle a week')],a:1,w:L2('هذه توصية الكلية الأمريكية للطب الرياضي للمبتدئين، مع يوم راحة بين الحصص.','That is the ACSM novice guideline, with a rest day between sessions.')},
+ {q:L2('لماذا نفضل تدريب كل عضلة مرتين أسبوعيًا بدل مرة؟','Why train each muscle twice a week rather than once?'),o:[L2('أعطى نموًا أكبر بنفس الحجم الكلي','It gave more growth at the same total volume'),L2('لأنه أقصر','Because it is shorter'),L2('لأنه يمنع التعب نهائيًا','Because it prevents fatigue entirely'),L2('لا يوجد فرق إطلاقًا','There is no difference at all')],a:0,w:L2('تحليل Schoenfeld 2016 وجد أن مرتين أفضل من مرة لنمو العضلة.','The 2016 Schoenfeld analysis found twice beat once for muscle growth.')},
+ {q:L2('حسب تحليل Grgic 2018، عند تساوي الحجم الأسبوعي، عدد الحصص:','Per the 2018 Grgic analysis, with equal weekly volume, the number of sessions:'),o:[L2('هو العامل الأهم','Is the key factor'),L2('لم يؤثر بوضوح على زيادة القوة','Did not clearly affect strength gains'),L2('يقلل القوة','Reduces strength'),L2('يسبب إصابات','Causes injuries')],a:1,w:L2('الحجم الأسبوعي هو المحرك الأساسي. الحصص الأكثر مفيدة لأنها تسهل زيادة الحجم.','Weekly volume is the main driver; more sessions help by making more volume easier.')},
+ {q:L2('ما أفضل طريقة لتقليل خطر الإصابة كمبتدئ؟','What is the best way to cut injury risk as a beginner?'),o:[L2('ابدأ بأثقل وزن ممكن','Start with the heaviest weight possible'),L2('تعلم الأداء بوزن خفيف وزد الحمل تدريجيًا','Learn technique with light weight and progress gradually'),L2('تجاهل الألم الحاد','Ignore sharp pain'),L2('تمرن حتى الفشل في كل مجموعة','Train to failure on every set')],a:1,w:L2('التدرج وجودة الأداء والتوقف عند الألم الحاد هي أساس الأمان.','Gradual progress, good technique and stopping at sharp pain are the basis of safety.')},
+ {q:L2('أي حصة متوازنة أكثر للمبتدئ؟','Which session is more balanced for a beginner?'),o:[L2('سكوات، جسر أرداف، ضغط، تجديف، بلانك','Squat, glute bridge, push-up, row, plank'),L2('بنش بريس، ضغط، ضغط كتف، تراي','Bench press, push-ups, shoulder press, triceps'),L2('ثلاثة تمارين بايسبس','Three biceps exercises'),L2('جري فقط','Running only')],a:0,w:L2('تغطي الركبة والورك والدفع والسحب والجذع.','It covers knee, hip, push, pull and core.')}
+],
+match:{prompt:L2('اضغط على جزء من الحصة، ثم اضغط على وصفه.','Tap a part of the session, then tap what it involves.'),
+ left:[{t:L2('الإحماء','Warm-up'),c:0},{t:L2('التمارين الرئيسية','Main work'),c:1},{t:L2('التهدئة','Cool-down'),c:2},{t:L2('الراحة بين التمارين الكبيرة','Rest between big-lift sets'),c:3},{t:L2('عدد الأيام للمبتدئ','Beginner days per week'),c:4}],
+ right:[L2('5 إلى 10 دقائق حركة خفيفة ومجموعات خفيفة','<bdi dir="ltr">5–10</bdi> minutes of easy movement and light sets'),L2('4 إلى 6 تمارين، 2 إلى 3 مجموعات','<bdi dir="ltr">4–6</bdi> exercises, <bdi dir="ltr">2–3</bdi> sets'),L2('مشي خفيف وتسجيل الحصة','Easy walking and logging the session'),L2('دقيقتان إلى ثلاث','Two to three minutes'),L2('2 إلى 3 أيام للجسم كله','<bdi dir="ltr">2–3</bdi> full-body days')],order:[2,4,0,3,1],doneMsg:L2('ممتاز، تعرف الآن شكل الحصة كاملة.','Great, you now know the whole session structure.')},
+cards:[...PT.map(p=>({f:p.t,b:p.d})),{f:L2('عدد الأيام','How many days'),b:L2('يومان إلى ثلاثة للجسم كله، مع يوم راحة بينها.','Two to three full-body days, with a rest day between.')},{f:L2('مرة أم مرتين؟','Once or twice?'),b:L2('درّب كل عضلة مرتين أسبوعيًا على الأقل.','Train each muscle at least twice a week.')},{f:L2('الأمان','Safety'),b:L2('تعلم الأداء بوزن خفيف، وزد تدريجيًا، وتوقف عند الألم الحاد.','Learn technique light, progress gradually, stop at sharp pain.')}],
+activity:{tab:L2('برنامجك الأول','Your first programme'),doneLabel:L2('صنعت برنامجك','Programme built'),
+ init(H){
+  const $=id=>document.getElementById(id),B=H.B;
+  const X={home:{A:[[L2('سكوات بوزن الجسم أو بحقيبة','Bodyweight or backpack squat'),'knee'],[L2('جسر الأرداف','Glute bridge'),'hip'],[L2('ضغط (المستوى المناسب)','Push-up (your level)'),'push'],[L2('تجديف تحت طاولة أو بحبل','Under-table or band row'),'pull'],[L2('بلانك','Plank'),'core'],[L2('سكوات بنزول بطيء','Slow-tempo squat'),'knee']],
+                 B:[[L2('بلغاري سبليت سكوات','Bulgarian split squat'),'knee'],[L2('رومانيان ديدلفت بحقيبة','Backpack Romanian deadlift'),'hip'],[L2('ضغط كتف بالحائط','Pike push-up'),'push'],[L2('تجديف بحبل مطاطي','Band row'),'pull'],[L2('حمل جراكن ماء','Water-jug carry'),'core'],[L2('جسر على رجل واحدة','Single-leg glute bridge'),'hip']]},
+           gym:{A:[[L2('جوبلت سكوات','Goblet squat'),'knee'],[L2('رومانيان ديدلفت بالدمبل','Dumbbell Romanian deadlift'),'hip'],[L2('بنش بريس بالدمبل','Dumbbell bench press'),'push'],[L2('تجديف بالدمبل','Dumbbell row'),'pull'],[L2('بلانك','Plank'),'core'],[L2('ليج بريس','Leg press'),'knee']],
+                B:[[L2('طعن بالدمبل','Dumbbell lunge'),'knee'],[L2('هيب ثرست','Hip thrust'),'hip'],[L2('ضغط كتف بالدمبل','Dumbbell shoulder press'),'push'],[L2('سحب أمامي بالكابل','Lat pulldown'),'pull'],[L2('مشي المزارع','Farmer’s carry'),'core'],[L2('تجديف بالكابل','Seated cable row'),'pull']]}};
+  const saved=H.store.get('cfg',null);
+  if(saved){$('days').value=saved.days;$('place').value=saved.place;$('mins').value=saved.mins}
+  this.render=()=>{
+   const c=H.store.get('cfg',null);if(!c){$('prog2').innerHTML='';return}
+   const n=c.mins==30?4:c.mins==45?5:6,sets=c.mins==30?2:3;
+   const wk=c.days==2?[['A',0],['B',3]]:[['A',0],['B',2],['A',4]];
+   const dn=[L2('السبت','Sat'),L2('الأحد','Sun'),L2('الإثنين','Mon'),L2('الثلاثاء','Tue'),L2('الأربعاء','Wed'),L2('الخميس','Thu'),L2('الجمعة','Fri')];
+   const tbl=w=>`<h3>${B(L2('الحصة '+(w=='A'?'أ':'ب'),'Workout '+w))}</h3><div class="scroll"><table><thead><tr><th>#</th><th>${B(L2('التمرين','Exercise'))}</th><th>${B(L2('المجموعات × التكرارات','Sets × reps'))}</th><th>${B(L2('الراحة','Rest'))}</th></tr></thead><tbody><tr><td>0</td><td>${B(L2('إحماء: 5 دقائق حركة خفيفة + مجموعة خفيفة','Warm-up: 5 min easy movement + one light set'))}</td><td>—</td><td>—</td></tr>${X[c.place][w].slice(0,n).map((e,i)=>`<tr><td>${i+1}</td><td>${B(e[0])}</td><td><bdi dir="ltr">${sets} × ${e[1]=='core'?B(L2('30–45 ث','30–45 s')):i<2?'8–10':'10–12'}</bdi></td><td>${i<2?'<bdi dir="ltr">2–3′</bdi>':'<bdi dir="ltr">1–2′</bdi>'}</td></tr>`).join('')}</tbody></table></div>`;
+   $('prog2').innerHTML=`<div class="res"><div><b><bdi dir="ltr">${c.days}×</bdi></b><span>${B(L2('حصص أسبوعيًا للجسم كله','full-body sessions a week'))}</span></div><div><b>${n}</b><span>${B(L2('تمارين في الحصة','exercises per session'))}</span></div><div><b><bdi dir="ltr">2–3</bdi></b><span>${B(L2('تكرارات متبقية قبل الفشل','reps left before failure'))}</span></div></div>
+   <p>${B(L2('جدول مقترح: ','Suggested week: '))}${wk.map(([w,d])=>`<span class="pill g">${B(dn[d])} · ${w=='A'?B(L2('أ','A')):B(L2('ب','B'))}</span>`).join(' ')}</p>${tbl('A')}${tbl('B')}
+   <p class="note">${B(L2('عندما تكمل الحد الأعلى من التكرارات في كل المجموعات، زد الحمل في الحصة القادمة (الدرس 1). سجّل كل حصة.','When you hit the top of the rep range on every set, add load next session (Lesson 1). Log every session.'))}</p>`;
+  };
+  $('mk').addEventListener('click',()=>{H.store.set('cfg',{days:+$('days').value,place:$('place').value,mins:+$('mins').value});H.done();this.render()});
+  this.render();
+ },
+ onLang(){this.render()}}
+};
+
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sets, reps and effort: how hard to train | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="index.html" style="color:inherit"><span class="ar">أساسيات اللياقة المبنية على العلم · الوحدة 2 · الدرس 3</span><span class="en">Evidence-Based Fitness Foundations · Module 2 · Lesson 3</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button id="l-ar" aria-pressed="true">العربية</button><button id="l-en" aria-pressed="false">English</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">المجموعات والتكرارات والمجهود: ما مدى صعوبة التمرين؟</span><span class="en">Sets, reps and effort: how hard to train</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> دقيقتين</span><span class="en"><b>Motion-graphics video</b> 2 minutes</span>
+      <span class="ar"><b>قراءة</b> 6 دقائق</span><span class="en"><b>Reading</b> 6 minutes</span>
+      <span class="ar"><b>نشاط</b> عدّاد المجموعات الأسبوعية</span><span class="en"><b>Activity</b> weekly set counter</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">ثلاثة مفاتيح تتحكم في نتيجتك</span><span class="en">Three dials that control your results</span></h2>
+    <p class="ar">كل تمرين قوة له ثلاثة مفاتيح: <b>الحِمل</b> (كم وزنًا ترفع، ومعه عدد التكرارات)، و<b>الحجم</b> (كم مجموعة في الأسبوع)، و<b>المجهود</b> (كم كنت قريبًا من الفشل). الخبر الجيد أن هناك مساحة واسعة تنجح فيها، وليس رقمًا سحريًا واحدًا.</p>
+    <p class="en">Every strength exercise has three dials: <b>load</b> (how much weight, which sets your rep count), <b>volume</b> (how many sets a week) and <b>effort</b> (how close to failure you get). The good news: there is a wide range that works, not one magic number.</p>
+    <h2 style="margin-top:28px"><span class="ar">مقياس التكرارات المتبقية</span><span class="en">The reps-in-reserve scale</span></h2>
+    <p class="ar">بعد كل مجموعة اسأل نفسك: كم تكرارًا كنت أقدر أكمل بأداء سليم؟ صفر يعني وصلت للفشل، و3 تعني كان عندي ثلاثة زيادة. هذا المقياس طوّره باحثون كطريقة عملية لضبط المجهود، والمبتدئون يتعلمون تقديره مع الوقت.</p>
+    <p class="en">After each set, ask yourself: how many more clean reps could I have done? Zero means you hit failure; 3 means you had three left. Researchers developed this scale as a practical way to regulate effort, and beginners get better at judging it with practice.</p>
+    <div class="scroll"><table><thead><tr><th><span class="ar">المتبقي</span><span class="en">Reps left</span></th><th><span class="ar">الإحساس</span><span class="en">How it feels</span></th><th><span class="ar">متى تستخدمه</span><span class="en">When to use it</span></th></tr></thead><tbody>
+      <tr><td><b>0</b></td><td><span class="ar">لا أقدر على تكرار آخر</span><span class="en">Could not do another rep</span></td><td><span class="ar">نادرًا، وفي التمارين الآمنة فقط</span><span class="en">Rarely, and only on safe exercises</span></td></tr>
+      <tr><td><b><bdi dir="ltr">1–2</bdi></b></td><td><span class="ar">صعب جدًا، السرعة تبطؤ</span><span class="en">Very hard, reps slow down</span></td><td><span class="ar">آخر مجموعة لمن عنده خبرة</span><span class="en">Last set, once you have experience</span></td></tr>
+      <tr><td><b><bdi dir="ltr">2–3</bdi></b></td><td><span class="ar">صعب لكن الأداء نظيف</span><span class="en">Hard but form stays clean</span></td><td><span class="ar">المنطقة المثالية للمبتدئين</span><span class="en">The sweet spot for beginners</span></td></tr>
+      <tr><td><b><bdi dir="ltr">4+</bdi></b></td><td><span class="ar">مريح</span><span class="en">Comfortable</span></td><td><span class="ar">الإحماء أو التعلم</span><span class="en">Warm-ups or learning a move</span></td></tr>
+    </tbody></table></div>
+    <h2 style="margin-top:28px"><span class="ar">ماذا تقول الأبحاث؟</span><span class="en">What the research says</span></h2>
+    <div class="stat">
+      <div><b>≈</b><span class="ar">نمو العضلة كان متشابهًا بين الأوزان الخفيفة والثقيلة عندما كانت المجموعات قريبة من الفشل (21 دراسة). لكن الأوزان الثقيلة أعطت قوة قصوى أكبر</span><span class="en">muscle growth was similar with light and heavy loads when sets went close to failure (21 studies). Heavy loads built more maximal strength</span></div>
+      <div><b><bdi dir="ltr">10+</bdi></b><span class="ar">مجموعات أسبوعيًا لكل عضلة كانت مرتبطة بنمو أكبر من أقل من 5 مجموعات، في تحليل لـ15 دراسة</span><span class="en">weekly sets per muscle were linked to more growth than fewer than 5, in an analysis of 15 studies</span></div>
+      <div><b>0 ≠</b><span class="ar">الوصول للفشل التام لم يتفوق بوضوح على التوقف قبله بقليل في نمو العضلة</span><span class="en">training to full failure did not clearly beat stopping a little short of it for muscle growth</span></div>
+    </div>
+    <p class="note"><span class="ar">تحليل أحدث (2024) يرجّح أن نمو العضلة يزيد كلما اقتربت من الفشل، بينما القوة تتحسن بشكل مشابه في نطاق واسع. الخلاصة العملية: توقف على بعد 0 إلى 3 تكرارات من الفشل.</span><span class="en">A newer 2024 analysis suggests muscle growth increases as sets get closer to failure, while strength improves similarly across a wide range. The practical takeaway: stop <bdi dir="ltr">0–3</bdi> reps short of failure.</span></p>
+    <h2 style="margin-top:28px"><span class="ar">نقطة البداية للمبتدئ</span><span class="en">A starting point for beginners</span></h2>
+    <p class="ar">الكلية الأمريكية للطب الرياضي توصي المبتدئين بوزن يسمح بـ8 إلى 12 تكرارًا، ومن مجموعة إلى 3 مجموعات لكل تمرين. ابدأ بمجموعتين على بعد 2 إلى 3 تكرارات من الفشل، وارتح دقيقتين إلى ثلاث بين مجموعات التمارين الكبيرة.</p>
+    <p class="en">The American College of Sports Medicine suggests beginners use a load that allows <bdi dir="ltr">8–12</bdi> reps, for <bdi dir="ltr">1–3</bdi> sets per exercise. Start with two sets stopping <bdi dir="ltr">2–3</bdi> reps short of failure, and rest two to three minutes between sets of big lifts.</p>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>الأوزان الخفيفة والثقيلة تبني العضلة، بشرط أن تقترب من الفشل.</li><li>للقوة القصوى، الأوزان الثقيلة أفضل.</li><li>مجموعات أكثر في الأسبوع تعني نموًا أكبر، حتى حد معين. ابدأ قليلًا وزد تدريجيًا.</li><li>لا تحتاج للفشل التام. توقف على بعد 0 إلى 3 تكرارات.</li><li>الراحة الأطول (2 إلى 3 دقائق) أفضل للتمارين الكبيرة.</li></ul>
+      <ul class="en"><li>Light and heavy loads both build muscle, as long as you get close to failure.</li><li>For maximal strength, heavier loads are better.</li><li>More weekly sets mean more growth, up to a point. Start low and build up.</li><li>You do not need full failure. Stop <bdi dir="ltr">0–3</bdi> reps short.</li><li>Longer rest (2–3 minutes) suits big lifts better.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/7</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <p><span class="ar">اكتب كم مجموعة تؤديها أسبوعيًا لكل مجموعة عضلية (اجمع كل التمارين وكل الحصص). سنعرض لك أين تقف.</span><span class="en">Enter how many sets you do per week for each muscle group (add up all exercises and sessions). We will show you where you stand.</span></p>
+      <div class="fgrid" id="sets"></div>
+      <div id="vol" style="margin-top:12px"></div>
+      <p class="note"><span class="ar">المناطق إرشادية: أقل من 5 منخفض، 5 إلى 9 متوسط، 10 إلى 20 مستهدف لمن عنده خبرة. المبتدئ يتقدم جيدًا حتى بـ5 إلى 9 مجموعات.</span><span class="en">Zones are a guide: under 5 is low, <bdi dir="ltr">5–9</bdi> moderate, <bdi dir="ltr">10–20</bdi> a target once you have experience. Beginners progress well even on <bdi dir="ltr">5–9</bdi> sets.</span></p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Schoenfeld BJ, Grgic J, Ogborn D, Krieger JW. Strength and hypertrophy adaptations between low- vs. high-load resistance training: a systematic review and meta-analysis. <i>J Strength Cond Res</i>. 2017;31(12):<bdi dir="ltr">3508–3523</bdi>. <a href="https://doi.org/10.1519/JSC.0000000000002200">doi:10.1519/JSC.0000000000002200</a></li>
+      <li>Schoenfeld BJ, Ogborn D, Krieger JW. Dose-response relationship between weekly resistance training volume and increases in muscle mass. <i>J Sports Sci</i>. 2017;35(11):<bdi dir="ltr">1073–1082</bdi>. <a href="https://doi.org/10.1080/02640414.2016.1210197">doi:10.1080/02640414.2016.1210197</a></li>
+      <li>Refalo MC, Helms ER, Trexler ET, Hamilton DL, Fyfe JJ. Influence of resistance training proximity-to-failure on skeletal muscle hypertrophy: a systematic review with meta-analysis. <i>Sports Med</i>. 2023;53(3):<bdi dir="ltr">649–665</bdi>. <a href="https://doi.org/10.1007/s40279-022-01784-y">doi:10.1007/s40279-022-01784-y</a></li>
+      <li>Robinson ZP, Pelland JC, Remmert JF, et al. Exploring the dose-response relationship between estimated resistance training proximity to failure, strength gain, and muscle hypertrophy. <i>Sports Med</i>. 2024;54(9):<bdi dir="ltr">2209–2231</bdi>. <a href="https://doi.org/10.1007/s40279-024-02069-2">doi:10.1007/s40279-024-02069-2</a></li>
+      <li>Zourdos MC, Klemp A, Dolan C, et al. Novel resistance training–specific rating of perceived exertion scale measuring repetitions in reserve. <i>J Strength Cond Res</i>. 2016;30(1):<bdi dir="ltr">267–275</bdi>. <a href="https://doi.org/10.1519/JSC.0000000000001049">doi:10.1519/JSC.0000000000001049</a></li>
+      <li>Schoenfeld BJ, Pope ZK, Benik FM, et al. Longer interset rest periods enhance muscle strength and hypertrophy in resistance-trained men. <i>J Strength Cond Res</i>. 2016;30(7):<bdi dir="ltr">1805–1812</bdi>. <a href="https://doi.org/10.1519/JSC.0000000000001272">doi:10.1519/JSC.0000000000001272</a></li>
+      <li>American College of Sports Medicine. Position stand: progression models in resistance training for healthy adults. <i>Med Sci Sports Exerc</i>. 2009;41(3):<bdi dir="ltr">687–708</bdi>. <a href="https://doi.org/10.1249/MSS.0b013e3181915670">doi:10.1249/MSS.0b013e3181915670</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn ghost" href="m2-l2.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a>
+      <a class="btn" href="m2-l4.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي: البيت أم النادي؟ ←</span><span class="en">Next: home or gym? →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">المحتوى والموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي، والمراجعة العلمية من فريق SSRC. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Content, motion graphics and voice-over (ElevenLabs voices) are AI-produced and scientifically reviewed by the SSRC team. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/kit.js"></script>
+<script>
+const {L2,svg,ico}=SSRC;
+const T=(l,a,e)=>l=='ar'?a:e;
+const D=[
+ {t:L2('الحِمل','Load'),d:L2('من 5 إلى 30 تكرارًا كلها تبني العضلة إذا اقتربت من الفشل. الثقيل أفضل للقوة القصوى.','Anywhere from 5 to 30 reps builds muscle near failure. Heavy is best for maximal strength.')},
+ {t:L2('الحجم','Volume'),d:L2('عدد المجموعات الأسبوعية لكل عضلة. أكثر يعني نموًا أكبر حتى حد معين.','Weekly sets per muscle. More means more growth, up to a point.')},
+ {t:L2('المجهود','Effort'),d:L2('كم كنت قريبًا من الفشل. المنطقة العملية: 0 إلى 3 تكرارات متبقية.','How close to failure you got. The practical zone: <bdi dir="ltr">0–3</bdi> reps left.')}
+];
+window.LESSON={
+id:'m2-l3',
+scenes:[
+ {dur:10,cap:L2('كل تمرين قوة له ثلاثة مفاتيح: الحِمل، والحجم، والمجهود. اضبطها صح، وستتقدم.','Every strength exercise has three dials: load, volume and effort. Set them right and you will progress.'),
+  art:l=>D.map((d,i)=>`<div class="pop d${i*2+1}" style="position:absolute;left:${8+i*30}%;top:22%;width:22cqw;height:22cqw;border-radius:50%;border:1.4cqw solid ${['#fff','var(--lime)','var(--coral)'][i]}"></div><div class="pop d${i*2+2}" style="position:absolute;left:${8+i*30+10.4}%;top:28%;width:1.2cqw;height:8cqw;background:#fff;border-radius:1cqw;transform-origin:50% 100%;rotate:${[-40,20,60][i]}deg"></div><div class="mid in d${i*2+2}" style="left:${8+i*30}%;top:64%;width:22cqw;text-align:center">${d.t[l]}</div>`).join('')},
+ {dur:13,cap:L2('المجهود نقيسه بالتكرارات المتبقية: بعد المجموعة، كم تكرارًا كنت تقدر تكمل؟ صفر يعني فشل، وثلاثة يعني كان عندك ثلاثة زيادة.','We measure effort with reps in reserve: after a set, how many more could you have done? Zero means failure; three means you had three left.'),
+  art:l=>`<div class="mid in" style="left:7%;top:10%">${T(l,'التكرارات المتبقية','Reps in reserve')}</div>`+[4,3,2,1,0].map((n,i)=>`<div class="pop d${i+1}" style="position:absolute;left:${8+i*17}%;top:32%;width:14cqw;height:14cqw;border-radius:2cqw;display:grid;place-items:center;font:800 6cqw Archivo;background:${n==0?'var(--coral)':n<=3&&n>=2?'var(--lime)':'#ffffff33'};color:${n<=3&&n>=2?'#0d1020':'#fff'}">${n==4?'4+':n}</div>`).join('')+`<div class="sm in d6" style="left:8%;top:62%">${T(l,'مريح','Easy')}</div><div class="sm in d6 coral" style="left:76%;top:62%">${T(l,'فشل','Failure')}</div><div class="sm in d6 lime" style="left:30%;top:62%">${T(l,'منطقة المبتدئ: <bdi dir="ltr">2–3</bdi>','Beginner zone: <bdi dir="ltr">2–3</bdi>')}</div>`},
+ {dur:14,cap:L2('هل الأوزان الخفيفة تبني العضلة؟ نعم. في تحليل لإحدى وعشرين دراسة، كان النمو متشابهًا بين الخفيف والثقيل. لكن الثقيل أعطى قوة قصوى أكبر.','Do light weights build muscle? Yes. In an analysis of twenty-one studies, growth was similar with light and heavy loads. Heavy loads gave more maximal strength.'),
+  art:l=>`<div class="mid in" style="left:7%;top:10%">${T(l,'خفيف ضد ثقيل','Light vs heavy')}</div>
+  <div class="sm in d1" style="left:7%;top:28%">${T(l,'نمو العضلة','Muscle growth')}</div>
+  <div class="barbox in d1" style="left:7%;top:35%;width:38cqw;height:4cqw"><i style="--w:78%;background:#fff"></i></div><div class="barbox in d2" style="left:7%;top:43%;width:38cqw;height:4cqw"><i style="--w:80%;background:var(--lime)"></i></div>
+  <div class="sm in d3" style="left:52%;top:28%">${T(l,'القوة القصوى','Maximal strength')}</div>
+  <div class="barbox in d3" style="left:52%;top:35%;width:38cqw;height:4cqw"><i style="--w:55%;background:#fff"></i></div><div class="barbox in d4" style="left:52%;top:43%;width:38cqw;height:4cqw"><i style="--w:88%;background:var(--lime)"></i></div>
+  <div class="sm in d5" style="left:7%;top:56%"><span style="display:inline-block;width:2cqw;height:2cqw;background:#fff;border-radius:.4cqw"></span> ${T(l,'خفيف (30 تكرار)','Light (~30 reps)')} &nbsp; <span style="display:inline-block;width:2cqw;height:2cqw;background:var(--lime);border-radius:.4cqw"></span> ${T(l,'ثقيل (8 تكرارات)','Heavy (~8 reps)')}</div>`},
+ {dur:13,cap:L2('الشرط: مع الأوزان الخفيفة يجب أن تقترب من الفشل. لكنك لا تحتاج للفشل التام. التوقف قبله بقليل أعطى نموًا مشابهًا تقريبًا.','The catch: with light loads you must get close to failure. But you do not need full failure. Stopping a little short gave almost the same growth.'),
+  art:l=>`<div class="big in" style="left:7%;top:14%">${T(l,'قريب من الفشل','Close to failure')}</div><div class="big in d3 lime" style="left:7%;top:36%">${T(l,'وليس الفشل','not to failure')}</div>${ico('check','#c8f031;color:#0d1020','70%','50%',16,'pop d4')}<div class="sm in d5" style="left:7%;top:60%"><bdi dir="ltr">0–3</bdi> ${T(l,'تكرارات متبقية','reps left')}</div>`},
+ {dur:14,cap:L2('الحجم: كلما زادت المجموعات الأسبوعية لكل عضلة، زاد النمو، حتى حد معين. عشر مجموعات أو أكثر تفوقت على أقل من خمس.','Volume: the more weekly sets per muscle, the more growth, up to a point. Ten or more sets beat fewer than five.'),
+  art:l=>`<div class="mid in" style="left:7%;top:10%">${T(l,'مجموعات أسبوعيًا لكل عضلة','Weekly sets per muscle')}</div>`+[['<5',30,'#ffffff66'],['<bdi dir="ltr">5–9</bdi>',52,'#fff'],['10+',78,'var(--lime)']].map(([t,h,c],i)=>`<div class="barbox in d${i*2+1}" style="left:${12+i*28}%;bottom:26%;width:16cqw;height:${h*.42}cqw;background:none"><i style="--w:100%;height:100%;background:${c}"></i></div><div class="mid in d${i*2+1}" style="left:${12+i*28}%;bottom:16%;width:16cqw;text-align:center"><bdi dir="ltr">${t}</bdi></div>`).join('')},
+ {dur:14,cap:L2('نقطة بداية للمبتدئ: من 8 إلى 12 تكرارًا، ومجموعتان أو ثلاث لكل تمرين، وتوقف قبل الفشل بتكرارين أو ثلاثة.','A beginner starting point: 8 to 12 reps, two or three sets per exercise, stopping two or three reps short of failure.'),say:L2('نقطة بداية للمبتدئ: من ثمانية إلى اثني عشر تكرارًا، ومجموعتان أو ثلاث لكل تمرين، وتوقف قبل الفشل بتكرارين أو ثلاثة.','A beginner starting point: eight to twelve reps, two or three sets per exercise, stopping two or three reps short of failure.'),
+  art:l=>[[T(l,'التكرارات','Reps'),'<bdi dir="ltr">8–12</bdi>','#fff'],[T(l,'المجموعات','Sets'),'<bdi dir="ltr">2–3</bdi>','var(--lime)'],[T(l,'المتبقي','Reps left'),'<bdi dir="ltr">2–3</bdi>','var(--coral)']].map(([t,v,c],i)=>`<div class="pop d${i*2+1}" style="position:absolute;left:${7+i*31}%;top:22%;width:26cqw;height:30cqw;border-radius:2cqw;background:#ffffff1a;border-top:1cqw solid ${c}"></div><div class="big in d${i*2+2}" style="left:${7+i*31}%;top:30%;width:26cqw;text-align:center"><bdi dir="ltr">${v}</bdi></div><div class="sm in d${i*2+2}" style="left:${7+i*31}%;top:50%;width:26cqw;text-align:center">${t}</div>`).join('')},
+ {dur:13,cap:L2('والراحة؟ في تجربة لثمانية أسابيع، الراحة ثلاث دقائق بين المجموعات أعطت قوة ونموًا أكبر من دقيقة واحدة.','And rest? In an eight-week trial, three minutes between sets gave more strength and growth than one minute.'),
+  art:l=>`${ico('timer','#ff5a36','8%','16%',16,'pop d1')}<div class="mid in d1" style="left:30%;top:16%">${T(l,'الراحة بين المجموعات','Rest between sets')}</div>
+  <div class="sm in d2" style="left:30%;top:34%">${T(l,'دقيقة','1 min')}</div><div class="barbox in d2" style="left:42%;top:33%;width:44cqw;height:4cqw"><i style="--w:60%;background:#fff"></i></div>
+  <div class="sm in d3" style="left:30%;top:46%">${T(l,'3 دقائق','3 min')}</div><div class="barbox in d3" style="left:42%;top:45%;width:44cqw;height:4cqw"><i style="--w:85%;background:var(--lime)"></i></div>
+  <div class="sm in d4" style="left:30%;top:58%">${T(l,'قوة ونمو أكبر مع راحة أطول','More strength and growth with longer rest')}</div>`},
+ {dur:10,cap:L2('الخلاصة: وزن مناسب، ومجموعات كافية، ومجهود قريب من الفشل. في الدرس القادم: البيت أم النادي؟','The takeaway: a suitable load, enough sets, and effort close to failure. Next lesson: home or gym?'),
+  art:l=>`<div class="big in" style="left:0;right:0;top:18%;text-align:center">${T(l,'حمل + حجم','Load + volume')}</div><div class="big in d3 lime" style="left:0;right:0;top:40%;text-align:center">${T(l,'+ مجهود','+ effort')}</div><div class="sm in d6" style="left:0;right:0;top:68%;text-align:center">${T(l,'التالي: البيت أم النادي؟','Next: home or gym?')}</div>`}
+],
+quiz:[
+ {q:L2('ما معنى "صفر تكرارات متبقية"؟','What does "zero reps in reserve" mean?'),o:[L2('وصلت للفشل ولا تقدر على تكرار آخر','You reached failure and could not do another rep'),L2('لم تبدأ المجموعة','You did not start the set'),L2('المجموعة كانت سهلة جدًا','The set was very easy'),L2('أخذت راحة صفر ثانية','You rested zero seconds')],a:0,w:L2('المقياس يعد التكرارات التي كانت باقية. صفر = فشل.','The scale counts the reps you had left. Zero = failure.')},
+ {q:L2('هل الأوزان الخفيفة (حوالي 25 تكرارًا) تبني العضلة؟','Do light weights (around 25 reps) build muscle?'),o:[L2('لا، أبدًا','No, never'),L2('نعم، إذا اقتربت المجموعات من الفشل','Yes, if the sets get close to failure'),L2('فقط للنساء','Only for women'),L2('فقط لكبار السن','Only for older adults')],a:1,w:L2('تحليل 21 دراسة وجد نموًا مشابهًا بين الخفيف والثقيل عند الاقتراب من الفشل.','An analysis of 21 studies found similar growth with light and heavy loads near failure.')},
+ {q:L2('هدفك أقصى قوة في السكوات. أي حمل أفضل؟','Your goal is maximal squat strength. Which load is best?'),o:[L2('أوزان ثقيلة نسبيًا','Relatively heavy loads'),L2('أوزان خفيفة جدًا دائمًا','Always very light loads'),L2('بدون أوزان','No load'),L2('لا يهم أبدًا','It never matters')],a:0,w:L2('القوة القصوى تتحسن أكثر مع الأوزان الثقيلة، حسب نفس التحليل.','Maximal strength improves more with heavy loads, per the same analysis.')},
+ {q:L2('هل يجب أن تصل كل مجموعة للفشل التام؟','Must every set go to full failure?'),o:[L2('نعم، وإلا لا فائدة','Yes, otherwise it is useless'),L2('لا، التوقف قبله بتكرار إلى ثلاثة يعطي نتيجة قريبة','No, stopping <bdi dir="ltr">1–3</bdi> reps short gives a similar result'),L2('لا، توقف قبله بعشرة تكرارات','No, stop ten reps short'),L2('الفشل خطير دائمًا','Failure is always dangerous')],a:1,w:L2('الفشل التام لم يتفوق بوضوح، ويزيد التعب. المنطقة العملية 0 إلى 3.','Full failure did not clearly win and adds fatigue. The practical zone is <bdi dir="ltr">0–3</bdi>.')},
+ {q:L2('أي برنامج غالبًا يعطي نموًا أكبر للصدر؟','Which plan likely gives more chest growth?'),o:[L2('4 مجموعات أسبوعيًا','4 sets a week'),L2('12 مجموعة أسبوعيًا موزعة على حصتين','12 sets a week over two sessions'),L2('مجموعة واحدة كل أسبوعين','1 set every two weeks'),L2('لا فرق بين أي عدد','No difference at all')],a:1,w:L2('علاقة الجرعة بالاستجابة: مجموعات أكثر ترتبط بنمو أكبر، حتى حد معين.','Dose-response: more sets are linked to more growth, up to a point.')},
+ {q:L2('ما نقطة البداية المعقولة لمبتدئ؟','What is a sensible starting point for a beginner?'),o:[L2('8 إلى 12 تكرارًا، 2 إلى 3 مجموعات، توقف قبل الفشل بـ2 إلى 3','<bdi dir="ltr">8–12</bdi> reps, <bdi dir="ltr">2–3</bdi> sets, stop <bdi dir="ltr">2–3</bdi> reps short of failure'),L2('تكرار واحد بأقصى وزن','One rep at max weight'),L2('10 مجموعات حتى الفشل لكل تمرين','10 sets to failure per exercise'),L2('50 تكرارًا بدون وزن','50 reps with no weight')],a:0,w:L2('هذا قريب من توصية الكلية الأمريكية للطب الرياضي للمبتدئين، ويترك مساحة لتعلم الأداء.','This matches the ACSM novice guideline and leaves room to learn technique.')},
+ {q:L2('كم تستريح بين مجموعات السكوات الثقيل؟','How long should you rest between heavy squat sets?'),o:[L2('30 ثانية','30 seconds'),L2('دقيقتان إلى ثلاث','Two to three minutes'),L2('لا راحة','No rest'),L2('15 دقيقة','15 minutes')],a:1,w:L2('الراحة الأطول سمحت بأداء أفضل في المجموعات التالية ونتائج أكبر.','Longer rest allowed better performance in later sets and bigger results.')}
+],
+match:{prompt:L2('اضغط على عبارة، ثم اضغط على المفتاح الذي تصفه.','Tap a statement, then tap the dial it describes.'),
+ left:[{t:L2('تستخدم دمبل 10 كجم بدل 6 كجم','You use a 10 kg dumbbell instead of 6 kg'),c:0},{t:L2('ترفع مجموعات الظهر من 6 إلى 10 في الأسبوع','You raise back sets from 6 to 10 a week'),c:1},{t:L2('تتوقف وعندك تكراران متبقيان','You stop with two reps left'),c:2},{t:L2('تختار وزنًا يسمح بـ12 تكرارًا فقط','You pick a weight that allows only 12 reps'),c:0},{t:L2('تكمل حتى لا تقدر على تكرار آخر','You keep going until you cannot do another rep'),c:2},{t:L2('تضيف حصة ثالثة للأرجل','You add a third leg session'),c:1}],
+ right:D.map(d=>d.t),order:[1,2,0],doneMsg:L2('ممتاز، تميز الآن بين الحمل والحجم والمجهود.','Great, you can now tell load, volume and effort apart.')},
+cards:[...D.map(d=>({f:d.t,b:d.d})),{f:L2('التكرارات المتبقية','Reps in reserve'),b:L2('كم تكرارًا كان باقيًا قبل الفشل. المبتدئ يبدأ من 2 إلى 3.','How many reps were left before failure. Beginners start at <bdi dir="ltr">2–3</bdi>.')},{f:L2('الراحة بين المجموعات','Rest between sets'),b:L2('دقيقتان إلى ثلاث للتمارين الكبيرة، وأقل للتمارين الصغيرة.','Two to three minutes for big lifts, less for small ones.')},{f:L2('خفيف أم ثقيل؟','Light or heavy?'),b:L2('الاثنان يبنيان العضلة قرب الفشل. الثقيل أفضل للقوة القصوى.','Both build muscle near failure. Heavy is better for maximal strength.')}],
+activity:{tab:L2('عدّاد المجموعات','Set counter'),doneLabel:L2('حسبت حجمك الأسبوعي','Weekly volume checked'),
+ init(H){
+  const $=id=>document.getElementById(id),B=H.B;
+  const G=[L2('الصدر','Chest'),L2('الظهر','Back'),L2('الفخذ الأمامي','Quads'),L2('الأرداف وخلف الفخذ','Glutes & hamstrings'),L2('الأكتاف','Shoulders'),L2('الذراعان','Arms')];
+  const sv=H.store.get('sets',[4,4,6,3,2,0]);
+  $('sets').innerHTML=G.map((g,i)=>`<div class="field"><label for="st${i}">${B(g)}</label><input id="st${i}" type="number" min="0" max="40" inputmode="numeric" value="${+sv[i]||0}"></div>`).join('');
+  const zone=n=>n<5?['r',L2('منخفض','Low')]:n<10?['y',L2('متوسط','Moderate')]:n<=20?['g',L2('مستهدف','Target')]:['r',L2('مرتفع جدًا','Very high')];
+  this.render=(u)=>{
+   const v=G.map((g,i)=>Math.max(0,Math.min(40,+$('st'+i).value||0)));H.store.set('sets',v);
+   const tot=v.reduce((a,b)=>a+b,0);
+   $('vol').innerHTML=`<div class="scroll"><table><tbody>${G.map((g,i)=>{const [c,t]=zone(v[i]);return `<tr><td style="width:30%">${B(g)}</td><td><div style="height:14px;border-radius:7px;background:var(--line);overflow:hidden"><div style="height:100%;width:${Math.min(100,v[i]/20*100)}%;background:var(--blue2)"></div></div></td><td style="width:22%"><b>${v[i]}</b> <span class="pill ${c}">${B(t)}</span></td></tr>`}).join('')}</tbody></table></div>
+   <div class="res"><div><b>${tot}</b><span>${B(L2('مجموعة في الأسبوع إجمالًا','total sets a week'))}</span></div><div><b><bdi dir="ltr">${v[0]+v[4]} : ${v[1]}</bdi></b><span>${B(L2('نسبة الدفع إلى السحب (صدر وأكتاف : ظهر)','Push to pull (chest + shoulders : back)'))}</span></div></div>
+   ${v[1]<(v[0]+v[4])/2?`<p class="warn">${B(L2('مجموعات الظهر أقل بكثير من الدفع. أضف تمارين سحب.','Your back sets are well below your pushing. Add some pulling.'))}</p>`:''}`;
+   if(u)H.done();
+  };
+  document.getElementById('p-act').addEventListener('input',()=>this.render(1));
+  this.render();
+ },
+ onLang(){this.render()}}
+};
+
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>
