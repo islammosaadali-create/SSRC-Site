@@ -27,12 +27,14 @@ COURSE = {
     "outcomes": [
         "Use anatomy and kinesiology to understand, select and coach exercises",
         "Describe body positions precisely with the anatomical position as the reference",
+        "Analyse any exercise by its plane of motion and axis of rotation",
         "Use the standard directional terms: superior, inferior, anterior, posterior, medial, lateral, proximal, distal, superficial and deep",
     ],
     "modules": [
         {"title": "Module 1: Anatomy and kinesiology", "lessons": [
             L("pft-l1", page="pft/m3-p1.html", minutes=7, title="Introduction to anatomy and kinesiology"),
             L("pft-l2", page="pft/m3-p2.html", minutes=8, title="Anatomical position and directional terms"),
+            L("pft-l3", page="pft/m3-p3.html", minutes=8, title="Planes of motion and axes of rotation"),
         ]},
     ],
 }
