@@ -1,6 +1,8 @@
 import html, json, os, sys, datetime, shutil
 sys.path.insert(0, os.path.dirname(__file__))
 from studies import STUDIES, CATEGORIES
+from studies_ar import STUDIES_AR, CATEGORIES_AR, TYPES_AR, EVIDENCE_AR
+import pages_ar as AR
 from course import COURSE
 
 OUT = sys.argv[1]
@@ -8,20 +10,62 @@ E = lambda s: html.escape(str(s), quote=True)
 STUDIES.sort(key=lambda s: s["date"], reverse=True)
 BY = {s["slug"]: s for s in STUDIES}
 
-def fdate(d):
-    return datetime.date.fromisoformat(d).strftime("%-d %b %Y")
+missing = [s["slug"] for s in STUDIES if s["slug"] not in STUDIES_AR]
+if missing:
+    sys.exit("Arabic translation missing in studies_ar.py for: " + ", ".join(missing))
+
+def fdate(d, lang="en"):
+    x = datetime.date.fromisoformat(d)
+    if lang == "ar":
+        return f"{x.day} {AR.MONTHS[x.month - 1]} {x.year}"
+    return x.strftime("%-d %b %Y")
+
+def cats(lang):
+    return CATEGORIES_AR if lang == "ar" else CATEGORIES
+
+def loc(s, lang):
+    """The study with its summary text in the page language. Bibliographic fields stay as published."""
+    if lang != "ar":
+        return s
+    return {**s, **STUDIES_AR[s["slug"]], "type": TYPES_AR.get(s["type"], s["type"])}
+
+# Pages that exist in Arabic, as paths relative to the language root. The language
+# switch links to the matching page, or to the Arabic home page if there is none.
+AR_PAGES = {"index.html", "research.html", "topics.html", "ai-in-sport.html", "about.html", "legal.html"}
+AR_PAGES |= {f"topics/{k}.html" for k in CATEGORIES} | {f"studies/{s['slug']}.html" for s in STUDIES}
+
+EN_UI = {
+    "html_lang": "en", "dir": "ltr",
+    "fonts": "https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&family=Inter:wght@400;500;600&display=swap",
+    "tagline": "Sports Science &amp; Research Center",
+    "subscribe": "Subscribe", "switch_label": "العربية", "switch_title": "اقرأ هذه الصفحة بالعربية",
+    "foot_about": "An AI-first, scientist-reviewed knowledge hub that brings the latest sport-science research to coaches, athletes and clinicians, in minutes and, soon, in their own language.",
+    "foot_explore": "Explore",
+    "foot_links": [("about.html", "About &amp; mission"), ("about.html#board", "Scientific Advisory Board"),
+                   ("about.html#method", "How we summarise"), ("legal.html", "Privacy &amp; disclaimer")],
+    "fine": "© 2026 SSRC, Sports Science &amp; Research Center. Incorporated in Alberta, Canada. Summaries are educational and are not medical advice. Original papers belong to their publishers; we link to every source.",
+    "arrow": "→",
+}
 
 LOGO = """<svg viewBox="0 0 40 40" aria-hidden="true" class="mark"><rect width="40" height="40" rx="10" fill="currentColor"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="var(--logo-ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>"""
 
 NAV = [("index.html", "Home"), ("research.html", "Latest research"), ("topics.html", "Topics"),
        ("ai-in-sport.html", "AI in sport"), ("course.html", "Course"), ("about.html", "About")]
 
-def page(path, title, desc, body, active="", head=""):
-    depth = path.count("/")
-    r = "../" * depth
-    nav = "".join(f'<a href="{r}{h}"{" aria-current=page" if h == active else ""}>{t}</a>' for h, t in NAV)
+def page(path, title, desc, body, active="", head="", *, lang="en"):
+    # path is relative to the language root; Arabic pages are written under ar/.
+    U = AR.UI if lang == "ar" else EN_UI
+    pre = "ar/" if lang == "ar" else ""
+    lr = "../" * path.count("/")           # this language's root, for links
+    r = lr + "../" * pre.count("/")        # site root, for shared files
+    nav = "".join(f'<a href="{lr if lang == "en" or h in AR_PAGES else r}{h}"{" aria-current=page" if h == active else ""}{"" if lang == "en" or h in AR_PAGES else " hreflang=en"}>{t}</a>' for h, t in (AR.UI["nav"] if lang == "ar" else NAV))
+    if lang == "ar":
+        other, olang = r + path, "en"
+    else:
+        other, olang = r + "ar/" + (path if path in AR_PAGES else "index.html"), "ar"
+    switch = f'<a class="lang" href="{other}" hreflang="{olang}" lang="{olang}" title="{U["switch_title"]}">{U["switch_label"]}</a>'
     return f"""<!DOCTYPE html>
-<html lang="en">
+<html lang="{U['html_lang']}" dir="{U['dir']}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -31,40 +75,46 @@ def page(path, title, desc, body, active="", head=""):
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="{U['fonts']}">
 <link rel="stylesheet" href="{r}styles.css">
 {head}</head>
 <body>
 <header class="top"><div class="wrap bar">
-<a class="brand" href="{r}index.html">{LOGO}<span><b>SSRC</b><small>Sports Science &amp; Research Center</small></span></a>
-<nav class="nav scroll">{nav}<a class="cta" href="{r}index.html#newsletter">Subscribe</a></nav>
+<a class="brand" href="{lr}index.html">{LOGO}<span><b>SSRC</b><small>{U['tagline']}</small></span></a>
+{switch}
+<nav class="nav scroll">{nav}<a class="cta" href="{lr}index.html#newsletter">{U['subscribe']}</a></nav>
 </div></header>
 <main>
 {body}
 </main>
 <footer class="foot"><div class="wrap fgrid">
-<div><a class="brand" href="{r}index.html">{LOGO}<span><b>SSRC</b><small>Sports Science &amp; Research Center</small></span></a>
-<p>An AI-first, scientist-reviewed knowledge hub that brings the latest sport-science research to coaches, athletes and clinicians, in minutes and, soon, in their own language.</p></div>
-<div><h4>Explore</h4>{"".join(f'<a href="{r}topics/{k}.html">{E(v["name"])}</a>' for k, v in CATEGORIES.items())}</div>
-<div><h4>SSRC</h4><a href="{r}about.html">About &amp; mission</a><a href="{r}about.html#board">Scientific Advisory Board</a><a href="{r}about.html#method">How we summarise</a><a href="{r}legal.html">Privacy &amp; disclaimer</a></div>
-</div><div class="wrap fine">© 2026 SSRC, Sports Science &amp; Research Center. Incorporated in Alberta, Canada. Summaries are educational and are not medical advice. Original papers belong to their publishers; we link to every source.</div></footer>
+<div><a class="brand" href="{lr}index.html">{LOGO}<span><b>SSRC</b><small>{U['tagline']}</small></span></a>
+<p>{U['foot_about']}</p></div>
+<div><h4>{U['foot_explore']}</h4>{"".join(f'<a href="{lr}topics/{k}.html">{E(v["name"])}</a>' for k, v in cats(lang).items())}</div>
+<div><h4>SSRC</h4>{"".join(f'<a href="{lr}{h}">{t}</a>' for h, t in U['foot_links'])}</div>
+</div><div class="wrap fine">{U['fine']}</div></footer>
 <script src="{r}app.js"></script>
 </body>
 </html>"""
 
-def badge(s):
-    return f'<span class="ev ev-{s["evidence"].split()[0].lower()}">{E(s["evidence"])} evidence</span>'
+def badge(s, lang="en"):
+    label = EVIDENCE_AR[s["evidence"]] if lang == "ar" else f'{s["evidence"]} evidence'
+    return f'<span class="ev ev-{s["evidence"].split()[0].lower()}">{E(label)}</span>'
 
-def card(s, r=""):
-    c = CATEGORIES[s["cat"]]["name"]
+def card(s, r="", lang="en"):
+    c = cats(lang)[s["cat"]]["name"]
+    s = loc(s, lang)
+    journal = f'<bdi lang="en">{E(s["journal"])}</bdi>' if lang == "ar" else E(s["journal"])
     return f"""<article class="card" data-cat="{s['cat']}" data-ev="{E(s['evidence'])}" data-q="{E((s['headline']+' '+s['title']+' '+s['journal']).lower())}">
 <div class="meta"><a class="tag t-{s['cat']}" href="{r}topics/{s['cat']}.html">{E(c)}</a><span>{E(s['type'])}</span></div>
 <h3><a href="{r}studies/{s['slug']}.html">{E(s['headline'])}</a></h3>
 <p>{E(s['takeaway'])}</p>
-<div class="meta low"><span>{E(s['journal'])} · {fdate(s['date'])}</span>{badge(s)}</div>
+<div class="meta low"><span>{journal} · {fdate(s['date'], lang)}</span>{badge(s, lang)}</div>
 </article>"""
 
-def newsletter():
+def newsletter(lang="en"):
+    if lang == "ar":
+        return AR.NEWSLETTER
     return """<section class="band news" id="newsletter"><div class="wrap ngrid">
 <div><h2>The week in sport science, in five minutes</h2>
 <p>One email each week: the studies that matter, what they found, and how to use them. Free, and no spam.</p></div>
@@ -89,11 +139,51 @@ HERO_ART = """<svg class="art" viewBox="0 0 560 420" role="img" aria-label="Illu
 <g font-family="Archivo, sans-serif" fill="#ffffff"><text x="22" y="404" font-size="12" opacity=".75">Newly published studies, summarised within days</text></g>
 </svg>"""
 
-def build_home():
-    latest = "".join(card(s) for s in STUDIES[:6])
+def topic_cards(lang, r=""):
     counts = {k: sum(1 for s in STUDIES if s["cat"] == k) for k in CATEGORIES}
-    topics = "".join(f'<a class="topic t-{k}" href="topics/{k}.html"><h3>{E(v["name"])}</h3><p>{E(v["blurb"])}</p><span>{counts[k]} summaries</span></a>' for k, v in CATEGORIES.items())
-    ai = [s for s in STUDIES if s["cat"] == "ai"][:3]
+    n = (lambda k: AR.summaries_n(counts[k])) if lang == "ar" else (lambda k: f"{counts[k]} summaries")
+    return "".join(f'<a class="topic t-{k}" href="{r}topics/{k}.html"><h3>{E(v["name"])}</h3><p>{E(v["blurb"])}</p><span>{n(k)}</span></a>' for k, v in cats(lang).items())
+
+def build_home(lang="en"):
+    latest = "".join(card(s, lang=lang) for s in STUDIES[:6])
+    topics = topic_cards(lang)
+    ai = [loc(s, lang) for s in STUDIES if s["cat"] == "ai"][:3]
+    ailist = "".join(f'<li><a href="studies/{s["slug"]}.html">{E(s["headline"])}</a><span{" lang=en dir=ltr" if lang == "ar" else ""}>{E(s["journal"])}</span></li>' for s in ai)
+    if lang == "ar":
+        body = f"""<section class="hero"><div class="wrap hgrid">
+<div class="htext">
+<h1>أحدث علوم الرياضة، مشروحة في دقائق</h1>
+<p class="lead">يحوّل SSRC الأبحاث المنشورة حديثًا إلى ملخصات قصيرة وموثّقة للمدربين والرياضيين والأخصائيين. كل ملخص يرتبط بالورقة الأصلية ويخبرك بما تعنيه في أرض التدريب.</p>
+<div class="acts"><a class="btn" href="research.html">اقرأ أحدث الأبحاث</a><a class="btn ghost" href="#newsletter">احصل على النشرة الأسبوعية</a></div>
+<ul class="facts"><li><b>{len(STUDIES)}</b> دراسة ملخّصة</li><li><b>{len(CATEGORIES)}</b> مجالات بحثية</li><li><b>100%</b> مرتبطة بالمصدر</li></ul>
+</div>
+{AR.HERO_ART}
+</div></section>
+
+<section class="wrap sec"><div class="head"><h2>أحدث الأبحاث</h2><a href="research.html">شاهد كل الملخصات ({len(STUDIES)}) ←</a></div>
+<div class="grid">{latest}</div></section>
+
+<section class="band alt"><div class="wrap sec"><div class="head"><h2>تصفّح حسب الموضوع</h2></div>
+<div class="topics">{topics}</div></div></section>
+
+<section class="band dark"><div class="wrap sec aigrid">
+<div><h2>الذكاء الاصطناعي في علوم الرياضة: واعد، لكنه لم يُثبت بعد</h2>
+<p>يدخل تعلّم الآلة مجالات التنبؤ بالإصابات والتشخيص واكتشاف المواهب ورعاية الارتجاج. قراءتنا لأحدث الدراسات: أرقام دقة لافتة، لكن تحقق خارجي قليل جدًا حتى الآن. نتابع ما هو جاهز للاستخدام وما يزال تجريبيًا.</p>
+<a class="btn light" href="ai-in-sport.html">اقرأ موجز الذكاء الاصطناعي في الرياضة</a></div>
+<ul class="ailist">{ailist}</ul>
+</div></section>
+
+<section class="wrap sec"><div class="head"><h2>كيف يُصنع كل ملخص</h2></div>
+<ol class="steps">
+<li><b>يُجمع يوميًا</b><span>أوراق جديدة من PubMed وأبرز مجلات علوم الرياضة.</span></li>
+<li><b>يُلخَّص بالذكاء الاصطناعي</b><span>قالب ثابت: السؤال، والمشاركون، والنتائج بالأرقام، والقيود، والخلاصة العملية.</span></li>
+<li><b>يُطابَق مع المصدر</b><span>كل رقم يُتتبَّع إلى الملخص المنشور، مع رابط إلى DOI.</span></li>
+<li><b>يراجعه علماء</b><span>يراجع مجلسنا العلمي الاستشاري الملخصات عالية الأثر ويوقّعها بالاسم.</span></li>
+</ol></section>
+
+{newsletter(lang)}
+"""
+        return page("index.html", "SSRC | مركز علوم وبحوث الرياضة", "أحدث أبحاث علوم الرياضة، ملخّصة في دقائق للمدربين والرياضيين والأخصائيين، مع روابط إلى كل ورقة أصلية.", body, "index.html", lang=lang)
     body = f"""<section class="hero"><div class="wrap hgrid">
 <div class="htext">
 <h1>The latest sport science, explained in minutes</h1>
@@ -114,7 +204,7 @@ def build_home():
 <div><h2>AI in sport science: promising, not yet proven</h2>
 <p>Machine learning is arriving in injury prediction, diagnosis, talent identification and concussion care. Our reading of the newest studies: impressive accuracy figures, but very little external validation so far. We track what is ready to use and what is still experimental.</p>
 <a class="btn light" href="ai-in-sport.html">Read the AI in sport briefing</a></div>
-<ul class="ailist">{"".join(f'<li><a href="studies/{s["slug"]}.html">{E(s["headline"])}</a><span>{E(s["journal"])}</span></li>' for s in ai)}</ul>
+<ul class="ailist">{ailist}</ul>
 </div></section>
 
 <section class="wrap sec"><div class="head"><h2>How every summary is made</h2></div>
@@ -129,63 +219,99 @@ def build_home():
 """
     return page("index.html", "SSRC | Sports Science & Research Center", "The latest sport-science research, summarised in minutes for coaches, athletes and clinicians, with links to every original paper.", body, "index.html")
 
-def build_research():
-    chips = '<button class="chip on" data-f="all">All topics</button>' + "".join(f'<button class="chip" data-f="{k}">{E(v["name"])}</button>' for k, v in CATEGORIES.items())
-    body = f"""<section class="pagehead"><div class="wrap"><h1>Latest research</h1>
-<p class="lead">{len(STUDIES)} recent studies, newest first. Each summary is written from the published abstract and links to the full paper.</p></div></section>
+def build_research(lang="en"):
+    ar = lang == "ar"
+    chips = f'<button class="chip on" data-f="all">{"كل الموضوعات" if ar else "All topics"}</button>' + "".join(f'<button class="chip" data-f="{k}">{E(v["name"])}</button>' for k, v in cats(lang).items())
+    if ar:
+        head = f"""<section class="pagehead"><div class="wrap"><h1>أحدث الأبحاث</h1>
+<p class="lead">{AR.studies_n(len(STUDIES))} حديثة، الأحدث أولًا. كل ملخص مكتوب من الملخص المنشور ويرتبط بالورقة الكاملة.</p></div></section>"""
+        ph, empty = "ابحث في الدراسات، مثل: كرياتين، العضلة الخلفية، ACL", "لا توجد دراسات تطابق هذا البحث بعد."
+    else:
+        head = f"""<section class="pagehead"><div class="wrap"><h1>Latest research</h1>
+<p class="lead">{len(STUDIES)} recent studies, newest first. Each summary is written from the published abstract and links to the full paper.</p></div></section>"""
+        ph, empty = "Search studies, e.g. creatine, hamstring, ACL", "No studies match that search yet."
+    body = f"""{head}
 <section class="wrap sec">
 <div class="filters"><div class="chips scroll" id="chips">{chips}</div>
-<input id="q" type="search" placeholder="Search studies, e.g. creatine, hamstring, ACL" aria-label="Search studies"></div>
+<input id="q" type="search" placeholder="{ph}" aria-label="{"ابحث في الدراسات" if ar else "Search studies"}"></div>
 <p class="count" id="count"></p>
-<div class="grid" id="feed">{"".join(card(s) for s in STUDIES)}</div>
-<p class="empty" id="empty" hidden>No studies match that search yet.</p>
-</section>{newsletter()}"""
+<div class="grid" id="feed">{"".join(card(s, lang=lang) for s in STUDIES)}</div>
+<p class="empty" id="empty" hidden>{empty}</p>
+</section>{newsletter(lang)}"""
+    if ar:
+        return page("research.html", "أحدث الأبحاث | SSRC", "دراسات حديثة في علوم الرياضة ملخّصة للممارسين، مع تصفية حسب الموضوع.", body, "research.html", lang=lang)
     return page("research.html", "Latest research | SSRC", "Recent sport-science studies summarised for practitioners, with filters by topic.", body, "research.html")
 
-def build_study(s):
-    c = CATEGORIES[s["cat"]]
+STUDY_UI = {
+    "en": {"src": "Published online", "take": "Practical takeaway", "q": "The question", "pop": "Who was studied",
+           "find": "Key findings", "lim": "Limitations", "orig": "Original paper", "read": "Read the paper",
+           "pm": "PubMed record", "more": "More in", "all": "See all →",
+           "note": "<b>AI-assisted summary, expert review pending.</b> This summary was drafted with AI from the published abstract and checked against it by the SSRC editorial team. It is educational only and is not medical advice. Always read the original paper before changing practice."},
+    "ar": {"src": "نُشرت إلكترونيًا في", "take": "الخلاصة العملية", "q": "السؤال", "pop": "من شملتهم الدراسة",
+           "find": "أهم النتائج", "lim": "القيود", "orig": "الورقة الأصلية", "read": "اقرأ الورقة",
+           "pm": "سجل PubMed", "more": "المزيد في", "all": "شاهد الكل ←",
+           "note": "<b>ملخص بمساعدة الذكاء الاصطناعي، بانتظار مراجعة الخبراء.</b> صيغ هذا الملخص بمساعدة الذكاء الاصطناعي من الملخص المنشور، وراجعه فريق التحرير في SSRC مقابل الأصل، ثم تُرجم إلى العربية بمساعدة الذكاء الاصطناعي. وهو للتثقيف فقط وليس نصيحة طبية. اقرأ الورقة الأصلية دائمًا قبل تغيير ممارستك."},
+}
+
+def build_study(s, lang="en"):
+    c = cats(lang)[s["cat"]]
+    t = STUDY_UI[lang]
     rel = [x for x in STUDIES if x["cat"] == s["cat"] and x is not s][:3]
+    s = loc(s, lang)
     findings = "".join(f"<li>{E(f)}</li>" for f in s["findings"])
+    en = ' lang="en" dir="ltr"' if lang == "ar" else ""
+    journal = f'<bdi lang="en">{E(s["journal"])}</bdi>' if lang == "ar" else E(s["journal"])
     body = f"""<article class="study">
 <section class="pagehead"><div class="wrap narrow">
-<div class="meta"><a class="tag t-{s['cat']}" href="../topics/{s['cat']}.html">{E(c['name'])}</a><span>{E(s['type'])}</span>{badge(s)}</div>
+<div class="meta"><a class="tag t-{s['cat']}" href="../topics/{s['cat']}.html">{E(c['name'])}</a><span>{E(s['type'])}</span>{badge(s, lang)}</div>
 <h1>{E(s['headline'])}</h1>
-<p class="src">{E(s['journal'])} · Published online {fdate(s['date'])}</p>
+<p class="src">{journal} · {t['src']} {fdate(s['date'], lang)}</p>
 </div></section>
 <div class="wrap narrow body">
-<div class="take"><h2>Practical takeaway</h2><p>{E(s['takeaway'])}</p></div>
-<h2>The question</h2><p>{E(s['question'])}</p>
-<h2>Who was studied</h2><p>{E(s['population'])}</p>
-<h2>Key findings</h2><ul class="find">{findings}</ul>
-<h2>Limitations</h2><p>{E(s['limits'])}</p>
-<aside class="cite"><h2>Original paper</h2>
-<p class="ttl">{E(s['title'])}</p>
-<p>{E(s['authors'])}. <i>{E(s['journal'])}</i>. {E(s['cite'])}.</p>
-<p class="links"><a href="https://doi.org/{E(s['doi'])}" rel="noopener" target="_blank">Read the paper (DOI: {E(s['doi'])})</a><a href="https://pubmed.ncbi.nlm.nih.gov/{E(s['pmid'])}/" rel="noopener" target="_blank">PubMed record (PMID {E(s['pmid'])})</a></p>
+<div class="take"><h2>{t['take']}</h2><p>{E(s['takeaway'])}</p></div>
+<h2>{t['q']}</h2><p>{E(s['question'])}</p>
+<h2>{t['pop']}</h2><p>{E(s['population'])}</p>
+<h2>{t['find']}</h2><ul class="find">{findings}</ul>
+<h2>{t['lim']}</h2><p>{E(s['limits'])}</p>
+<aside class="cite"><h2>{t['orig']}</h2>
+<p class="ttl"{en}>{E(s['title'])}</p>
+<p{en}>{E(s['authors'])}. <i>{E(s['journal'])}</i>. {E(s['cite'])}.</p>
+<p class="links"><a href="https://doi.org/{E(s['doi'])}" rel="noopener" target="_blank">{t['read']} {"· DOI: " if lang == "ar" else "(DOI: "}<bdi dir="ltr">{E(s['doi'])}</bdi>{"" if lang == "ar" else ")"}</a><a href="https://pubmed.ncbi.nlm.nih.gov/{E(s['pmid'])}/" rel="noopener" target="_blank">{t['pm']} {"· PMID " if lang == "ar" else "(PMID "}{E(s['pmid'])}{"" if lang == "ar" else ")"}</a></p>
 </aside>
-<p class="note"><b>AI-assisted summary, expert review pending.</b> This summary was drafted with AI from the published abstract and checked against it by the SSRC editorial team. It is educational only and is not medical advice. Always read the original paper before changing practice.</p>
+<p class="note">{t['note']}</p>
 </div>
-<section class="band alt"><div class="wrap sec"><div class="head"><h2>More in {E(c['name'])}</h2><a href="../topics/{s['cat']}.html">See all →</a></div>
-<div class="grid">{"".join(card(x, "../") for x in rel)}</div></div></section>
-</article>{newsletter()}"""
-    return page(f"studies/{s['slug']}.html", f"{s['headline']} | SSRC", s["takeaway"], body, "research.html")
+<section class="band alt"><div class="wrap sec"><div class="head"><h2>{t['more']} {E(c['name'])}</h2><a href="../topics/{s['cat']}.html">{t['all']}</a></div>
+<div class="grid">{"".join(card(x, "../", lang) for x in rel)}</div></div></section>
+</article>{newsletter(lang)}"""
+    return page(f"studies/{s['slug']}.html", f"{s['headline']} | SSRC", s["takeaway"], body, "research.html", lang=lang)
 
-def build_topic(k, v):
+def build_topic(k, v, lang="en"):
     items = [s for s in STUDIES if s["cat"] == k]
-    body = f"""<section class="pagehead t-{k}-head"><div class="wrap"><p class="kick"><a href="../topics.html">Topics</a></p><h1>{E(v['name'])}</h1><p class="lead">{E(v['blurb'])}</p></div></section>
-<section class="wrap sec"><div class="grid">{"".join(card(s, "../") for s in items)}</div></section>{newsletter()}"""
-    return page(f"topics/{k}.html", f"{v['name']} research | SSRC", v["blurb"], body, "topics.html")
+    kick = "الموضوعات" if lang == "ar" else "Topics"
+    body = f"""<section class="pagehead t-{k}-head"><div class="wrap"><p class="kick"><a href="../topics.html">{kick}</a></p><h1>{E(v['name'])}</h1><p class="lead">{E(v['blurb'])}</p></div></section>
+<section class="wrap sec"><div class="grid">{"".join(card(s, "../", lang) for s in items)}</div></section>{newsletter(lang)}"""
+    title = f"أبحاث {v['name']} | SSRC" if lang == "ar" else f"{v['name']} research | SSRC"
+    return page(f"topics/{k}.html", title, v["blurb"], body, "topics.html", lang=lang)
 
-def build_topics():
-    counts = {k: sum(1 for s in STUDIES if s["cat"] == k) for k in CATEGORIES}
-    soon = ["Endurance & Physiology", "Sport Psychology", "Youth & Female Athletes", "Biomechanics", "Coaching & Performance Analysis"]
-    body = f"""<section class="pagehead"><div class="wrap"><h1>Topics</h1><p class="lead">We are starting with four core areas and adding more every month.</p></div></section>
-<section class="wrap sec"><div class="topics">{"".join(f'<a class="topic t-{k}" href="topics/{k}.html"><h3>{E(v["name"])}</h3><p>{E(v["blurb"])}</p><span>{counts[k]} summaries</span></a>' for k, v in CATEGORIES.items())}</div>
-<h2 class="sub2">Coming next</h2><ul class="soon">{"".join(f"<li>{E(x)}</li>" for x in soon)}</ul></section>"""
+def build_topics(lang="en"):
+    if lang == "ar":
+        soon = ["التحمّل وعلم وظائف الأعضاء", "علم النفس الرياضي", "الناشئون والرياضيات", "الميكانيكا الحيوية", "التدريب وتحليل الأداء"]
+        h1, lead, nxt = "الموضوعات", "نبدأ بأربعة مجالات أساسية، ونضيف المزيد كل شهر.", "قريبًا"
+    else:
+        soon = ["Endurance & Physiology", "Sport Psychology", "Youth & Female Athletes", "Biomechanics", "Coaching & Performance Analysis"]
+        h1, lead, nxt = "Topics", "We are starting with four core areas and adding more every month.", "Coming next"
+    body = f"""<section class="pagehead"><div class="wrap"><h1>{h1}</h1><p class="lead">{lead}</p></div></section>
+<section class="wrap sec"><div class="topics">{topic_cards(lang)}</div>
+<h2 class="sub2">{nxt}</h2><ul class="soon">{"".join(f"<li>{E(x)}</li>" for x in soon)}</ul></section>"""
+    if lang == "ar":
+        return page("topics.html", "الموضوعات | SSRC", "تصفّح أبحاث علوم الرياضة حسب الموضوع.", body, "topics.html", lang=lang)
     return page("topics.html", "Topics | SSRC", "Browse sport-science research by topic.", body, "topics.html")
 
-def build_ai():
+def build_ai(lang="en"):
     ai = [s for s in STUDIES if s["cat"] == "ai"]
+    cards = f"""<section class="wrap sec"><div class="grid">{"".join(card(s, lang=lang) for s in ai)}</div></section>{newsletter(lang)}"""
+    if lang == "ar":
+        return page("ai-in-sport.html", "الذكاء الاصطناعي في علوم الرياضة | SSRC", "ماذا تُظهر أحدث الدراسات عن تعلّم الآلة والذكاء الاصطناعي في الرياضة، وما الذي تسأل عنه قبل الوثوق بأداة ذكاء اصطناعي.", AR.AI_INTRO + "\n" + cards, "ai-in-sport.html", lang=lang)
     body = f"""<section class="pagehead dark"><div class="wrap narrow"><p class="kick">SSRC briefing · December 2026</p><h1>AI in sport science: what the latest studies really show</h1>
 <p class="lead">Five recent papers on machine learning in sport share one pattern: strong headline accuracy, thin real-world validation. Here is what that means for practitioners.</p></div></section>
 <div class="wrap narrow body">
@@ -210,7 +336,9 @@ def build_ai():
 <section class="wrap sec"><div class="grid">{"".join(card(s) for s in ai)}</div></section>{newsletter()}"""
     return page("ai-in-sport.html", "AI in sport science | SSRC", "What the newest studies show about machine learning and AI in sport, and what to ask before trusting an AI tool.", body, "ai-in-sport.html")
 
-def build_about():
+def build_about(lang="en"):
+    if lang == "ar":
+        return page("about.html", "من نحن | SSRC، مركز علوم وبحوث الرياضة", "رسالة SSRC ومجلسه العلمي وطريقة تلخيصه للأبحاث.", AR.ABOUT + AR.NEWSLETTER, "about.html", lang=lang)
     body = """<section class="pagehead"><div class="wrap narrow"><h1>Closing the gap between the lab and the field</h1>
 <p class="lead">Thousands of sport-science papers are published every month. Most coaches never see them, and most are only available in English. SSRC exists to change that.</p></div></section>
 <div class="wrap narrow body">
@@ -218,7 +346,7 @@ def build_about():
 <h2>Our vision</h2><p>To become the world's leading multilingual platform for sport-science knowledge: built with artificial intelligence and reviewed by scientists.</p>
 <h2>What makes SSRC different</h2>
 <ul class="find"><li><b>Speed.</b> New studies summarised within days of publication, not months.</li>
-<li><b>Languages.</b> English first, with Arabic, Spanish, Portuguese, French and Turkish to follow.</li>
+<li><b>Languages.</b> English and Arabic now, with Spanish, Portuguese, French and Turkish to follow.</li>
 <li><b>Practical.</b> Every summary ends with what it means for training, nutrition or rehab.</li>
 <li><b>Transparent.</b> Every summary links to the original paper and shows the strength of the evidence.</li>
 <li><b>Scientist-reviewed.</b> Experts in each field review and sign the summaries that matter most.</li></ul>
@@ -235,7 +363,9 @@ def build_about():
 </div>""" + newsletter()
     return page("about.html", "About SSRC | Sports Science & Research Center", "SSRC's mission, scientific board and how we summarise research.", body, "about.html")
 
-def build_legal():
+def build_legal(lang="en"):
+    if lang == "ar":
+        return page("legal.html", "الخصوصية وإخلاء المسؤولية | SSRC", "سياسة الخصوصية وإخلاء المسؤولية في SSRC.", AR.LEGAL, lang=lang)
     body = """<section class="pagehead"><div class="wrap narrow"><h1>Privacy &amp; disclaimer</h1></div></section>
 <div class="wrap narrow body">
 <h2>Not medical advice</h2><p>SSRC summaries are for education only. They do not replace advice from a qualified physician, physiotherapist, dietitian or coach who knows the individual athlete.</p>
@@ -326,14 +456,20 @@ def build_lesson(i, l):
 def write(p, s):
     fp = os.path.join(OUT, p)
     os.makedirs(os.path.dirname(fp), exist_ok=True)
-    open(fp, "w").write(s)
+    open(fp, "w", encoding="utf-8").write(s)
 
-write("index.html", build_home())
-write("research.html", build_research())
-write("topics.html", build_topics())
-write("ai-in-sport.html", build_ai())
-write("about.html", build_about())
-write("legal.html", build_legal())
+for lang, pre in (("en", ""), ("ar", "ar/")):
+    write(pre + "index.html", build_home(lang))
+    write(pre + "research.html", build_research(lang))
+    write(pre + "topics.html", build_topics(lang))
+    write(pre + "ai-in-sport.html", build_ai(lang))
+    write(pre + "about.html", build_about(lang))
+    write(pre + "legal.html", build_legal(lang))
+    for k in CATEGORIES:
+        write(f"{pre}topics/{k}.html", build_topic(k, cats(lang)[k], lang))
+    for s in STUDIES:
+        write(f"{pre}studies/{s['slug']}.html", build_study(s, lang))
+# The course pages are English only (the lessons themselves are bilingual).
 write("course.html", build_course())
 write("course-access.html", build_access())
 write("learn/index.html", build_learn_home())
@@ -342,11 +478,7 @@ for i, l in enumerate(LESSONS):
     if l["page"]:
         continue
     write(f"learn/{l['slug']}.html", build_lesson(i, l))
-for k, v in CATEGORIES.items():
-    write(f"topics/{k}.html", build_topic(k, v))
-for s in STUDIES:
-    write(f"studies/{s['slug']}.html", build_study(s))
 here = os.path.dirname(__file__)
 for f in ("styles.css", "app.js", "_headers"):
     shutil.copy(os.path.join(here, f), os.path.join(OUT, f))
-print("pages:", 9 + len(CATEGORIES) + len(STUDIES) + len(LESSONS))
+print("pages:", 2 * (6 + len(CATEGORIES) + len(STUDIES)) + 3 + len(LESSONS))
