@@ -21,11 +21,12 @@ p{margin:0 0 1em}
 .brand .mark{width:36px;height:36px;color:var(--blue)}
 .brand b{display:block;font:800 20px/1 Archivo,sans-serif;letter-spacing:.02em}
 .brand small{display:block;font-size:12px;color:var(--mute)}
-.nav{display:flex;gap:4px;margin-left:auto;align-items:center}
+.nav{display:flex;gap:4px;margin-inline-start:auto;align-items:center}
 .nav a{flex:none;padding:10px 12px;border-radius:8px;text-decoration:none;color:var(--ink);font-weight:500;font-size:15px}
 .nav a:hover,.nav a[aria-current]{background:var(--alt)}
-.nav .cta{background:var(--blue);color:#fff;margin-left:6px}.nav .cta:hover{background:#0f2bb0}
-@media(max-width:820px){.bar{flex-wrap:wrap;height:auto;padding-block:10px;gap:6px}.nav{margin-left:0;width:100%}.brand small{display:none}}
+.nav .cta{background:var(--blue);color:#fff;margin-inline-start:6px}.nav .cta:hover{background:#0f2bb0}
+.lang{order:3;flex:none;padding:8px 12px;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink);font-weight:600;font-size:14px}.lang:hover{background:var(--alt)}
+@media(max-width:820px){.bar{flex-wrap:wrap;height:auto;padding-block:10px;gap:6px}.nav{margin-inline-start:0;width:100%}.brand small{display:none}.lang{order:0;margin-inline-start:auto}}
 .hero{background:var(--blue);color:#fff;overflow:hidden}
 .hgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px;align-items:center;padding-block:64px}
 .hero .lead{font-size:18px;color:#dfe5ff;max-width:560px}
@@ -66,7 +67,7 @@ p{margin:0 0 1em}
 .aigrid p{color:#b9c0dc}
 @media(max-width:860px){.aigrid{grid-template-columns:minmax(0,1fr)}}
 .ailist{list-style:none;padding:0;margin:0;display:grid;gap:12px}
-.ailist li{background:#171b33;border-radius:12px;padding:16px 18px;border-left:4px solid var(--lime)}
+.ailist li{background:#171b33;border-radius:12px;padding:16px 18px;border-inline-start:4px solid var(--lime)}
 .ailist a{color:#fff;font-weight:600;text-decoration:none;display:block}
 .ailist span{font-size:13px;color:#9aa2c4}
 .steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;counter-reset:s}
@@ -94,14 +95,14 @@ p{margin:0 0 1em}
 .src{color:var(--mute);margin-top:8px}
 .body{padding-block:40px}
 .body h2{font-size:22px;margin-top:1.6em}
-.find{padding-left:1.2em}.find li{margin-bottom:.6em}
+.find{padding-inline-start:1.2em}.find li{margin-bottom:.6em}
 .take{background:var(--blue);color:#fff;border-radius:14px;padding:22px 24px}
 .take h2{margin:0 0 8px;font-size:18px;color:var(--lime)}.take p{margin:0;font-size:17px}
 .cite{margin-top:32px;padding:22px;border:1px solid var(--line);border-radius:14px;background:var(--alt)}
 .cite h2{margin-top:0;font-size:18px}.cite .ttl{font-weight:600}
 .links{display:flex;flex-direction:column;gap:6px}
 .links a{font-weight:600;overflow-wrap:anywhere}
-.note{font-size:14px;color:var(--mute);border-left:3px solid var(--coral);padding-left:14px;margin-top:28px}
+.note{font-size:14px;color:var(--mute);border-inline-start:3px solid var(--coral);padding-inline-start:14px;margin-top:28px}
 .filters{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:12px}
 .chips{display:flex;gap:8px;padding-bottom:4px}
 .chip{flex:none;min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
@@ -124,3 +125,11 @@ p{margin:0 0 1em}
 .foot .fine{border-top:1px solid #23283d;margin-top:32px;padding-block:20px;font-size:13px;color:#8a92b4}
 @media(prefers-reduced-motion:no-preference){.card,.topic{transition:transform .15s}.card:hover{transform:translateY(-2px)}}
 .nav{scrollbar-width:none}.nav::-webkit-scrollbar{display:none}
+/* Arabic (right-to-left) */
+:root[lang=ar] body{font-family:"IBM Plex Sans Arabic",Inter,system-ui,sans-serif;line-height:1.75}
+:root[lang=ar] :is(h1,h2,h3,h4,.brand b,.facts b,.steps b,.stats b,.steps li::before){font-family:Cairo,"IBM Plex Sans Arabic",system-ui,sans-serif}
+:root[lang=ar] :is(h1,h2,h3,h4){line-height:1.35;letter-spacing:0}
+:root[lang=ar] :is(.chip,.sub button,.sub input[type=email],#q){font-family:"IBM Plex Sans Arabic",Inter,sans-serif}
+:root[lang=ar] .brand b{letter-spacing:0}
+.lang[lang=ar]{font-family:"IBM Plex Sans Arabic",Cairo,system-ui,sans-serif}
+.lang[lang=en]{font-family:Inter,system-ui,sans-serif}

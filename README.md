@@ -7,7 +7,10 @@ Static website for SSRC (Sports Science & Research Center), Alberta, Canada.
 - `source/` is the generator.
   - `studies.py` holds every study summary and the topic list. Add or edit studies here.
   - `build.py` turns that data into HTML pages.
+  - `studies_ar.py` holds the Arabic text of every study summary, plus Arabic topic names, study types and evidence labels. Every study in `studies.py` needs an entry here, or the build stops and names the missing ones.
+  - `pages_ar.py` holds the Arabic interface text and the Arabic About, Privacy and AI-briefing pages.
   - `styles.css`, `app.js` and `_headers` (Cloudflare security headers) are copied into the built site as they are.
+- `site/` is the built website. English pages are at the root and the Arabic (right-to-left) site mirrors them under `site/ar/`. Every page has a button that switches to the same page in the other language.
 - `site/` is the built website. This folder is what gets hosted. It is plain HTML, CSS and JS with no build step.
 
 ## Rebuild after editing
