@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Training at home or in the gym | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="index.html" style="color:inherit"><span class="ar">أساسيات اللياقة المبنية على العلم · الوحدة 2 · الدرس 4</span><span class="en">Evidence-Based Fitness Foundations · Module 2 · Lesson 4</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button id="l-ar" aria-pressed="true">العربية</button><button id="l-en" aria-pressed="false">English</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">التمرين في البيت أم في النادي؟</span><span class="en">Training at home or in the gym</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> دقيقتين</span><span class="en"><b>Motion-graphics video</b> 2 minutes</span>
+      <span class="ar"><b>قراءة</b> 5 دقائق</span><span class="en"><b>Reading</b> 5 minutes</span>
+      <span class="ar"><b>نشاط</b> اعرف بدائلك حسب معداتك</span><span class="en"><b>Activity</b> find swaps for your equipment</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">العضلة لا تعرف أين أنت</span><span class="en">Your muscle does not know where you are</span></h2>
+    <p class="ar">العضلة لا تفرق بين دمبل في نادٍ فاخر وحقيبة ظهر مليئة بالكتب. ما يهمها هو ثلاثة أشياء: <b>شد كافٍ</b>، و<b>مجهود قريب من الفشل</b>، و<b>تقدم مع الوقت</b>. لو حققت هذه الثلاثة، تتقدم في أي مكان.</p>
+    <p class="en">A muscle cannot tell a dumbbell in a fancy gym from a backpack full of books. What it responds to is three things: <b>enough tension</b>, <b>effort close to failure</b> and <b>progress over time</b>. Hit those three and you will improve anywhere.</p>
+    <h2 style="margin-top:28px"><span class="ar">ماذا تقول الأبحاث؟</span><span class="en">What the research says</span></h2>
+    <div class="stat">
+      <div><b>=</b><span class="ar">الحبال المطاطية أعطت زيادة في القوة مشابهة للأجهزة والدمبل، في تحليل لـ8 دراسات</span><span class="en">elastic bands gave similar strength gains to machines and dumbbells, in an analysis of 8 studies</span></div>
+      <div><b>8</b><span class="ar">أسابيع: الضغط والبنش بريس بنفس الحمل أعطيا نموًا وقوة متشابهين في تجربة على شباب</span><span class="en">weeks: push-ups and bench press at a matched load gave similar growth and strength in young men</span></div>
+      <div><b>≈</b><span class="ar">الأوزان الخفيفة تبني العضلة مثل الثقيلة عندما تقترب من الفشل، وهذا ما يجعل تمرين البيت فعالًا</span><span class="en">light loads build muscle like heavy ones near failure, which is what makes home training work</span></div>
+    </div>
+    <h2 style="margin-top:28px"><span class="ar">مقارنة سريعة</span><span class="en">Quick comparison</span></h2>
+    <div class="scroll"><table><thead><tr><th></th><th><span class="ar">البيت</span><span class="en">Home</span></th><th><span class="ar">النادي</span><span class="en">Gym</span></th></tr></thead><tbody>
+      <tr><td><span class="ar">التكلفة</span><span class="en">Cost</span></td><td><span class="pill g"><span class="ar">منخفضة</span><span class="en">Low</span></span></td><td><span class="pill y"><span class="ar">اشتراك شهري</span><span class="en">Monthly fee</span></span></td></tr>
+      <tr><td><span class="ar">الوقت</span><span class="en">Time</span></td><td><span class="pill g"><span class="ar">بدون مواصلات</span><span class="en">No commute</span></span></td><td><span class="pill y"><span class="ar">مشوار إضافي</span><span class="en">Extra trip</span></span></td></tr>
+      <tr><td><span class="ar">زيادة الحمل</span><span class="en">Adding load</span></td><td><span class="pill y"><span class="ar">تحتاج إبداعًا</span><span class="en">Needs creativity</span></span></td><td><span class="pill g"><span class="ar">سهلة جدًا</span><span class="en">Very easy</span></span></td></tr>
+      <tr><td><span class="ar">القوة القصوى</span><span class="en">Maximal strength</span></td><td><span class="pill y"><span class="ar">محدودة</span><span class="en">Limited</span></span></td><td><span class="pill g"><span class="ar">ممتازة</span><span class="en">Excellent</span></span></td></tr>
+      <tr><td><span class="ar">التنوع</span><span class="en">Variety</span></td><td><span class="pill y"><span class="ar">متوسط</span><span class="en">Moderate</span></span></td><td><span class="pill g"><span class="ar">كبير</span><span class="en">High</span></span></td></tr>
+    </tbody></table></div>
+    <h2 style="margin-top:28px"><span class="ar">حيل لتمرين البيت</span><span class="en">Tricks for home training</span></h2>
+    <ul class="ar"><li><b>رجل واحدة:</b> الطعن والسكوات على رجل واحدة يضاعف الحمل بدون أوزان.</li><li><b>نزول بطيء:</b> 3 ثوانٍ في النزول تزيد صعوبة التمرين.</li><li><b>تكرارات أكثر قرب الفشل:</b> مع الأوزان الخفيفة، اقترب من الفشل.</li><li><b>حبل مطاطي:</b> رخيص، ويغطي السحب والدفع والأكتاف.</li><li><b>حقيبة ظهر:</b> املأها بالكتب أو زجاجات الماء لإضافة وزن.</li></ul>
+    <ul class="en"><li><b>Go single-leg:</b> lunges and single-leg squats double the load without weights.</li><li><b>Slow the lowering:</b> 3 seconds down makes any exercise harder.</li><li><b>More reps near failure:</b> with light loads, get close to failure.</li><li><b>Resistance band:</b> cheap, and covers pulling, pushing and shoulders.</li><li><b>Backpack:</b> fill it with books or water bottles to add weight.</li></ul>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>العضلة تستجيب للشد والمجهود والتقدم، وليس للمكان.</li><li>الحبال المطاطية والضغط تعطي نتائج مشابهة للأجهزة في الدراسات.</li><li>البيت ممتاز للبداية والاستمرار، والنادي أسهل لزيادة الحمل والقوة القصوى.</li><li>أفضل مكان هو المكان الذي ستستمر فيه.</li></ul>
+      <ul class="en"><li>Muscle responds to tension, effort and progress, not location.</li><li>In studies, bands and push-ups gave results similar to machines and free weights.</li><li>Home is great for starting and sticking with it; the gym makes adding load and maximal strength easier.</li><li>The best place is the one you will keep going to.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/7</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <p><span class="ar">اختر المعدات المتاحة عندك. سنقترح لك أفضل تمرين لكل نمط حركة، وطريقة للتقدم فيه.</span><span class="en">Tick the equipment you have. We will suggest the best exercise for each movement pattern, and how to progress it.</span></p>
+      <div id="eq" style="display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 16px"></div>
+      <div id="swaps"></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Lopes JSS, Machado AF, Micheletti JK, et al. Effects of training with elastic resistance versus conventional resistance on muscular strength: a systematic review and meta-analysis. <i>SAGE Open Med</i>. 2019;7:2050312119831116. <a href="https://doi.org/10.1177/2050312119831116">doi:10.1177/2050312119831116</a></li>
+      <li>Kikuchi N, Nakazato K. Low-load bench press and push-up induce similar muscle hypertrophy and strength gain. <i>J Exerc Sci Fit</i>. 2017;15(1):<bdi dir="ltr">37–42</bdi>. <a href="https://doi.org/10.1016/j.jesf.2017.06.003">doi:10.1016/j.jesf.2017.06.003</a></li>
+      <li>Schoenfeld BJ, Grgic J, Ogborn D, Krieger JW. Strength and hypertrophy adaptations between low- vs. high-load resistance training: a systematic review and meta-analysis. <i>J Strength Cond Res</i>. 2017;31(12):<bdi dir="ltr">3508–3523</bdi>. <a href="https://doi.org/10.1519/JSC.0000000000002200">doi:10.1519/JSC.0000000000002200</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn ghost" href="m2-l3.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a>
+      <a class="btn" href="m2-l5.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي: حصص القوة للمبتدئين ←</span><span class="en">Next: beginner strength sessions →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">المحتوى والموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي، والمراجعة العلمية من فريق SSRC. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Content, motion graphics and voice-over (ElevenLabs voices) are AI-produced and scientifically reviewed by the SSRC team. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/kit.js"></script>
+<script>
+const {L2,svg,ico,fig}=SSRC;
+const T=(l,a,e)=>l=='ar'?a:e;
+window.LESSON={
+id:'m2-l4',
+scenes:[
+ {dur:10,cap:L2('البيت أم النادي؟ السؤال الأهم ليس أين تتمرن، بل ماذا تفعل عضلتك هناك.','Home or gym? The real question is not where you train, but what your muscle does there.'),
+  art:l=>`${ico('home','#ff5a36','10%','20%',20,'pop d1')}<div class="big in d2" style="left:39%;top:30%">${T(l,'أم','or')}</div>${ico('gym','#1638d8;border:.3cqw solid #fff','64%','20%',20,'pop d3')}<div class="mid in d4 lime" style="left:0;right:0;top:64%;text-align:center">${T(l,'العضلة لا تعرف المكان','Muscle does not know the place')}</div>`},
+ {dur:12,cap:L2('العضلة تستجيب لثلاثة أشياء فقط: شد كافٍ، ومجهود قريب من الفشل، وتقدم مع الوقت.','Muscle responds to just three things: enough tension, effort close to failure, and progress over time.'),
+  art:l=>[[T(l,'شد كافٍ','Enough tension'),'strength','#1638d8'],[T(l,'مجهود قريب من الفشل','Effort near failure'),'fire','#ff5a36'],[T(l,'تقدم مع الوقت','Progress over time'),'up','#0d8f74']].map(([t,k,c],i)=>`${ico(k,c,(10+i*30)+'%','22%',15,'pop d'+(i*2+1))}<div class="sm in d${i*2+2}" style="left:calc(${10+i*30}% - 4cqw);top:52%;width:23cqw;text-align:center">${t}</div>`).join('')},
+ {dur:13,cap:L2('الحبال المطاطية؟ في تحليل لثماني دراسات، أعطت زيادة في القوة مشابهة للأجهزة والدمبل، في الجزء العلوي والسفلي من الجسم.','Resistance bands? In an analysis of eight studies, they gave similar strength gains to machines and dumbbells, for upper and lower body.'),
+  art:l=>`${ico('band','#c8f031;color:#0d1020','8%','16%',16,'pop d1')}<div class="big in d2" style="left:30%;top:22%">=</div>${ico('strength','#ff5a36','42%','16%',16,'pop d3')}
+  <div class="mid in d4" style="left:8%;top:52%">${T(l,'قوة مشابهة','Similar strength')}</div><div class="sm in d5" style="left:8%;top:64%">${T(l,'8 دراسات · علوي وسفلي','8 studies · upper and lower body')}</div>`},
+ {dur:13,cap:L2('والضغط؟ في تجربة لثمانية أسابيع، الضغط والبنش بريس بنفس الحمل أعطيا نموًا وقوة متشابهين.','And push-ups? In an eight-week trial, push-ups and bench press at the same load gave similar growth and strength.'),
+  art:l=>`${fig('push','6%','16%',26,'pop d1')}<div class="big in d2" style="left:40%;top:28%">≈</div>
+  <svg class="pop d3" viewBox="0 0 100 100" style="position:absolute;left:56%;top:16%;width:26cqw;height:26cqw;fill:none;stroke:#fff;stroke-width:5;stroke-linecap:round"><path d="M10 70H90M20 70V86M80 70V86M30 62H70"/><circle cx="24" cy="58" r="6"/><path d="M14 40H86M22 34V46M78 34V46M40 40V58M60 40V58"/></svg>
+  <div class="mid in d4" style="left:8%;top:62%">${T(l,'ضغط ≈ بنش بريس','Push-up ≈ bench press')}</div><div class="sm in d5" style="left:8%;top:74%">${T(l,'8 أسابيع · نفس الحمل','8 weeks · matched load')}</div>`},
+ {dur:14,cap:L2('في البيت، أصعب شيء هو زيادة الحمل للأرجل. الحل: تمارين على رجل واحدة، ونزول بطيء، وتكرارات أكثر قرب الفشل.','At home, the hardest part is loading your legs. The fix: single-leg exercises, slow lowering, and more reps close to failure.'),
+  art:l=>`<div class="mid in" style="left:7%;top:10%">${T(l,'حيل البيت','Home tricks')}</div>${fig('lunge','62%','14%',28,'pop d1')}
+  <div class="sm in d2" style="left:7%;top:30%">① ${T(l,'رجل واحدة','Single leg')}</div><div class="sm in d3" style="left:7%;top:42%">② ${T(l,'نزول بطيء: 3 ثوانٍ','Slow lowering: 3 seconds')}</div><div class="sm in d4" style="left:7%;top:54%">③ ${T(l,'تكرارات أكثر قرب الفشل','More reps near failure')}</div><div class="sm in d5" style="left:7%;top:66%">④ ${T(l,'حقيبة ظهر بالكتب','A backpack of books')}</div>`},
+ {dur:12,cap:L2('ميزة النادي: زيادة الحمل سهلة، وتنوع كبير، وأفضل للقوة القصوى لأن الأوزان الثقيلة متاحة.','The gym’s edge: adding load is easy, there is lots of variety, and it is better for maximal strength because heavy weights are there.'),
+  art:l=>`${ico('gym','#1638d8;border:.3cqw solid #fff','8%','16%',18,'pop d1')}<div class="sm in d2" style="left:34%;top:20%">✓ ${T(l,'زيادة الحمل سهلة','Easy to add load')}</div><div class="sm in d3" style="left:34%;top:32%">✓ ${T(l,'تنوع كبير','Lots of variety')}</div><div class="sm in d4" style="left:34%;top:44%">✓ ${T(l,'أوزان ثقيلة للقوة القصوى','Heavy weights for max strength')}</div><div class="sm in d5 coral" style="left:34%;top:58%">✗ ${T(l,'تكلفة ومشوار','Cost and commute')}</div>`},
+ {dur:11,cap:L2('أفضل مكان هو المكان الذي ستستمر فيه. وممكن تجمع بينهما: النادي مرتين، والبيت مرة.','The best place is the one you will keep going to. You can also mix: gym twice, home once.'),
+  art:l=>`<div class="big in" style="left:7%;top:14%">${T(l,'الاستمرار','Consistency')}</div><div class="big in d2 lime" style="left:7%;top:34%">${T(l,'يكسب','wins')}</div>${ico('gym','#1638d8;border:.3cqw solid #fff','62%','16%',12,'pop d3')}${ico('gym','#1638d8;border:.3cqw solid #fff','76%','16%',12,'pop d4')}${ico('home','#ff5a36','69%','44%',12,'pop d5')}`},
+ {dur:10,cap:L2('الخلاصة: شد، ومجهود، وتقدم، في أي مكان. في الدرس القادم: حصص القوة للمبتدئين خطوة بخطوة.','The takeaway: tension, effort and progress, anywhere. Next lesson: beginner strength sessions, step by step.'),
+  art:l=>`<div class="big in" style="left:0;right:0;top:20%;text-align:center">${T(l,'أي مكان','Anywhere')}</div><div class="big in d3 lime" style="left:0;right:0;top:42%;text-align:center">${T(l,'يصلح','works')}</div><div class="sm in d6" style="left:0;right:0;top:68%;text-align:center">${T(l,'التالي: حصص القوة للمبتدئين','Next: beginner strength sessions')}</div>`}
+],
+quiz:[
+ {q:L2('ما الذي تستجيب له العضلة فعلًا؟','What does muscle actually respond to?'),o:[L2('اسم النادي','The gym’s brand'),L2('الشد والمجهود والتقدم','Tension, effort and progress'),L2('سعر المعدات','The price of the equipment'),L2('المرآة','The mirror')],a:1,w:L2('المكان لا يهم، ما يهم ما تفعله العضلة.','The place does not matter; what the muscle does matters.')},
+ {q:L2('ماذا وجد تحليل Lopes وزملائه عن الحبال المطاطية؟','What did the Lopes analysis find about resistance bands?'),o:[L2('أضعف كثيرًا من الدمبل','Much weaker than dumbbells'),L2('زيادة قوة مشابهة للأجهزة والدمبل','Similar strength gains to machines and dumbbells'),L2('تسبب إصابات','They cause injuries'),L2('تفيد كبار السن فقط','Only useful for older adults')],a:1,w:L2('لم يجد التحليل تفوقًا لأي طريقة في القوة العلوية أو السفلية.','The analysis found no advantage for either method in upper or lower body strength.')},
+ {q:L2('في تجربة Kikuchi و Nakazato، الضغط بنفس حمل البنش بريس أعطى:','In the Kikuchi and Nakazato trial, push-ups at a matched load gave:'),o:[L2('نتائج مشابهة في النمو والقوة','Similar growth and strength'),L2('لا نتيجة','No result'),L2('نتيجة أقل بكثير','Much smaller results'),L2('خسارة في العضلة','Muscle loss')],a:0,w:L2('8 أسابيع بنتائج متقاربة، بشرط ضبط صعوبة الضغط.','Eight weeks with similar results, as long as push-up difficulty was matched.')},
+ {q:L2('تتمرن في البيت، والسكوات بوزن الجسم صار سهلًا جدًا. أي حل أفضل؟','You train at home and bodyweight squats feel very easy. Which fix is best?'),o:[L2('سكوات على رجل واحدة أو بلغاري سبليت سكوات','Single-leg squats or Bulgarian split squats'),L2('التوقف عن تمرين الأرجل','Stop training legs'),L2('سكوات أسرع وأقصر','Faster, shallower squats'),L2('لا يوجد حل بدون نادي','There is no fix without a gym')],a:0,w:L2('رجل واحدة تحمل وزن الجسم كله تقريبًا، فيتضاعف الحمل.','One leg carries almost all your body weight, so the load roughly doubles.')},
+ {q:L2('أي هدف يصعب تحقيقه في البيت بدون معدات؟','Which goal is hardest to reach at home without equipment?'),o:[L2('أقصى قوة في السكوات أو الديدلفت','Maximal squat or deadlift strength'),L2('تحسين الصحة العامة','Better general health'),L2('بناء العضلة للمبتدئ','Building muscle as a beginner'),L2('الاستمرار في التمرين','Training consistently')],a:0,w:L2('القوة القصوى تحتاج أوزانًا ثقيلة، وهي متاحة أكثر في النادي.','Maximal strength needs heavy loads, which are easier to find in a gym.')},
+ {q:L2('كيف تزيد صعوبة تمرين بدون إضافة وزن؟','How can you make an exercise harder without adding weight?'),o:[L2('تبطئ النزول إلى 3 ثوانٍ','Slow the lowering to 3 seconds'),L2('تقصّر مدى الحركة','Shorten the range of motion'),L2('تأخذ راحة أطول داخل المجموعة','Rest longer inside the set'),L2('تؤديه أسرع','Do it faster')],a:0,w:L2('النزول البطيء يزيد وقت الشد على العضلة.','Slow lowering increases the time your muscle spends under tension.')},
+ {q:L2('ما أفضل مكان للتمرين حسب هذا الدرس؟','What is the best place to train, per this lesson?'),o:[L2('النادي دائمًا','Always the gym'),L2('البيت دائمًا','Always home'),L2('المكان الذي ستستمر فيه','The place you will keep going to'),L2('الحديقة فقط','Only the park')],a:2,w:L2('الاستمرار أهم من أي ميزة صغيرة لمكان على آخر.','Consistency matters more than any small advantage of one place over another.')}
+],
+match:{prompt:L2('اضغط على تمرين نادي، ثم اضغط على بديله في البيت.','Tap a gym exercise, then tap its home swap.'),
+ left:[{t:L2('بنش بريس','Bench press'),c:0},{t:L2('سحب أمامي بالكابل','Lat pulldown'),c:1},{t:L2('سكوات بالبار','Barbell squat'),c:2},{t:L2('ديدلفت','Deadlift'),c:3},{t:L2('مشي المزارع بالدمبل','Farmer’s carry'),c:4}],
+ right:[L2('ضغط','Push-up'),L2('تجديف بحبل مطاطي','Band row'),L2('بلغاري سبليت سكوات','Bulgarian split squat'),L2('رومانيان ديدلفت بحقيبة ظهر','Backpack Romanian deadlift'),L2('حمل جراكن ماء','Carry water jugs')],order:[2,4,0,3,1],doneMsg:L2('ممتاز، عندك بديل لكل تمرين.','Great, you have a swap for every exercise.')},
+cards:[{f:L2('ثلاثة أشياء تحتاجها العضلة','Three things muscle needs'),b:L2('شد كافٍ، ومجهود قريب من الفشل، وتقدم مع الوقت.','Enough tension, effort near failure, progress over time.')},{f:L2('الحبال المطاطية','Resistance bands'),b:L2('قوة مشابهة للأجهزة والدمبل في 8 دراسات.','Similar strength to machines and dumbbells across 8 studies.')},{f:L2('الضغط ضد البنش','Push-up vs bench'),b:L2('بنفس الحمل، نتائج متشابهة في 8 أسابيع.','At a matched load, similar results over 8 weeks.')},{f:L2('تحميل الأرجل في البيت','Loading legs at home'),b:L2('رجل واحدة، نزول بطيء، تكرارات أكثر قرب الفشل.','Single leg, slow lowering, more reps near failure.')},{f:L2('ميزة النادي','The gym’s edge'),b:L2('زيادة الحمل سهلة، وأفضل للقوة القصوى.','Easy to add load, better for maximal strength.')},{f:L2('القاعدة الذهبية','The golden rule'),b:L2('أفضل مكان هو المكان الذي ستستمر فيه.','The best place is the one you will keep going to.')}],
+activity:{tab:L2('بدائلك حسب معداتك','Your equipment swaps'),doneLabel:L2('عرفت بدائلك','Swaps found'),
+ init(H){
+  const $=id=>document.getElementById(id),B=H.B;
+  const E=[['bw',L2('وزن الجسم فقط','Bodyweight only')],['band',L2('حبل مطاطي','Resistance band')],['db',L2('دمبل','Dumbbells')],['bar',L2('عقلة','Pull-up bar')],['gym',L2('نادي كامل','Full gym')]];
+  const PAT=[L2('السكوات','Squat'),L2('انحناء الورك','Hinge'),L2('الدفع','Push'),L2('السحب','Pull'),L2('الطعن','Lunge'),L2('الحمل','Carry')];
+  // [needs, exercise, progression]
+  const OPT=[
+   [['gym',L2('سكوات بالبار','Barbell squat'),L2('أضف 2.5 كجم عند تجاوز التكرارات','Add 2.5 kg once you beat your reps')],['db',L2('جوبلت سكوات','Goblet squat'),L2('دمبل أثقل أو نزول بطيء','Heavier dumbbell or slow lowering')],['bw',L2('سكوات بوزن الجسم ثم بحقيبة','Bodyweight, then backpack squat'),L2('نزول 3 ثوانٍ، ثم حقيبة أثقل','3-second lowering, then a heavier backpack')]],
+   [['gym',L2('رومانيان ديدلفت بالبار','Barbell Romanian deadlift'),L2('أضف وزنًا صغيرًا','Add a small weight')],['db',L2('رومانيان ديدلفت بالدمبل','Dumbbell Romanian deadlift'),L2('دمبل أثقل أو رجل واحدة','Heavier dumbbell or single leg')],['band',L2('سحب الورك بالحبل','Band pull-through'),L2('حبل أقوى','A stronger band')],['bw',L2('جسر الأرداف','Glute bridge'),L2('جسر على رجل واحدة','Single-leg bridge')]],
+   [['gym',L2('بنش بريس','Bench press'),L2('أضف 2.5 كجم','Add 2.5 kg')],['db',L2('بنش بريس بالدمبل','Dumbbell bench press'),L2('دمبل أثقل','Heavier dumbbells')],['bw',L2('ضغط','Push-up'),L2('حائط ← طاولة ← ركبتين ← كامل','Wall → incline → knees → full')]],
+   [['gym',L2('سحب أمامي بالكابل','Lat pulldown'),L2('أضف وزنًا','Add weight')],['bar',L2('عقلة أو عقلة سلبية','Pull-up or negative pull-up'),L2('نزول بطيء ثم عقلة كاملة','Slow negatives, then full reps')],['db',L2('تجديف بالدمبل','Dumbbell row'),L2('دمبل أثقل','Heavier dumbbell')],['band',L2('تجديف بالحبل','Band row'),L2('حبل أقوى أو أقصر','Stronger or shorter band')],['bw',L2('تجديف تحت طاولة متينة','Under-table row'),L2('اجعل جسمك أفقيًا أكثر','Make your body more horizontal')]],
+   [['db',L2('بلغاري سبليت سكوات بالدمبل','Dumbbell Bulgarian split squat'),L2('دمبل أثقل','Heavier dumbbells')],['gym',L2('طعن بالبار','Barbell lunge'),L2('أضف وزنًا','Add weight')],['bw',L2('بلغاري سبليت سكوات','Bulgarian split squat'),L2('نزول بطيء ثم حقيبة','Slow lowering, then a backpack')]],
+   [['db',L2('مشي المزارع بالدمبل','Farmer’s carry'),L2('مسافة أطول أو أثقل','Longer distance or heavier')],['gym',L2('مشي المزارع','Farmer’s carry'),L2('أثقل','Heavier')],['bw',L2('حمل جراكن ماء أو بلانك','Carry water jugs or plank'),L2('أثقل أو وقت أطول','Heavier or longer')]]
+  ];
+  const IMG=[k=>k=='bw'?'squat-bw':'goblet',k=>k=='bw'?'bridge':'rdl',k=>k=='bw'?'pushup':'bench',k=>k=='bw'||k=='band'?'bandrow':'dbrow',k=>k=='bw'?'split':'lunge',k=>k=='bw'?'jugs':'farmer'];
+  const sel=new Set(H.store.get('eq',['bw']));
+  this.draw=()=>{$('eq').innerHTML=E.map(([k,t])=>`<label class="btn ${sel.has(k)?'blue':'ghost'}" style="cursor:pointer"><input type="checkbox" value="${k}" ${sel.has(k)?'checked':''} style="position:absolute;opacity:0;width:1px;height:1px"> ${B(t)}</label>`).join('')};
+  this.render=()=>{
+   const has=k=>k=='bw'||sel.has(k)||(sel.has('gym')&&k!='bar')||(k=='bar'&&sel.has('gym'));
+   $('swaps').innerHTML=`<div class="scroll"><table><thead><tr><th>${B(L2('النمط','Pattern'))}</th><th>${B(L2('تمرينك','Your exercise'))}</th><th>${B(L2('كيف تتقدم','How to progress'))}</th></tr></thead><tbody>${PAT.map((p,i)=>{const o=OPT[i].find(x=>has(x[0]));return `<tr><td><img class="exthumb" src="img/${IMG[i](o[0])}.jpg" alt="" loading="lazy"><b>${B(p)}</b></td><td>${B(o[1])}</td><td>${B(o[2])}</td></tr>`}).join('')}</tbody></table></div>`;
+  };
+  $('eq').addEventListener('change',e=>{const v=e.target.value;e.target.checked?sel.add(v):sel.delete(v);H.store.set('eq',[...sel]);this.draw();this.render();H.done()});
+  this.draw();this.render();
+ },
+ onLang(){this.draw();this.render()}}
+};
+
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>

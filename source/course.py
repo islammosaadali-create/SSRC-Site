@@ -35,11 +35,11 @@ COURSE = {
             L("m1-l4", page="module-1/m1-l4.html", title="Test your starting point at home"),
         ]},
         {"title": "Module 2: Strength training", "lessons": [
-            L("m2-l1", "Progressive overload: the one rule that matters most"),
-            L("m2-l2", "The six movement patterns: squat, hinge, push, pull, lunge, carry"),
-            L("m2-l3", "Sets, reps and effort: how hard to train"),
-            L("m2-l4", "Training at home or in the gym"),
-            L("m2-l5", "Strength sessions for beginners, step by step"),
+            L("m2-l1", page="module-2/m2-l1.html", title="Progressive overload: the one rule that matters most"),
+            L("m2-l2", page="module-2/m2-l2.html", title="The six movement patterns: squat, hinge, push, pull, lunge, carry"),
+            L("m2-l3", page="module-2/m2-l3.html", title="Sets, reps and effort: how hard to train"),
+            L("m2-l4", page="module-2/m2-l4.html", title="Training at home or in the gym"),
+            L("m2-l5", page="module-2/m2-l5.html", title="Strength sessions for beginners, step by step"),
         ]},
         {"title": "Module 3: Cardio and endurance", "lessons": [
             L("m3-l1", "Heart-rate zones made simple"),

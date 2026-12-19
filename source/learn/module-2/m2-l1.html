@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Progressive overload: the one rule that matters most | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="index.html" style="color:inherit"><span class="ar">أساسيات اللياقة المبنية على العلم · الوحدة 2 · الدرس 1</span><span class="en">Evidence-Based Fitness Foundations · Module 2 · Lesson 1</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button id="l-ar" aria-pressed="true">العربية</button><button id="l-en" aria-pressed="false">English</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">الحمل المتزايد: القاعدة الأهم في التمرين</span><span class="en">Progressive overload: the one rule that matters most</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> دقيقتين</span><span class="en"><b>Motion-graphics video</b> 2 minutes</span>
+      <span class="ar"><b>قراءة</b> 5 دقائق</span><span class="en"><b>Reading</b> 5 minutes</span>
+      <span class="ar"><b>نشاط</b> مدرب الحصة القادمة</span><span class="en"><b>Activity</b> next-session coach</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">لماذا يتوقف التقدم؟</span><span class="en">Why progress stalls</span></h2>
+    <p class="ar">في الوحدة الأولى عرفت أن الجسم يتكيف مع الضغط الذي يزيد قليلًا عما اعتاد عليه. المشكلة أن ما كان صعبًا في الأسبوع الأول يصبح سهلًا في الأسبوع الرابع. لو بقيت على نفس التمرين بنفس الصعوبة، يتوقف الجسم عن التغير. <b>الحمل المتزايد</b> يعني أن ترفع الصعوبة خطوة صغيرة كلما أصبح الحالي سهلًا.</p>
+    <p class="en">In Module 1 you learned that the body adapts to stress slightly above what it is used to. The catch is that what felt hard in week one feels easy by week four. Keep doing the same workout at the same difficulty and your body stops changing. <b>Progressive overload</b> means raising the challenge one small step whenever the current one becomes easy.</p>
+    <h2 style="margin-top:28px"><span class="ar">ست طرق لزيادة الحمل</span><span class="en">Six ways to progress</span></h2>
+    <p class="ar">زيادة الوزن ليست الطريقة الوحيدة. اختر طريقة واحدة كل مرة، وغيّرها عندما تتوقف.</p>
+    <p class="en">Adding weight is not the only way. Pick one lever at a time, and switch when it stops working.</p>
+    <div class="comps" id="ways"></div>
+    <h2 style="margin-top:28px"><span class="ar">ماذا تقول الأبحاث؟</span><span class="en">What the research says</span></h2>
+    <div class="stat">
+      <div><b><bdi dir="ltr">2–10%</bdi></b><span class="ar">زيادة الوزن التي توصي بها الكلية الأمريكية للطب الرياضي عندما تتجاوز التكرارات المطلوبة بتكرار أو اثنين</span><span class="en">load increase the American College of Sports Medicine recommends once you can beat your target reps by one or two</span></div>
+      <div><b>8</b><span class="ar">أسابيع في تجربة على 43 متدربًا: زيادة التكرارات بنفس الوزن أعطت نموًا وقوة مشابهة لزيادة الوزن</span><span class="en">weeks in a trial of 43 trained people: adding reps at the same weight gave similar muscle growth and strength to adding weight</span></div>
+      <div><b>+</b><span class="ar">كل مجموعة إضافية في الأسبوع ارتبطت بزيادة صغيرة في نمو العضلة، حتى حد معين</span><span class="en">each extra weekly set was linked to a little more muscle growth, up to a point</span></div>
+    </div>
+    <h2 style="margin-top:28px"><span class="ar">سجّل، ثم قرر</span><span class="en">Log it, then decide</span></h2>
+    <p class="ar">لن تعرف هل تتقدم إلا إذا كتبت ما فعلته. سجّل في كل حصة: التمرين، الوزن، التكرارات، وكم تكرارًا كان باقيًا عندك قبل الفشل (نسميه "التكرارات المتبقية"). هذه الأرقام الثلاثة تخبرك ماذا تفعل في الحصة القادمة.</p>
+    <p class="en">You cannot tell whether you are progressing unless you write down what you did. In each session, log the exercise, the weight, the reps, and how many more reps you could have done before failure ("reps in reserve"). Those numbers tell you what to do next session.</p>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>نفس التمرين بنفس الصعوبة يوقف التقدم بعد فترة.</li><li>يمكنك التقدم بالوزن أو التكرارات أو المجموعات أو عدد الحصص أو تحسين الأداء أو تمرين أصعب.</li><li>زيادة التكرارات بنفس الوزن طريقة فعالة مثل زيادة الوزن.</li><li>زد الوزن 2 إلى 10% عندما تتجاوز هدفك بتكرار أو اثنين.</li><li>سجّل كل حصة، فالسجل هو ما يحول التمرين إلى خطة.</li></ul>
+      <ul class="en"><li>The same workout at the same difficulty stops working after a while.</li><li>You can progress with load, reps, sets, sessions, better technique, or a harder variation.</li><li>Adding reps at the same weight works about as well as adding weight.</li><li>Add <bdi dir="ltr">2–10%</bdi> load once you beat your target by one or two reps.</li><li>Log every session; the log is what turns training into a plan.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/7</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <p><span class="ar">بعد كل مجموعة رئيسية، سجّل ما فعلته. سيقول لك المدرب ماذا تفعل في الحصة القادمة حسب قاعدة "التقدم المزدوج" وتوصية الكلية الأمريكية للطب الرياضي.</span><span class="en">After each main set, log what you did. The coach tells you what to do next session, using double progression and the ACSM guideline.</span></p>
+      <div class="fgrid">
+        <div class="field"><label for="ex"><span class="ar">التمرين</span><span class="en">Exercise</span></label><input id="ex" type="text" value="Dumbbell row"></div>
+        <div class="field"><label for="kg"><span class="ar">الوزن (كجم، 0 لوزن الجسم)</span><span class="en">Weight (kg, 0 for bodyweight)</span></label><input id="kg" type="number" min="0" step="0.5" value="12" inputmode="decimal"></div>
+        <div class="field"><label for="rng"><span class="ar">نطاق التكرارات المستهدف</span><span class="en">Target rep range</span></label><select id="rng"><option value="6-8">6–8</option><option value="8-12" selected>8–12</option><option value="12-15">12–15</option></select></div>
+        <div class="field"><label for="done"><span class="ar">التكرارات التي أديتها</span><span class="en">Reps you did</span></label><input id="done" type="number" min="0" value="10" inputmode="numeric"></div>
+        <div class="field"><label for="rir"><span class="ar">التكرارات المتبقية قبل الفشل</span><span class="en">Reps left before failure</span></label><select id="rir"><option value="0">0</option><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4+</option></select></div>
+      </div>
+      <button class="btn blue" id="logit"><span class="ar">سجّل واعرف الخطوة التالية</span><span class="en">Log it and get the next step</span></button>
+      <div id="adv" style="margin-top:18px"></div>
+      <div id="hist" style="margin-top:12px"></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>American College of Sports Medicine. Position stand: progression models in resistance training for healthy adults. <i>Med Sci Sports Exerc</i>. 2009;41(3):<bdi dir="ltr">687–708</bdi>. <a href="https://doi.org/10.1249/MSS.0b013e3181915670">doi:10.1249/MSS.0b013e3181915670</a></li>
+      <li>Plotkin D, Coleman M, Van Every D, et al. Progressive overload without progressing load? The effects of load or repetition progression on muscular adaptations. <i>PeerJ</i>. 2022;10:e14142. <a href="https://doi.org/10.7717/peerj.14142">doi:10.7717/peerj.14142</a></li>
+      <li>Schoenfeld BJ, Ogborn D, Krieger JW. Dose-response relationship between weekly resistance training volume and increases in muscle mass. <i>J Sports Sci</i>. 2017;35(11):<bdi dir="ltr">1073–1082</bdi>. <a href="https://doi.org/10.1080/02640414.2016.1210197">doi:10.1080/02640414.2016.1210197</a></li>
+      <li>Zourdos MC, Klemp A, Dolan C, et al. Novel resistance training–specific rating of perceived exertion scale measuring repetitions in reserve. <i>J Strength Cond Res</i>. 2016;30(1):<bdi dir="ltr">267–275</bdi>. <a href="https://doi.org/10.1519/JSC.0000000000001049">doi:10.1519/JSC.0000000000001049</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn ghost" href="index.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ صفحة الوحدة</span><span class="en">← Module page</span></a>
+      <a class="btn" href="m2-l2.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي: أنماط الحركة الستة ←</span><span class="en">Next: the six movement patterns →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">المحتوى والموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي، والمراجعة العلمية من فريق SSRC. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Content, motion graphics and voice-over (ElevenLabs voices) are AI-produced and scientifically reviewed by the SSRC team. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/kit.js"></script>
+<script>
+const {L2,svg,ico}=SSRC;
+const W=[
+ {k:'strength',c:'#1638d8',t:L2('الوزن','Load'),d:L2('أضف وزنًا صغيرًا عندما تكمل كل التكرارات بسهولة.','Add a little weight once you complete every rep comfortably.')},
+ {k:'list',c:'#ff5a36',t:L2('التكرارات','Reps'),d:L2('بنفس الوزن، أضف تكرارًا أو اثنين في كل مجموعة.','Same weight, one or two more reps per set.')},
+ {k:'up',c:'#7a3fd1',t:L2('المجموعات','Sets'),d:L2('أضف مجموعة واحدة للتمرين بعد عدة أسابيع.','Add one set to the exercise after a few weeks.')},
+ {k:'timer',c:'#0d8f74',t:L2('عدد الحصص','Sessions'),d:L2('درّب العضلة مرتين بدل مرة في الأسبوع.','Train the muscle twice a week instead of once.')},
+ {k:'check',c:'#0d1020',t:L2('جودة الأداء','Technique'),d:L2('مدى حركة أكمل وتحكم أبطأ في النزول بنفس الوزن.','Fuller range and a slower, controlled lowering at the same weight.')},
+ {k:'fire',c:'#c0392b',t:L2('تمرين أصعب','Harder variation'),d:L2('ضغط على الحائط، ثم على طاولة، ثم على الركبتين، ثم كامل.','Wall push-up, then incline, then on knees, then full.')}
+];
+document.getElementById('ways').innerHTML=W.map(c=>`<div class="comp"><div class="ci" style="background:${c.c}">${svg(c.k)}</div><h3><span class="ar">${c.t.ar}</span><span class="en">${c.t.en}</span></h3><p><span class="ar">${c.d.ar}</span><span class="en">${c.d.en}</span></p></div>`).join('');
+const T=(l,a,e)=>l=='ar'?a:e;
+window.LESSON={
+id:'m2-l1',
+scenes:[
+ {dur:10,cap:L2('ما كان صعبًا في أول أسبوع، يصبح سهلًا بعد شهر. ولو بقيت على نفس الصعوبة، يتوقف جسمك عن التغير.','What felt hard in week one feels easy a month later. Stay at the same difficulty and your body stops changing.'),
+  art:l=>`<svg class="draw" viewBox="0 0 1600 900" style="position:absolute;inset:0;width:100%;height:100%"><path pathLength="1" d="M120 680C380 640 520 380 800 340S1200 330 1480 330" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/></svg>
+  <div class="mid in d4 coral" style="left:62%;top:24%">${T(l,'توقف التقدم','Plateau')}</div>
+  <div class="sm in d2" style="left:8%;top:80%">${T(l,'أسبوع 1','Week 1')}</div><div class="sm in d3" style="left:46%;top:44%">${T(l,'أسبوع 4','Week 4')}</div>
+  <div class="big in d1" style="left:7%;top:12%">${T(l,'نفس التمرين؟','Same workout?')}</div>`},
+ {dur:12,cap:L2('الحل هو الحمل المتزايد. وعندك ست طرق له: الوزن، التكرارات، المجموعات، عدد الحصص، جودة الأداء، أو تمرين أصعب.','The fix is progressive overload, and you have six levers: load, reps, sets, sessions, technique, or a harder variation.'),
+  art:l=>W.map((w,i)=>`${ico(w.k,w.c+(w.c=='#0d1020'?';border:.3cqw solid #fff':''),(8+(i%3)*30)+'%',(14+Math.floor(i/3)*38)+'%',11,'pop d'+(i+1))}<div class="sm in d${i+1}" style="left:calc(${8+(i%3)*30}% - 5.5cqw);top:${36+Math.floor(i/3)*38}%;width:22cqw;text-align:center">${w.t[l]}</div>`).join('')},
+ {dur:13,cap:L2('الطريقة الأولى: الوزن. القاعدة البسيطة: عندما تتجاوز التكرارات المطلوبة بتكرار أو اثنين، زد الوزن من 2 إلى 10 بالمئة.','Lever one: load. The simple rule: once you beat your target reps by one or two, add 2 to 10 percent.'),say:L2('الطريقة الأولى: الوزن. القاعدة البسيطة: عندما تتجاوز التكرارات المطلوبة بتكرار أو اثنين، زد الوزن من اثنين إلى عشرة بالمئة.','Lever one: load. The simple rule: once you beat your target reps by one or two, add two to ten percent.'),
+  art:l=>`<div class="mid in" style="left:7%;top:10%">${T(l,'الهدف: 10 تكرارات','Target: 10 reps')}</div>
+  <div class="big in d2" style="left:7%;top:28%"><bdi dir="ltr">12 ✓</bdi></div><div class="sm in d2" style="left:7%;top:44%">${T(l,'أديت 12 بسهولة','You did 12 with ease')}</div>
+  <div class="big in d4 lime" style="left:52%;top:28%"><bdi dir="ltr">+2–10%</bdi></div><div class="sm in d4" style="left:52%;top:44%">${T(l,'زد الوزن في الحصة القادمة','Add weight next session')}</div>
+  ${ico('strength','#ff5a36','40%','58%',14,'pop d5')}`},
+ {dur:14,cap:L2('الطريقة الثانية: التكرارات. في تجربة على 43 متدربًا لمدة 8 أسابيع، زيادة التكرارات بنفس الوزن أعطت نموًا وقوة مشابهين لزيادة الوزن.','Lever two: reps. In an 8-week trial with 43 trained people, adding reps at the same weight gave similar growth and strength to adding weight.'),say:L2('الطريقة الثانية: التكرارات. في تجربة على ثلاثة وأربعين متدربًا لمدة ثمانية أسابيع، زيادة التكرارات بنفس الوزن أعطت نموًا وقوة مشابهين لزيادة الوزن.','Lever two: reps. In an eight-week trial with forty-three trained people, adding reps at the same weight gave similar growth and strength to adding weight.'),
+  art:l=>`<div class="mid in" style="left:7%;top:10%">${T(l,'زيادة الوزن ضد زيادة التكرارات','More load vs more reps')}</div>
+  <div class="sm in d1" style="left:7%;top:30%">${T(l,'زيادة الوزن','More load')}</div><div class="barbox in d1" style="left:7%;top:38%;width:60cqw;height:4.5cqw"><i style="--w:82%;background:#fff"></i></div>
+  <div class="sm in d2" style="left:7%;top:52%">${T(l,'زيادة التكرارات','More reps')}</div><div class="barbox in d2" style="left:7%;top:60%;width:60cqw;height:4.5cqw"><i style="--w:84%;background:var(--lime)"></i></div>
+  <div class="ico pop d4" style="left:74%;top:28%;width:18cqw;height:18cqw;background:var(--lime);color:#0d1020;font:800 3.4cqw/1.1 Archivo,Cairo,sans-serif;text-align:center">${T(l,'نتيجة مشابهة','Similar result')}</div>
+  <div class="sm in d5" style="left:7%;top:74%"><bdi dir="ltr">n = 43 · 8 ${T(l,'أسابيع','weeks')}</bdi></div>`},
+ {dur:12,cap:L2('الطريقة الثالثة: المجموعات. في تحليل لخمس عشرة دراسة، كل مجموعة إضافية في الأسبوع ارتبطت بنمو أكبر قليلًا. لكن أضفها ببطء.','Lever three: sets. In an analysis of fifteen studies, each extra weekly set was linked to slightly more growth. Add them slowly, though.'),
+  art:l=>`<div class="mid in" style="left:7%;top:10%">${T(l,'مجموعات أكثر في الأسبوع','More weekly sets')}</div>`+[1,2,3,4,5].map(i=>`<div class="barbox in d${i}" style="left:${10+(i-1)*16}%;bottom:28%;width:11cqw;height:${4+i*5}cqw;background:none"><i style="--w:100%;height:100%;background:${i==5?'var(--lime)':'#fff'};opacity:${.4+i*.12}"></i></div>`).join('')+`<div class="sm in d6" style="left:10%;bottom:20%">${T(l,'مجموعات أكثر ← نمو أكبر (حتى حد معين)','More sets → more growth (up to a point)')}</div>`},
+ {dur:12,cap:L2('بدون أوزان؟ استخدم تمرينًا أصعب. ضغط على الحائط، ثم على طاولة، ثم على الركبتين، ثم الضغط الكامل.','No weights? Use a harder variation. Wall push-up, then incline, then on your knees, then the full push-up.'),
+  art:l=>[[T(l,'الحائط','Wall'),70],[T(l,'طاولة','Incline'),50],[T(l,'الركبتين','Knees'),30],[T(l,'كامل','Full'),10]].map(([t,ang],i)=>`<div class="pop d${i*2+1}" style="position:absolute;left:${6+i*23}%;top:${58-i*12}%;width:18cqw;height:${8+i*3}cqw;border-radius:1.2cqw;background:${i==3?'var(--lime)':'#ffffff'};opacity:${.45+i*.18}"></div><div class="sm in d${i*2+1}" style="left:${6+i*23}%;top:${50-i*12}%">${t}</div>`).join('')+`<div class="mid in" style="left:7%;top:10%">${T(l,'سلّم الصعوبة','The difficulty ladder')}</div>`},
+ {dur:13,cap:L2('سجّل كل حصة: الوزن، والتكرارات، وكم تكرارًا كان باقيًا قبل الفشل. لو بقي ثلاثة أو أكثر، الحمل خفيف عليك. لو صفر، ثبّت الوزن.','Log every session: weight, reps, and how many reps you had left before failure. Three or more left means it is too light. Zero left, hold the weight.'),
+  art:l=>`${ico('log','#ff5a36','7%','14%',15,'pop d1')}
+  <div class="mid in d2" style="left:28%;top:16%">${T(l,'الوزن · التكرارات · المتبقي','Weight · reps · reps left')}</div>
+  <div class="sm in d3" style="left:28%;top:36%"><b class="lime"><bdi dir="ltr">3+</bdi></b> ${T(l,'← زد الحمل','→ add load')}</div>
+  <div class="sm in d4" style="left:28%;top:48%"><b><bdi dir="ltr">1–2</bdi></b> ${T(l,'← أضف تكرارًا','→ add a rep')}</div>
+  <div class="sm in d5" style="left:28%;top:60%"><b class="coral">0</b> ${T(l,'← ثبّت الوزن','→ hold the weight')}</div>`},
+ {dur:10,cap:L2('الخلاصة: خطوات صغيرة، كل أسبوع، ومسجلة. في الدرس القادم: أنماط الحركة الستة.','The takeaway: small steps, every week, written down. Next lesson: the six movement patterns.'),
+  art:l=>`<div class="big in" style="left:0;right:0;top:20%;text-align:center">${T(l,'خطوة صغيرة','Small step')}</div><div class="big in d3 lime" style="left:0;right:0;top:42%;text-align:center">${T(l,'كل أسبوع','every week')}</div><div class="sm in d6" style="left:0;right:0;top:68%;text-align:center">${T(l,'التالي: أنماط الحركة الستة','Next: the six movement patterns')}</div>`}
+],
+quiz:[
+ {q:L2('لماذا يتوقف التقدم إذا كررت نفس التمرين بنفس الصعوبة؟','Why does progress stall if you repeat the same workout at the same difficulty?'),o:[L2('لأن الجسم تكيف ولم يعد عنده سبب ليتغير','Because the body has adapted and has no reason to change'),L2('لأن العضلات تتعب للأبد','Because muscles get permanently tired'),L2('لأن التمرين يصبح خطيرًا','Because the exercise becomes dangerous'),L2('لا يتوقف أبدًا','It never stalls')],a:0,w:L2('التكيف يحدث استجابة لضغط جديد. لما الضغط يثبت، التكيف يقف.','Adaptation responds to a new stress. When the stress stays the same, adaptation stops.')},
+ {q:L2('أي مما يلي ليس طريقة للحمل المتزايد؟','Which of these is not a way to progress?'),o:[L2('إضافة تكرار','Adding a rep'),L2('إضافة مجموعة','Adding a set'),L2('تقليل مدى الحركة لرفع وزن أكبر','Cutting the range of motion to lift more'),L2('الانتقال لتمرين أصعب','Moving to a harder variation')],a:2,w:L2('تقليل مدى الحركة يجعل التمرين أسهل وليس أصعب. جودة الأداء تعني مدى أكمل.','Cutting the range makes the exercise easier, not harder. Better technique means a fuller range.')},
+ {q:L2('هدفك 10 تكرارات وأديت 12 بسهولة. ماذا تفعل حسب توصية الكلية الأمريكية للطب الرياضي؟','Your target is 10 reps and you did 12 easily. What does the ACSM guideline say?'),o:[L2('ضاعف الوزن','Double the weight'),L2('زد الوزن 2 إلى 10%','Add <bdi dir="ltr">2–10%</bdi> load'),L2('توقف عن هذا التمرين','Drop the exercise'),L2('قلّل التكرارات','Do fewer reps')],a:1,w:L2('زيادة صغيرة تكفي. القفزات الكبيرة ترفع خطر الإصابة وتكسر الأداء.','A small increase is enough. Big jumps raise injury risk and break your technique.')},
+ {q:L2('في تجربة Plotkin وزملائه، ماذا حدث لمن زادوا التكرارات بنفس الوزن؟','In the Plotkin trial, what happened to people who added reps at the same weight?'),o:[L2('لم يتحسنوا','They did not improve'),L2('تحسنوا بشكل مشابه لمن زادوا الوزن','They improved about as much as those who added load'),L2('أصيبوا أكثر','They got injured more'),L2('فقدوا القوة','They lost strength')],a:1,w:L2('الطريقتان نجحتا خلال 8 أسابيع. اختر ما يناسب معداتك.','Both approaches worked over 8 weeks. Choose what suits your equipment.')},
+ {q:L2('تتمرن في البيت بدون أوزان، والضغط على الركبتين صار سهلًا. ما الخطوة المنطقية؟','You train at home with no weights and knee push-ups feel easy. What is the logical next step?'),o:[L2('الضغط الكامل أو زيادة التكرارات','Full push-ups, or more reps'),L2('العودة للضغط على الحائط','Go back to wall push-ups'),L2('التوقف حتى تشتري أوزانًا','Stop until you buy weights'),L2('الضغط بسرعة كبيرة','Do them very fast')],a:0,w:L2('تمرين أصعب أو تكرارات أكثر هما الطريقتان الأسهل بدون معدات.','A harder variation or more reps are the easiest levers without equipment.')},
+ {q:L2('أنهيت المجموعة وبقي عندك 4 تكرارات قبل الفشل. ماذا يعني ذلك؟','You finish a set with 4 reps left before failure. What does that mean?'),o:[L2('الحمل خفيف، فزده في المرة القادمة','The load is light, so increase it next time'),L2('تدربت فوق طاقتك','You overdid it'),L2('عليك تقليل الوزن','You should reduce the weight'),L2('لا يعني شيئًا','It means nothing')],a:0,w:L2('3 تكرارات متبقية أو أكثر علامة إن الحمل أخف من اللازم لهدفك.','Three or more reps left is a sign the load is lighter than your goal needs.')},
+ {q:L2('ما فائدة تسجيل كل حصة؟','Why log every session?'),o:[L2('لتعرف متى وكيف تزيد الحمل بدل التخمين','To know when and how to progress instead of guessing'),L2('لا فائدة منه','No real benefit'),L2('ليعرف المدرب فقط','Only for your coach'),L2('لأنه يحرق سعرات أكثر','It burns more calories')],a:0,w:L2('السجل يحول التمرين إلى خطة ويكشف متى يتوقف التقدم.','The log turns training into a plan and shows you when progress stalls.')}
+],
+match:{prompt:L2('اضغط على موقف، ثم اضغط على طريقة الحمل المتزايد المستخدمة.','Tap a situation, then tap the lever being used.'),
+ left:[{t:L2('تضيف 2 كجم للدمبل بعد أن أكملت 12 تكرارًا','You add 2 kg to the dumbbell after hitting 12 reps'),c:0},{t:L2('نفس الوزن، لكن 11 تكرارًا بدل 10','Same weight, but 11 reps instead of 10'),c:1},{t:L2('تؤدي 4 مجموعات بدل 3','You do 4 sets instead of 3'),c:2},{t:L2('تدرب الأرجل مرتين بدل مرة في الأسبوع','You train legs twice a week instead of once'),c:3},{t:L2('تنزل في السكوات لعمق أكبر وأبطأ','You squat deeper and lower more slowly'),c:4},{t:L2('تنتقل من الضغط على الركبتين للضغط الكامل','You move from knee push-ups to full push-ups'),c:5}],
+ right:W.map(w=>w.t),order:[2,5,0,4,1,3],doneMsg:L2('ممتاز، عرفت الطرق الست.','Great, you know all six levers.')},
+cards:[...W.map(w=>({f:w.t,b:w.d})),{f:L2('التكرارات المتبقية','Reps in reserve'),b:L2('كم تكرارًا كنت تقدر تكمله قبل الفشل. 3 أو أكثر: زد الحمل. صفر: ثبّت الوزن.','How many more reps you could have done before failure. 3 or more: add load. Zero: hold the weight.')}],
+activity:{tab:L2('مدرب الحصة القادمة','Next-session coach'),doneLabel:L2('سجلت أول حصة','First session logged'),
+ init(H){
+  const $=id=>document.getElementById(id),B=H.B;
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+  const r05=x=>Math.round(x*2)/2;
+  const advise=(e)=>{
+   const [lo,hi]=e.rng.split('-').map(Number),kg=+e.kg,d=+e.done,rir=+e.rir;
+   if(d>=hi){const p=rir>=2?.05:.025;const nk=kg>0?Math.max(kg+0.5,r05(kg*(1+p))):0;
+    return kg>0?{c:'g',t:L2(`زد الوزن إلى ${nk} كجم وابدأ من ${lo} تكرارات.`,`Raise the weight to ${nk} kg and start again at ${lo} reps.`)}:{c:'g',t:L2('انتقل لتمرين أصعب، أو أضف مجموعة.','Move to a harder variation, or add a set.')}}
+   if(d<lo&&rir==0)return {c:'r',t:L2(kg>0?`الوزن ثقيل. قلّله إلى ${r05(kg*.9)} كجم حتى تصل إلى ${lo} تكرارات بأداء سليم.`:`التمرين صعب الآن. ارجع خطوة لتمرين أسهل.`,kg>0?`Too heavy. Drop to ${r05(kg*.9)} kg until you reach ${lo} clean reps.`:`Too hard for now. Step back to an easier variation.`)};
+   if(rir>=3)return {c:'g',t:L2(`عندك طاقة زيادة. استهدف ${Math.min(hi,d+2)} تكرارات بنفس الوزن.`,`You have more in the tank. Aim for ${Math.min(hi,d+2)} reps at the same weight.`)};
+   if(rir>=1)return {c:'y',t:L2(`ممتاز. نفس الوزن، واستهدف ${Math.min(hi,d+1)} تكرارات.`,`Good. Same weight, and aim for ${Math.min(hi,d+1)} reps.`)};
+   return {c:'y',t:L2('وصلت للفشل. كرر نفس الوزن والتكرارات حتى تصبح أسهل.','You hit failure. Repeat the same weight and reps until they feel easier.')};
+  };
+  this.render=()=>{
+   const h=H.store.get('log',[]);
+   if(!h.length){$('adv').innerHTML='';$('hist').innerHTML='';return}
+   const last=h[h.length-1],a=advise(last);
+   $('adv').innerHTML=`<div class="res"><div style="grid-column:1/-1"><span>${B(L2('الحصة القادمة','Next session'))} · ${esc(last.ex)}</span><b style="font-size:22px;line-height:1.4"><span class="pill ${a.c}">${a.c=='g'?'↑':a.c=='r'?'↓':'→'}</span> ${B(a.t)}</b></div></div>`;
+   $('hist').innerHTML=`<div class="scroll"><table><thead><tr><th>${B(L2('التاريخ','Date'))}</th><th>${B(L2('التمرين','Exercise'))}</th><th>${B(L2('الوزن','Weight'))}</th><th>${B(L2('التكرارات','Reps'))}</th><th>${B(L2('المتبقي','Left'))}</th></tr></thead><tbody>${h.slice().reverse().map(e=>`<tr><td>${esc(e.date)}</td><td>${esc(e.ex)}</td><td><bdi dir="ltr">${+e.kg} kg</bdi></td><td><bdi dir="ltr">${+e.done} <small>(${esc(e.rng)})</small></bdi></td><td>${e.rir==4?'4+':+e.rir}</td></tr>`).join('')}</tbody></table></div><button class="btn ghost" id="clr" style="margin-top:10px">${B(L2('امسح السجل','Clear log'))}</button>`;
+   $('clr').onclick=()=>{H.store.set('log',[]);this.render()};
+  };
+  $('logit').addEventListener('click',()=>{
+   const d=new Date(),date=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+   const h=H.store.get('log',[]);h.push({ex:$('ex').value.trim()||'—',kg:Math.max(0,+$('kg').value||0),rng:$('rng').value,done:Math.max(0,+$('done').value||0),rir:+$('rir').value,date});
+   H.store.set('log',h.slice(-12));H.done();this.render();
+  });
+  this.render();
+ },
+ onLang(){this.render()}}
+};
+
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>
