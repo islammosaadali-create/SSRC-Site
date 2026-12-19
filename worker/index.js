@@ -89,8 +89,8 @@ async function magic(url, env) {
   return signIn(url, env, email);
 }
 
-// Free sample: lesson 1 of module 1 (with its assets and audio) is open to everyone.
-const FREE = /^\/learn\/module-1\/(m1-l1\.html|assets\/|audio\/m1-l1\/)/;
+// Free sample: lesson 1 (with its assets and audio) is open to everyone. Keep in step with free_lesson in source/course.py.
+const FREE = /^\/learn\/pft\/(m3-p1(\.html)?$|assets\/|audio\/m3-p1\/)/;
 
 async function learn(request, url, env) {
   if (FREE.test(url.pathname)) return env.ASSETS.fetch(request);
