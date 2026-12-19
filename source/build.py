@@ -47,7 +47,7 @@ EN_UI = {
     "arrow": "→",
 }
 
-LOGO = """<svg viewBox="0 0 40 40" aria-hidden="true" class="mark"><rect width="40" height="40" rx="10" fill="currentColor"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="var(--logo-ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>"""
+LOGO = '<img src="{r}brand/ssrc-logo-96.png" srcset="{r}brand/ssrc-logo-96.png 1x, {r}brand/ssrc-logo-192.png 2x" width="48" height="48" alt="" class="mark">'
 
 NAV = [("index.html", "Home"), ("research.html", "Latest research"), ("topics.html", "Topics"),
        ("ai-in-sport.html", "AI in sport"), ("course.html", "Course"), ("about.html", "About")]
@@ -74,13 +74,17 @@ def page(path, title, desc, body, active="", head="", *, lang="en"):
 <meta name="description" content="{E(desc)}">
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}">
+<meta property="og:image" content="https://ssrcenter.com/brand/ssrc-logo-512.png">
+<link rel="icon" href="{r}brand/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="{r}brand/favicon-32.png">
+<link rel="apple-touch-icon" href="{r}brand/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="{U['fonts']}">
 <link rel="stylesheet" href="{r}styles.css">
 {head}</head>
 <body>
 <header class="top"><div class="wrap bar">
-<a class="brand" href="{lr}index.html">{LOGO}<span><b>SSRC</b><small>{U['tagline']}</small></span></a>
+<a class="brand" href="{lr}index.html">{LOGO.format(r=r)}<span><b>SSRC</b><small>{U['tagline']}</small></span></a>
 {switch}
 <nav class="nav scroll">{nav}<a class="cta" href="{lr}index.html#newsletter">{U['subscribe']}</a></nav>
 </div></header>
@@ -88,7 +92,7 @@ def page(path, title, desc, body, active="", head="", *, lang="en"):
 {body}
 </main>
 <footer class="foot"><div class="wrap fgrid">
-<div><a class="brand" href="{lr}index.html">{LOGO}<span><b>SSRC</b><small>{U['tagline']}</small></span></a>
+<div><a class="brand" href="{lr}index.html">{LOGO.format(r=r)}<span><b>SSRC</b><small>{U['tagline']}</small></span></a>
 <p>{U['foot_about']}</p></div>
 <div><h4>{U['foot_explore']}</h4>{"".join(f'<a href="{lr}topics/{k}.html">{E(v["name"])}</a>' for k, v in cats(lang).items())}</div>
 <div><h4>SSRC</h4>{"".join(f'<a href="{lr}{h}">{t}</a>' for h, t in U['foot_links'])}</div>
@@ -479,6 +483,8 @@ for i, l in enumerate(LESSONS):
         continue
     write(f"learn/{l['slug']}.html", build_lesson(i, l))
 here = os.path.dirname(__file__)
+shutil.copytree(os.path.join(here, "brand"), os.path.join(OUT, "brand"), dirs_exist_ok=True)
+shutil.copy(os.path.join(here, "brand", "favicon.ico"), os.path.join(OUT, "favicon.ico"))
 for f in ("styles.css", "app.js", "_headers"):
     shutil.copy(os.path.join(here, f), os.path.join(OUT, f))
 print("pages:", 2 * (6 + len(CATEGORIES) + len(STUDIES)) + 3 + len(LESSONS))
