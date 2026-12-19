@@ -3,6 +3,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from studies import STUDIES, CATEGORIES
 from studies_ar import STUDIES_AR, CATEGORIES_AR, TYPES_AR, EVIDENCE_AR
 import pages_ar as AR
+from course import COURSE
 
 OUT = sys.argv[1]
 E = lambda s: html.escape(str(s), quote=True)
@@ -49,15 +50,15 @@ EN_UI = {
 LOGO = """<svg viewBox="0 0 40 40" aria-hidden="true" class="mark"><rect width="40" height="40" rx="10" fill="currentColor"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="var(--logo-ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>"""
 
 NAV = [("index.html", "Home"), ("research.html", "Latest research"), ("topics.html", "Topics"),
-       ("ai-in-sport.html", "AI in sport"), ("about.html", "About")]
+       ("ai-in-sport.html", "AI in sport"), ("course.html", "Course"), ("about.html", "About")]
 
 def page(path, title, desc, body, active="", head="", *, lang="en"):
     # path is relative to the language root; Arabic pages are written under ar/.
     U = AR.UI if lang == "ar" else EN_UI
     pre = "ar/" if lang == "ar" else ""
-    r = "../" * (pre + path).count("/")   # site root, for shared files
-    lr = r + pre                           # this language's root, for links
-    nav = "".join(f'<a href="{lr}{h}"{" aria-current=page" if h == active else ""}>{t}</a>' for h, t in (AR.UI["nav"] if lang == "ar" else NAV))
+    lr = "../" * path.count("/")           # this language's root, for links
+    r = lr + "../" * pre.count("/")        # site root, for shared files
+    nav = "".join(f'<a href="{lr if lang == "en" or h in AR_PAGES else r}{h}"{" aria-current=page" if h == active else ""}{"" if lang == "en" or h in AR_PAGES else " hreflang=en"}>{t}</a>' for h, t in (AR.UI["nav"] if lang == "ar" else NAV))
     if lang == "ar":
         other, olang = r + path, "en"
     else:
@@ -374,6 +375,84 @@ def build_legal(lang="en"):
 </div>"""
     return page("legal.html", "Privacy & disclaimer | SSRC", "SSRC privacy policy and disclaimer.", body)
 
+# ---------- Paid course ----------
+LESSONS = [l for m in COURSE["modules"] for l in m["lessons"]]
+NOINDEX = '<meta name="robots" content="noindex">\n'
+
+def lhref(l):
+    return l["page"] or f'{l["slug"]}.html'
+
+def course_outline(link=False):
+    out = []
+    for m in COURSE["modules"]:
+        items = ""
+        for l in m["lessons"]:
+            t = E(l["title"])
+            if link:
+                t = f'<a href="{lhref(l)}">{t}</a>'
+            mins = f' <span>{l["minutes"]} min</span>' if l["minutes"] else ""
+            items += f"<li>{t}{mins}</li>"
+        out.append(f'<div class="mod"><h3>{E(m["title"])}</h3><ol>{items}</ol></div>')
+    return "".join(out)
+
+def build_course():
+    c = COURSE
+    buy = f"""<div class="buy"><p class="price">{E(c['price'])}</p><p class="pnote">{E(c['price_note'])}</p>
+<form method="post" action="/api/checkout"><button class="btn" type="submit">Enrol now</button></form>
+<p class="pnote"><a href="learn/module-1/m1-l1.html">Try lesson 1 free →</a></p>
+<p class="pnote">Secure payment by Stripe. Already enrolled? <a href="course-access.html">Access your course</a>.</p></div>"""
+    body = f"""<section class="hero"><div class="wrap hgrid">
+<div class="htext"><p class="kick">SSRC online course</p><h1>{E(c['title'])}</h1>
+<p class="lead">{E(c['subtitle'])}</p>
+<ul class="facts"><li><b>{len(c['modules'])}</b> modules</li><li><b>{len(LESSONS)}</b> lessons</li><li><b>100%</b> online</li></ul></div>
+{buy}
+</div></section>
+<section class="wrap sec narrow"><h2>What you will learn</h2><ul class="find">{"".join(f"<li>{E(o)}</li>" for o in c['outcomes'])}</ul>
+<div class="stats"><div><b>{E(c['level'])}</b><span>Level</span></div><div><b>{E(c['duration'])}</b><span>Format</span></div><div><b>{E(c['language'])}</b><span>Language</span></div></div></section>
+<section class="band alt"><div class="wrap sec narrow"><h2>Course outline</h2><div class="outline">{course_outline()}</div></div></section>
+<section class="wrap sec narrow"><h2>How it works</h2><ol class="steps">
+<li><b>Enrol</b><span>Pay once through Stripe's secure checkout.</span></li>
+<li><b>Start straight away</b><span>You are taken to the course as soon as payment goes through.</span></li>
+<li><b>Come back any time</b><span>On a new device, sign in with the email you paid with.</span></li></ol>
+<p class="note">The course is educational and does not replace advice from a physician or qualified coach. Check with a doctor before starting a new exercise programme. Questions about payment or refunds: contact SSRC.</p></section>"""
+    return page("course.html", f"{c['title']} | SSRC online course", c["subtitle"], body, "course.html")
+
+def build_access():
+    body = """<section class="pagehead"><div class="wrap narrow"><h1>Access your course</h1>
+<p class="lead">Enter the email address you used to pay. We will email you a sign-in link.</p></div></section>
+<div class="wrap narrow body">
+<p class="note" id="acc-note" hidden></p>
+<form class="sub" method="post" action="/api/login">
+<label for="acc-email">Email address</label>
+<div class="row"><input id="acc-email" name="email" type="email" autocomplete="email" required><button type="submit">Send sign-in link</button></div>
+</form>
+<p>Not enrolled yet? <a href="course.html">See the course</a>.</p>
+</div>
+<script>{const m={sent:"If that email has a paid enrolment, a sign-in link is on its way. Check your inbox and spam folder. The link works for 30 minutes.",expired:"That sign-in link has expired or is not valid. Enter your email to get a new one.",unpaid:"We could not confirm that payment. If you were charged, contact SSRC and we will sort it out.",signin:"Please sign in to open the course.",cancel:"Payment was cancelled. You have not been charged.",soon:"Enrolment opens very soon. In the meantime, try lesson 1 for free from the course page.",error:"Something went wrong on our side. Please try again in a minute."};const k=new URLSearchParams(location.search).get("m");const n=document.getElementById("acc-note");if(m[k]){n.textContent=m[k];n.hidden=false}}</script>"""
+    return page("course-access.html", "Access your course | SSRC", "Sign in to the SSRC online course.", body, "course.html", NOINDEX)
+
+def lesson_nav(i):
+    prev = f'<a href="{lhref(LESSONS[i-1])}">← {E(LESSONS[i-1]["title"])}</a>' if i > 0 else "<span></span>"
+    nxt = f'<a href="{lhref(LESSONS[i+1])}">{E(LESSONS[i+1]["title"])} →</a>' if i + 1 < len(LESSONS) else '<a href="index.html">Back to course home</a>'
+    return f'<nav class="lnav">{prev}{nxt}</nav>'
+
+def build_learn_home():
+    body = f"""<section class="pagehead dark"><div class="wrap narrow"><p class="kick">Your course</p><h1>{E(COURSE['title'])}</h1>
+<p class="lead">Welcome. Work through the lessons in order, at your own pace.</p></div></section>
+<div class="wrap narrow body"><div class="outline">{course_outline(link=True)}</div>
+<p><a href="/api/logout">Sign out</a></p></div>"""
+    return page("learn/index.html", f"{COURSE['title']} | SSRC", "Course home", body, "course.html", NOINDEX)
+
+def build_lesson(i, l):
+    mod = next(m for m in COURSE["modules"] if l in m["lessons"])
+    video = (f'<div class="video"><iframe src="{E(l["video"])}" title="{E(l["title"])}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>'
+             if l["video"] else '<div class="video empty"><p>Video coming soon.</p></div>')
+    body = f"""<section class="pagehead"><div class="wrap narrow"><p class="kick"><a href="index.html">{E(COURSE['title'])}</a> · {E(mod['title'])}</p><h1>{E(l['title'])}</h1></div></section>
+<div class="wrap narrow body">{video}
+<p>Lesson notes will appear here.</p>
+{lesson_nav(i)}</div>"""
+    return page(f"learn/{l['slug']}.html", f"{l['title']} | {COURSE['title']}", l["title"], body, "course.html", NOINDEX)
+
 def write(p, s):
     fp = os.path.join(OUT, p)
     os.makedirs(os.path.dirname(fp), exist_ok=True)
@@ -390,7 +469,16 @@ for lang, pre in (("en", ""), ("ar", "ar/")):
         write(f"{pre}topics/{k}.html", build_topic(k, cats(lang)[k], lang))
     for s in STUDIES:
         write(f"{pre}studies/{s['slug']}.html", build_study(s, lang))
+# The course pages are English only (the lessons themselves are bilingual).
+write("course.html", build_course())
+write("course-access.html", build_access())
+write("learn/index.html", build_learn_home())
+shutil.copytree(os.path.join(os.path.dirname(__file__), "learn"), os.path.join(OUT, "learn"), dirs_exist_ok=True)
+for i, l in enumerate(LESSONS):
+    if l["page"]:
+        continue
+    write(f"learn/{l['slug']}.html", build_lesson(i, l))
 here = os.path.dirname(__file__)
 for f in ("styles.css", "app.js", "_headers"):
     shutil.copy(os.path.join(here, f), os.path.join(OUT, f))
-print("pages:", 2 * (6 + len(CATEGORIES) + len(STUDIES)))
+print("pages:", 2 * (6 + len(CATEGORIES) + len(STUDIES)) + 3 + len(LESSONS))
