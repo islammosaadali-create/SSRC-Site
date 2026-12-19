@@ -1,6 +1,6 @@
 /* Shared helpers for SSRC lesson scenes. Loaded before each lesson's data. */
 window.SSRC=(()=>{
-const L2=(a,e)=>({ar:a,en:e});
+const L2=window.L2||((a,e)=>({ar:a,en:e}));
 const IC={
  heart:'<path d="M12 20.5s-7.2-4.4-9.3-9A5 5 0 0 1 12 6.3a5 5 0 0 1 9.3 5.2c-2.1 4.6-9.3 9-9.3 9z"/>',
  strength:'<path d="M6.5 6.5v11M3.5 9v6M17.5 6.5v11M20.5 9v6M6.5 12h11"/>',
