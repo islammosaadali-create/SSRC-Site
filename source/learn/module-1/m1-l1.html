@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What physical fitness really means: the five components | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="index.html" style="color:inherit"><span class="ar">أساسيات اللياقة المبنية على العلم · الوحدة 1 · الدرس 1</span><span class="en">Evidence-Based Fitness Foundations · Module 1 · Lesson 1</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button id="l-ar" aria-pressed="true">العربية</button><button id="l-en" aria-pressed="false">English</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">ما معنى اللياقة البدنية فعلًا؟ المكوّنات الخمسة</span><span class="en">What physical fitness really means: the five components</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> دقيقتين</span><span class="en"><b>Motion-graphics video</b> 2 minutes</span>
+      <span class="ar"><b>قراءة</b> 5 دقائق</span><span class="en"><b>Reading</b> 5 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، تقييم ذاتي</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, self-check</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">اللياقة هي قدرتك على عيش يومك بطاقة</span><span class="en">Fitness is your capacity to get through the day with energy</span></h2>
+    <p class="ar">في الأبحاث العلمية نفرّق بين ثلاث كلمات كثيرًا ما تُخلط ببعضها. <b>النشاط البدني</b> هو أي حركة تقوم بها عضلاتك وتستهلك طاقة، مثل المشي إلى العمل. <b>التمرين</b> نوع من النشاط البدني، لكنه مخطط ومنظم ومتكرر وله هدف. أما <b>اللياقة البدنية</b> فهي مجموعة صفات تملكها أنت، وتحدد قدرتك على أداء مهامك اليومية بنشاط ودون تعب زائد، مع طاقة متبقية لوقت الفراغ وللمواقف الطارئة.</p>
+    <p class="en">Research separates three words that people often mix up. <b>Physical activity</b> is any movement your muscles make that uses energy, like walking to work. <b>Exercise</b> is a type of physical activity that is planned, structured, repeated and done with a goal. <b>Physical fitness</b> is a set of qualities you have: your ability to carry out daily tasks with vigour and without undue fatigue, with energy left for leisure and emergencies.</p>
+    <p class="ar">قسّم العلماء اللياقة إلى مكونات <b>مرتبطة بالصحة</b> وأخرى <b>مرتبطة بالمهارة</b>، مثل السرعة والرشاقة والتوازن والقدرة الانفجارية. في هذا الكورس نركز على المكونات الخمسة المرتبطة بالصحة، لأنها الأقوى ارتباطًا بطول العمر وجودة الحياة.</p>
+    <p class="en">Scientists split fitness into <b>health-related</b> components and <b>skill-related</b> ones such as speed, agility, balance and power. This course focuses on the five health-related components, because they are the ones most closely tied to a long, healthy life.</p>
+    <div class="comps" id="comps"></div>
+    <div class="stat">
+      <div><b>13%</b><span class="ar">انخفاض تقريبي في خطر الوفاة لأي سبب مع كل زيادة بمقدار 1 MET في لياقة القلب والرئتين (تحليل لـ33 دراسة)</span><span class="en">lower risk of death from any cause for each 1-MET higher cardiorespiratory fitness (analysis of 33 studies)</span></div>
+      <div><b>16%</b><span class="ar">ارتفاع في خطر الوفاة مع كل 5 كجم أقل في قوة القبضة (دراسة على نحو 140 ألف شخص في 17 دولة)</span><span class="en">higher risk of death for every 5 kg lower grip strength (study of about 140,000 people in 17 countries)</span></div>
+      <div><b>150–300</b><span class="ar">دقيقة أسبوعيًا من النشاط المعتدل، أو 75 إلى 150 دقيقة من النشاط القوي، مع تمارين قوة يومين على الأقل (منظمة الصحة العالمية)</span><span class="en">minutes a week of moderate activity, or 75–150 of vigorous, plus strength work on 2 or more days (WHO)</span></div>
+    </div>
+    <p class="note"><span class="ar">هذه الأرقام من دراسات رصدية، أي أنها تُظهر ارتباطًا قويًا وليست دليلًا قاطعًا على السببية بمفردها.</span><span class="en">These figures come from observational studies: they show strong associations, not proof of cause on their own.</span></p>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>النشاط البدني حركة، والتمرين نشاط مخطط، واللياقة صفات تكتسبها.</li><li>المكونات الخمسة: لياقة القلب والرئتين، القوة العضلية، التحمل العضلي، المرونة، تركيب الجسم.</li><li>القوة هي أقصى جهد لمرة واحدة، والتحمل هو تكرار الجهد مرات كثيرة.</li><li>تركيب الجسم يعني نسبة الدهون إلى الكتلة الخالية من الدهون، وليس الوزن على الميزان.</li><li>الحد الأدنى الموصى به: 150 دقيقة نشاط معتدل أسبوعيًا مع تمارين قوة مرتين.</li></ul>
+      <ul class="en"><li>Physical activity is movement, exercise is planned activity, fitness is the qualities you build.</li><li>The five components: cardiorespiratory endurance, muscular strength, muscular endurance, flexibility, body composition.</li><li>Strength is your maximum single effort; endurance is repeating an effort many times.</li><li>Body composition means fat versus fat-free mass, not your weight on the scale.</li><li>The recommended minimum: 150 minutes of moderate activity a week plus strength work twice.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/7</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <p><span class="ar">قيّم نفسك بصراحة من 1 إلى 5 في كل مكوّن. سنعيد القياس بشكل علمي في الدرس الرابع.</span><span class="en">Rate yourself honestly from 1 to 5 on each component. You will measure them properly in lesson 4.</span></p>
+      <div class="self">
+        <div id="sliders"></div>
+        <div><svg id="radar" viewBox="-50 0 500 380" role="img" aria-label="Fitness profile radar chart"></svg></div>
+      </div>
+      <div class="tip" id="tip"></div>
+      <h3 style="margin-top:22px"><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">اكتب مهمة يومية واحدة تريد أن تؤديها بسهولة أكبر بعد 12 أسبوعًا، وأي مكوّن من الخمسة تحتاجه أكثر لهذه المهمة.</span><span class="en">Write down one daily task you want to do more easily in 12 weeks, and which of the five components it needs most.</span></p>
+      <textarea id="goal" aria-label="Your goal"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Caspersen CJ, Powell KE, Christenson GM. Physical activity, exercise, and physical fitness: definitions and distinctions for health-related research. <i>Public Health Rep</i>. 1985;100(2):126–131. <a href="https://pubmed.ncbi.nlm.nih.gov/3920711/">PubMed 3920711</a></li>
+      <li>Garber CE, et al. ACSM position stand: quantity and quality of exercise for developing and maintaining fitness in apparently healthy adults. <i>Med Sci Sports Exerc</i>. 2011;43(7):1334–1359. <a href="https://pubmed.ncbi.nlm.nih.gov/21694556/">PubMed 21694556</a></li>
+      <li>Kodama S, et al. Cardiorespiratory fitness as a quantitative predictor of all-cause mortality and cardiovascular events: a meta-analysis. <i>JAMA</i>. 2009;301(19):2024–2035. <a href="https://pubmed.ncbi.nlm.nih.gov/19454641/">PubMed 19454641</a></li>
+      <li>Leong DP, et al. Prognostic value of grip strength: findings from the PURE study. <i>Lancet</i>. 2015;386(9990):266–273. <a href="https://pubmed.ncbi.nlm.nih.gov/25982160/">PubMed 25982160</a></li>
+      <li>Bull FC, et al. WHO 2020 guidelines on physical activity and sedentary behaviour. <i>Br J Sports Med</i>. 2020;54(24):1451–1462. <a href="https://pubmed.ncbi.nlm.nih.gov/33239350/">PubMed 33239350</a></li>
+    </ol>
+    <div class="lnav">
+<span></span><a class="btn" href="m1-l2.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي: كيف يتكيف الجسم مع التمرين ←</span><span class="en">Next: how the body adapts to training →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">المحتوى والموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي، والمراجعة العلمية من فريق SSRC. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Content, motion graphics and voice-over (ElevenLabs voices) are AI-produced and scientifically reviewed by the SSRC team. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/kit.js"></script>
+<script>
+const {L2,svg}=SSRC;
+const COMPS=[
+ {k:'heart',c:'#ff5a36',t:{ar:'لياقة القلب والرئتين',en:'Cardiorespiratory endurance'},d:{ar:'قدرة القلب والرئتين والأوعية على توصيل الأكسجين للعضلات أثناء جهد مستمر.',en:'How well your heart, lungs and vessels deliver oxygen to working muscles during sustained effort.'},m:{ar:'يُقاس بـ: اختبار الجري 12 دقيقة أو اختبار الخطوة',en:'Measured by: 12-minute run or step test'}},
+ {k:'strength',c:'#1638d8',t:{ar:'القوة العضلية',en:'Muscular strength'},d:{ar:'أقصى قوة تنتجها العضلة في محاولة واحدة.',en:'The most force a muscle can produce in a single effort.'},m:{ar:'يُقاس بـ: قوة القبضة أو أقصى تكرار واحد',en:'Measured by: grip strength or one-rep max'}},
+ {k:'endur',c:'#7a3fd1',t:{ar:'التحمل العضلي',en:'Muscular endurance'},d:{ar:'قدرة العضلة على تكرار جهد أقل من الأقصى مرات كثيرة دون أن تتعب.',en:'A muscle\u2019s ability to repeat a sub-maximal effort many times before tiring.'},m:{ar:'يُقاس بـ: أقصى عدد ضغط أو بلانك',en:'Measured by: max push-ups or plank hold'}},
+ {k:'flex',c:'#0d8f74',t:{ar:'المرونة',en:'Flexibility'},d:{ar:'مدى الحركة المتاح حول المفصل.',en:'The range of motion available around a joint.'},m:{ar:'يُقاس بـ: اختبار الجلوس والوصول',en:'Measured by: sit-and-reach test'}},
+ {k:'body',c:'#0d1020',t:{ar:'تركيب الجسم',en:'Body composition'},d:{ar:'نسبة كتلة الدهون إلى الكتلة الخالية من الدهون (عضلات، عظام، ماء).',en:'The share of fat mass versus fat-free mass (muscle, bone, water).'},m:{ar:'يُقاس بـ: محيط الخصر أو ثنايا الجلد',en:'Measured by: waist circumference or skinfolds'}}
+];
+document.getElementById('comps').innerHTML=COMPS.map(c=>`<div class="comp"><div class="ci" style="background:${c.c}">${svg(c.k)}</div><h3><span class="ar">${c.t.ar}</span><span class="en">${c.t.en}</span></h3><p><span class="ar">${c.d.ar}</span><span class="en">${c.d.en}</span></p><small><span class="ar">${c.m.ar}</span><span class="en">${c.m.en}</span></small></div>`).join('');
+const SHORT=[L2('القلب والرئتين','Cardio'),L2('القوة','Strength'),L2('التحمل','Endurance'),L2('المرونة','Flexibility'),L2('تركيب الجسم','Body comp.')];
+const FOCUS=[L2('الوحدة 3: الكارديو والتحمل','Module 3: Cardio and endurance'),L2('الوحدة 2: تمارين القوة','Module 2: Strength training'),L2('الوحدة 2: تمارين القوة','Module 2: Strength training'),L2('الوحدة 4: المرونة والوقاية من الإصابات','Module 4: Mobility and injury prevention'),L2('الوحدة 5: التغذية والاستشفاء','Module 5: Nutrition and recovery')];
+window.LESSON={
+id:'m1-l1',
+scenes:[
+ {dur:10.5,cap:L2('هل تقدر تجري لتلحق الأتوبيس، وتشيل أكياس المشتريات على السلم، وتلعب مع أولادك دون أن تنقطع أنفاسك؟ هذه هي اللياقة البدنية.','Can you run for the bus, carry the shopping up the stairs and play with your kids without running out of breath? That is physical fitness.'),
+  art:l=>`<svg class="draw" viewBox="0 0 1600 900" style="position:absolute;inset:0;width:100%;height:100%"><path pathLength="1" d="M0 640h420l60-150 100 230 80-190 50 90h890" fill="none" stroke="#c8f031" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/></svg>
+  <div class="mid in d1" style="left:7%;top:12%">${l=='ar'?'الجري للأتوبيس':'Run for the bus'}</div>
+  <div class="mid in d2" style="left:7%;top:22%">${l=='ar'?'حمل المشتريات':'Carry the shopping'}</div>
+  <div class="mid in d3" style="left:7%;top:32%">${l=='ar'?'اللعب مع أولادك':'Play with your kids'}</div>
+  <div class="big in d5 lime" style="right:7%;top:58%">${l=='ar'?'هذه هي اللياقة':'= fitness'}</div>`},
+ {dur:12.5,cap:L2('النشاط البدني هو أي حركة تستهلك طاقة. التمرين نشاط مخطط ومنظم وله هدف. واللياقة هي الصفات التي تكتسبها نتيجة لذلك.','Physical activity is any movement that uses energy. Exercise is planned, structured activity with a goal. Fitness is the set of qualities you build as a result.'),
+  art:l=>`<div class="ring pop d1" style="left:8%;top:12%;width:44cqw;height:44cqw;border-color:#ffffff55"></div>
+  <div class="ring pop d2" style="left:20%;top:30%;width:24cqw;height:24cqw;border-color:var(--lime)"></div>
+  <div class="sm in d1" style="left:12%;top:16%">${l=='ar'?'النشاط البدني: أي حركة':'Physical activity: any movement'}</div>
+  <div class="mid in d2 lime" style="left:23%;top:46%;width:18cqw;text-align:center">${l=='ar'?'التمرين':'Exercise'}</div>
+  <div class="big in d4" style="left:58%;top:28%">→</div>
+  <div class="ico pop d5" style="left:70%;top:24%;width:20cqw;height:20cqw;background:var(--coral);color:#fff;font:800 3.6cqw Archivo,Cairo,sans-serif">${l=='ar'?'اللياقة':'Fitness'}</div>`},
+ {dur:11,cap:L2('اللياقة المرتبطة بالصحة لها خمسة مكونات: لياقة القلب والرئتين، القوة العضلية، التحمل العضلي، المرونة، وتركيب الجسم.','Health-related fitness has five components: cardiorespiratory endurance, muscular strength, muscular endurance, flexibility and body composition.'),
+  art:l=>{const P=[[50,16],[78,36],[67,66],[33,66],[22,36]];return `<div class="mid in" style="left:0;right:0;top:40%;text-align:center">${l=='ar'?'5 مكونات':'5 components'}</div>`+COMPS.map((c,i)=>`<div class="ico pop d${i+1}" style="left:calc(${P[i][0]}% - 5.5cqw);top:calc(${P[i][1]}% - 5.5cqw);width:11cqw;height:11cqw;background:${c.c};color:#fff;box-shadow:0 0 0 .5cqw #ffffff33">${svg(c.k)}</div><div class="sm in d${i+2}" style="left:calc(${P[i][0]}% - 11cqw);width:22cqw;text-align:center;top:calc(${P[i][1]}% + 6cqw);font-size:1.7cqw;color:#fff">${c.t[l]}</div>`).join('')}},
+ {dur:15,cap:L2('لياقة القلب والرئتين من أقوى مؤشرات الصحة. في تحليل لـ33 دراسة، ارتبطت كل زيادة بمقدار 1 MET بانخفاض خطر الوفاة لأي سبب بحوالي 13%.','Cardiorespiratory fitness is one of the strongest markers of health. In an analysis of 33 studies, each 1-MET higher fitness was linked to about 13% lower risk of death from any cause.'),
+  art:l=>`<div class="ico beat pop d1" style="left:8%;top:18%;width:24cqw;height:24cqw;background:var(--coral);color:#fff">${svg('heart')}</div>
+  <svg class="draw" viewBox="0 0 1600 900" style="position:absolute;inset:0;width:100%;height:100%"><path pathLength="1" d="M560 420h160l40-90 60 200 50-260 50 220 30-70h650" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/></svg>
+  <div class="big in d3 lime" style="left:52%;top:12%"><span data-count="13">0</span>%</div>
+  <div class="sm in d4" style="left:52%;top:60%;width:38cqw">${l=='ar'?'خطر أقل للوفاة مع كل زيادة <bdi dir="ltr">1 MET</bdi>':'lower risk of death per +1 MET'}</div>`},
+ {dur:14.5,cap:L2('القوة هي أقصى جهد لمرة واحدة، والتحمل هو تكرار الجهد مرات كثيرة. وكل 5 كيلوجرام أقل في قوة القبضة ارتبطت بخطر وفاة أعلى بـ16%.','Strength is your maximum single effort; endurance is repeating an effort many times. Every 5 kg lower grip strength was linked to a 16% higher risk of death.'),
+  art:l=>`<div class="mid in d1" style="left:7%;top:10%">${l=='ar'?'القوة':'Strength'}</div><div class="sm in d1" style="left:7%;top:20%">${l=='ar'?'جهد أقصى × 1':'Max effort × 1'}</div>
+  <div class="ico pop d2" style="left:9%;top:32%;width:16cqw;height:16cqw;background:#1638d8;color:#fff;box-shadow:0 0 0 .6cqw #ffffff44">${svg('strength')}</div>
+  <div class="mid in d3" style="left:38%;top:10%">${l=='ar'?'التحمل':'Endurance'}</div><div class="sm in d3" style="left:38%;top:20%">${l=='ar'?'تكرارات':'Reps'}</div>
+  <div class="big in d3" style="left:40%;top:34%"><span data-count="25">0</span>×</div>
+  <div class="big in d5 coral" style="left:66%;top:22%">+16%</div>
+  <div class="sm in d6" style="left:66%;top:42%;width:28cqw">${l=='ar'?'خطر وفاة مع كل 5 كجم أقل في قوة القبضة':'risk of death per 5 kg lower grip'}</div>`},
+ {dur:10.5,cap:L2('المرونة هي مدى حركة مفاصلك. وتركيب الجسم هو نسبة الدهون إلى العضلات والعظام والماء، وليس الرقم على الميزان.','Flexibility is the range of motion of your joints. Body composition is the share of fat versus muscle, bone and water, not the number on the scale.'),
+  art:l=>`<svg class="gauge" viewBox="0 0 400 240" style="position:absolute;left:6%;top:10%;width:38cqw"><path pathLength="1" d="M40 210a160 160 0 0 1 320 0" fill="none" stroke="#ffffff33" stroke-width="26" stroke-linecap="round" style="stroke-dashoffset:0"/><path class="g" pathLength="1" d="M40 210a160 160 0 0 1 320 0" fill="none" stroke="#0dd3a5" stroke-width="26" stroke-linecap="round"/></svg>
+  <div class="mid in d2" style="left:10%;top:58%">${l=='ar'?'المرونة':'Flexibility'}</div>
+  <div class="mid in d3" style="left:54%;top:14%">${l=='ar'?'تركيب الجسم':'Body composition'}</div>
+  <div class="barbox in d3" style="left:54%;top:30%;width:38cqw;height:6cqw;display:flex"><i style="--w:72%;background:#0dd3a5;transition-delay:1.8s"></i><i style="--w:28%;background:var(--coral);transition-delay:2.6s"></i></div>
+  <div class="sm in d5" style="left:54%;top:44%">${l=='ar'?'كتلة خالية من الدهون':'Fat-free mass'} · <span class="coral">${l=='ar'?'دهون':'Fat'}</span></div>
+  <div class="sm in d6" style="left:54%;top:54%;width:36cqw;color:#fff">${l=='ar'?'شخصان بنفس الوزن قد يكون تركيب جسمهما مختلفًا تمامًا':'Two people with the same weight can have very different body composition'}</div>`},
+ {dur:15.5,cap:L2('توصي منظمة الصحة العالمية البالغين بـ150 إلى 300 دقيقة أسبوعيًا من النشاط المعتدل، أو 75 إلى 150 دقيقة من النشاط القوي، مع تمارين قوة يومين على الأقل.','The WHO recommends adults get 150 to 300 minutes a week of moderate activity, or 75 to 150 of vigorous activity, plus muscle-strengthening on at least two days.'),
+  art:l=>`<div class="mid in" style="left:7%;top:9%">${l=='ar'?'أسبوعك حسب منظمة الصحة العالمية':'Your week, per the WHO'}</div>
+  <div class="sm in d1" style="left:7%;top:23%">${l=='ar'?'نشاط معتدل <b class="lime"><bdi dir="ltr">150–300</bdi> دقيقة</b>':'Moderate <b class="lime">150–300 min</b>'}</div>
+  <div class="barbox in d1" style="left:7%;top:31%;width:60cqw;height:4cqw"><i style="--w:100%;background:var(--lime)"></i></div>
+  <div class="sm in d2" style="left:7%;top:42%">${l=='ar'?'أو نشاط قوي <b class="coral"><bdi dir="ltr">75–150</bdi> دقيقة</b>':'or vigorous <b class="coral">75–150 min</b>'}</div>
+  <div class="barbox in d2" style="left:7%;top:50%;width:60cqw;height:4cqw"><i style="--w:50%;background:var(--coral);transition-delay:1.2s"></i></div>
+  <div class="sm in d3" style="left:7%;top:62%">${l=='ar'?'+ تمارين قوة ≥ يومين':'+ Strength ≥ 2 days'}</div>
+  <div class="dayrow in d3" style="left:7%;top:70%">${(l=='ar'?['س','ح','ن','ث','ر','خ','ج']:['M','T','W','T','F','S','S']).map((d,i)=>`<span class="${i==1||i==4?'s':''}">${d}</span>`).join('')}</div>`},
+ {dur:11,cap:L2('خلاصة الدرس: خمسة مكونات، وكل واحد منها يمكن قياسه وتحسينه. في الدرس القادم: كيف يتكيف جسمك مع التمرين.','The takeaway: five components, and each one can be measured and improved. Next lesson: how your body adapts to training.'),
+  art:l=>`<div class="big in" style="left:0;right:0;top:14%;text-align:center">${l=='ar'?'قِس. درّب. تحسّن.':'Measure. Train. Improve.'}</div>`+COMPS.map((c,i)=>`<div class="ico pop d${i+1}" style="left:calc(${14+i*16}% - 4.5cqw);top:46%;width:9cqw;height:9cqw;background:${c.c};color:#fff">${svg(c.k)}</div>`).join('')+`<div class="sm in d7" style="left:0;right:0;top:72%;text-align:center;color:var(--lime)">${l=='ar'?'التالي: كيف يتكيف الجسم مع التمرين':'Next: how the body adapts to training'}</div>`}
+],
+quiz:[
+ {q:L2('أي مما يلي ليس من مكونات اللياقة الخمسة المرتبطة بالصحة؟','Which of these is NOT one of the five health-related components of fitness?'),o:[L2('لياقة القلب والرئتين','Cardiorespiratory endurance'),L2('تركيب الجسم','Body composition'),L2('السرعة والرشاقة','Speed and agility'),L2('المرونة','Flexibility')],a:2,w:L2('السرعة والرشاقة مكونات مرتبطة بالمهارة، مهمة للأداء الرياضي لكنها ليست من المكونات الخمسة المرتبطة بالصحة.','Speed and agility are skill-related components: important for sport performance, but not among the five health-related ones.')},
+ {q:L2('ما الفرق بين القوة العضلية والتحمل العضلي؟','What is the difference between muscular strength and muscular endurance?'),o:[L2('لا يوجد فرق، هما نفس الشيء','There is none, they are the same thing'),L2('القوة أقصى جهد لمرة واحدة، والتحمل تكرار جهد أقل مرات كثيرة','Strength is a maximal single effort; endurance is repeating a lighter effort many times'),L2('القوة للرجال والتحمل للنساء','Strength is for men, endurance is for women'),L2('التحمل يُقاس بالميزان','Endurance is measured on a scale')],a:1,w:L2('مثال: أقصى وزن ترفعه مرة واحدة يقيس القوة، وأقصى عدد ضغط تقدر تعمله يقيس التحمل.','Example: the heaviest weight you can lift once measures strength; the most push-ups you can do measures endurance.')},
+ {q:L2('في تحليل Kodama وزملائه، ارتبطت كل زيادة بمقدار 1 MET في لياقة القلب والرئتين بانخفاض خطر الوفاة بحوالي:','In the analysis by Kodama and colleagues, each 1-MET higher cardiorespiratory fitness was linked to a lower risk of death of about:'),o:[L2('3%','3%'),L2('13%','13%'),L2('33%','33%'),L2('50%','50%')],a:1,w:L2('حوالي 13% لكل زيادة 1 MET، وهي دراسات رصدية تُظهر ارتباطًا قويًا.','About 13% per 1-MET increase. These are observational studies showing a strong association.')},
+ {q:L2('ما توصية منظمة الصحة العالمية للبالغين؟','What does the WHO recommend for adults?'),o:[L2('30 دقيقة مشي في الشهر','30 minutes of walking a month'),L2('150 إلى 300 دقيقة نشاط معتدل أسبوعيًا مع تمارين قوة يومين على الأقل','150–300 minutes of moderate activity a week plus strength work on 2 or more days'),L2('تمارين قوة فقط كل يوم','Only strength training, every day'),L2('ساعتين كارديو يوميًا','Two hours of cardio every day')],a:1,w:L2('أو 75 إلى 150 دقيقة من النشاط القوي، أو مزيج من الاثنين، مع تمارين تقوية العضلات يومين أو أكثر.','Or 75–150 minutes of vigorous activity, or a mix, plus muscle-strengthening on 2 or more days.')},
+ {q:L2('أي جملة تصف التمرين بدقة؟','Which statement describes exercise accurately?'),o:[L2('أي حركة تستهلك طاقة','Any movement that uses energy'),L2('نشاط بدني مخطط ومنظم ومتكرر بهدف تحسين اللياقة أو الحفاظ عليها','Planned, structured, repeated physical activity aimed at improving or keeping fitness'),L2('صفة يملكها الشخص مثل المرونة','A quality a person has, like flexibility'),L2('أي نشاط في صالة الألعاب فقط','Any activity, but only in a gym')],a:1,w:L2('الحركة عمومًا نشاط بدني، والتمرين هو النوع المخطط منها، واللياقة هي النتيجة.','Movement in general is physical activity, exercise is the planned kind, and fitness is the result.')},
+ {q:L2('سارة ترفع أوزانًا ثقيلة بسهولة، لكنها تنهج بعد صعود 3 أدوار على السلم. أي مكوّن تحتاج تركز عليه؟','Sara lifts heavy weights easily but is out of breath after climbing 3 flights of stairs. Which component should she focus on?'),o:[L2('القوة العضلية','Muscular strength'),L2('لياقة القلب والرئتين','Cardiorespiratory endurance'),L2('المرونة','Flexibility'),L2('لا شيء، هذا طبيعي','Nothing, this is normal')],a:1,w:L2('ضيق النفس في جهد مستمر يشير إلى لياقة القلب والرئتين، وهي موضوع الوحدة 3.','Breathlessness during sustained effort points to cardiorespiratory fitness, which Module 3 covers.')},
+ {q:L2('تركيب الجسم يعني:','Body composition means:'),o:[L2('وزنك على الميزان','Your weight on the scale'),L2('طولك مقارنة بعمرك','Your height compared with your age'),L2('نسبة كتلة الدهون إلى الكتلة الخالية من الدهون','The share of fat mass versus fat-free mass'),L2('عدد السعرات التي تأكلها','How many calories you eat')],a:2,w:L2('شخصان بنفس الوزن ممكن يكون تركيب جسمهما مختلف تمامًا.','Two people with the same weight can have very different body composition.')}
+],
+match:{prompt:L2('اضغط على اختبار، ثم اضغط على المكوّن الذي يقيسه.','Tap a test, then tap the component it measures.'),left:[
+ {t:L2('اختبار الجري 12 دقيقة (كوبر)','12-minute run (Cooper test)'),c:0},
+ {t:L2('قوة القبضة بجهاز الدينامومتر','Handgrip dynamometer'),c:1},
+ {t:L2('أقصى عدد ضغط بدون توقف','Max push-ups without stopping'),c:2},
+ {t:L2('اختبار الجلوس والوصول','Sit-and-reach test'),c:3},
+ {t:L2('قياس محيط الخصر','Waist circumference'),c:4}
+],right:COMPS.map(c=>c.t),order:[2,4,0,3,1],doneMsg:L2('أحسنت، وصّلت كل الاختبارات صح. هتطبق بعضها في البيت في الدرس الرابع.','Well done, every test is matched. You will try some of them at home in lesson 4.')},
+cards:[...COMPS.map(c=>({f:c.t,b:c.d})),{f:L2('اللياقة المرتبطة بالمهارة','Skill-related fitness'),b:L2('السرعة، الرشاقة، التوازن، القدرة الانفجارية، التوافق، وزمن رد الفعل.','Speed, agility, balance, power, coordination and reaction time.')}],
+activity:{tab:L2('تقييم ذاتي','Self-check'),doneLabel:L2('قيّمت نفسك','Self-check done'),
+ init(H){
+  const $=id=>document.getElementById(id),B=H.B;
+  let rates=H.store.get('rates',[3,3,3,3,3]);
+  $('sliders').innerHTML=COMPS.map((c,i)=>`<div class="sl"><label for="r${i}"><span>${B(c.t)}</span><span id="rv${i}">${rates[i]}</span></label><input type="range" id="r${i}" min="1" max="5" step="1" value="${rates[i]}"></div>`).join('');
+  this.draw=()=>{const lang=H.lang();
+   const g=$('radar'),cx=200,cy=190,R=130,pt=(i,r)=>{const a=-Math.PI/2+i*2*Math.PI/5;return[cx+r*Math.cos(a),cy+r*Math.sin(a)]};
+   let h='';
+   for(let k=1;k<=5;k++)h+=`<polygon points="${[0,1,2,3,4].map(i=>pt(i,R*k/5).join(',')).join(' ')}" fill="none" stroke="var(--line)"/>`;
+   h+=[0,1,2,3,4].map(i=>`<line x1="${cx}" y1="${cy}" x2="${pt(i,R)[0]}" y2="${pt(i,R)[1]}" stroke="var(--line)"/>`).join('');
+   h+=`<polygon points="${rates.map((v,i)=>pt(i,R*v/5).join(',')).join(' ')}" fill="#1638d855" stroke="#1638d8" stroke-width="3"/>`;
+   h+=rates.map((v,i)=>{const[x,y]=pt(i,R*v/5);return `<circle cx="${x}" cy="${y}" r="6" fill="${COMPS[i].c}"/>`}).join('');
+   h+=COMPS.map((c,i)=>{const[x,y]=pt(i,R+30);const anc=Math.abs(x-cx)<10?'middle':(x>cx?'start':'end');return `<text x="${x}" y="${y+5}" text-anchor="${anc}" font-size="14" font-weight="600" fill="currentColor" style="font-family:Cairo,Inter,sans-serif">${SHORT[i][lang]}</text>`}).join('');
+   g.innerHTML=h;
+   const lo=rates.indexOf(Math.min(...rates));
+   $('tip').innerHTML=`<b>${B(L2('أولويتك الآن:','Your priority now:'))}</b> ${B(COMPS[lo].t)}. ${B(L2('ركّز عليه أكثر في','Give it extra attention in'))} ${B(FOCUS[lo])}.`;
+  };
+  $('sliders').addEventListener('input',e=>{const i=+e.target.id.slice(1);rates[i]=+e.target.value;$('rv'+i).textContent=rates[i];H.store.set('rates',rates);H.done();this.draw()});
+  $('goal').value=H.store.get('goal','');
+  $('goal').addEventListener('input',e=>H.store.set('goal',e.target.value));
+ },
+ onLang(){this.draw()}
+}
+};
+
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>
