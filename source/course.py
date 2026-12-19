@@ -28,6 +28,7 @@ COURSE = {
         "Use anatomy and kinesiology to understand, select and coach exercises",
         "Describe body positions precisely with the anatomical position as the reference",
         "Analyse any exercise by its plane of motion and axis of rotation",
+        "Name every basic joint movement, from flexion and extension to scapular, forearm, ankle and foot movements",
         "Use the standard directional terms: superior, inferior, anterior, posterior, medial, lateral, proximal, distal, superficial and deep",
     ],
     "modules": [
@@ -35,6 +36,7 @@ COURSE = {
             L("pft-l1", page="pft/m3-p1.html", minutes=7, title="Introduction to anatomy and kinesiology"),
             L("pft-l2", page="pft/m3-p2.html", minutes=8, title="Anatomical position and directional terms"),
             L("pft-l3", page="pft/m3-p3.html", minutes=8, title="Planes of motion and axes of rotation"),
+            L("pft-l4", page="pft/m3-p4.html", minutes=10, title="Joint movements"),
         ]},
     ],
 }

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joint Movements | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · التشريح وعلم الحركة · الدرس 4</span><span class="en">Professional Fitness Trainer · Anatomy &amp; Kinesiology · Lesson 4</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">الحركات الأساسية للمفاصل</span><span class="en">Joint Movements</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 3 دقائق، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 3 minutes</span>
+      <span class="ar"><b>قراءة</b> 6 دقائق</span><span class="en"><b>Reading</b> 6 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}
+    .sv .bn{fill:none;stroke:#fff;stroke-width:4.4}.sv .lb{fill:none;stroke:rgba(255,255,255,.9);stroke-width:4}
+    .sv .jt{fill:#0a1a7a;stroke:#c6f432;stroke-width:1.4}.sv .jt2{fill:rgba(255,255,255,.25);stroke:#fff;stroke-width:1}
+    .sv .arc{fill:rgba(198,244,50,.22);stroke:#c6f432;stroke-width:.7}.sv .mus{fill:rgba(255,122,89,.55)}.sv .db{fill:none;stroke:#9fb3ff;stroke-width:1.6}
+    .sv .mid{stroke:#c6f432;stroke-width:.7;stroke-dasharray:3 2;fill:none}.sv .bd{fill:rgba(255,255,255,.14);stroke:#fff;stroke-width:1}
+    .sv .rib{fill:none;stroke:rgba(255,255,255,.4);stroke-width:1.3}.sv .vt{fill:rgba(255,255,255,.75)}
+    .sv .sc{fill:rgba(255,159,28,.5);stroke:#ff9f1c;stroke-width:.9}.sv .scs{stroke:#ff9f1c;stroke-width:1.6;fill:none}.sv .trap{fill:rgba(255,90,54,.75);stroke:#ff5a36;stroke-width:.6}
+    .sv .bone2{fill:#fff}.sv .ft{fill:rgba(255,255,255,.85);stroke:#fff;stroke-width:.8}</style>
+    <h2><span class="ar">الحركات الأساسية للمفاصل</span><span class="en">The basic joint movements</span></h2>
+    <p class="ar">تحمل كل حركة في المفصل اسمًا تشريحيًّا محددًا. أكثرها شيوعًا <b>الثني (Flexion)</b> و<b>المد (Extension)</b>: في معظم المفاصل يحدث الثني عندما تقل الزاوية بين العظام المكونة للمفصل، مثل تقريب الساعد من العضد في تمرين ثني المرفق، ويحدث المد عندما تزداد هذه الزاوية، مثل فرد الركبة أو المرفق. وعندما يتجاوز المد الوضع التشريحي المحايد تسمى الحركة <b>فرط المد (Hyperextension)</b>.</p>
+    <p class="en">Every joint movement has a specific anatomical name. The most common are <b>flexion</b> and <b>extension</b>: in most joints, flexion happens when the angle between the bones of the joint decreases, as when the forearm comes toward the upper arm in a biceps curl, and extension happens when that angle increases, as when straightening the knee or elbow. When extension goes beyond the neutral anatomical position, the movement is called <b>hyperextension</b>.</p>
+    <p class="ar"><b>التبعيد (Abduction)</b> ابتعاد الطرف عن خط منتصف الجسم، و<b>التقريب (Adduction)</b> هو الحركة العكسية نحو خط المنتصف. أما <b>الدوران (Rotation)</b> فهو حركة العظم حول محوره الطولي، وينقسم في الكتف والورك إلى <b>دوران داخلي (Internal rotation)</b> يتجه فيه السطح الأمامي للطرف نحو خط المنتصف، و<b>دوران خارجي (External rotation)</b> يتجه فيه بعيدًا عنه. و<b>الحركة المخروطية (Circumduction)</b> حركة مركبة تجمع الثني والمد والتبعيد والتقريب، يرسم فيها الطرف البعيد دائرة بينما يتحرك الطرف كله في مسار يشبه المخروط.</p>
+    <p class="en"><b>Abduction</b> moves a limb away from the midline of the body, and <b>adduction</b> is the opposite movement toward the midline. <b>Rotation</b> is a bone turning around its own long axis; at the shoulder and hip it is either <b>internal rotation</b>, where the front surface of the limb turns toward the midline, or <b>external rotation</b>, where it turns away. <b>Circumduction</b> is a combined movement of flexion, extension, abduction and adduction: the far end of the limb draws a circle while the whole limb traces a cone.</p>
+    <p class="ar">يتحرك <b>لوح الكتف (Scapula)</b> بحرية كبيرة فوق القفص الصدري: <b>الارتفاع (Elevation)</b> و<b>الانخفاض (Depression)</b>، و<b>الامتداد للأمام (Protraction)</b> حين يبتعد لوحا الكتف عن العمود الفقري و<b>السحب للخلف (Retraction)</b> حين يقتربان منه، و<b>الدوران لأعلى ولأسفل (Upward / Downward rotation)</b> وهو مهم لرفع الذراع فوق الرأس ثم إعادتها. وفي الساعد يحدث <b>الكب (Pronation)</b> و<b>الاستلقاء (Supination)</b>، وفي الكاحل <b>الثني الظهري (Dorsiflexion)</b> و<b>الثني الأخمصي (Plantarflexion)</b>، وفي القدم <b>الانقلاب الداخلي (Inversion)</b> و<b>الانقلاب الخارجي (Eversion)</b>.</p>
+    <p class="en">The <b>scapula</b> is highly mobile on the rib cage: <b>elevation</b> and <b>depression</b>, <b>protraction</b> when the shoulder blades move away from the spine and <b>retraction</b> when they move toward it, and <b>upward and downward rotation</b>, which matters for raising the arm overhead and bringing it back. The forearm has <b>pronation</b> and <b>supination</b>, the ankle has <b>dorsiflexion</b> and <b>plantarflexion</b>, and the foot has <b>inversion</b> and <b>eversion</b>.</p>
+    <div class="ar" style="overflow-x:auto"><table><thead><tr><th>الحركة</th><th>ماذا يحدث</th><th>مثال</th></tr></thead><tbody><tr><td><b>الثني</b><br><small>Flexion</small></td><td>تقل الزاوية بين العظام</td><td>ثني المرفق في تمرين الذراع</td></tr><tr><td><b>المد</b><br><small>Extension</small></td><td>تزداد الزاوية بين العظام</td><td>فرد الركبة عند الوقوف من القرفصاء</td></tr><tr><td><b>فرط المد</b><br><small>Hyperextension</small></td><td>المد يتجاوز الوضع التشريحي المحايد</td><td>فرط مد المرفق أو الركبة</td></tr><tr><td><b>التبعيد</b><br><small>Abduction</small></td><td>الطرف يبتعد عن خط المنتصف</td><td>رفع الذراع جانبًا، تحريك الفخذ للخارج</td></tr><tr><td><b>التقريب</b><br><small>Adduction</small></td><td>الطرف يقترب من خط المنتصف</td><td>إعادة الذراعين إلى جانبي الجسم</td></tr><tr><td><b>الدوران الداخلي</b><br><small>Internal rotation</small></td><td>السطح الأمامي للطرف يتجه نحو خط المنتصف</td><td>دوران الكتف أو الورك للداخل</td></tr><tr><td><b>الدوران الخارجي</b><br><small>External rotation</small></td><td>السطح الأمامي يتجه بعيدًا عن خط المنتصف</td><td>دوران الكتف أو الورك للخارج</td></tr><tr><td><b>الحركة المخروطية</b><br><small>Circumduction</small></td><td>تجمع الثني والمد والتبعيد والتقريب</td><td>دوائر الذراع</td></tr><tr><td><b>الارتفاع</b><br><small>Elevation</small></td><td>لوح الكتف يتحرك لأعلى</td><td>رفع الكتفين نحو الأذنين</td></tr><tr><td><b>الانخفاض</b><br><small>Depression</small></td><td>لوح الكتف يتحرك لأسفل</td><td>خفض الكتفين</td></tr><tr><td><b>الامتداد للأمام</b><br><small>Protraction</small></td><td>لوحا الكتف يبتعدان عن العمود الفقري</td><td>دفع الكتفين للأمام</td></tr><tr><td><b>السحب للخلف</b><br><small>Retraction</small></td><td>لوحا الكتف يقتربان من العمود الفقري</td><td>سحب الكتفين للخلف</td></tr><tr><td><b>الدوران لأعلى</b><br><small>Upward rotation</small></td><td>لوح الكتف يدور لأعلى</td><td>رفع الذراع فوق الرأس</td></tr><tr><td><b>الدوران لأسفل</b><br><small>Downward rotation</small></td><td>لوح الكتف يدور لأسفل</td><td>إعادة الذراع إلى جانب الجسم</td></tr><tr><td><b>الكب</b><br><small>Pronation</small></td><td>راحة اليد لأسفل مع ثني المرفق 90°</td><td>قبضة لأسفل</td></tr><tr><td><b>الاستلقاء</b><br><small>Supination</small></td><td>راحة اليد لأعلى مع ثني المرفق 90°</td><td>قبضة لأعلى</td></tr><tr><td><b>الثني الظهري</b><br><small>Dorsiflexion</small></td><td>رفع مقدمة القدم نحو الساق</td><td>وضع القدم في الهبوط للقرفصاء</td></tr><tr><td><b>الثني الأخمصي</b><br><small>Plantarflexion</small></td><td>توجيه مقدمة القدم إلى أسفل</td><td>الوقوف على أطراف الأصابع</td></tr><tr><td><b>الانقلاب الداخلي</b><br><small>Inversion</small></td><td>أخمص القدم يتجه للداخل</td><td>الالتواء الشائع للكاحل</td></tr><tr><td><b>الانقلاب الخارجي</b><br><small>Eversion</small></td><td>أخمص القدم يتجه للخارج</td><td>الدفع بالحافة الداخلية للقدم</td></tr></tbody></table></div>
+    <div class="en" style="overflow-x:auto"><table><thead><tr><th>Movement</th><th>What happens</th><th>Example</th></tr></thead><tbody><tr><td><b>Flexion</b></td><td>The angle between the bones decreases</td><td>Elbow bend in a biceps curl</td></tr><tr><td><b>Extension</b></td><td>The angle between the bones increases</td><td>Straightening the knee out of a squat</td></tr><tr><td><b>Hyperextension</b></td><td>Extension goes beyond the neutral anatomical position</td><td>Elbow or knee locked past straight</td></tr><tr><td><b>Abduction</b></td><td>The limb moves away from the midline</td><td>Arm raised to the side, thigh moved outward</td></tr><tr><td><b>Adduction</b></td><td>The limb moves toward the midline</td><td>Arms brought back to the sides</td></tr><tr><td><b>Internal rotation</b></td><td>The front surface of the limb turns toward the midline</td><td>Shoulder or hip turned inward</td></tr><tr><td><b>External rotation</b></td><td>The front surface turns away from the midline</td><td>Shoulder or hip turned outward</td></tr><tr><td><b>Circumduction</b></td><td>Combines flexion, extension, abduction and adduction</td><td>Arm circles</td></tr><tr><td><b>Elevation</b></td><td>The scapula moves up</td><td>Shrugging the shoulders toward the ears</td></tr><tr><td><b>Depression</b></td><td>The scapula moves down</td><td>Pulling the shoulders down</td></tr><tr><td><b>Protraction</b></td><td>The shoulder blades move away from the spine</td><td>Pushing the shoulders forward</td></tr><tr><td><b>Retraction</b></td><td>The shoulder blades move toward the spine</td><td>Pulling the shoulders back</td></tr><tr><td><b>Upward rotation</b></td><td>The scapula rotates upward</td><td>Raising the arm overhead</td></tr><tr><td><b>Downward rotation</b></td><td>The scapula rotates downward</td><td>Bringing the arm back down</td></tr><tr><td><b>Pronation</b></td><td>Palm turned down with the elbow at 90°</td><td>Overhand grip</td></tr><tr><td><b>Supination</b></td><td>Palm turned up with the elbow at 90°</td><td>Underhand grip</td></tr><tr><td><b>Dorsiflexion</b></td><td>Front of the foot raised toward the shin</td><td>Ankle position at the bottom of a squat</td></tr><tr><td><b>Plantarflexion</b></td><td>Front of the foot pointed downward</td><td>Standing on your toes</td></tr><tr><td><b>Inversion</b></td><td>The sole turns inward</td><td>The common ankle sprain</td></tr><tr><td><b>Eversion</b></td><td>The sole turns outward</td><td>Pushing off the inner edge of the foot</td></tr></tbody></table></div>
+    <p class="ar"><b>ملاحظة مهمة للمدرب:</b> عند وصف أي تمرين، سمِّ الحركة في كل مفصل وفي كل مرحلة. في القرفصاء مثلًا يحدث ثني الورك والركبة والثني الظهري للكاحل أثناء النزول، ثم المد والثني الأخمصي أثناء الصعود. هذا الوصف الدقيق يساعدك على اختيار التمرينات وتصحيح الأداء والتواصل بلغة مهنية واحدة.</p>
+    <p class="en"><b>A key point for coaches:</b> when you describe an exercise, name the movement at each joint in each phase. In a squat, for example, the hip and knee flex and the ankle dorsiflexes on the way down, then they extend and the ankle plantarflexes on the way up. This precise language helps you choose exercises, correct technique and communicate professionally.</p>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>الثني (Flexion) يقلل زاوية المفصل، والمد (Extension) يزيدها، وفرط المد (Hyperextension) يتجاوز الوضع المحايد.</li><li>التبعيد (Abduction) بعيدًا عن خط المنتصف، والتقريب (Adduction) نحوه.</li><li>الدوران (Rotation) حول المحور الطولي: داخلي أو خارجي، والحركة المخروطية (Circumduction) تجمع أربع حركات.</li><li>لوح الكتف: ارتفاع وانخفاض، امتداد للأمام وسحب للخلف، دوران لأعلى ولأسفل.</li><li>الساعد: كب واستلقاء. الكاحل: ثني ظهري وأخمصي. القدم: انقلاب داخلي وخارجي.</li></ul>
+      <ul class="en"><li>Flexion reduces the joint angle, extension increases it, and hyperextension goes beyond neutral.</li><li>Abduction moves away from the midline; adduction moves toward it.</li><li>Rotation turns around the long axis, internal or external; circumduction combines four movements.</li><li>Scapula: elevation and depression, protraction and retraction, upward and downward rotation.</li><li>Forearm: pronation and supination. Ankle: dorsiflexion and plantarflexion. Foot: inversion and eversion.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/7</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">اختر تمرينين من برنامجك (مثل القرفصاء والرفرفة الجانبية)، واكتب حركة كل مفصل رئيسي في مرحلة النزول ومرحلة الصعود.</span><span class="en">Pick two exercises from your programme (for example a squat and a lateral raise) and write the movement at each main joint in the lowering phase and the lifting phase.</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li><span class="ar">د. إسلام مسعد علي محمود. الفصل الثالث: التشريح وعلم الحركة (Anatomy &amp; Kinesiology). سكريبت الكورس.</span><span class="en">Mahmoud IMA. Chapter 3: Anatomy &amp; Kinesiology. Course script, SSRC.</span></li>
+      <li>OpenStax. <i>Anatomy and Physiology</i>. Section 9.5: Types of body movements. Rice University; 2013 (CC BY 4.0). <a href="https://openstax.org/books/anatomy-and-physiology/pages/9-5-types-of-body-movements">openstax.org</a></li>
+      <li>Neumann DA. <i>Kinesiology of the Musculoskeletal System: Foundations for Rehabilitation</i>. 3rd ed. St. Louis: Elsevier; 2017. ISBN 978-0-323-28753-1.</li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="m3-p3.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق: مستويات الحركة ومحاور الدوران</span><span class="en">← Previous: planes of motion &amp; axes of rotation</span></a><span></span>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">المادة العلمية من كتاب د. إسلام مسعد علي محمود (الفصل الثالث)، والموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Content based on Chapter 3 by Islam Mahmoud, PhD; motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c};paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CH=(t,x,y,c,d,s=4.2)=>{const w=t.length*s*.53+6.5;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* elbow, side view facing right; the inner angle between humerus and forearm is shown live */
+const ELB=(x,y,s,kf,k,{db=0,ex=''}={})=>`<g transform="translate(${x} ${y}) scale(${s})">
+ <path data-arc="0,0,10,-90,${k},1" class="arc"/>${ex}
+ <ellipse cx="2.4" cy="-15" rx="3.2" ry="9" class="mus"/>
+ <line x1="0" y1="-32" x2="0" y2="0" class="bn"/><circle cx="0" cy="-32" r="3.6" class="jt2"/>
+ <g data-r="0,0|${kf}" data-n="${k},180,1"><line x1="0" y1="0" x2="0" y2="25" class="bn"/>${db?'<circle cx="0" cy="28.5" r="5.4" class="db"/>':''}<circle cx="0" cy="28.5" r="3.2" fill="#fff"/></g>
+ <circle r="2.8" class="jt"/>${NUM(k,-4,-17,'end')}</g>`;
+/* knee, side view facing right */
+const KNEE=(x,y,s,kf,k,ex='')=>`<g transform="translate(${x} ${y}) scale(${s})">
+ <path data-arc="0,0,10,-90,${k},-1" class="arc"/>${ex}
+ <line x1="0" y1="-32" x2="0" y2="0" class="bn"/><circle cx="0" cy="-32" r="3.6" class="jt2"/>
+ <g data-r="0,0|${kf}" data-n="${k},180,-1"><line x1="0" y1="0" x2="0" y2="28" class="bn"/><path d="M-2 30.5L9 31.5" class="bn" style="stroke-width:3.6"/></g>
+ <circle r="2.8" class="jt"/>${NUM(k,4,-17,'start')}</g>`;
+const NAME=(t,x,y)=>TX(t,x,y,4.2,'#dfe5ff','middle',600);
+/* front view with a dashed midline; arms and legs swing from shoulder and hip */
+const FB=(cx,aL,aR,lL,lR)=>`<line x1="${cx}" y1="2" x2="${cx}" y2="78" class="mid"/>
+ <circle cx="${cx}" cy="11" r="5.5" class="bd"/><path d="M${cx-9} 20Q${cx} 17 ${cx+9} 20L${cx+7} 46H${cx-7}Z" class="bd"/>
+ <g data-r="${cx-10},21|${aL}"><line x1="${cx-10}" y1="21" x2="${cx-11}" y2="43.5" class="lb"/><circle cx="${cx-11}" cy="46.5" r="2.4" fill="#fff"/></g>
+ <g data-r="${cx+10},21|${aR}"><line x1="${cx+10}" y1="21" x2="${cx+11}" y2="43.5" class="lb"/><circle cx="${cx+11}" cy="46.5" r="2.4" fill="#fff"/></g>
+ <g data-r="${cx-4},46|${lL}"><line x1="${cx-4}" y1="46" x2="${cx-5}" y2="73" class="lb"/><path d="M${cx-5} 75H${cx-10}" class="lb" style="stroke-width:3"/></g>
+ <g data-r="${cx+4},46|${lR}"><line x1="${cx+4}" y1="46" x2="${cx+5}" y2="73" class="lb"/><path d="M${cx+5} 75H${cx+10}" class="lb" style="stroke-width:3"/></g>`;
+/* back view: rib cage, spine and two scapulae (arms hang from the glenoid) */
+const BACK=(cx,{t='0:0,0',tL='0:0,0',tR='0:0,0',rL='0:0',rR='0:0',aL='0:0',aR='0:0',mus=0}={})=>{
+ const ribs=[...Array(8)].map((_,i)=>{const y=14+i*7.2,w=27-Math.abs(i-3.5)*1.7;return `<path d="M${cx-2} ${y}Q${cx-w} ${y-1.5} ${cx-w-2} ${y+7}M${cx+2} ${y}Q${cx+w} ${y-1.5} ${cx+w+2} ${y+7}" class="rib"/>`}).join('');
+ const sp=[...Array(12)].map((_,i)=>`<rect x="${cx-2}" y="${7+i*5.7}" width="4" height="4.3" rx="1" class="vt"/>`).join('');
+ const side=m=>{const X=d=>m?cx+d:cx-d;return `<g data-t="${m?tR:tL}"><g data-r="${X(18)},31|${m?rR:rL}">
+  <g data-r="${X(30)},23|${m?aR:aL}"><line x1="${X(30)}" y1="23" x2="${X(32)}" y2="52" class="lb"/><circle cx="${X(32.2)}" cy="55" r="2.3" fill="#fff"/></g>
+  <path d="M${X(12)} 18L${X(28)} 20L${X(30)} 25L${X(14)} 47Z" class="sc"/><path d="M${X(12)} 25L${X(33)} 19.5" class="scs"/><circle cx="${X(30)}" cy="23" r="1.6" fill="${LI}"/></g></g>`};
+ return `${ribs}${sp}<g data-t="${t}">${side(0)}${side(1)}</g>${mus?`<path data-o="0:.65 1.6:.65 4.2:0" d="M${cx} 2L${cx-14} 11L${cx-34} 18L${cx-20} 27L${cx} 54L${cx+20} 27L${cx+34} 18L${cx+14} 11Z" class="trap"/>`:''}`};
+/* forearm close-up, anterior view: ulna fixed, radius crosses it in pronation; hand flips */
+const FORE=(rad,hs)=>`<path d="M68 6Q80 2 92 6L90 11Q80 9 70 11Z" class="bone2"/>
+ <line x1="85" y1="12" x2="85" y2="55" class="bn" style="stroke-width:4"/><circle cx="85" cy="13" r="3" fill="#fff"/>
+ <line x1="75" y1="14" x2="73" y2="56" data-at="x2,y2|${rad}" style="stroke:${CO};stroke-width:4.6"/><circle cx="75" cy="14" r="2.8" fill="${CO}"/>
+ <g data-s="x,80|${hs}"><rect x="72" y="58" width="16" height="11" rx="4" class="fp" style="fill:rgba(198,244,50,.55);stroke:${LI};stroke-width:.8"/><rect x="72" y="58" width="16" height="11" rx="4" class="fn" style="opacity:0;fill:#dfe5ff;stroke:#fff;stroke-width:.8"/>
+  <path d="M74.5 69V76M78.5 69V77.5M82.5 69V77M86 69V75" class="lb" style="stroke-width:2.2"/><path d="M72.5 62L66.5 68" class="lb" style="stroke-width:2.6"/>
+  <g class="fn" style="opacity:0"><path d="M74.5 69.4h2M78.5 69.4h2M82.5 69.4h2" style="stroke:#0a1a7a;stroke-width:.6"/></g></g>
+ ${TX('Radius',70,48,4,CO,'end',700)}${TX('Ulna',90,32,4,'#fff','start',700)}`;
+window.LESSON={
+id:'m3-p4',
+scenes:[
+ {dur:5.8,cap:L2('تُعَدُّ حَرَكَتَا الثَّنْيِ وَالْمَدِّ مِنْ أَكْثَرِ الْحَرَكَاتِ شُيُوعًا فِي جِسْمِ الْإِنْسَانِ.','Flexion and extension are among the most common movements in the human body.'),art:l=>SV(`${TX('Flexion &amp; Extension',80,10,7,LI,'middle',800)}
+  ${ELB(50,52,.8,'0:0 .8:0 1.8:-120 2.8:-120 3.8:0 4.6:0 @4.6','e0')}${NAME('Elbow',50,21)}
+  ${KNEE(110,52,.8,'0:0 .8:0 1.8:100 2.8:100 3.8:0 4.6:0 @4.6','k0')}${NAME('Knee',110,21)}`)},
+ {dur:11.8,cap:L2('فِي مُعْظَمِ الْمَفَاصِلِ، يَحْدُثُ الثَّنْيُ عِنْدَمَا تَقِلُّ الزَّاوِيَةُ بَيْنَ الْعِظَامِ الْمُكَوِّنَةِ لِلْمَفْصِلِ. كَمَا يَحْدُثُ عِنْدَ تَقْرِيبِ السَّاعِدِ مِنَ الْعَضُدِ أَثْنَاءَ أَدَاءِ تَمْرِينِ ثَنْيِ الْمِرْفَقِ.','In most joints, flexion occurs when the angle between the bones that form the joint decreases, as when the forearm is brought toward the upper arm during a biceps curl.'),art:l=>SV(`${ELB(46,46,.92,'0:0 1.5:0 4:-130 5.5:-130 6.8:0 7.6:0 9.8:-130 11.8:-130','e1',{db:1})}
+  ${TX('Flexion',92,22,9,LI,'start',800)}${F(1.6,TX('Angle decreases ↓',92,32,5))}
+  ${CH('Biceps curl',92,46,'#9fb3ff',6)}${F(2,KNEE(138,60,.5,'0:0 2:0 4.2:100 11.8:100','k1'))}`)},
+ {dur:7.9,cap:L2('أَمَّا الْمَدُّ، فَيَحْدُثُ عِنْدَمَا تَزْدَادُ هَذِهِ الزَّاوِيَةُ، كَمَا يَحْدُثُ عِنْدَ فَرْدِ الرُّكْبَةِ أَوِ الْمِرْفَقِ.','Extension, on the other hand, occurs when this angle increases, as when straightening the knee or the elbow.'),art:l=>SV(`${ELB(46,46,.92,'0:-130 1.2:-130 3.8:0','e2')}
+  ${TX('Extension',92,16,9,LI,'start',800)}${F(1,TX('Angle increases ↑',92,26,5))}
+  ${KNEE(128,56,.65,'0:110 4.4:110 6.4:0','k2')}`)},
+ {dur:8.5,cap:L2('وَعِنْدَمَا يَتَجَاوَزُ الْمَدُّ الْوَضْعَ التَّشْرِيحِيَّ الْمُحَايِدَ فِي بَعْضِ الْمَفَاصِلِ، تُسَمَّى هَذِهِ الْحَرَكَةُ بِفَرْطِ الْمَدِّ.','And when extension goes beyond the neutral anatomical position in some joints, the movement is called hyperextension.'),art:l=>SV(`${ELB(46,44,.92,'0:-40 1:-40 3:0 4.2:0 5.6:14 8.5:14','e3',{ex:F(3,'<line x1="0" y1="0" x2="0" y2="34" class="mid"/>')})}
+  ${F(3,TX('Neutral position',92,22,5))}${F(5,TX('Hyperextension',92,36,7,CO,'start',800))}${F(5.6,TX('beyond neutral',92,45,4.6,'#dfe5ff','start',600))}
+  ${KNEE(136,62,.5,'0:0 5:0 6.6:-8 8.5:-8','k3',F(3,'<line x1="0" y1="0" x2="0" y2="34" class="mid"/>'))}`)},
+ {dur:9.7,cap:L2('يَحْدُثُ التَّبْعِيدُ عِنْدَمَا يَبْتَعِدُ أَحَدُ أَطْرَافِ الْجِسْمِ عَنْ خَطِّ الْمُنْتَصَفِ. كَمَا يَحْدُثُ عِنْدَ رَفْعِ الذِّرَاعِ جَانِبًا، أَوْ تَحْرِيكِ الْفَخِذِ إِلَى الْخَارِجِ.','Abduction occurs when a limb moves away from the midline of the body, as when raising the arm out to the side, or moving the thigh outward.'),art:l=>SV(`${FB(56,'0:0 1.2:0 3.5:90 5:90 6:0 6.4:0 8:90 12.7:90','0:0','0:0 9:0 10.8:30 12.7:30','0:0')}
+  ${TX('Midline',60,6,3.6,LI,'start',600)}
+  ${TX('Abduction',98,20,9,LI,'start',800)}${F(1.4,TX('away from the midline',98,30,4.8))}
+  ${CH('Arm out to the side',98,44,BL,6.2)}${CH('Thigh outward',98,55,BL,9)}
+  ${F(1.6,`<path d="M40 49Q30 44 28 32" style="fill:none;stroke:${CO};stroke-width:1.2"/>${ARW(28.6,35,28,31,CO)}`)}`)},
+ {dur:12.7,cap:L2('أَمَّا التَّقْرِيبُ، فَهُوَ الْحَرَكَةُ الْعَكْسِيَّةُ، الَّتِي يَتَحَرَّكُ فِيهَا الطَّرَفُ نَحْوَ خَطِّ مُنْتَصَفِ الْجِسْمِ. وَيَظْهَرُ ذَلِكَ بِوُضُوحٍ عِنْدَ إِعَادَةِ الذِّرَاعَيْنِ إِلَى جَانِبَيِ الْجِسْمِ بَعْدَ رَفْعِهِمَا جَانِبًا.','Adduction is the opposite movement, in which the limb moves toward the midline of the body. You can see this clearly when bringing the arms back to the sides of the body after raising them out to the side.'),art:l=>SV(`${FB(56,'0:90 1.5:90 4:0 5.2:0 6.6:90 7.6:90 9.6:0','0:-90 1.5:-90 4:0 5.2:0 6.6:-90 7.6:-90 9.6:0','0:30 1.5:30 4:0','0:0')}
+  ${TX('Midline',60,6,3.6,LI,'start',600)}
+  ${TX('Adduction',98,20,9,LI,'start',800)}${F(1,TX('toward the midline',98,30,4.8))}
+  ${CH('Arms back to the sides',98,44,BL,5.4)}`)},
+ {dur:10.1,cap:L2('يَحْدُثُ الدَّوَرَانُ عِنْدَمَا يَتَحَرَّكُ الْعَظْمُ حَوْلَ مِحْوَرِهِ الطُّولِيِّ. وَيَنْقَسِمُ الدَّوَرَانُ فِي مَفْصِلَيِ الْكَتِفِ وَالْوَرِكِ إِلَى نَوْعَيْنِ.','Rotation occurs when a bone turns around its own long axis. At the shoulder and hip joints, rotation is divided into two types.'),art:l=>SV(`<line x1="40" y1="3" x2="40" y2="78" class="mid"/>${TX('Long axis',43,7,3.8,LI,'start',600)}
+  <circle cx="42.5" cy="14" r="6" fill="#fff"/><line x1="40" y1="18" x2="40" y2="66" class="bn" style="stroke-width:6"/><ellipse cx="40" cy="69.5" rx="7.5" ry="3.6" fill="#fff"/>
+  <g data-s="x,40|0:1 1:1 2.2:-1 3.4:1 @3.4"><rect x="41.8" y="22" width="1.5" height="40" rx=".7" fill="${BL}"/></g>
+  ${F(.8,`<path d="M28 42A12 3.8 0 1 0 52 42" style="fill:none;stroke:${CO};stroke-width:1.4"/>${ARW(49.5,44.4,52,42,CO,1.4)}`)}
+  ${TX('Humerus',26,30,4,'#dfe5ff','end',600)}
+  ${TX('Rotation',92,18,9,LI,'start',800)}${F(1.4,TX('around its own long axis',92,28,4.8))}
+  ${F(6,TX('Shoulder &amp; hip: two types',92,42,4.6,'#dfe5ff','start',600))}
+  ${CH('Internal rotation',92,53,BL,7.2)}${CH('External rotation',92,64,OR,8.4)}`)},
+ {dur:12.2,cap:L2('الدَّوَرَانُ الدَّاخِلِيُّ، وَفِيهِ يَتَّجِهُ السَّطْحُ الْأَمَامِيُّ لِلطَّرَفِ نَحْوَ خَطِّ مُنْتَصَفِ الْجِسْمِ. وَالدَّوَرَانُ الْخَارِجِيُّ، وَفِيهِ يَتَّجِهُ هَذَا السَّطْحُ بَعِيدًا عَنْ خَطِّ الْمُنْتَصَفِ.','Internal rotation, in which the front surface of the limb turns toward the midline of the body. And external rotation, in which this surface turns away from the midline.'),art:l=>SV(`${TX('Top view',80,8,3.8,'#9fb3ff','middle',600)}<line x1="80" y1="14" x2="80" y2="78" class="mid"/>
+  <ellipse cx="80" cy="34" rx="28" ry="8" class="bd"/><circle cx="80" cy="33" r="7" class="bd" style="fill:#1d3cf0"/><path d="M77.5 39.5L80 43L82.5 39.5Z" fill="#fff"/>
+  <circle cx="54" cy="40" r="2.6" fill="${LI}"/><circle cx="106" cy="40" r="2.6" fill="${LI}"/>
+  <g data-r="54,40|0:0 1:0 2.8:-55 4.6:-55 5.8:0 6.4:0 8:55 9.3:55"><line x1="54" y1="40" x2="54" y2="62" class="lb"/><circle cx="54" cy="64.5" r="2.6" fill="#fff"/></g>
+  <g data-r="106,40|0:0 1:0 2.8:55 4.6:55 5.8:0 6.4:0 8:-55 9.3:-55"><line x1="106" y1="40" x2="106" y2="62" class="lb"/><circle cx="106" cy="64.5" r="2.6" fill="#fff"/></g>
+  ${CH('Internal rotation',4,20,BL,.8)}${F(1.4,TX('front surface → midline',4,29,3.8,'#dfe5ff','start',600))}
+  ${CH('External rotation',118,20,OR,5.6)}${F(6.2,TX('away from midline',118,29,3.8,'#dfe5ff','start',600))}`)},
+ {dur:9.3,cap:L2('وَهُنَاكَ أَيْضًا الْحَرَكَةُ الْمَخْرُوطِيَّةُ، وَهِيَ حَرَكَةٌ مُرَكَّبَةٌ تَجْمَعُ بَيْنَ الثَّنْيِ، وَالْمَدِّ، وَالتَّبْعِيدِ، وَالتَّقْرِيبِ.','There is also circumduction, a combined movement that brings together flexion, extension, abduction, and adduction.'),art:l=>SV(`<path d="M58 9H86L83 50H60Z" class="bd" style="opacity:.6"/>
+  <path d="M32 60a22 6.5 0 1 0 44 0a22 6.5 0 1 0 -44 0" style="fill:none;stroke:#9fb3ff;stroke-width:.7;stroke-dasharray:2 1.5"/>
+  <line x1="54" y1="13" x2="32" y2="60" data-orb="54,60,22,6.5,3.2,.4,3.1416" class="lb"/><circle cx="32" cy="60" r="2.8" fill="#fff" data-orb="54,60,22,6.5,3.2,.4,3.1416"/>
+  <circle cx="54" cy="13" r="3.4" class="jt2"/>
+  ${TX('Flexion',54,73,3.6,'#dfe5ff','middle',600)}${TX('Extension',54,51.5,3.6,'#dfe5ff','middle',600)}${TX('Abduction',29,61.5,3.6,'#dfe5ff','end',600)}${TX('Adduction',79,61.5,3.6,'#dfe5ff','start',600)}
+  ${TX('Circumduction',102,18,6.6,LI,'start',800)}${F(2,TX('a combined movement',102,27,4.4))}
+  ${CH('Flexion',102,38,BL,4.6)}${CH('Extension',102,48,BL,5.6)}${CH('Abduction',102,58,GR,6.6)}${CH('Adduction',102,68,GR,7.4)}`)},
+ {dur:7.8,cap:L2('وَفِيهَا يَرْسُمُ الطَّرَفُ الْبَعِيدُ مَسَارًا دَائِرِيًّا، بَيْنَمَا يَتَحَرَّكُ الطَّرَفُ بِأَكْمَلِهِ فِي مَسَارٍ يُشْبِهُ الْمَخْرُوطَ.','In it, the far end of the limb draws a circle, while the whole limb moves along a cone-shaped path.'),art:l=>SV(`<path d="M58 9H86L83 50H60Z" class="bd" style="opacity:.6"/>
+  ${F(3.4,`<path d="M54 13L32 60A22 6.5 0 0 0 76 60Z" style="fill:rgba(77,163,255,.28);stroke:${BL};stroke-width:.6"/>`)}
+  <g class="draw"><path d="M32 60a22 6.5 0 1 0 44 0a22 6.5 0 1 0 -44 0" pathLength="1" style="fill:none;stroke:${LI};stroke-width:1.6;transition-delay:.4s"/></g>
+  <line x1="54" y1="13" x2="32" y2="60" data-orb="54,60,22,6.5,2.6,0,3.1416" class="lb"/><circle cx="32" cy="60" r="2.8" fill="#fff" data-orb="54,60,22,6.5,2.6,0,3.1416"/>
+  <circle cx="54" cy="13" r="3.4" class="jt2"/>
+  ${TX('Circumduction',102,18,6.6,LI,'start',800)}
+  ${CH('Far end: a circle',102,34,LI,.6)}${CH('Whole limb: a cone',102,46,BL,3.6)}`)},
+ {dur:11.2,cap:L2('يَتَمَتَّعُ لَوْحُ الْكَتِفِ بِقُدْرَةٍ كَبِيرَةٍ عَلَى الْحَرَكَةِ فَوْقَ الْقَفَصِ الصَّدْرِيِّ. فَعِنْدَمَا تَرْفَعُ كَتِفَيْكَ نَحْوَ أُذُنَيْكَ، تَحْدُثُ حَرَكَةُ الِارْتِفَاعِ. وَعِنْدَمَا تُحَرِّكُهُمَا إِلَى أَسْفَلَ، تَحْدُثُ حَرَكَةُ الِانْخِفَاضِ.','The scapula is highly mobile on the rib cage. When you raise your shoulders toward your ears, elevation occurs. And when you move them down, depression occurs.'),art:l=>SV(`${BACK(64,{t:'0:0,0 5:0,0 6.4:0,-6 7.8:0,-6 8.8:0,4 11.2:0,4',mus:1})}
+  ${TX('Back view',64,4.5,3.6,'#9fb3ff','middle',600)}${F(1,TX('Scapula',22,40,4,'#dfe5ff','end',600)+`<path d="M23.5 39H40" style="stroke:#dfe5ff;stroke-width:.5"/>`)}${F(1.6,TX('Rib cage',24,66,4,'#dfe5ff','end',600)+`<path d="M25.5 65H42" style="stroke:#dfe5ff;stroke-width:.5"/>`)}
+  ${CH('Elevation',108,30,LI,5.2)}${F(5.4,ARW(150,34,150,24,LI,1.3))}${CH('Depression',108,44,CO,8.4)}${F(8.6,ARW(150,38,150,48,CO,1.3))}`)},
+ {dur:10.4,cap:L2('وَعِنْدَمَا تَدْفَعُ كَتِفَيْكَ إِلَى الْأَمَامِ، يَبْتَعِدُ لَوْحَا الْكَتِفِ عَنِ الْعَمُودِ الْفِقَرِيِّ. أَمَّا عِنْدَ سَحْبِ الْكَتِفَيْنِ إِلَى الْخَلْفِ، فَيَقْتَرِبُ لَوْحَا الْكَتِفِ مِنَ الْعَمُودِ الْفِقَرِيِّ.','When you push your shoulders forward, the shoulder blades move away from the spine. And when you pull your shoulders back, the shoulder blades move toward the spine.'),art:l=>SV(`${BACK(64,{tL:'0:0,0 1:0,0 3:-6,0 5:-6,0 6.6:4,0 10.4:4,0',tR:'0:0,0 1:0,0 3:6,0 5:6,0 6.6:-4,0 10.4:-4,0'})}
+  ${TX('Back view',64,4.5,3.6,'#9fb3ff','middle',600)}
+  ${CH('Protraction',108,30,LI,1)}${F(1.4,TX('away from the spine',108,38.5,3.8,'#dfe5ff','start',600))}
+  ${CH('Retraction',108,52,CO,5.6)}${F(6,TX('toward the spine',108,60.5,3.8,'#dfe5ff','start',600))}`)},
+ {dur:10.5,cap:L2('وَيَسْتَطِيعُ لَوْحُ الْكَتِفِ أَيْضًا الدَّوَرَانَ إِلَى أَعْلَى وَإِلَى أَسْفَلَ، وَهِيَ حَرَكَةٌ مُهِمَّةٌ لِرَفْعِ الذِّرَاعِ فَوْقَ مُسْتَوَى الرَّأْسِ، ثُمَّ إِعَادَتِهَا إِلَى وَضْعِهَا الْأَصْلِيِّ.','The scapula can also rotate upward and downward, a movement that is important for raising the arm overhead, and then returning it to its original position.'),art:l=>SV(`${BACK(64,{rL:'0:0 1.5:0 4:30 6.5:30 9:0',rR:'0:0 1.5:0 4:-30 6.5:-30 9:0',aL:'0:0 1.5:0 4:140 6.5:140 9:0',aR:'0:0 1.5:0 4:-140 6.5:-140 9:0'})}
+  ${TX('Back view',64,4.5,3.6,'#9fb3ff','middle',600)}
+  ${CH('Upward Rotation',106,62,LI,1.4)}${CH('Downward Rotation',106,73,CO,6.4)}`)},
+ {dur:9.9,cap:L2('تَتَمَيَّزُ بَعْضُ مَنَاطِقِ الْجِسْمِ بِحَرَكَاتٍ خَاصَّةٍ تَحْمِلُ مُسَمَّيَاتٍ تَشْرِيحِيَّةً مُحَدَّدَةً. فَفِي السَّاعِدِ، تَحْدُثُ حَرَكَتَا الْكَبِّ وَالِاسْتِلْقَاءِ.','Some regions of the body have special movements with specific anatomical names. In the forearm, pronation and supination occur.'),art:l=>SV(`${FORE('0:73,56 6.4:73,56 7.4:86,55 8.2:86,55 9.2:73,56','0:1 6.4:1 7.4:-1 8.2:-1 9.2:1')}
+  ${TX('Forearm',108,20,8,LI,'start',800)}${F(.8,TX('special anatomical names',106,29,3.8,'#dfe5ff','start',600))}
+  ${CH('Pronation',108,44,BL,6.2)}${CH('Supination',108,55,OR,7)}`)},
+ {dur:9.4,cap:L2('فَعِنْدَ ثَنْيِ الْمِرْفَقِ بِزَاوِيَةٍ قَائِمَةٍ، وَتَوْجِيهِ رَاحَةِ الْيَدِ إِلَى أَسْفَلَ، تَحْدُثُ حَرَكَةُ الْكَبِّ. وَعِنْدَ تَوْجِيهِ رَاحَةِ الْيَدِ إِلَى أَعْلَى، تَحْدُثُ حَرَكَةُ الِاسْتِلْقَاءِ.','With the elbow bent at a right angle, turning the palm down is pronation. And turning the palm up is supination.'),art:l=>SV(`${FORE('0:73,56 2.6:73,56 4:86,55 5.6:86,55 7:73,56','0:1 2.6:1 4:-1 5.6:-1 7:1')}
+  <line x1="22" y1="16" x2="22" y2="40" class="lb"/><line x1="22" y1="40" x2="44" y2="40" class="lb"/><path d="M22 35H27V40" style="fill:none;stroke:${LI};stroke-width:.8"/>${TX('90°',29,34,4.4,LI,'start',800)}
+  <g data-s="y,40|0:1 2.6:1 4:-1 5.6:-1 7:1"><rect x="44" y="38" width="9" height="4" rx="1.6" fill="#fff"/><rect x="44.5" y="37" width="8" height="1.4" rx=".7" fill="${LI}"/></g>
+  ${CH('Elbow at 90°',8,54,LI,.6)}
+  ${CH('Palm down = Pronation',104,36,BL,3,3.9)}${CH('Palm up = Supination',104,48,OR,6,3.9)}`)},
+ {dur:12.7,cap:L2('أَمَّا فِي مَفْصِلِ الْكَاحِلِ، فَإِنَّ رَفْعَ مُقَدِّمَةِ الْقَدَمِ نَحْوَ السَّاقِ يُعْرَفُ بِالثَّنْيِ الظَّهْرِيِّ. بَيْنَمَا يُعْرَفُ تَوْجِيهُ مُقَدِّمَةِ الْقَدَمِ إِلَى أَسْفَلَ بِالثَّنْيِ الْأَخْمَصِيِّ، كَمَا يَحْدُثُ عِنْدَ الْوُقُوفِ عَلَى أَطْرَافِ الْأَصَابِعِ.','At the ankle, raising the front of the foot toward the shin is called dorsiflexion. While pointing the front of the foot downward is called plantarflexion, as when standing on your toes.'),art:l=>SV(`<path d="M56 6Q50 24 57 44L66 46Q64 26 63 6Z" class="bd"/><line x1="61" y1="6" x2="62" y2="50" class="bn" style="stroke-width:3.6"/>
+  <path data-arc="62,51,9,-90,ft,1" class="arc"/>
+  <g data-r="62,51|0:0 1:0 3:-20 5.4:-20 7:38 12.7:38" data-n="ft,90,1"><path d="M58 47Q53 52 55 58.5L86 60.5Q90 59.5 88 56L67 49Z" class="ft"/></g>
+  <circle cx="62" cy="51" r="2.4" class="jt"/>${NUM('ft',70,40,'start')}
+  ${TX('Ankle',48,52,4,'#dfe5ff','end',600)}
+  ${CH('Dorsiflexion',106,28,BL,1.2)}${F(1.6,TX('front of foot toward the shin',106,36.5,3.6,'#dfe5ff','start',600))}
+  ${CH('Plantarflexion',106,50,OR,6.6)}${F(9.4,TX('standing on your toes',106,58.5,3.6,'#dfe5ff','start',600))}`)},
+ {dur:8.4,cap:L2('وَعِنْدَمَا يَتَّجِهُ أَخْمَصُ الْقَدَمِ نَحْوَ الدَّاخِلِ، تَحْدُثُ حَرَكَةُ الِانْقِلَابِ الدَّاخِلِيِّ. وَعِنْدَمَا يَتَّجِهُ نَحْوَ الْخَارِجِ، تَحْدُثُ حَرَكَةُ الِانْقِلَابِ الْخَارِجِيِّ.','When the sole of the foot turns inward, inversion occurs. And when it turns outward, eversion occurs.'),art:l=>SV(`<line x1="77" y1="4" x2="77" y2="44" class="bn" style="stroke-width:5"/><line x1="85" y1="8" x2="85" y2="45" class="bn" style="stroke-width:2.6"/>
+  <g data-r="80,48|0:0 1:0 2.6:24 4.2:24 5.6:-14 8.4:-14"><path d="M72 46H88L92 60Q92 63 89 63H71Q68 63 68 60Z" class="ft"/><line x1="69" y1="64.2" x2="91" y2="64.2" style="stroke:${LI};stroke-width:2.2"/></g>
+  ${TX('Medial',58,52,4,'#dfe5ff','end',600)}${TX('Lateral',97,58,4,'#dfe5ff','start',600)}${TX('Right foot · back view',80,75,3.4,'#9fb3ff','middle',600)}
+  ${TX('Sole',96,70,3.4,LI,'start',600)}
+  ${CH('Inversion',116,30,BL,1)}${F(1.4,TX('sole turns inward',116,38.5,3.8,'#dfe5ff','start',600))}
+  ${CH('Eversion',116,50,OR,4.4)}${F(4.8,TX('sole turns outward',116,58.5,3.8,'#dfe5ff','start',600))}`)}
+],
+quiz:[
+{q:L2('يحدث الثني (Flexion) في معظم المفاصل عندما:','In most joints, flexion occurs when:'),o:[L2('تقل الزاوية بين العظام','The angle between the bones decreases'),L2('تزداد الزاوية بين العظام','The angle between the bones increases'),L2('يدور العظم حول محوره الطولي','The bone turns around its long axis'),L2('يبتعد الطرف عن خط المنتصف','The limb moves away from the midline')],a:0,w:L2('الثني يقلل الزاوية بين العظام المكونة للمفصل، مثل ثني المرفق.','Flexion reduces the angle between the bones of the joint, as in a biceps curl.')},
+{q:L2('رفع الذراع جانبًا بعيدًا عن الجسم يسمى:','Raising the arm out to the side, away from the body, is called:'),o:[L2('التقريب (Adduction)','Adduction'),L2('التبعيد (Abduction)','Abduction'),L2('الثني (Flexion)','Flexion'),L2('الكب (Pronation)','Pronation')],a:1,w:L2('التبعيد هو ابتعاد الطرف عن خط منتصف الجسم.','Abduction is movement of a limb away from the midline of the body.')},
+{q:L2('في الدوران الداخلي (Internal rotation) يتجه السطح الأمامي للطرف:','In internal rotation, the front surface of the limb turns:'),o:[L2('بعيدًا عن خط المنتصف','Away from the midline'),L2('نحو خط منتصف الجسم','Toward the midline of the body'),L2('إلى أعلى','Upward'),L2('إلى الخلف فقط','Only backward')],a:1,w:L2('الدوران الداخلي يوجه السطح الأمامي نحو خط المنتصف، والخارجي بعيدًا عنه.','Internal rotation turns the front surface toward the midline; external rotation turns it away.')},
+{q:L2('الحركة المخروطية (Circumduction) تجمع بين:','Circumduction combines:'),o:[L2('الكب والاستلقاء','Pronation and supination'),L2('الارتفاع والانخفاض','Elevation and depression'),L2('الثني والمد والتبعيد والتقريب','Flexion, extension, abduction and adduction'),L2('الانقلاب الداخلي والخارجي','Inversion and eversion')],a:2,w:L2('الطرف البعيد يرسم دائرة، والطرف كله يتحرك في مسار يشبه المخروط.','The far end draws a circle while the whole limb moves along a cone.')},
+{q:L2('عند سحب الكتفين إلى الخلف يقترب لوحا الكتف من العمود الفقري، وتسمى الحركة:','When you pull your shoulders back, the shoulder blades move toward the spine. This is called:'),o:[L2('الامتداد للأمام (Protraction)','Protraction'),L2('السحب للخلف (Retraction)','Retraction'),L2('الارتفاع (Elevation)','Elevation'),L2('الدوران لأعلى (Upward rotation)','Upward rotation')],a:1,w:L2('السحب للخلف يقرب لوحي الكتف من العمود الفقري، والامتداد للأمام يبعدهما عنه.','Retraction brings the shoulder blades toward the spine; protraction moves them away.')},
+{q:L2('مع ثني المرفق بزاوية قائمة، توجيه راحة اليد إلى أعلى يسمى:','With the elbow bent at a right angle, turning the palm up is called:'),o:[L2('الكب (Pronation)','Pronation'),L2('الاستلقاء (Supination)','Supination'),L2('الانقلاب الداخلي (Inversion)','Inversion'),L2('الثني الظهري (Dorsiflexion)','Dorsiflexion')],a:1,w:L2('راحة اليد لأعلى استلقاء، وراحة اليد لأسفل كب.','Palm up is supination; palm down is pronation.')},
+{q:L2('الوقوف على أطراف الأصابع مثال على:','Standing on your toes is an example of:'),o:[L2('الثني الظهري (Dorsiflexion)','Dorsiflexion'),L2('الثني الأخمصي (Plantarflexion)','Plantarflexion'),L2('الانقلاب الخارجي (Eversion)','Eversion'),L2('التبعيد (Abduction)','Abduction')],a:1,w:L2('توجيه مقدمة القدم إلى أسفل هو الثني الأخمصي.','Pointing the front of the foot downward is plantarflexion.')},
+{q:L2('عندما يتجه أخمص القدم نحو الداخل تحدث حركة:','When the sole of the foot turns inward, the movement is:'),o:[L2('الانقلاب الداخلي (Inversion)','Inversion'),L2('الانقلاب الخارجي (Eversion)','Eversion'),L2('الثني الأخمصي (Plantarflexion)','Plantarflexion'),L2('الاستلقاء (Supination)','Supination')],a:0,w:L2('اتجاه الأخمص للداخل انقلاب داخلي، وللخارج انقلاب خارجي.','Sole inward is inversion; sole outward is eversion.')}
+],
+match:{prompt:L2('اضغط على الحركة، ثم اضغط على وصفها.','Tap a movement, then tap its description.'),left:[{t:L2('التبعيد (Abduction)','Abduction'),c:0},{t:L2('الكب (Pronation)','Pronation'),c:1},{t:L2('الثني الظهري (Dorsiflexion)','Dorsiflexion'),c:2},{t:L2('الارتفاع (Elevation)','Elevation'),c:3}],right:[L2('ابتعاد الطرف عن خط المنتصف','The limb moves away from the midline'),L2('راحة اليد إلى أسفل مع ثني المرفق','Palm turned down with the elbow bent'),L2('رفع مقدمة القدم نحو الساق','Front of the foot raised toward the shin'),L2('رفع الكتفين نحو الأذنين','Shoulders raised toward the ears')],order:[2,0,3,1],doneMsg:L2('أحسنت، كل حركة مع وصفها.','Well done, every movement has its description.')},
+cards:[{f:L2('الثني والمد (Flexion / Extension)','Flexion / extension'),b:L2('الثني يقلل زاوية المفصل، والمد يزيدها. فرط المد (Hyperextension) تجاوز الوضع المحايد.','Flexion reduces the joint angle and extension increases it. Hyperextension goes beyond the neutral position.')},{f:L2('التبعيد والتقريب (Abduction / Adduction)','Abduction / adduction'),b:L2('التبعيد ابتعاد عن خط المنتصف، والتقريب اقتراب منه. مثال: الرفرفة الجانبية.','Abduction moves away from the midline and adduction moves toward it. Example: lateral raise.')},{f:L2('الدوران الداخلي والخارجي (Internal / External rotation)','Internal / external rotation'),b:L2('دوران العظم حول محوره الطولي. السطح الأمامي نحو خط المنتصف (داخلي) أو بعيدًا عنه (خارجي).','The bone turns around its long axis. The front surface turns toward the midline (internal) or away from it (external).')},{f:L2('الحركة المخروطية (Circumduction)','Circumduction'),b:L2('تجمع الثني والمد والتبعيد والتقريب. الطرف البعيد يرسم دائرة، والطرف كله يرسم مخروطًا.','Combines flexion, extension, abduction and adduction. The far end draws a circle; the whole limb traces a cone.')},{f:L2('حركات لوح الكتف (Scapular movements)','Scapular movements'),b:L2('الارتفاع والانخفاض، والامتداد للأمام والسحب للخلف، والدوران لأعلى ولأسفل.','Elevation and depression, protraction and retraction, upward and downward rotation.')},{f:L2('الكب والاستلقاء (Pronation / Supination)','Pronation / supination'),b:L2('مع ثني المرفق 90°: راحة اليد لأسفل كب، ولأعلى استلقاء.','With the elbow at 90°: palm down is pronation, palm up is supination.')},{f:L2('حركات الكاحل والقدم (Ankle &amp; foot)','Ankle &amp; foot'),b:L2('الثني الظهري والثني الأخمصي في الكاحل، والانقلاب الداخلي والخارجي لأخمص القدم.','Dorsiflexion and plantarflexion at the ankle; inversion and eversion of the sole.')}],
+activity:{tab:L2('مهمة تطبيقية','Practical task'),doneLabel:L2('أنجزت المهمة','Task done'),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>
