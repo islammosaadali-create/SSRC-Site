@@ -399,7 +399,7 @@ def build_course():
     c = COURSE
     buy = f"""<div class="buy"><p class="price">{E(c['price'])}</p><p class="pnote">{E(c['price_note'])}</p>
 <form method="post" action="/api/checkout"><button class="btn" type="submit">Enrol now</button></form>
-<p class="pnote"><a href="learn/module-1/m1-l1.html">Try lesson 1 free →</a></p>
+<p class="pnote"><a href="learn/{c['free_lesson']}">Try lesson 1 free →</a></p>
 <p class="pnote">Secure payment by Stripe. Already enrolled? <a href="course-access.html">Access your course</a>.</p></div>"""
     body = f"""<section class="hero"><div class="wrap hgrid">
 <div class="htext"><p class="kick">SSRC online course</p><h1>{E(c['title'])}</h1>

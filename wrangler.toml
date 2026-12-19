@@ -9,7 +9,7 @@ binding = "ASSETS"
 run_worker_first = ["/api/*", "/learn", "/learn/*"]
 
 [vars]
-COURSE_ID = "fitness-foundations"
+COURSE_ID = "professional-fitness-trainer"
 # The Stripe Price to charge, from Stripe Dashboard > Product catalog > your course > Pricing (price_...).
 STRIPE_PRICE_ID = ""
 # Sender for sign-in emails, on a domain verified in Resend.
