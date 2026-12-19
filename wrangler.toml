@@ -13,4 +13,4 @@ COURSE_ID = "fitness-foundations"
 # The Stripe Price to charge, from Stripe Dashboard > Product catalog > your course > Pricing (price_...).
 STRIPE_PRICE_ID = ""
 # Sender for sign-in emails, on a domain verified in Resend.
-EMAIL_FROM = "SSRC <courses@example.com>"
+EMAIL_FROM = "SSRC <courses@ssrcenter.com>"
