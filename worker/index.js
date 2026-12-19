@@ -41,6 +41,8 @@ export default {
 // ---------- Routes ----------
 
 async function checkout(url, env) {
+  // Until Stripe is connected, tell visitors enrolment opens soon instead of failing.
+  if (!env.STRIPE_SECRET_KEY || !env.STRIPE_PRICE_ID) return redirect(url, "/course-access.html?m=soon");
   const s = await stripe(env, "POST", "checkout/sessions", {
     mode: "payment",
     "line_items[0][price]": env.STRIPE_PRICE_ID,
@@ -87,7 +89,11 @@ async function magic(url, env) {
   return signIn(url, env, email);
 }
 
+// Free sample: lesson 1 of module 1 (with its assets and audio) is open to everyone.
+const FREE = /^\/learn\/module-1\/(m1-l1\.html|assets\/|audio\/m1-l1\/)/;
+
 async function learn(request, url, env) {
+  if (FREE.test(url.pathname)) return env.ASSETS.fetch(request);
   const v = await unsign(env, readCookie(request, COOKIE));
   const [kind, , exp] = (v || "").split("|");
   if (kind !== "access" || Date.now() > Number(exp)) return redirect(url, "/course-access.html?m=signin");
