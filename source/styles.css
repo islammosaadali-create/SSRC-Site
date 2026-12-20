@@ -25,8 +25,19 @@ p{margin:0 0 1em}
 .nav a{flex:none;padding:10px 12px;border-radius:8px;text-decoration:none;color:var(--ink);font-weight:500;font-size:15px}
 .nav a:hover,.nav a[aria-current]{background:var(--alt)}
 .nav .cta{background:var(--blue);color:#fff;margin-inline-start:6px}.nav .cta:hover{background:#0f2bb0}
-.lang{order:3;flex:none;padding:8px 12px;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink);font-weight:600;font-size:14px}.lang:hover{background:var(--alt)}
-@media(max-width:820px){.bar{flex-wrap:wrap;height:auto;padding-block:10px;gap:6px}.nav{margin-inline-start:0;width:100%}.brand small{display:none}.lang{order:0;margin-inline-start:auto}}
+.langs{order:3;flex:none;position:relative}
+.langs summary{list-style:none;display:flex;align-items:center;gap:6px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;color:var(--ink);font-weight:600;font-size:14px;cursor:pointer;user-select:none}
+.langs summary::-webkit-details-marker{display:none}
+.langs summary:hover,.langs[open] summary{background:var(--alt)}
+.langs summary::after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);margin-inline-start:2px}
+.langlist{position:absolute;inset-inline-end:0;top:calc(100% + 6px);min-width:180px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px;box-shadow:0 14px 34px #0003;z-index:10}
+.langlist a{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:8px;text-decoration:none;color:var(--ink);font-size:15px}
+.langlist a:hover{background:var(--alt)}
+.langlist a[aria-current]{background:var(--alt);font-weight:600}
+.langlist b{display:inline-grid;place-items:center;min-width:30px;height:22px;border-radius:6px;background:var(--blue);color:#fff;font:700 11px/1 Inter,system-ui,sans-serif;letter-spacing:.04em}
+.langlist a[lang=ar]{font-family:"IBM Plex Sans Arabic",Cairo,system-ui,sans-serif}
+.langlist a[lang=ar] b{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;font-size:13px}
+@media(max-width:820px){.bar{flex-wrap:wrap;height:auto;padding-block:10px;gap:6px}.nav{margin-inline-start:0;width:100%}.brand small{display:none}.langs{order:0;margin-inline-start:auto}}
 .hero{background:var(--blue);color:#fff;overflow:hidden}
 .hgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px;align-items:center;padding-block:64px}
 .hero .lead{font-size:18px;color:#dfe5ff;max-width:560px}
@@ -144,5 +155,14 @@ p{margin:0 0 1em}
 :root[lang=ar] :is(h1,h2,h3,h4){line-height:1.35;letter-spacing:0}
 :root[lang=ar] :is(.chip,.sub button,.sub input[type=email],#q){font-family:"IBM Plex Sans Arabic",Inter,sans-serif}
 :root[lang=ar] .brand b{letter-spacing:0}
-.lang[lang=ar]{font-family:"IBM Plex Sans Arabic",Cairo,system-ui,sans-serif}
-.lang[lang=en]{font-family:Inter,system-ui,sans-serif}
+
+/* Course promotion on the home page */
+.promo{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 40px;align-items:center;padding:36px;border-radius:20px;background:color-mix(in srgb,var(--blue) 9%,var(--bg));border:1px solid color-mix(in srgb,var(--blue) 22%,var(--line))}
+.promo h2{margin-bottom:.4em}.promo .kick{color:var(--blue2);text-transform:uppercase;letter-spacing:.06em;font-size:13px}
+.promo p{margin-bottom:.6em;color:var(--mute)}.promo .acts{margin:0;justify-content:flex-end}
+.promo .btn.ghost{border-color:var(--blue2);color:var(--blue2)}
+.cnote{font-size:14px}
+@media(max-width:860px){.promo{grid-template-columns:minmax(0,1fr);padding:26px}.promo .acts{justify-content:flex-start}}
+/* French and German: long words wrap cleanly */
+:root:is([lang=de],[lang=fr]) :is(h1,h2,h3){hyphens:auto;overflow-wrap:break-word}
+:root[lang=de] .nav a{font-size:14.5px}
