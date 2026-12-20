@@ -7,10 +7,11 @@ Static website for SSRC (Sports Science & Research Center), Alberta, Canada.
 - `source/` is the generator.
   - `studies.py` holds every study summary and the topic list. Add or edit studies here.
   - `build.py` turns that data into HTML pages.
-  - `studies_ar.py` holds the Arabic text of every study summary, plus Arabic topic names, study types and evidence labels. Every study in `studies.py` needs an entry here, or the build stops and names the missing ones.
-  - `pages_ar.py` holds the Arabic interface text and the Arabic About, Privacy and AI-briefing pages.
+  - The site is built in four languages: English (`en`), Arabic (`ar`), French (`fr`) and German (`de`), listed in `LANGS` in `build.py`.
+  - `pages_<lang>.py` (for example `pages_fr.py`) holds each language's interface text and its About, Privacy and AI-briefing pages. Every one of these files has the same names, so a new language starts as a copy of `pages_en.py`.
+  - `studies_<lang>.py` holds the translated text of every study summary, plus translated topic names, study types and evidence labels (English needs none). Every study in `studies.py` needs an entry in each of them, or the build stops and names the missing ones.
   - `styles.css`, `app.js` and `_headers` (Cloudflare security headers) are copied into the built site as they are.
-- `site/` is the built website. This folder is what gets hosted. It is plain HTML, CSS and JS with no build step. English pages are at the root and the Arabic (right-to-left) site mirrors them under `site/ar/`. Every page has a button that switches to the same page in the other language.
+- `site/` is the built website. This folder is what gets hosted. It is plain HTML, CSS and JS with no build step. English pages are at the root; the Arabic (right-to-left), French and German sites mirror them under `site/ar/`, `site/fr/` and `site/de/`. Every page has a language menu that opens the same page in any of the four languages. The course pages are in English only.
 
 ## Rebuild after editing
 

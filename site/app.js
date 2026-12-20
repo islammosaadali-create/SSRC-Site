@@ -1,22 +1,49 @@
 {
   // Set this to your newsletter provider's form endpoint (e.g. Buttondown, Beehiiv, Formspree) to start collecting sign-ups.
   const NEWSLETTER_ENDPOINT = "";
-  const AR = document.documentElement.lang === "ar";
-  const T = AR ? {
-    n: n => n === 1 ? "دراسة واحدة" : n === 2 ? "دراستان" : (n % 100 >= 3 && n % 100 <= 10) ? n + " دراسات" : n + " دراسة",
-    email: "يُرجى إدخال بريد إلكتروني صحيح.",
-    consent: "يُرجى تحديد المربع لتأكيد رغبتك في تلقّي النشرة.",
-    soon: "تنطلق نشرتنا الأسبوعية قريبًا. يفتح الاشتراك هنا خلال الأسابيع القادمة.",
-    ok: "تم اشتراكك. تحقّق من بريدك لتأكيد الاشتراك.",
-    err: "حدث خطأ ما. يُرجى المحاولة مرة أخرى."
-  } : {
-    n: n => n + (n === 1 ? " study" : " studies"),
-    email: "Please enter a valid email address.",
-    consent: "Please tick the box to confirm you'd like to receive the newsletter.",
-    soon: "Our weekly newsletter launches soon. Sign-ups open here in the coming weeks.",
-    ok: "You're in. Check your inbox to confirm your subscription.",
-    err: "Something went wrong. Please try again."
+  const LANG = document.documentElement.lang;
+  const TEXT = {
+    ar: {
+      n: n => n === 1 ? "دراسة واحدة" : n === 2 ? "دراستان" : (n % 100 >= 3 && n % 100 <= 10) ? n + " دراسات" : n + " دراسة",
+      email: "يُرجى إدخال بريد إلكتروني صحيح.",
+      consent: "يُرجى تحديد المربع لتأكيد رغبتك في تلقّي النشرة.",
+      soon: "تنطلق نشرتنا الأسبوعية قريبًا. يفتح الاشتراك هنا خلال الأسابيع القادمة.",
+      ok: "تم اشتراكك. تحقّق من بريدك لتأكيد الاشتراك.",
+      err: "حدث خطأ ما. يُرجى المحاولة مرة أخرى."
+    },
+    fr: {
+      n: n => n + (n > 1 ? " études" : " étude"),
+      email: "Veuillez saisir une adresse e-mail valide.",
+      consent: "Veuillez cocher la case pour confirmer que vous souhaitez recevoir la lettre.",
+      soon: "Notre lettre hebdomadaire arrive bientôt. Les inscriptions ouvriront ici dans les prochaines semaines.",
+      ok: "C'est fait. Consultez votre boîte de réception pour confirmer votre abonnement.",
+      err: "Une erreur s'est produite. Veuillez réessayer."
+    },
+    de: {
+      n: n => n + (n === 1 ? " Studie" : " Studien"),
+      email: "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+      consent: "Bitte setzen Sie das Häkchen, um zu bestätigen, dass Sie den Newsletter erhalten möchten.",
+      soon: "Unser wöchentlicher Newsletter startet bald. Die Anmeldung öffnet hier in den kommenden Wochen.",
+      ok: "Geschafft. Bitte bestätigen Sie Ihr Abonnement über den Link in Ihrem Posteingang.",
+      err: "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut."
+    },
+    en: {
+      n: n => n + (n === 1 ? " study" : " studies"),
+      email: "Please enter a valid email address.",
+      consent: "Please tick the box to confirm you'd like to receive the newsletter.",
+      soon: "Our weekly newsletter launches soon. Sign-ups open here in the coming weeks.",
+      ok: "You're in. Check your inbox to confirm your subscription.",
+      err: "Something went wrong. Please try again."
+    }
   };
+  const T = TEXT[LANG] || TEXT.en;
+
+  // Language menu: close it on a click outside or on Escape.
+  const langs = document.querySelector(".langs");
+  if (langs) {
+    document.addEventListener("click", e => { if (langs.open && !langs.contains(e.target)) langs.open = false; });
+    document.addEventListener("keydown", e => { if (e.key === "Escape" && langs.open) { langs.open = false; langs.querySelector("summary").focus(); } });
+  }
 
   const feed = document.getElementById("feed");
   if (feed) {
