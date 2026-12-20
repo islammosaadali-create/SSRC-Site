@@ -3,8 +3,12 @@
 {
 const LS=window.LESSON;
 const $=id=>document.getElementById(id);
-const B=o=>`<span class="ar">${o.ar}</span><span class="en">${o.en}</span>`;
-const L2=(a,e)=>({ar:a,en:e});
+const LANGS=window.LANGS||['ar','en'];
+const B=o=>LANGS.map(k=>`<span class="${k}">${o[k]??o.en}</span>`).join('');
+const L2=window.L2||((a,e)=>({ar:a,en:e}));
+/* fr/es/de copies of every static English span */
+if(window.TR)document.querySelectorAll('span.en,p.en,ul.en,div.en').forEach(el=>{let at=el;for(const l of ['fr','es','de']){const c=el.cloneNode(false);c.className=c.className.replace(/\ben\b/,l);const t=TR[l][TRN(el.innerHTML)];c.innerHTML=t??el.innerHTML;if(t==null)c.dataset.untr='1';at.after(c);at=c}});
+const N=(f)=>({ar:f('ar'),en:f('en'),fr:f('fr'),es:f('es'),de:f('de')});
 const store={get(k,d){try{const v=localStorage.getItem('ssrc-'+LS.id+'-'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('ssrc-'+LS.id+'-'+k,JSON.stringify(v))}catch(e){}}};
 let lang=(()=>{try{return localStorage.getItem('ssrc-lang')||'ar'}catch(e){return 'ar'}})();
 const H=window.SSRC;H.B=B;H.store=store;H.lang=()=>lang;
@@ -54,7 +58,7 @@ AUD.addEventListener('ended',()=>narrating=false);
 AUD.addEventListener('error',()=>{narrating=false;if(audOk){audOk=false;if(playing&&voice)tts(S[cur].cap[lang])}});
 function speak(){
   narrating=false;try{speechSynthesis.cancel()}catch(e){}
-  if(audOk){AUD.src=`audio/${LS.id}/${lang}-${cur}.mp3`;narrating=true;AUD.play().catch(()=>{narrating=false;audOk=false;tts(S[cur].cap[lang])});return}
+  if(audOk){AUD.src=`audio/${LS.id}/en-${cur}.mp3`;narrating=true;AUD.play().catch(()=>{narrating=false;audOk=false;tts(S[cur].cap[lang])});return}
   tts(S[cur].cap[lang]);
 }
 function tts(text){
@@ -94,7 +98,7 @@ function renderQuiz(){
   $('quiz').innerHTML=Q.map((q,i)=>{const a=ans[i];return `<div class="q"><h3>${i+1}. ${B(q.q)}</h3>${q.o.map((o,j)=>`<button class="opt ${a!=null?(j==q.a?'right':(j==a?'wrong':'')):''}" data-q="${i}" data-o="${j}" ${a!=null?'disabled':''}>${B(o)}</button>`).join('')}${a!=null?`<p class="why"><b>${a==q.a?B(L2('إجابة صحيحة.','Correct.')):B(L2('ليست هذه.','Not quite.'))}</b> ${B(q.w)}</p>`:''}</div>`}).join('');
   const done=Object.keys(ans).length,sc=Q.filter((q,i)=>ans[i]==q.a).length;
   $('qscore').textContent=sc+'/'+Q.length;
-  $('qmsg').innerHTML=done<Q.length?B(L2(`أجبت على ${done} من ${Q.length}`,`${done} of ${Q.length} answered`)):sc>=PASS?B(L2('ممتاز، اجتزت الكويز.','Great, you passed the quiz.')):B(L2(`تحتاج ${PASS} إجابات صحيحة على الأقل. راجع الفيديو وحاول مرة أخرى.`,`You need at least ${PASS} correct. Rewatch the video and try again.`));
+  $('qmsg').innerHTML=done<Q.length?B(N(l=>({ar:`أجبت على ${done} من ${Q.length}`,en:`${done} of ${Q.length} answered`,fr:`${done} sur ${Q.length} répondues`,es:`${done} de ${Q.length} respondidas`,de:`${done} von ${Q.length} beantwortet`})[l])):sc>=PASS?B(L2('ممتاز، اجتزت الكويز.','Great, you passed the quiz.')):B(N(l=>({ar:`تحتاج ${PASS} إجابات صحيحة على الأقل. راجع الفيديو وحاول مرة أخرى.`,en:`You need at least ${PASS} correct. Rewatch the video and try again.`,fr:`Il faut au moins ${PASS} bonnes réponses. Revoyez la vidéo et réessayez.`,es:`Necesitas al menos ${PASS} respuestas correctas. Vuelve a ver el vídeo e inténtalo de nuevo.`,de:`Du brauchst mindestens ${PASS} richtige Antworten. Sieh dir das Video noch einmal an und versuche es erneut.`})[l]));
   prog();
 }
 $('quiz').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b||b.disabled)return;ans[b.dataset.q]=+b.dataset.o;store.set('quiz',ans);renderQuiz()});
@@ -107,7 +111,7 @@ function renderMatch(){
   const isDone=k=>MT.every((m,i)=>m.c!=k||mdone.includes(i));
   $('mleft').innerHTML=MT.map((m,i)=>`<button class="mi ${mdone.includes(i)?'ok':''} ${msel===i?'sel':''}" data-t="${i}" ${mdone.includes(i)?'disabled':''}>${B(m.t)}</button>`).join('');
   $('mright').innerHTML=order.map(k=>`<button class="mi ${isDone(k)?'ok':''}" data-c="${k}" ${isDone(k)?'disabled':''}>${B(MR[k])}</button>`).join('');
-  $('mmsg').innerHTML=mdone.length==MT.length?B(LS.match.doneMsg):B(L2(`${mdone.length} من ${MT.length}`,`${mdone.length} of ${MT.length} matched`));
+  $('mmsg').innerHTML=mdone.length==MT.length?B(LS.match.doneMsg):B(N(l=>({ar:`${mdone.length} من ${MT.length}`,en:`${mdone.length} of ${MT.length} matched`,fr:`${mdone.length} sur ${MT.length} associés`,es:`${mdone.length} de ${MT.length} emparejados`,de:`${mdone.length} von ${MT.length} zugeordnet`})[l]));
   prog();
 }
 document.querySelector('.match').addEventListener('click',e=>{const b=e.target.closest('.mi');if(!b||b.disabled)return;
@@ -143,11 +147,11 @@ function prog(){
 function setLang(l){
   lang=l;try{localStorage.setItem('ssrc-lang',l)}catch(e){}const r=document.documentElement;
   r.lang=l;r.dir=l=='ar'?'rtl':'ltr';r.dataset.lang=l;
-  $('l-ar').setAttribute('aria-pressed',l=='ar');$('l-en').setAttribute('aria-pressed',l=='en');
+  document.querySelectorAll('.lang button[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l==l));
   const was=playing;pause();renderStage();LS.activity.onLang?.(H);if(was)play();
 }
-$('l-ar').addEventListener('click',()=>setLang('ar'));
-$('l-en').addEventListener('click',()=>setLang('en'));
+document.querySelectorAll('.lang button[data-l]').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+if(!LANGS.includes(lang))lang='en';
 LS.activity.init(H);
 setLang(lang);renderQuiz();renderMatch();prog();
 window.addEventListener('claude:export',e=>e.detail?.setRows?.('#quiz',Q.map((q,i)=>({Question:q.q.en,Answer:q.o[q.a].en,'Your answer':ans[i]!=null?q.o[ans[i]].en:''}))));
