@@ -38,6 +38,7 @@ COURSE = {
             L("pft-l3", page="pft/m3-p3.html", minutes=8, title="Planes of motion and axes of rotation"),
             L("pft-l4", page="pft/m3-p4.html", minutes=10, title="Joint movements"),
             L("pft-l5", page="pft/m3-p5.html", minutes=10, title="Skeletal system and joints"),
+            L("pft-l6", page="pft/m3-p6.html", minutes=9, title="Muscular system and movement production"),
         ]},
     ],
 }
