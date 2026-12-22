@@ -39,6 +39,7 @@ COURSE = {
             L("pft-l4", page="pft/m3-p4.html", minutes=10, title="Joint movements"),
             L("pft-l5", page="pft/m3-p5.html", minutes=10, title="Skeletal system and joints"),
             L("pft-l6", page="pft/m3-p6.html", minutes=9, title="Muscular system and movement production"),
+            L("pft-l7", page="pft/m3-p7.html", minutes=8, title="Functional anatomy of the upper limb"),
         ]},
     ],
 }
