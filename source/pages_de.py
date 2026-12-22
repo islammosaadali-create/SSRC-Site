@@ -54,7 +54,7 @@ T = {
     "ai_p": "Maschinelles Lernen hält Einzug in Verletzungsvorhersage, Diagnose, Talentsichtung und die Versorgung von Gehirnerschütterungen. Unsere Lesart der neuesten Studien: beeindruckende Genauigkeitswerte, aber bisher kaum externe Validierung. Wir verfolgen, was einsatzbereit ist und was noch experimentell bleibt.",
     "ai_btn": "Zum Briefing KI im Sport",
     "course_kick": "Neu · SSRC-Onlinekurs",
-    "course_p": "Ein fortgeschrittener Onlinekurs für Fitnesstrainer von Dr. Islam Mahmoud: animierte, vertonte Lektionen zu Anatomie und Kinesiologie, zweisprachige Notizen, Quellen und Tests.",
+    "course_p": "Ein fortgeschrittener Onlinekurs für Fitnesstrainer: animierte, vertonte Lektionen zu Anatomie und Kinesiologie, zweisprachige Notizen, Quellen und Tests.",
     "course_btn": "Zum Kurs", "course_free": "Lektion 1 kostenlos testen",
     "course_note": "Die Kursseite ist auf Englisch.",
     "how": "So entsteht jede Zusammenfassung",

@@ -17,7 +17,7 @@ def L(slug, title, minutes=0, video="", page=""):
 COURSE = {
     "id": "professional-fitness-trainer",  # must match COURSE_ID in wrangler.toml
     "title": "Professional Fitness Trainer",
-    "subtitle": "An advanced online course for fitness trainers, written by Dr. Islam Mahmoud. Animated lessons in English with subtitles and written notes in Arabic, English, French, Spanish or German, bilingual notes, references and assessments.",
+    "subtitle": "An advanced online course for fitness trainers. Animated lessons in English with subtitles and written notes in Arabic, English, French, Spanish or German, bilingual notes, references and assessments.",
     "price": "US$49",
     "price_note": "One-time payment. Lifetime access to every lesson and future updates.",
     "level": "Advanced",
