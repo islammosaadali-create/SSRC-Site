@@ -41,6 +41,7 @@ COURSE = {
             L("pft-l6", page="pft/m3-p6.html", minutes=9, title="Muscular system and movement production"),
             L("pft-l7", page="pft/m3-p7.html", minutes=8, title="Functional anatomy of the upper limb"),
             L("pft-l8", page="pft/m3-p8.html", minutes=10, title="Functional anatomy of the lower limb"),
+            L("pft-l9", page="pft/m3-p9.html", minutes=8, title="The spine and trunk muscles"),
         ]},
     ],
 }
