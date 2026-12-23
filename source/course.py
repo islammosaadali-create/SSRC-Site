@@ -45,6 +45,7 @@ COURSE = {
             L("pft-l8", page="pft/m3-p8.html", minutes=10, title="Functional anatomy of the lower limb"),
             L("pft-l9", page="pft/m3-p9.html", minutes=8, title="The spine and trunk muscles"),
             L("pft-l10", page="pft/m3-p10.html", minutes=8, title="Levers in human movement"),
+            L("pft-l11", page="pft/m3-p11.html", minutes=9, title="Applying it: analysing the squat"),
         ]},
     ],
 }
