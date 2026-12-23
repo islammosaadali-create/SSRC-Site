@@ -17,3 +17,10 @@ OPEN_PREVIEW = "1"
 STRIPE_PRICE_ID = ""
 # Sender for sign-in emails, on a domain verified in Resend.
 EMAIL_FROM = "SSRC <courses@ssrcenter.com>"
+
+# Branch preview builds (`wrangler preview`) need their own vars. Same safe values as production; no secrets here.
+[previews.vars]
+COURSE_ID = "professional-fitness-trainer"
+OPEN_PREVIEW = "1"
+STRIPE_PRICE_ID = ""
+EMAIL_FROM = "SSRC <courses@ssrcenter.com>"
