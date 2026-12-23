@@ -60,7 +60,7 @@ T = {
     "ai_p": "Machine learning is arriving in injury prediction, diagnosis, talent identification and concussion care. Our reading of the newest studies: impressive accuracy figures, but very little external validation so far. We track what is ready to use and what is still experimental.",
     "ai_btn": "Read the AI in sport briefing",
     "course_kick": "New · SSRC online course",
-    "course_p": "An advanced online course for fitness trainers by Dr. Islam Mahmoud: animated, narrated lessons on anatomy and kinesiology, bilingual notes, references and assessments.",
+    "course_p": "An advanced online course for fitness trainers: animated, narrated lessons on anatomy and kinesiology, bilingual notes, references and assessments.",
     "course_btn": "Discover the course", "course_free": "Try lesson 1 free",
     "course_note": "",
     "how": "How every summary is made",

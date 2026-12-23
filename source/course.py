@@ -17,13 +17,15 @@ def L(slug, title, minutes=0, video="", page=""):
 COURSE = {
     "id": "professional-fitness-trainer",  # must match COURSE_ID in wrangler.toml
     "title": "Professional Fitness Trainer",
-    "subtitle": "An advanced online course for fitness trainers, written by Dr. Islam Mahmoud. Animated lessons in English with subtitles and written notes in Arabic, English, French, Spanish or German, bilingual notes, references and assessments.",
+    "subtitle": "An advanced online course for fitness trainers. Animated lessons in English with subtitles and written notes in Arabic, English, French, Spanish or German, bilingual notes, references and assessments.",
     "price": "US$49",
     "price_note": "One-time payment. Lifetime access to every lesson and future updates.",
     "level": "Advanced",
     "duration": "Self-paced",
     "language": "EN video · 5 languages",
     "free_lesson": "pft/m3-p1.html",
+    # TEMPORARY open preview: True links every lesson from the course page. Keep in step with OPEN_PREVIEW in wrangler.toml.
+    "open_preview": True,
     "outcomes": [
         "Use anatomy and kinesiology to understand, select and coach exercises",
         "Describe body positions precisely with the anatomical position as the reference",
@@ -37,6 +39,12 @@ COURSE = {
             L("pft-l2", page="pft/m3-p2.html", minutes=8, title="Anatomical position and directional terms"),
             L("pft-l3", page="pft/m3-p3.html", minutes=8, title="Planes of motion and axes of rotation"),
             L("pft-l4", page="pft/m3-p4.html", minutes=10, title="Joint movements"),
+            L("pft-l5", page="pft/m3-p5.html", minutes=10, title="Skeletal system and joints"),
+            L("pft-l6", page="pft/m3-p6.html", minutes=9, title="Muscular system and movement production"),
+            L("pft-l7", page="pft/m3-p7.html", minutes=8, title="Functional anatomy of the upper limb"),
+            L("pft-l8", page="pft/m3-p8.html", minutes=10, title="Functional anatomy of the lower limb"),
+            L("pft-l9", page="pft/m3-p9.html", minutes=8, title="The spine and trunk muscles"),
+            L("pft-l10", page="pft/m3-p10.html", minutes=8, title="Levers in human movement"),
         ]},
     ],
 }

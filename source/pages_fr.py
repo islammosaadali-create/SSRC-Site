@@ -54,7 +54,7 @@ T = {
     "ai_p": "L'apprentissage automatique arrive dans la prédiction des blessures, le diagnostic, la détection des talents et la prise en charge des commotions. Notre lecture des études les plus récentes : des chiffres de précision impressionnants, mais très peu de validation externe à ce jour. Nous suivons ce qui est prêt à l'emploi et ce qui reste expérimental.",
     "ai_btn": "Lire le dossier IA et sport",
     "course_kick": "Nouveau · Formation en ligne SSRC",
-    "course_p": "Une formation en ligne avancée pour les entraîneurs de fitness, par le Dr Islam Mahmoud : leçons animées et commentées sur l'anatomie et la kinésiologie, notes bilingues, références et évaluations.",
+    "course_p": "Une formation en ligne avancée pour les entraîneurs de fitness : leçons animées et commentées sur l'anatomie et la kinésiologie, notes bilingues, références et évaluations.",
     "course_btn": "Découvrir la formation", "course_free": "Essayer la leçon 1 gratuitement",
     "course_note": "La page de la formation est en anglais.",
     "how": "Comment chaque synthèse est réalisée",
