@@ -94,6 +94,15 @@ const FREE = /^\/learn\/pft\/(m3-p1(\.html)?$|assets\/|audio\/m3-p1\/)/;
 
 async function learn(request, url, env) {
   if (FREE.test(url.pathname)) return env.ASSETS.fetch(request);
+  // Temporary open preview: OPEN_PREVIEW = "1" in wrangler.toml opens every lesson without sign-in.
+  // Set it back to "0" (and open_preview to False in source/course.py) to restore the paid gate.
+  if (env.OPEN_PREVIEW === "1") {
+    const res = await env.ASSETS.fetch(request);
+    const out = new Response(res.body, res);
+    out.headers.set("Cache-Control", "no-store");
+    out.headers.set("X-Robots-Tag", "noindex");
+    return out;
+  }
   const v = await unsign(env, readCookie(request, COOKIE));
   const [kind, , exp] = (v || "").split("|");
   if (kind !== "access" || Date.now() > Number(exp)) return redirect(url, "/course-access.html?m=signin");

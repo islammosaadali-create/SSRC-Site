@@ -297,14 +297,14 @@ NOINDEX = '<meta name="robots" content="noindex">\n'
 def lhref(l):
     return l["page"] or f'{l["slug"]}.html'
 
-def course_outline(link=False):
+def course_outline(link=False, pre=""):
     out = []
     for m in COURSE["modules"]:
         items = ""
         for l in m["lessons"]:
             t = E(l["title"])
             if link:
-                t = f'<a href="{lhref(l)}">{t}</a>'
+                t = f'<a href="{pre}{lhref(l)}">{t}</a>'
             mins = f' <span>{l["minutes"]} min</span>' if l["minutes"] else ""
             items += f"<li>{t}{mins}</li>"
         out.append(f'<div class="mod"><h3>{E(m["title"])}</h3><ol>{items}</ol></div>')
@@ -312,6 +312,8 @@ def course_outline(link=False):
 
 def build_course():
     c = COURSE
+    prev = c.get("open_preview", False)
+    prev_note = '<p class="note"><b>Open preview:</b> every lesson is open for now. Click a lesson to start.</p>' if prev else ""
     buy = f"""<div class="buy"><p class="price">{E(c['price'])}</p><p class="pnote">{E(c['price_note'])}</p>
 <form method="post" action="/api/checkout"><button class="btn" type="submit">Enrol now</button></form>
 <p class="pnote"><a href="learn/{c['free_lesson']}">Try lesson 1 free →</a></p>
@@ -324,7 +326,7 @@ def build_course():
 </div></section>
 <section class="wrap sec narrow"><h2>What you will learn</h2><ul class="find">{"".join(f"<li>{E(o)}</li>" for o in c['outcomes'])}</ul>
 <div class="stats"><div><b>{E(c['level'])}</b><span>Level</span></div><div><b>{E(c['duration'])}</b><span>Format</span></div><div><b>{E(c['language'])}</b><span>Language</span></div></div></section>
-<section class="band alt"><div class="wrap sec narrow"><h2>Course outline</h2><div class="outline">{course_outline()}</div></div></section>
+<section class="band alt"><div class="wrap sec narrow"><h2>Course outline</h2>{prev_note}<div class="outline">{course_outline(prev, "learn/")}</div></div></section>
 <section class="wrap sec narrow"><h2>How it works</h2><ol class="steps">
 <li><b>Enrol</b><span>Pay once through Stripe's secure checkout.</span></li>
 <li><b>Start straight away</b><span>You are taken to the course as soon as payment goes through.</span></li>

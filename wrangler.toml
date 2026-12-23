@@ -10,6 +10,9 @@ run_worker_first = ["/api/*", "/learn", "/learn/*"]
 
 [vars]
 COURSE_ID = "professional-fitness-trainer"
+# TEMPORARY: "1" opens every lesson without sign-in or payment, for the final review.
+# Set to "0" (and open_preview to False in source/course.py) to put the paid gate back.
+OPEN_PREVIEW = "1"
 # The Stripe Price to charge, from Stripe Dashboard > Product catalog > your course > Pricing (price_...).
 STRIPE_PRICE_ID = ""
 # Sender for sign-in emails, on a domain verified in Resend.

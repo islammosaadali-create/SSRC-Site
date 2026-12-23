@@ -24,6 +24,8 @@ COURSE = {
     "duration": "Self-paced",
     "language": "EN video · 5 languages",
     "free_lesson": "pft/m3-p1.html",
+    # TEMPORARY open preview: True links every lesson from the course page. Keep in step with OPEN_PREVIEW in wrangler.toml.
+    "open_preview": True,
     "outcomes": [
         "Use anatomy and kinesiology to understand, select and coach exercises",
         "Describe body positions precisely with the anatomical position as the reference",
@@ -42,6 +44,7 @@ COURSE = {
             L("pft-l7", page="pft/m3-p7.html", minutes=8, title="Functional anatomy of the upper limb"),
             L("pft-l8", page="pft/m3-p8.html", minutes=10, title="Functional anatomy of the lower limb"),
             L("pft-l9", page="pft/m3-p9.html", minutes=8, title="The spine and trunk muscles"),
+            L("pft-l10", page="pft/m3-p10.html", minutes=8, title="Levers in human movement"),
         ]},
     ],
 }
