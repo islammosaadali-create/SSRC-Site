@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Applying It: Analysing the Squat | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · التشريح وعلم الحركة · الدرس 11</span><span class="en">Professional Fitness Trainer · Anatomy &amp; Kinesiology · Lesson 11</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">تطبيق عملي: تحليل تمرين القرفصاء</span><span class="en">Applying It: Analysing the Squat</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2.5 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2.5 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">تطبيق عملي: تحليل تمرين القرفصاء (Squat)</span><span class="en">Applying it: analysing the squat</span></h2>
+    <p class="ar">لنطبق ما تعلمناه على تمرين <b>القرفصاء (Squat)</b>. أثناء <b>مرحلة النزول</b> تحدث ثلاث حركات رئيسية: <b>ثني الورك (Hip flexion)</b>، و<b>ثني الركبة (Knee flexion)</b>، و<b>الثني الظهري للكاحل (Ankle dorsiflexion)</b>. وتحدث هذه الحركات بصورة رئيسية في <b>المستوى السهمي (Sagittal plane)</b>.</p>
+    <p class="en">Let’s apply what we have learned to the <b>squat</b>. During the <b>descent</b>, three main movements happen: <b>hip flexion</b>, <b>knee flexion</b> and <b>ankle dorsiflexion</b>. These movements happen mainly in the <b>sagittal plane</b>.</p>
+    <p class="ar">خلال النزول تعمل <b>العضلات الباسطة للورك والركبة</b> على التحكم في سرعة النزول، إذ تنتج القوة أثناء استطالتها، وهو ما يعرف بـ<b>الانقباض العضلي اللامركزي (Eccentric contraction)</b>. أما في <b>مرحلة الصعود</b> فيحدث مد في مفصلي الورك والركبة، ويتحرك الكاحل في اتجاه <b>الثني الأخمصي (Plantar flexion)</b> نحو وضع الوقوف.</p>
+    <p class="en">During the descent, the <b>hip and knee extensors</b> control its speed by producing force while they lengthen, which is called an <b>eccentric contraction</b>. During the <b>ascent</b>, the hip and knee extend, and the ankle moves toward <b>plantar flexion</b> as you return to standing.</p>
+    <p class="ar">تعمل <b>العضلة الألوية الكبرى (Gluteus maximus)</b> و<b>العضلة رباعية الرؤوس الفخذية (Quadriceps femoris)</b> على إنتاج القوة اللازمة لرفع الجسم والمقاومة الخارجية. وتساهم <b>عضلات الجذع</b> في الحفاظ على استقرار العمود الفقري، بينما تساهم <b>عضلات الورك والقدم</b> في التحكم في اتجاه الحركة وتوازن الجسم. وبهذا نكون قد حللنا تمرينًا واحدًا من خلال العظام والمفاصل والعضلات والمستويات الحركية والأدوار الوظيفية للعضلات.</p>
+    <p class="en">The <b>gluteus maximus</b> and the <b>quadriceps femoris</b> produce the force needed to lift the body and the external resistance. The <b>trunk muscles</b> help keep the spine stable, while the <b>hip and foot muscles</b> help control the direction of movement and balance. We have now analysed one exercise through its bones, joints, muscles, planes of motion and the functional roles of the muscles.</p>
+    <p class="ar">قيمة المعرفة التشريحية تظهر في قدرتك على تطبيقها داخل العملية التدريبية. فعندما تشاهد أي تمرين، اطرح على نفسك <b>خمسة أسئلة</b>: ما المفاصل المشاركة في الحركة؟ ما الحركة التي تحدث عند كل مفصل؟ في أي مستوى حركي تحدث؟ ما العضلات المسؤولة عن إنتاج الحركة والتحكم فيها وتثبيت الجسم؟ وكيف يؤثر اتجاه المقاومة وموضعها في المتطلبات العضلية للتمرين؟ فالمدرب المحترف يعرف كيف يؤدى التمرين، ويفهم لماذا يؤدى، وماذا يحدث داخل الجسم أثناء أدائه.</p>
+    <p class="en">The value of anatomical knowledge shows in your ability to apply it in training. Whenever you watch an exercise, ask yourself <b>five questions</b>: Which joints are involved? What movement happens at each joint? In which plane of motion? Which muscles produce the movement, control it and stabilize the body? And how do the direction and position of the resistance affect the muscular demands? A professional coach knows how an exercise is performed, understands why, and knows what happens inside the body while it is performed.</p>
+    <p class="ar"><b>ملاحظة مهمة للمدرب:</b> طبق الأسئلة الخمسة على القرفصاء نفسه مع تغيير المقاومة. في <b>Front squat</b> تكون المقاومة أمام الجسم فيبقى الجذع أكثر استقامة ويزيد العبء على الركبة، وفي <b>Back squat</b> تكون خلف الرقبة فيميل الجذع أكثر ويزيد العبء على الورك. التمرين واحد، لكن موضع المقاومة يغير المتطلبات العضلية.</p>
+    <p class="en"><b>A key point for coaches:</b> apply the five questions to the same squat while changing the resistance. In a <b>front squat</b> the load sits in front of the body, so the trunk stays more upright and the knee works harder; in a <b>back squat</b> it sits behind the neck, so the trunk leans more and the hip works harder. Same exercise, but the position of the load changes the muscular demands.</p>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>النزول في القرفصاء: ثني الورك والركبة وثني ظهري للكاحل، في المستوى السهمي.</li><li>باسطات الورك والركبة تتحكم في سرعة النزول بانقباض لامركزي.</li><li>الصعود: مد الورك والركبة، والكاحل نحو الثني الأخمصي، بقوة الألوية الكبرى ورباعية الرؤوس.</li><li>الجذع يثبت العمود الفقري، والورك والقدم يتحكمان في الاتجاه والتوازن.</li><li>حلل أي تمرين بالأسئلة الخمسة: المفاصل، الحركة، المستوى، العضلات، المقاومة.</li></ul>
+      <ul class="en"><li>Squat descent: hip flexion, knee flexion and ankle dorsiflexion, in the sagittal plane.</li><li>The hip and knee extensors control the descent with an eccentric contraction.</li><li>Ascent: hip and knee extension, ankle toward plantar flexion, powered by the gluteus maximus and quadriceps.</li><li>The trunk stabilizes the spine; the hip and foot control direction and balance.</li><li>Analyse any exercise with the five questions: joints, movement, plane, muscles, resistance.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/7</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">اختر تمرينًا من برنامجك غير القرفصاء (مثل Lunge أو Push-up أو Romanian deadlift) وحلله بالأسئلة الخمسة: المفاصل المشاركة، والحركة عند كل مفصل، والمستوى الحركي، والعضلات التي تنتج الحركة وتتحكم فيها وتثبت الجسم، وتأثير اتجاه المقاومة وموضعها. ثم اقترح تعديلًا واحدًا يناسب متدربًا مبتدئًا.</span><span class="en">Pick an exercise from your programs other than the squat (for example a lunge, a push-up or a Romanian deadlift) and analyse it with the five questions: the joints involved, the movement at each joint, the plane of motion, the muscles that produce, control and stabilize, and the effect of the direction and position of the resistance. Then suggest one modification for a beginner client.</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Schoenfeld BJ. Squatting kinematics and kinetics and their application to exercise performance. <i>J Strength Cond Res</i>. 2010;24(12):3497-3506. <a href="https://pubmed.ncbi.nlm.nih.gov/20182386/">PubMed</a></li>
+      <li>Haff GG, Triplett NT, eds. <i>Essentials of Strength Training and Conditioning</i>. 4th ed. Champaign, IL: Human Kinetics; 2016.</li>
+      <li>Neumann DA. <i>Kinesiology of the Musculoskeletal System: Foundations for Rehabilitation</i>. 3rd ed. St. Louis: Elsevier; 2017. ISBN 978-0-323-28753-1.</li>
+      <li>OpenStax. <i>Anatomy and Physiology</i>. 2nd ed. Section 9.5: Types of body movements. Rice University; 2022 (CC BY 4.0). <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements">openstax.org</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="m3-p10.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق: الروافع في جسم الإنسان</span><span class="en">← Previous: levers in human movement</span></a><span></span>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c};paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CH=(t,x,y,c,d,s=4.2)=>{const w=t.length*s*.53+6.5;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- lesson 5: AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/m3-p11/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const VH=(n,side)=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true" style="width:50%;left:${side?'50%':'0'}"></video>`;
+const CLT='transform:translateY(-10%) scale(.85)';
+const VDC=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true" style="${CLT}"></video>`;
+const BM='#d9b48a';
+const LEV=(fx,Fx,Rx,Fdn,d=0)=>`<line x1="20" y1="46" x2="140" y2="46" style="stroke:${BM};stroke-width:2.4"/>`+F(d,`<path d="M${fx-5} 56L${fx} 47.5L${fx+5} 56Z" style="fill:${LI}"/>`+TX('Fulcrum',fx,63,4.2,LI,'middle',800))
+ +F(d+.8,(Fdn?ARW(Fx,24,Fx,44,CO,1.2)+TX('Force',Fx,20,4.2,CO,'middle',800):ARW(Fx,68,Fx,48,CO,1.2)+TX('Force',Fx,73.5,4.2,CO,'middle',800)))
+ +F(d+1.6,`<rect x="${Rx-6}" y="35.5" width="12" height="9.4" rx="1" style="fill:${BL}"/>`+ARW(Rx,22,Rx,33,BL,1.2)+TX('Resistance',Rx,18,4.2,BL,'middle',800));
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+const QS=['1  Which joints?','2  Which movement at each joint?','3  Which plane?','4  Which muscles move, control, stabilize?','5  Resistance: direction and position?'];
+const QL=k=>SV(TX('5 questions',4,15,6.4,LI,'start',800)+(k?'':LB('to ask about any exercise',4,22,'#fff',.4,4.2,'start',600))+QS.slice(0,k).map((q,i)=>CH(q,4,27+i*9,i==k-1?LI:'#8a93c8',i==k-1?.2:0,3.8)).join(''));
+window.LESSON={
+id:'m3-p11',
+scenes:[
+ {dur:9.3,cap:L2("وَالْآنَ، بَعْدَ أَنْ تَعَرَّفْنَا إِلَى الْمَفَاهِيمِ الْأَسَاسِيَّةِ لِلتَّشْرِيحِ وَعِلْمِ الْحَرَكَةِ، دَعُونَا نُطَبِّقُ هَذِهِ الْمَعْرِفَةَ عَلَى أَحَدِ أَشْهَرِ التَّمْرِينَاتِ الرِّيَاضِيَّةِ.","Now that we have covered the basic concepts of anatomy and kinesiology, let's apply this knowledge to one of the best-known exercises."),art:l=>IM('6pro')+SV(`${TX('Putting it into practice',4,16,6.4,LI,'start',800)}${LB('anatomy and kinesiology, applied',4,24,'#fff',1,4.2,'start',600)}`)},
+ {dur:2.7,cap:L2("تَمْرِينِ الْقُرْفُصَاءِ.","The squat."),art:l=>VD('1squat')+SV(`${TX('The squat',6,22,9,LI,'start',800)}`)},
+ {dur:4.5,cap:L2("أَثْنَاءَ مَرْحَلَةِ النُّزُولِ، تَحْدُثُ ثَلَاثُ حَرَكَاتٍ رَئِيسِيَّةٍ.","During the descent, three main movements happen."),art:l=>IM('2bottom')+SV(`${TX('Descent',4,16,7,LI,'start',800)}${LB('3 main movements',4,24,'#fff',.4,4.6,'start',600)}`)},
+ {dur:2.5,cap:L2("ثَنْيُ مَفْصِلِ الْوَرِكِ.","Hip flexion."),art:l=>IM('2bottom')+SV(`${TX('Descent',4,16,5.6,'#fff','start',700)}${RING(88,51,LI,.2)}${CH('Hip flexion',4,34,LI,.2)}`)},
+ {dur:2.4,cap:L2("وَثَنْيُ مَفْصِلِ الرُّكْبَةِ.","Knee flexion."),art:l=>IM('2bottom')+SV(`${TX('Descent',4,16,5.6,'#fff','start',700)}${RING(88,51,'#8a93c8',0)}${CH('Hip flexion',4,34,'#8a93c8',0)}${RING(64,55,LI,.2)}${CH('Knee flexion',4,43,LI,.2)}`)},
+ {dur:3.3,cap:L2("وَالثَّنْيُ الظَّهْرِيُّ لِمَفْصِلِ الْكَاحِلِ.","And ankle dorsiflexion."),art:l=>IM('2bottom')+SV(`${TX('Descent',4,16,5.6,'#fff','start',700)}${RING(88,51,'#8a93c8',0)}${CH('Hip flexion',4,34,'#8a93c8',0)}${RING(64,55,'#8a93c8',0)}${CH('Knee flexion',4,43,'#8a93c8',0)}${RING(80,75,LI,.2,3.4)}${CH('Ankle dorsiflexion',4,52,LI,.2)}`)},
+ {dur:4.6,cap:L2("وَتَحْدُثُ هَذِهِ الْحَرَكَاتُ بِصُورَةٍ رَئِيسِيَّةٍ فِي الْمُسْتَوَى السَّهْمِيِّ.","These movements happen mainly in the sagittal plane."),art:l=>IM('5plane')+SV(`${LN(104,43,96,46,LI,.3)}${LB('Sagittal plane',106,44,LI,.3,6)}${LB('flexion and extension',106,51,'#fff',1,4,'start',600)}`)},
+ {dur:8.3,cap:L2("وَخِلَالَ هَذِهِ الْمَرْحَلَةِ، تَعْمَلُ الْعَضَلَاتُ الْبَاسِطَةُ لِلْوَرِكِ وَالرُّكْبَةِ عَلَى التَّحَكُّمِ فِي سُرْعَةِ النُّزُولِ، مِنْ خِلَالِ إِنْتَاجِ الْقُوَّةِ أَثْنَاءَ اسْتِطَالَتِهَا.","During this phase, the hip and knee extensors control the speed of the descent by producing force while they lengthen."),art:l=>VD('1squat')+SV(`${TX('Hip and knee extensors',4,16,5.6,LI,'start',800)}${LB('control the speed of descent',4,23,'#fff',.6,4,'start',600)}
+  ${CH('producing force',4,36,CO,2.4)}${CH('while lengthening',4,45,BL,4.4)}${F(4.4,ARW(60,30,60,50,BL,1.2))}`)},
+ {dur:4.5,cap:L2("وَهُوَ مَا يُعْرَفُ بِالِانْقِبَاضِ الْعَضَلِيِّ اللَّامَرْكَزِيِّ.","This is known as an eccentric muscle contraction."),art:l=>SV(`${TX('Eccentric contraction',80,14,6.6,LI,'middle',800)}${LB('force produced while the muscle lengthens',80,21,'#fff',.4,4,'middle',600)}
+  <g data-t="|0:0,0 2.4:-9,0 3.4:-9,0 4:0,0 @4"><rect x="34" y="36" width="12" height="12" rx="2" style="fill:${BM}"/></g>
+  <g data-t="|0:0,0 2.4:9,0 3.4:9,0 4:0,0 @4"><rect x="114" y="36" width="12" height="12" rx="2" style="fill:${BM}"/></g>
+  <ellipse cx="80" cy="42" data-at="rx,ry|0:30,7 2.4:39,4.6 3.4:39,4.6 4:30,7 @4" style="fill:#c8463a;stroke:#ff8a75;stroke-width:.5"/>
+  ${F(1,ARW(60,56,46,56,BL,1)+ARW(100,56,114,56,BL,1)+TX('lengthening',80,57.5,4,BL,'middle',700))}
+  ${F(2.4,ARW(50,66,64,66,CO,1)+ARW(110,66,96,66,CO,1)+TX('force',80,67.5,4,CO,'middle',700))}`)},
+ {dur:8.4,cap:L2("أَمَّا أَثْنَاءَ مَرْحَلَةِ الصُّعُودِ، فَيَحْدُثُ مَدٌّ فِي مَفْصِلَيِ الْوَرِكِ وَالرُّكْبَةِ، وَيَتَحَرَّكُ الْكَاحِلُ فِي اتِّجَاهِ الثَّنْيِ الْأَخْمَصِيِّ نَحْوَ وَضْعِ الْوُقُوفِ.","During the ascent, the hip and knee extend, and the ankle moves toward plantar flexion as you return to standing."),art:l=>VD('2rise')+SV(`${TX('Ascent',108,36,7,LI,'start',800)}${CH('Hip extension',108,47,LI,.6,3.8)}${CH('Knee extension',108,56,LI,1.8,3.8)}${CH('Ankle to plantar flexion',108,65,LI,3.2,3.5)}`)},
+ {dur:8.5,cap:L2("وَتَعْمَلُ الْعَضَلَةُ الْأَلَوِيَّةُ الْكُبْرَى، وَالْعَضَلَةُ رُبَاعِيَّةُ الرُّؤُوسِ الْفَخِذِيَّةُ، عَلَى إِنْتَاجِ الْقُوَّةِ اللَّازِمَةِ لِرَفْعِ الْجِسْمِ وَالْمُقَاوَمَةِ الْخَارِجِيَّةِ.","The gluteus maximus and the quadriceps femoris produce the force needed to lift the body and the external resistance."),art:l=>IM('2bottom')+SV(`${TX('The prime movers',4,16,6,LI,'start',800)}${LB('lift the body and the load',4,23,'#fff',.4,4,'start',600)}
+  ${LN(112,44,98,52,OR,.6)}${LB('Gluteus maximus',114,45,OR,.6,4.4)}${LB('hip extension',114,50.5,'#fff',1,3.4,'start',600)}
+  ${LN(112,62,82,56,OR,3)}${LB('Quadriceps femoris',114,63,OR,3,4.2)}${LB('knee extension',114,68.5,'#fff',3.4,3.4,'start',600)}`)},
+ {dur:9.3,cap:L2("وَتُسَاهِمُ عَضَلَاتُ الْجِذْعِ فِي الْحِفَاظِ عَلَى اسْتِقْرَارِ الْعَمُودِ الْفِقَرِيِّ، بَيْنَمَا تُسَاهِمُ عَضَلَاتُ الْوَرِكِ وَالْقَدَمِ فِي التَّحَكُّمِ فِي اتِّجَاهِ الْحَرَكَةِ وَتَوَازُنِ الْجِسْمِ.","The trunk muscles help keep the spine stable, while the hip and foot muscles help control the direction of movement and the body's balance."),art:l=>IM('4stab')+SV(`${LN(104,14,84,12,BL,.4)}${LB('Trunk muscles',106,15,BL,.4,4.6)}${LB('spine stability',106,20.5,'#fff',.8,3.4,'start',600)}
+  ${LN(104,31,78,25,YE,3.6)}${LB('Hip muscles',106,32,YE,3.6,4.6)}${LB('direction of movement',106,37.5,'#fff',4,3.4,'start',600)}
+  ${LN(104,62,93,74,GR,5.6)}${LB('Foot muscles',106,63,GR,5.6,4.6)}${LB('balance',106,68.5,'#fff',6,3.4,'start',600)}`)},
+ {dur:10.2,cap:L2("وَهَكَذَا، نَكُونُ قَدْ حَلَّلْنَا تَمْرِينًا وَاحِدًا مِنْ خِلَالِ الْعِظَامِ، وَالْمَفَاصِلِ، وَالْعَضَلَاتِ، وَالْمُسْتَوَيَاتِ الْحَرَكِيَّةِ، وَالْأَدْوَارِ الْوَظِيفِيَّةِ لِلْعَضَلَاتِ.","And so, we have analysed one exercise through its bones, joints, muscles, planes of motion, and the functional roles of the muscles."),art:l=>VD('3front')+SV(`${TX('Analysed through',102,16,5.4,LI,'start',800)}${CH('Bones',102,27,'#fff',.4,4)}${CH('Joints',102,35,'#fff',1.8,4)}${CH('Muscles',102,43,'#fff',3.2,4)}${CH('Planes of motion',102,51,'#fff',4.6,4)}${CH('Functional roles',102,59,LI,6,4)}`)},
+ {dur:8.5,cap:L2("فِي نِهَايَةِ هَذِهِ الرِّحْلَةِ، عَلَيْكَ أَنْ تُدْرِكَ أَنَّ قِيمَةَ الْمَعْرِفَةِ التَّشْرِيحِيَّةِ تَظْهَرُ فِي قُدْرَتِكَ عَلَى تَطْبِيقِهَا دَاخِلَ الْعَمَلِيَّةِ التَّدْرِيبِيَّةِ.","At the end of this journey, remember that the value of anatomical knowledge shows in your ability to apply it in training."),art:l=>IM('6pro')+SV(`${TX('Knowledge',4,22,7,'#fff','start',800)}${LB('is worth what you apply',4,30,LI,1.2,4.6)}${LB('in training',4,36,LI,1.6,4.6)}`)},
+ {dur:5.7,cap:L2("فَعِنْدَمَا تُشَاهِدُ أَيَّ تَمْرِينٍ رِيَاضِيٍّ، حَاوِلْ أَنْ تَطْرَحَ عَلَى نَفْسِكَ خَمْسَةَ أَسْئِلَةٍ.","Whenever you watch an exercise, try to ask yourself five questions."),art:l=>IM('6pro')+QL(0)},
+ {dur:4.8,cap:L2("أَوَّلًا، مَا الْمَفَاصِلُ الْمُشَارِكَةُ فِي الْحَرَكَةِ؟","First, which joints are involved in the movement?"),art:l=>IM('6pro')+QL(1)},
+ {dur:4.7,cap:L2("ثَانِيًا، مَا الْحَرَكَةُ الَّتِي تَحْدُثُ عِنْدَ كُلِّ مَفْصِلٍ؟","Second, what movement happens at each joint?"),art:l=>IM('6pro')+QL(2)},
+ {dur:5.2,cap:L2("ثَالِثًا، فِي أَيِّ مُسْتَوًى حَرَكِيٍّ تَحْدُثُ هَذِهِ الْحَرَكَةُ؟","Third, in which plane of motion does this movement happen?"),art:l=>IM('6pro')+QL(3)},
+ {dur:6.8,cap:L2("رَابِعًا، مَا الْعَضَلَاتُ الْمَسْؤُولَةُ عَنْ إِنْتَاجِ الْحَرَكَةِ وَالتَّحَكُّمِ فِيهَا وَتَثْبِيتِ الْجِسْمِ؟","Fourth, which muscles produce the movement, control it, and stabilize the body?"),art:l=>IM('6pro')+QL(4)},
+ {dur:7.8,cap:L2("خَامِسًا، كَيْفَ يُؤَثِّرُ اتِّجَاهُ الْمُقَاوَمَةِ وَمَوْضِعُهَا فِي الْمُتَطَلَّبَاتِ الْعَضَلِيَّةِ لِلتَّمْرِينِ؟","Fifth, how do the direction and position of the resistance affect the muscular demands of the exercise?"),art:l=>IM('6pro')+QL(5)},
+ {dur:9.9,cap:L2("عِنْدَمَا تَسْتَطِيعُ الْإِجَابَةَ عَنْ هَذِهِ الْأَسْئِلَةِ، سَتَكُونُ أَكْثَرَ قُدْرَةً عَلَى تَحْلِيلِ الْأَدَاءِ، وَاخْتِيَارِ التَّمْرِينَاتِ الْمُنَاسِبَةِ، وَتَعْدِيلِهَا وَفْقًا لِاحْتِيَاجَاتِ كُلِّ مُتَدَرِّبٍ.","When you can answer these questions, you will be better able to analyse performance, choose the right exercises, and adapt them to each client's needs."),art:l=>VD('3front')+SV(`${TX('Then you can',98,16,5.4,LI,'start',800)}${CH('Analyse performance',98,27,LI,.8,3.8)}${CH('Choose the right exercises',98,36,LI,3,3.8)}${CH('Adapt to each client',98,45,LI,5.6,3.8)}`)},
+ {dur:10.6,cap:L2("فَالْمُدَرِّبُ الْمُحْتَرِفُ يَعْرِفُ كَيْفَ يُؤَدَّى التَّمْرِينُ، وَيَفْهَمُ لِمَاذَا يُؤَدَّى، وَمَاذَا يَحْدُثُ دَاخِلَ الْجِسْمِ أَثْنَاءَ أَدَائِهِ.","A professional coach knows how an exercise is performed, understands why it is performed, and what happens inside the body while it is performed."),art:l=>IM('6pro')+SV(`${TX('A professional coach',4,16,6,LI,'start',800)}${CH('knows HOW',4,28,'#fff',.8)}${CH('understands WHY',4,37,'#fff',3.4)}${CH('sees what happens INSIDE',4,46,LI,6)}`)},
+ {dur:5.1,cap:L2("فَفَهْمُ الْحَرَكَةِ هُوَ الْخُطْوَةُ الْأُولَى نَحْوَ تَطْوِيرِهَا.","Understanding movement is the first step toward improving it."),art:l=>VD('1squat')+SV(`${TX('Understand movement',4,40,5.6,LI,'start',800)}${LB('to improve it',4,48,'#fff',1,5,'start',700)}`)},
+],
+quiz:[
+{q:L2("ما الحركات الثلاث الرئيسية أثناء النزول في القرفصاء؟","What are the three main movements during the squat descent?"),o:[L2("ثني الورك وثني الركبة والثني الظهري للكاحل","Hip flexion, knee flexion and ankle dorsiflexion"),L2("مد الورك ومد الركبة والثني الأخمصي","Hip extension, knee extension and plantar flexion"),L2("تبعيد الورك وتدوير الركبة وقلب القدم","Hip abduction, knee rotation and foot inversion"),L2("ثني الجذع فقط","Trunk flexion only")],a:0,w:L2("أثناء النزول ينثني الورك والركبة، ويحدث ثني ظهري في الكاحل.","During the descent the hip and knee flex and the ankle dorsiflexes.")},
+{q:L2("في أي مستوى تحدث حركات القرفصاء بصورة رئيسية؟","In which plane do the squat movements mainly happen?"),o:[L2("المستوى الجبهي","Frontal plane"),L2("المستوى السهمي","Sagittal plane"),L2("المستوى الأفقي","Transverse plane"),L2("لا يوجد مستوى","No plane")],a:1,w:L2("الثني والمد في الورك والركبة والكاحل تحدث في المستوى السهمي.","Flexion and extension at the hip, knee and ankle happen in the sagittal plane.")},
+{q:L2("ما دور باسطات الورك والركبة أثناء النزول؟","What do the hip and knee extensors do during the descent?"),o:[L2("ترتخي تمامًا","They relax completely"),L2("تتحكم في سرعة النزول وهي تستطيل","They control the speed of descent while lengthening"),L2("تدفع الجسم لأعلى","They push the body up"),L2("تدير الركبة للداخل","They rotate the knee inward")],a:1,w:L2("تنتج الباسطات قوة وهي تستطيل لتتحكم في سرعة النزول.","The extensors produce force while lengthening to control the descent.")},
+{q:L2("ما اسم الانقباض الذي تنتج فيه العضلة قوة وهي تستطيل؟","What is a contraction called when a muscle produces force while lengthening?"),o:[L2("مركزي","Concentric"),L2("ثابت","Isometric"),L2("لامركزي","Eccentric"),L2("انعكاسي","Reflex")],a:2,w:L2("الانقباض اللامركزي: قوة مع استطالة العضلة، كما في نزول القرفصاء.","Eccentric: force while the muscle lengthens, as in the squat descent.")},
+{q:L2("ماذا يحدث في الكاحل أثناء الصعود؟","What happens at the ankle during the ascent?"),o:[L2("يتحرك في اتجاه الثني الأخمصي","It moves toward plantar flexion"),L2("يزداد الثني الظهري","Dorsiflexion increases"),L2("يدور للداخل","It rotates inward"),L2("لا يتحرك","It does not move")],a:0,w:L2("في الصعود يعود الكاحل نحو الثني الأخمصي مع الوقوف.","On the way up the ankle moves back toward plantar flexion as you stand.")},
+{q:L2("ما العضلتان الرئيسيتان في رفع الجسم أثناء الصعود؟","Which two muscles mainly lift the body during the ascent?"),o:[L2("ذات الرأسين والمثلثية","Biceps and deltoid"),L2("الألوية الكبرى ورباعية الرؤوس الفخذية","Gluteus maximus and quadriceps femoris"),L2("الظنبوبية الأمامية والشظوية","Tibialis anterior and fibularis"),L2("الصدرية والظهرية العريضة","Pectoralis and latissimus dorsi")],a:1,w:L2("الألوية الكبرى تمد الورك، ورباعية الرؤوس تمد الركبة، فترفعان الجسم والمقاومة.","The gluteus maximus extends the hip and the quadriceps extends the knee, lifting the body and load.")},
+{q:L2("ما دور عضلات الجذع في القرفصاء؟","What is the role of the trunk muscles in the squat?"),o:[L2("إنتاج القوة الرئيسية للصعود","Producing the main force to stand up"),L2("الحفاظ على استقرار العمود الفقري","Keeping the spine stable"),L2("ثني الكاحل","Flexing the ankle"),L2("لا دور لها","They have no role")],a:1,w:L2("عضلات الجذع تثبت العمود الفقري، وعضلات الورك والقدم تتحكم في الاتجاه والتوازن.","Trunk muscles stabilize the spine; hip and foot muscles control direction and balance.")},
+{q:L2("أي سؤال من الأسئلة الخمسة يتعلق بالمقاومة؟","Which of the five questions is about the resistance?"),o:[L2("الأول","The first"),L2("الثاني","The second"),L2("الثالث","The third"),L2("الخامس","The fifth")],a:3,w:L2("السؤال الخامس: كيف يؤثر اتجاه المقاومة وموضعها في المتطلبات العضلية للتمرين.","The fifth: how the direction and position of the resistance affect the muscular demands.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("النزول في القرفصاء","Squat descent"),c:0},{t:L2("الصعود في القرفصاء","Squat ascent"),c:1},{t:L2("الألوية الكبرى ورباعية الرؤوس","Gluteus maximus and quadriceps"),c:2},{t:L2("عضلات الجذع","Trunk muscles"),c:3},{t:L2("عضلات الورك والقدم","Hip and foot muscles"),c:4}],right:[L2("استقرار العمود الفقري","Spine stability"),L2("انقباض لامركزي يتحكم في السرعة","Eccentric control of speed"),L2("اتجاه الحركة والتوازن","Direction and balance"),L2("القوة اللازمة لرفع الجسم","Force to lift the body"),L2("مد الورك والركبة","Hip and knee extension")],order:[3, 0, 4, 2, 1],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("النزول","Descent"),b:L2("ثني الورك، وثني الركبة، والثني الظهري للكاحل، في المستوى السهمي.","Hip flexion, knee flexion and ankle dorsiflexion, in the sagittal plane.")},{f:L2("الانقباض اللامركزي","Eccentric contraction"),b:L2("العضلة تنتج قوة وهي تستطيل. باسطات الورك والركبة تتحكم في سرعة النزول.","The muscle produces force while lengthening. Hip and knee extensors control the descent.")},{f:L2("الصعود","Ascent"),b:L2("مد الورك والركبة، والكاحل نحو الثني الأخمصي. الألوية الكبرى ورباعية الرؤوس تنتجان القوة.","Hip and knee extend, ankle toward plantar flexion. Gluteus maximus and quadriceps produce the force.")},{f:L2("المثبتات","Stabilizers"),b:L2("الجذع يثبت العمود الفقري، والورك والقدم يتحكمان في اتجاه الحركة والتوازن.","The trunk stabilizes the spine; the hip and foot control direction and balance.")},{f:L2("الأسئلة الخمسة (1 إلى 3)","The five questions (1 to 3)"),b:L2("ما المفاصل المشاركة؟ ما الحركة عند كل مفصل؟ في أي مستوى تحدث؟","Which joints are involved? What movement at each joint? In which plane?")},{f:L2("الأسئلة الخمسة (4 و5)","The five questions (4 and 5)"),b:L2("ما العضلات التي تنتج الحركة وتتحكم فيها وتثبت الجسم؟ كيف يؤثر اتجاه المقاومة وموضعها؟","Which muscles produce, control and stabilize? How do the direction and position of the resistance matter?")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>
