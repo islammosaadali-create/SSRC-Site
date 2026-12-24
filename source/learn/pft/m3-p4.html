@@ -194,12 +194,21 @@ const FORE=(rad,hs)=>`<path d="M68 6Q80 2 92 6L90 11Q80 9 70 11Z" class="bone2"/
   <path d="M74.5 69V76M78.5 69V77.5M82.5 69V77M86 69V75" class="lb" style="stroke-width:2.2"/><path d="M72.5 62L66.5 68" class="lb" style="stroke-width:2.6"/>
   <g class="fn" style="opacity:0"><path d="M74.5 69.4h2M78.5 69.4h2M82.5 69.4h2" style="stroke:#0a1a7a;stroke-width:.6"/></g></g>
  ${TX('Radius',70,48,4,CO,'end',700)}${TX('Ulna',90,32,4,'#fff','start',700)}`;
+/* ---- 3D image scenes: extra helpers (the rest are defined above) ---- */
+const YE='#ffd84d';
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const VD=n=>`<video class="bgv" src="media/${n}.mp4" poster="media/${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="media/${n}.jpg" alt="" aria-hidden="true">`;
+const DASH=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5;stroke-dasharray:1.6 1.2"/>`);
+const CARC=(x1,y1,r,x2,y2,c,sw,d)=>{const a=Math.atan2(y2-y1,x2-x1);return F(d,`<path d="M${x1} ${y1}A${r} ${r} 0 0 ${sw} ${x2} ${y2}" style="fill:none;stroke:${c};stroke-width:.9"/>`)};
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
 window.LESSON={
 id:'m3-p4',
 scenes:[
- {dur:5.8,cap:L2('تُعَدُّ حَرَكَتَا الثَّنْيِ وَالْمَدِّ مِنْ أَكْثَرِ الْحَرَكَاتِ شُيُوعًا فِي جِسْمِ الْإِنْسَانِ.','Flexion and extension are among the most common movements in the human body.'),art:l=>SV(`${TX('Flexion &amp; Extension',80,10,7,LI,'middle',800)}
-  ${ELB(50,52,.8,'0:0 .8:0 1.8:-120 2.8:-120 3.8:0 4.6:0 @4.6','e0')}${NAME('Elbow',50,21)}
-  ${KNEE(110,52,.8,'0:0 .8:0 1.8:100 2.8:100 3.8:0 4.6:0 @4.6','k0')}${NAME('Knee',110,21)}`)},
+ {dur:5.8,cap:L2('تُعَدُّ حَرَكَتَا الثَّنْيِ وَالْمَدِّ مِنْ أَكْثَرِ الْحَرَكَاتِ شُيُوعًا فِي جِسْمِ الْإِنْسَانِ.','Flexion and extension are among the most common movements in the human body.'),art:l=>`${VD('m3-p6/7arm')}${SV(`${LB('Flexion &amp; Extension',124,18,LI,.4,5.5,'middle')}${LB('the most common joint movements',124,24.5,'#dfe5ff',1.2,3.4,'middle',600)}`)}`},
  {dur:11.8,cap:L2('فِي مُعْظَمِ الْمَفَاصِلِ، يَحْدُثُ الثَّنْيُ عِنْدَمَا تَقِلُّ الزَّاوِيَةُ بَيْنَ الْعِظَامِ الْمُكَوِّنَةِ لِلْمَفْصِلِ. كَمَا يَحْدُثُ عِنْدَ تَقْرِيبِ السَّاعِدِ مِنَ الْعَضُدِ أَثْنَاءَ أَدَاءِ تَمْرِينِ ثَنْيِ الْمِرْفَقِ.','In most joints, flexion occurs when the angle between the bones that form the joint decreases, as when the forearm is brought toward the upper arm during a biceps curl.'),art:l=>SV(`${ELB(46,46,.92,'0:0 1.5:0 4:-130 5.5:-130 6.8:0 7.6:0 9.8:-130 11.8:-130','e1',{db:1})}
   ${TX('Flexion',92,22,9,LI,'start',800)}${F(1.6,TX('Angle decreases ↓',92,32,5))}
   ${CH('Biceps curl',92,46,'#9fb3ff',6)}${F(2,KNEE(138,60,.5,'0:0 2:0 4.2:100 11.8:100','k1'))}`)},
@@ -209,30 +218,20 @@ scenes:[
  {dur:8.5,cap:L2('وَعِنْدَمَا يَتَجَاوَزُ الْمَدُّ الْوَضْعَ التَّشْرِيحِيَّ الْمُحَايِدَ فِي بَعْضِ الْمَفَاصِلِ، تُسَمَّى هَذِهِ الْحَرَكَةُ بِفَرْطِ الْمَدِّ.','And when extension goes beyond the neutral anatomical position in some joints, the movement is called hyperextension.'),art:l=>SV(`${ELB(46,44,.92,'0:-40 1:-40 3:0 4.2:0 5.6:14 8.5:14','e3',{ex:F(3,'<line x1="0" y1="0" x2="0" y2="34" class="mid"/>')})}
   ${F(3,TX('Neutral position',92,22,5))}${F(5,TX('Hyperextension',92,36,7,CO,'start',800))}${F(5.6,TX('beyond neutral',92,45,4.6,'#dfe5ff','start',600))}
   ${KNEE(136,62,.5,'0:0 5:0 6.6:-8 8.5:-8','k3',F(3,'<line x1="0" y1="0" x2="0" y2="34" class="mid"/>'))}`)},
- {dur:9.7,cap:L2('يَحْدُثُ التَّبْعِيدُ عِنْدَمَا يَبْتَعِدُ أَحَدُ أَطْرَافِ الْجِسْمِ عَنْ خَطِّ الْمُنْتَصَفِ. كَمَا يَحْدُثُ عِنْدَ رَفْعِ الذِّرَاعِ جَانِبًا، أَوْ تَحْرِيكِ الْفَخِذِ إِلَى الْخَارِجِ.','Abduction occurs when a limb moves away from the midline of the body, as when raising the arm out to the side, or moving the thigh outward.'),art:l=>SV(`${FB(56,'0:0 1.2:0 3.5:90 5:90 6:0 6.4:0 8:90 12.7:90','0:0','0:0 9:0 10.8:30 12.7:30','0:0')}
-  ${TX('Midline',60,6,3.6,LI,'start',600)}
-  ${TX('Abduction',98,20,9,LI,'start',800)}${F(1.4,TX('away from the midline',98,30,4.8))}
-  ${CH('Arm out to the side',98,44,BL,6.2)}${CH('Thigh outward',98,55,BL,9)}
-  ${F(1.6,`<path d="M40 49Q30 44 28 32" style="fill:none;stroke:${CO};stroke-width:1.2"/>${ARW(28.6,35,28,31,CO)}`)}`)},
- {dur:12.7,cap:L2('أَمَّا التَّقْرِيبُ، فَهُوَ الْحَرَكَةُ الْعَكْسِيَّةُ، الَّتِي يَتَحَرَّكُ فِيهَا الطَّرَفُ نَحْوَ خَطِّ مُنْتَصَفِ الْجِسْمِ. وَيَظْهَرُ ذَلِكَ بِوُضُوحٍ عِنْدَ إِعَادَةِ الذِّرَاعَيْنِ إِلَى جَانِبَيِ الْجِسْمِ بَعْدَ رَفْعِهِمَا جَانِبًا.','Adduction is the opposite movement, in which the limb moves toward the midline of the body. You can see this clearly when bringing the arms back to the sides of the body after raising them out to the side.'),art:l=>SV(`${FB(56,'0:90 1.5:90 4:0 5.2:0 6.6:90 7.6:90 9.6:0','0:-90 1.5:-90 4:0 5.2:0 6.6:-90 7.6:-90 9.6:0','0:30 1.5:30 4:0','0:0')}
-  ${TX('Midline',60,6,3.6,LI,'start',600)}
-  ${TX('Adduction',98,20,9,LI,'start',800)}${F(1,TX('toward the midline',98,30,4.8))}
-  ${CH('Arms back to the sides',98,44,BL,5.4)}`)},
- {dur:10.1,cap:L2('يَحْدُثُ الدَّوَرَانُ عِنْدَمَا يَتَحَرَّكُ الْعَظْمُ حَوْلَ مِحْوَرِهِ الطُّولِيِّ. وَيَنْقَسِمُ الدَّوَرَانُ فِي مَفْصِلَيِ الْكَتِفِ وَالْوَرِكِ إِلَى نَوْعَيْنِ.','Rotation occurs when a bone turns around its own long axis. At the shoulder and hip joints, rotation is divided into two types.'),art:l=>SV(`<line x1="40" y1="3" x2="40" y2="78" class="mid"/>${TX('Long axis',43,7,3.8,LI,'start',600)}
-  <circle cx="42.5" cy="14" r="6" fill="#fff"/><line x1="40" y1="18" x2="40" y2="66" class="bn" style="stroke-width:6"/><ellipse cx="40" cy="69.5" rx="7.5" ry="3.6" fill="#fff"/>
-  <g data-s="x,40|0:1 1:1 2.2:-1 3.4:1 @3.4"><rect x="41.8" y="22" width="1.5" height="40" rx=".7" fill="${BL}"/></g>
-  ${F(.8,`<path d="M28 42A12 3.8 0 1 0 52 42" style="fill:none;stroke:${CO};stroke-width:1.4"/>${ARW(49.5,44.4,52,42,CO,1.4)}`)}
-  ${TX('Humerus',26,30,4,'#dfe5ff','end',600)}
-  ${TX('Rotation',92,18,9,LI,'start',800)}${F(1.4,TX('around its own long axis',92,28,4.8))}
-  ${F(6,TX('Shoulder &amp; hip: two types',92,42,4.6,'#dfe5ff','start',600))}
-  ${CH('Internal rotation',92,53,BL,7.2)}${CH('External rotation',92,64,OR,8.4)}`)},
- {dur:12.2,cap:L2('الدَّوَرَانُ الدَّاخِلِيُّ، وَفِيهِ يَتَّجِهُ السَّطْحُ الْأَمَامِيُّ لِلطَّرَفِ نَحْوَ خَطِّ مُنْتَصَفِ الْجِسْمِ. وَالدَّوَرَانُ الْخَارِجِيُّ، وَفِيهِ يَتَّجِهُ هَذَا السَّطْحُ بَعِيدًا عَنْ خَطِّ الْمُنْتَصَفِ.','Internal rotation, in which the front surface of the limb turns toward the midline of the body. And external rotation, in which this surface turns away from the midline.'),art:l=>SV(`${TX('Top view',80,8,3.8,'#9fb3ff','middle',600)}<line x1="80" y1="14" x2="80" y2="78" class="mid"/>
-  <ellipse cx="80" cy="34" rx="28" ry="8" class="bd"/><circle cx="80" cy="33" r="7" class="bd" style="fill:#1d3cf0"/><path d="M77.5 39.5L80 43L82.5 39.5Z" fill="#fff"/>
-  <circle cx="54" cy="40" r="2.6" fill="${LI}"/><circle cx="106" cy="40" r="2.6" fill="${LI}"/>
-  <g data-r="54,40|0:0 1:0 2.8:-55 4.6:-55 5.8:0 6.4:0 8:55 9.3:55"><line x1="54" y1="40" x2="54" y2="62" class="lb"/><circle cx="54" cy="64.5" r="2.6" fill="#fff"/></g>
-  <g data-r="106,40|0:0 1:0 2.8:55 4.6:55 5.8:0 6.4:0 8:-55 9.3:-55"><line x1="106" y1="40" x2="106" y2="62" class="lb"/><circle cx="106" cy="64.5" r="2.6" fill="#fff"/></g>
-  ${CH('Internal rotation',4,20,BL,.8)}${F(1.4,TX('front surface → midline',4,29,3.8,'#dfe5ff','start',600))}
-  ${CH('External rotation',118,20,OR,5.6)}${F(6.2,TX('away from midline',118,29,3.8,'#dfe5ff','start',600))}`)},
+ {dur:9.7,cap:L2('يَحْدُثُ التَّبْعِيدُ عِنْدَمَا يَبْتَعِدُ أَحَدُ أَطْرَافِ الْجِسْمِ عَنْ خَطِّ الْمُنْتَصَفِ. كَمَا يَحْدُثُ عِنْدَ رَفْعِ الذِّرَاعِ جَانِبًا، أَوْ تَحْرِيكِ الْفَخِذِ إِلَى الْخَارِجِ.','Abduction occurs when a limb moves away from the midline of the body, as when raising the arm out to the side, or moving the thigh outward.'),art:l=>`${IM('m3-p3/2jack')}${SV(`${DASH(80,3,80,77,YE,.3)}${F(1.4,ARW(64,26,52,13,CO,.9))}${F(1.4,ARW(96,26,108,13,CO,.9))}${F(6.8,ARW(70,52,63,68,CO,.9))}${F(6.8,ARW(90,52,97,68,CO,.9))}
+  ${LB('Abduction',132,36,LI,.4,6.5,'middle')}${LB('away from the midline',132,43,'#dfe5ff',1.2,3.6,'middle',600)}
+  ${CH('Arm out to the side',106,54,'#fff',5.2,3.8)}${CH('Thigh outward',106,64,'#fff',7.4,3.8)}`)}`},
+ {dur:12.7,cap:L2('أَمَّا التَّقْرِيبُ، فَهُوَ الْحَرَكَةُ الْعَكْسِيَّةُ، الَّتِي يَتَحَرَّكُ فِيهَا الطَّرَفُ نَحْوَ خَطِّ مُنْتَصَفِ الْجِسْمِ. وَيَظْهَرُ ذَلِكَ بِوُضُوحٍ عِنْدَ إِعَادَةِ الذِّرَاعَيْنِ إِلَى جَانِبَيِ الْجِسْمِ بَعْدَ رَفْعِهِمَا جَانِبًا.','Adduction is the opposite movement, in which the limb moves toward the midline of the body. You can see this clearly when bringing the arms back to the sides of the body after raising them out to the side.'),art:l=>`${IM('m3-p2/1anat')}${SV(`${DASH(80,6,80,77,YE,.3)}${F(1.2,ARW(54,24,65,32,LI,.9))}${F(1.2,ARW(106,24,95,32,LI,.9))}
+  ${LB('Adduction',130,30,LI,.4,6.5,'middle')}${LB('toward the midline',130,37,'#dfe5ff',1.2,3.6,'middle',600)}
+  ${CH('Arms back to the sides',104,50,'#fff',6.4,3.8)}`)}`},
+ {dur:10.1,cap:L2('يَحْدُثُ الدَّوَرَانُ عِنْدَمَا يَتَحَرَّكُ الْعَظْمُ حَوْلَ مِحْوَرِهِ الطُّولِيِّ. وَيَنْقَسِمُ الدَّوَرَانُ فِي مَفْصِلَيِ الْكَتِفِ وَالْوَرِكِ إِلَى نَوْعَيْنِ.','Rotation occurs when a bone turns around its own long axis. At the shoulder and hip joints, rotation is divided into two types.'),art:l=>`${IM('m3-p7/2girdle')}${SV(`${DASH(61,22,50,78,YE,.6)}${LB('Long axis',63,20,YE,.6,3.8)}
+  ${F(1.6,'<ellipse cx="55.5" cy="52" rx="8" ry="2.4" style="fill:none;stroke:#ff9f1c;stroke-width:.9"/>'+ARW(52,54.3,47,53.4,'#ff9f1c',.9))}
+  ${LB('Rotation',20,50,OR,.4,6.5,'middle')}${LB('around its own',20,56.5,'#dfe5ff',1.2,3.6,'middle',600)}${LB('long axis',20,61,'#dfe5ff',1.2,3.6,'middle',600)}
+  ${CH('Shoulder &amp; hip: 2 types',108,70,'#fff',6.6,3.4)}`)}`},
+ {dur:12.2,cap:L2('الدَّوَرَانُ الدَّاخِلِيُّ، وَفِيهِ يَتَّجِهُ السَّطْحُ الْأَمَامِيُّ لِلطَّرَفِ نَحْوَ خَطِّ مُنْتَصَفِ الْجِسْمِ. وَالدَّوَرَانُ الْخَارِجِيُّ، وَفِيهِ يَتَّجِهُ هَذَا السَّطْحُ بَعِيدًا عَنْ خَطِّ الْمُنْتَصَفِ.','Internal rotation, in which the front surface of the limb turns toward the midline of the body. And external rotation, in which this surface turns away from the midline.'),art:l=>`${IM('m3-p4/1rot')}${SV(`${LB('Internal rotation',56,38,CO,.8,5,'end')}${LB('front of the limb',56,44,'#dfe5ff',1.6,3.4,'end',600)}${LB('turns toward the midline',56,48.5,'#dfe5ff',1.6,3.4,'end',600)}
+  ${LN(57,45,73,56,CO,.8)}${F(2.6,ARW(64,63,76,61,CO,.9))}
+  ${LB('External rotation',128,36,LI,6.4,5,'middle')}${LB('turns away from the midline',128,42.5,'#dfe5ff',7.2,3.4,'middle',600)}
+  ${F(8.2,ARW(108,63,122,61,LI,.9))}`)}`},
  {dur:9.3,cap:L2('وَهُنَاكَ أَيْضًا الْحَرَكَةُ الْمَخْرُوطِيَّةُ، وَهِيَ حَرَكَةٌ مُرَكَّبَةٌ تَجْمَعُ بَيْنَ الثَّنْيِ، وَالْمَدِّ، وَالتَّبْعِيدِ، وَالتَّقْرِيبِ.','There is also circumduction, a combined movement that brings together flexion, extension, abduction, and adduction.'),art:l=>SV(`<path d="M58 9H86L83 50H60Z" class="bd" style="opacity:.6"/>
   <path d="M32 60a22 6.5 0 1 0 44 0a22 6.5 0 1 0 -44 0" style="fill:none;stroke:#9fb3ff;stroke-width:.7;stroke-dasharray:2 1.5"/>
   <line x1="54" y1="13" x2="32" y2="60" data-orb="54,60,22,6.5,3.2,.4,3.1416" class="lb"/><circle cx="32" cy="60" r="2.8" fill="#fff" data-orb="54,60,22,6.5,3.2,.4,3.1416"/>
@@ -247,16 +246,13 @@ scenes:[
   <circle cx="54" cy="13" r="3.4" class="jt2"/>
   ${TX('Circumduction',102,18,6.6,LI,'start',800)}
   ${CH('Far end: a circle',102,34,LI,.6)}${CH('Whole limb: a cone',102,46,BL,3.6)}`)},
- {dur:11.2,cap:L2('يَتَمَتَّعُ لَوْحُ الْكَتِفِ بِقُدْرَةٍ كَبِيرَةٍ عَلَى الْحَرَكَةِ فَوْقَ الْقَفَصِ الصَّدْرِيِّ. فَعِنْدَمَا تَرْفَعُ كَتِفَيْكَ نَحْوَ أُذُنَيْكَ، تَحْدُثُ حَرَكَةُ الِارْتِفَاعِ. وَعِنْدَمَا تُحَرِّكُهُمَا إِلَى أَسْفَلَ، تَحْدُثُ حَرَكَةُ الِانْخِفَاضِ.','The scapula is highly mobile on the rib cage. When you raise your shoulders toward your ears, elevation occurs. And when you move them down, depression occurs.'),art:l=>SV(`${BACK(64,{t:'0:0,0 5:0,0 6.4:0,-6 7.8:0,-6 8.8:0,4 11.2:0,4',mus:1})}
-  ${TX('Back view',64,4.5,3.6,'#9fb3ff','middle',600)}${F(1,TX('Scapula',22,40,4,'#dfe5ff','end',600)+`<path d="M23.5 39H40" style="stroke:#dfe5ff;stroke-width:.5"/>`)}${F(1.6,TX('Rib cage',24,66,4,'#dfe5ff','end',600)+`<path d="M25.5 65H42" style="stroke:#dfe5ff;stroke-width:.5"/>`)}
-  ${CH('Elevation',108,30,LI,5.2)}${F(5.4,ARW(150,34,150,24,LI,1.3))}${CH('Depression',108,44,CO,8.4)}${F(8.6,ARW(150,38,150,48,CO,1.3))}`)},
- {dur:10.4,cap:L2('وَعِنْدَمَا تَدْفَعُ كَتِفَيْكَ إِلَى الْأَمَامِ، يَبْتَعِدُ لَوْحَا الْكَتِفِ عَنِ الْعَمُودِ الْفِقَرِيِّ. أَمَّا عِنْدَ سَحْبِ الْكَتِفَيْنِ إِلَى الْخَلْفِ، فَيَقْتَرِبُ لَوْحَا الْكَتِفِ مِنَ الْعَمُودِ الْفِقَرِيِّ.','When you push your shoulders forward, the shoulder blades move away from the spine. And when you pull your shoulders back, the shoulder blades move toward the spine.'),art:l=>SV(`${BACK(64,{tL:'0:0,0 1:0,0 3:-6,0 5:-6,0 6.6:4,0 10.4:4,0',tR:'0:0,0 1:0,0 3:6,0 5:6,0 6.6:-4,0 10.4:-4,0'})}
-  ${TX('Back view',64,4.5,3.6,'#9fb3ff','middle',600)}
-  ${CH('Protraction',108,30,LI,1)}${F(1.4,TX('away from the spine',108,38.5,3.8,'#dfe5ff','start',600))}
-  ${CH('Retraction',108,52,CO,5.6)}${F(6,TX('toward the spine',108,60.5,3.8,'#dfe5ff','start',600))}`)},
- {dur:10.5,cap:L2('وَيَسْتَطِيعُ لَوْحُ الْكَتِفِ أَيْضًا الدَّوَرَانَ إِلَى أَعْلَى وَإِلَى أَسْفَلَ، وَهِيَ حَرَكَةٌ مُهِمَّةٌ لِرَفْعِ الذِّرَاعِ فَوْقَ مُسْتَوَى الرَّأْسِ، ثُمَّ إِعَادَتِهَا إِلَى وَضْعِهَا الْأَصْلِيِّ.','The scapula can also rotate upward and downward, a movement that is important for raising the arm overhead, and then returning it to its original position.'),art:l=>SV(`${BACK(64,{rL:'0:0 1.5:0 4:30 6.5:30 9:0',rR:'0:0 1.5:0 4:-30 6.5:-30 9:0',aL:'0:0 1.5:0 4:140 6.5:140 9:0',aR:'0:0 1.5:0 4:-140 6.5:-140 9:0'})}
-  ${TX('Back view',64,4.5,3.6,'#9fb3ff','middle',600)}
-  ${CH('Upward Rotation',106,62,LI,1.4)}${CH('Downward Rotation',106,73,CO,6.4)}`)},
+ {dur:11.2,cap:L2('يَتَمَتَّعُ لَوْحُ الْكَتِفِ بِقُدْرَةٍ كَبِيرَةٍ عَلَى الْحَرَكَةِ فَوْقَ الْقَفَصِ الصَّدْرِيِّ. فَعِنْدَمَا تَرْفَعُ كَتِفَيْكَ نَحْوَ أُذُنَيْكَ، تَحْدُثُ حَرَكَةُ الِارْتِفَاعِ. وَعِنْدَمَا تُحَرِّكُهُمَا إِلَى أَسْفَلَ، تَحْدُثُ حَرَكَةُ الِانْخِفَاضِ.','The scapula is highly mobile on the rib cage. When you raise your shoulders toward your ears, elevation occurs. And when you move them down, depression occurs.'),art:l=>`${IM('m3-p4/2scap')}${SV(`${LB('Scapula',36,22,'#fff',.4,4.6,'end')}${LN(38,21,62,38,'#fff',.4)}
+  ${F(2.6,ARW(114,44,114,28,LI,1))}${F(2.6,ARW(46,44,46,28,LI,1))}${LB('Elevation',120,33,LI,2.6,5)}
+  ${F(7.6,ARW(114,48,114,64,CO,1))}${F(7.6,ARW(46,48,46,64,CO,1))}${LB('Depression',120,60,CO,7.6,5)}`)}`},
+ {dur:10.4,cap:L2('وَعِنْدَمَا تَدْفَعُ كَتِفَيْكَ إِلَى الْأَمَامِ، يَبْتَعِدُ لَوْحَا الْكَتِفِ عَنِ الْعَمُودِ الْفِقَرِيِّ. أَمَّا عِنْدَ سَحْبِ الْكَتِفَيْنِ إِلَى الْخَلْفِ، فَيَقْتَرِبُ لَوْحَا الْكَتِفِ مِنَ الْعَمُودِ الْفِقَرِيِّ.','When you push your shoulders forward, the shoulder blades move away from the spine. And when you pull your shoulders back, the shoulder blades move toward the spine.'),art:l=>`${IM('m3-p4/2scap')}${SV(`${F(1.6,ARW(108,52,120,52,OR,1))}${F(1.6,ARW(52,52,40,52,OR,1))}${LB('Protraction',124,30,OR,1.6,5)}${LB('away from the spine',124,35.5,'#dfe5ff',2.4,3.4,'start',600)}
+  ${F(6.2,ARW(120,60,108,60,BL,1))}${F(6.2,ARW(40,60,52,60,BL,1))}${LB('Retraction',124,64,BL,6.2,5)}${LB('toward the spine',124,69.5,'#dfe5ff',7,3.4,'start',600)}`)}`},
+ {dur:10.5,cap:L2('وَيَسْتَطِيعُ لَوْحُ الْكَتِفِ أَيْضًا الدَّوَرَانَ إِلَى أَعْلَى وَإِلَى أَسْفَلَ، وَهِيَ حَرَكَةٌ مُهِمَّةٌ لِرَفْعِ الذِّرَاعِ فَوْقَ مُسْتَوَى الرَّأْسِ، ثُمَّ إِعَادَتِهَا إِلَى وَضْعِهَا الْأَصْلِيِّ.','The scapula can also rotate upward and downward, a movement that is important for raising the arm overhead, and then returning it to its original position.'),art:l=>`${IM('m3-p4/2scap')}${SV(`${CARC(104,58,14,110,34,LI,0,1.8)}${F(1.8,ARW(109,38,110,34,LI,.9))}${CARC(56,58,14,50,34,LI,1,1.8)}${F(1.8,ARW(51,38,50,34,LI,.9))}
+  ${CH('Upward rotation',116,62,LI,1.8,3.6)}${CH('Downward rotation',116,70,CO,5.4,3.6)}${LB('raising the arm overhead',124,24,'#dfe5ff',3.4,3.4,'middle',600)}`)}`},
  {dur:9.9,cap:L2('تَتَمَيَّزُ بَعْضُ مَنَاطِقِ الْجِسْمِ بِحَرَكَاتٍ خَاصَّةٍ تَحْمِلُ مُسَمَّيَاتٍ تَشْرِيحِيَّةً مُحَدَّدَةً. فَفِي السَّاعِدِ، تَحْدُثُ حَرَكَتَا الْكَبِّ وَالِاسْتِلْقَاءِ.','Some regions of the body have special movements with specific anatomical names. In the forearm, pronation and supination occur.'),art:l=>SV(`${FORE('0:73,56 6.4:73,56 7.4:86,55 8.2:86,55 9.2:73,56','0:1 6.4:1 7.4:-1 8.2:-1 9.2:1')}
   ${TX('Forearm',108,20,8,LI,'start',800)}${F(.8,TX('special anatomical names',106,29,3.8,'#dfe5ff','start',600))}
   ${CH('Pronation',108,44,BL,6.2)}${CH('Supination',108,55,OR,7)}`)},
@@ -265,13 +261,11 @@ scenes:[
   <g data-s="y,40|0:1 2.6:1 4:-1 5.6:-1 7:1"><rect x="44" y="38" width="9" height="4" rx="1.6" fill="#fff"/><rect x="44.5" y="37" width="8" height="1.4" rx=".7" fill="${LI}"/></g>
   ${CH('Elbow at 90°',8,54,LI,.6)}
   ${CH('Palm down = Pronation',104,36,BL,3,3.9)}${CH('Palm up = Supination',104,48,OR,6,3.9)}`)},
- {dur:12.7,cap:L2('أَمَّا فِي مَفْصِلِ الْكَاحِلِ، فَإِنَّ رَفْعَ مُقَدِّمَةِ الْقَدَمِ نَحْوَ السَّاقِ يُعْرَفُ بِالثَّنْيِ الظَّهْرِيِّ. بَيْنَمَا يُعْرَفُ تَوْجِيهُ مُقَدِّمَةِ الْقَدَمِ إِلَى أَسْفَلَ بِالثَّنْيِ الْأَخْمَصِيِّ، كَمَا يَحْدُثُ عِنْدَ الْوُقُوفِ عَلَى أَطْرَافِ الْأَصَابِعِ.','At the ankle, raising the front of the foot toward the shin is called dorsiflexion. While pointing the front of the foot downward is called plantarflexion, as when standing on your toes.'),art:l=>SV(`<path d="M56 6Q50 24 57 44L66 46Q64 26 63 6Z" class="bd"/><line x1="61" y1="6" x2="62" y2="50" class="bn" style="stroke-width:3.6"/>
-  <path data-arc="62,51,9,-90,ft,1" class="arc"/>
-  <g data-r="62,51|0:0 1:0 3:-20 5.4:-20 7:38 12.7:38" data-n="ft,90,1"><path d="M58 47Q53 52 55 58.5L86 60.5Q90 59.5 88 56L67 49Z" class="ft"/></g>
-  <circle cx="62" cy="51" r="2.4" class="jt"/>${NUM('ft',70,40,'start')}
-  ${TX('Ankle',48,52,4,'#dfe5ff','end',600)}
-  ${CH('Dorsiflexion',106,28,BL,1.2)}${F(1.6,TX('front of foot toward the shin',106,36.5,3.6,'#dfe5ff','start',600))}
-  ${CH('Plantarflexion',106,50,OR,6.6)}${F(9.4,TX('standing on your toes',106,58.5,3.6,'#dfe5ff','start',600))}`)},
+ {dur:12.7,cap:L2('أَمَّا فِي مَفْصِلِ الْكَاحِلِ، فَإِنَّ رَفْعَ مُقَدِّمَةِ الْقَدَمِ نَحْوَ السَّاقِ يُعْرَفُ بِالثَّنْيِ الظَّهْرِيِّ. بَيْنَمَا يُعْرَفُ تَوْجِيهُ مُقَدِّمَةِ الْقَدَمِ إِلَى أَسْفَلَ بِالثَّنْيِ الْأَخْمَصِيِّ، كَمَا يَحْدُثُ عِنْدَ الْوُقُوفِ عَلَى أَطْرَافِ الْأَصَابِعِ.','At the ankle, raising the front of the foot toward the shin is called dorsiflexion. While pointing the front of the foot downward is called plantarflexion, as when standing on your toes.'),art:l=>`${IM('m3-p8/8foot')}${SV(`${LB('Ankle',122,34,'#fff',.6,4.6)}${LN(120,33,107,33,'#fff',.6)}
+  ${CARC(58,53,20,66,36,LI,1,2.6)}${F(2.6,ARW(64.5,38.5,66,36,LI,.9))}
+  ${LB('Dorsiflexion',8,16,LI,2.6,5.5)}${LB('toes toward the shin',8,22,'#dfe5ff',3.4,3.4,'start',600)}
+  ${CARC(62,66,14,57,75,CO,0,7.6)}${F(7.6,ARW(58.5,73.8,57,75,CO,.9))}
+  ${LB('Plantarflexion',8,34,CO,7.6,5.5)}${LB('toes pointing down',8,40,'#dfe5ff',8.4,3.4,'start',600)}`)}`},
  {dur:8.4,cap:L2('وَعِنْدَمَا يَتَّجِهُ أَخْمَصُ الْقَدَمِ نَحْوَ الدَّاخِلِ، تَحْدُثُ حَرَكَةُ الِانْقِلَابِ الدَّاخِلِيِّ. وَعِنْدَمَا يَتَّجِهُ نَحْوَ الْخَارِجِ، تَحْدُثُ حَرَكَةُ الِانْقِلَابِ الْخَارِجِيِّ.','When the sole of the foot turns inward, inversion occurs. And when it turns outward, eversion occurs.'),art:l=>SV(`<line x1="77" y1="4" x2="77" y2="44" class="bn" style="stroke-width:5"/><line x1="85" y1="8" x2="85" y2="45" class="bn" style="stroke-width:2.6"/>
   <g data-r="80,48|0:0 1:0 2.6:24 4.2:24 5.6:-14 8.4:-14"><path d="M72 46H88L92 60Q92 63 89 63H71Q68 63 68 60Z" class="ft"/><line x1="69" y1="64.2" x2="91" y2="64.2" style="stroke:${LI};stroke-width:2.2"/></g>
   ${TX('Medial',58,52,4,'#dfe5ff','end',600)}${TX('Lateral',97,58,4,'#dfe5ff','start',600)}${TX('Right foot · back view',80,75,3.4,'#9fb3ff','middle',600)}

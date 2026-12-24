@@ -138,88 +138,65 @@ const SIDE=(x,y,h,extra='')=>`<svg class="pop d1" viewBox="0 0 100 200" style="p
  ${extra}</svg>`;
 const AR=(x1,y1,x2,y2,c,w=2.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*3;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
 const G=(s,inner,cls='in')=>`<g class="${cls}" ${T(s)}>${inner}</g>`;
+/* ---- 3D image scenes: drawing helpers (viewBox 160 x 90, labels kept above y 78 for the caption) ---- */
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c',YE='#ffd84d';
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c};paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CH=(t,x,y,c,d,s=4.2)=>{const w=t.replace(/&amp;/g,'&').length*s*.53+6.5;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(10,20,90,.55)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const BAND=(x,y,w,h)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="2" style="fill:rgba(4,8,40,.55)"/>`;
+const VD=n=>`<video class="bgv" src="media/${n}.mp4" poster="media/${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="media/${n}.jpg" alt="" aria-hidden="true">`;
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
 window.LESSON={
 id:'m3-p2',
 scenes:[
  {dur:15.3,cap:L2('قَبْلَ أَنْ نَبْدَأَ فِي وَصْفِ أَيِّ حَرَكَةٍ، عَلَيْنَا أَنْ نَتَّفِقَ عَلَى وَضْعٍ مَرْجِعِيٍّ ثَابِتٍ، يُمْكِنُنَا مِنْ خِلَالِهِ تَحْدِيدُ مَوَاقِعِ أَجْزَاءِ الْجِسْمِ وَاتِّجَاهَاتِ حَرَكَتِهَا. وَيُعْرَفُ هَذَا الْوَضْعُ بِالْوَضْعِ التَّشْرِيحِيِّ.','Before we begin describing any movement, we need to agree on a fixed reference position, from which we can identify the locations of body parts and the directions of their movement. This position is known as the anatomical position.'),
-  art:l=>`${BODY('24%','3%',44)}
-  ${chip('Fixed reference position','58%','22%','#7fd3ff','pop',`transition-delay:4.5s`)}
-  ${lab('Anatomical position','58%','44%','mid in lime',11.5)}`},
+  art:l=>`${IM('m3-p2/1anat')}${SV(`${LB('Anatomical position',128,34,LI,9.4,5.5,'middle')}${CH('Fixed reference position',100,46,'#fff',3,4)}
+  ${CH('Locations of body parts',6,32,BL,4.8,3.8)}${CH('Directions of movement',6,42,CO,6.6,3.8)}`)}`},
  {dur:14.6,cap:L2('فِي هَذَا الْوَضْعِ، يَقِفُ الْإِنْسَانُ مُنْتَصِبَ الْقَامَةِ، وَيَتَّجِهُ الرَّأْسُ وَالنَّظَرُ إِلَى الْأَمَامِ. وَتَمْتَدُّ الذِّرَاعَانِ عَلَى جَانِبَيِ الْجِسْمِ، وَتَتَّجِهُ رَاحَتَا الْيَدَيْنِ إِلَى الْأَمَامِ، بَيْنَمَا يَتَّجِهُ الْإِبْهَامَانِ إِلَى الْخَارِجِ. وَتَكُونُ الْقَدَمَانِ مُتَّجِهَتَيْنِ إِلَى الْأَمَامِ.','In this position, a person stands upright, with the head and eyes facing forward. The arms hang at the sides of the body, with the palms facing forward, while the thumbs point outward. And the feet point forward.'),
-  art:l=>`${BODY('39%','2%',44,
-   G(1.2,'<path d="M50 -2V196" style="stroke:#7fd3ff;stroke-width:1.2;stroke-dasharray:3 3"/>')+
-   G(3,'<circle cx="50" cy="16" r="15" style="fill:none;stroke:#c6f432;stroke-width:2"/>','pop')+
-   G(5.6,'<path d="M33 35L25 64L20 94M67 35L75 64L80 94" style="fill:none;stroke:#c6f432;stroke-width:3"/>')+
-   G(7.6,'<ellipse cx="18" cy="103" rx="6.5" ry="9" style="fill:none;stroke:#ff5a36;stroke-width:2.2"/><ellipse cx="82" cy="103" rx="6.5" ry="9" style="fill:none;stroke:#ff5a36;stroke-width:2.2"/>','pop')+
-   G(9.6,AR(13,97,1,89,'#ffd166',2)+AR(87,97,99,89,'#ffd166',2))+
-   G(11.8,'<ellipse cx="40" cy="188" rx="7" ry="6" style="fill:none;stroke:#7fd3ff;stroke-width:2"/><ellipse cx="60" cy="188" rx="7" ry="6" style="fill:none;stroke:#7fd3ff;stroke-width:2"/>','pop'))}
-  ${chip('Upright','10%','8%','#7fd3ff','pop','transition-delay:1.2s')}
-  ${chip('Head &amp; eyes forward','64%','6%','#c6f432','pop','transition-delay:3s')}
-  ${chip('Arms at the sides','10%','34%','#c6f432','pop','transition-delay:5.6s')}
-  ${chip('Palms forward','64%','34%','#ff5a36','pop','transition-delay:7.6s')}
-  ${chip('Thumbs outward','64%','48%','#ffd166','pop','transition-delay:9.6s')}
-  ${chip('Feet forward','10%','62%','#7fd3ff','pop','transition-delay:11.8s')}`},
+  art:l=>`${IM('m3-p2/1anat')}${SV(`${LB('Upright',48,20,'#fff',1.4,4.6,'end')}${LN(50,19,72,19,'#fff',1.4)}
+  ${LB('Head &amp; eyes forward',106,9,LI,2.6,4.6)}${LN(104,8,83,8,LI,2.6)}
+  ${LB('Arms at the sides',48,32,'#fff',5,4.6,'end')}${LN(50,31,69,30,'#fff',5)}
+  ${LB('Palms forward',112,38,CO,7.4,4.6)}${LN(110,37,92,41,CO,7.4)}
+  ${LB('Thumbs outward',112,48,OR,9.4,4.6)}${LN(110,47,94.5,41.5,OR,9.4)}
+  ${LB('Feet forward',48,70,BL,12,4.6,'end')}${LN(50,69,77,74,BL,12)}`)}`},
  {dur:8.5,cap:L2('وَيُعَدُّ هَذَا الْوَضْعُ الْمَرْجِعَ الْأَسَاسِيَّ لِوَصْفِ مَوَاقِعِ الْعِظَامِ، وَالْعَضَلَاتِ، وَالْمَفَاصِلِ، وَالْحَرَكَاتِ الْمُخْتَلِفَةِ.','This position is the basic reference for describing the locations of bones, muscles, joints, and different movements.'),
-  art:l=>`${BODY('12%','6%',38)}
-  ${lab('The basic reference for describing','40%','10%','mid in',.6)}
-  ${chip('Bones','42%','32%','#fff','pop','transition-delay:3.2s')}${chip('Muscles','66%','32%','#ff5a36','pop','transition-delay:4s')}
-  ${chip('Joints','42%','50%','#c6f432','pop','transition-delay:4.8s')}${chip('Movements','66%','50%','#7fd3ff','pop','transition-delay:5.6s')}`},
+  art:l=>`${IM('m3-p1/2systems')}${SV(`${LB('The basic reference',132,22,LI,.4,5,'middle')}
+  ${CH('Bones',112,34,'#fff',3.8,4.2)}${CH('Muscles',112,44,CO,4.6,4.2)}${CH('Joints',112,54,LI,5.4,4.2)}${CH('Movements',112,64,BL,6.2,4.2)}`)}`},
  {dur:7,cap:L2('لِوَصْفِ مَوَاقِعِ أَجْزَاءِ الْجِسْمِ بِدِقَّةٍ، نَسْتَخْدِمُ مَجْمُوعَةً مِنَ الْمُصْطَلَحَاتِ التَّشْرِيحِيَّةِ.','To describe the locations of body parts precisely, we use a set of anatomical terms.'),
-  art:l=>`${lab('Anatomical<br>terms','6%','30%','big in lime',.3,'white-space:normal;line-height:1.05')}
-  ${[['Superior','Inferior'],['Anterior','Posterior'],['Medial','Lateral'],['Proximal','Distal'],['Superficial','Deep']].map((p,i)=>
-   chip(p[0],'53%',(6+i*13)+'%','#c6f432','pop',`transition-delay:${1+i*.6}s`)+chip(p[1],'76%',(6+i*13)+'%','#ff5a36','pop',`transition-delay:${1.3+i*.6}s`)).join('')}`},
+  art:l=>`${IM('m3-p2/1anat')}${SV(`${LB('Anatomical',30,36,LI,.3,8,'middle')}${LB('terms',30,45,LI,.3,8,'middle')}${CH('Superior',100,18,LI,1.0,3.6)}${CH('Inferior',130,18,CO,1.2,3.6)}${CH('Anterior',100,28,LI,1.4,3.6)}${CH('Posterior',130,28,CO,1.6,3.6)}${CH('Medial',100,38,LI,1.8,3.6)}${CH('Lateral',130,38,CO,2.0,3.6)}${CH('Proximal',100,48,LI,2.2,3.6)}${CH('Distal',130,48,CO,2.4,3.6)}${CH('Superficial',100,58,LI,2.6,3.6)}${CH('Deep',130,58,CO,2.8,3.6)}`)}`},
  {dur:11.9,cap:L2('يُشِيرُ مُصْطَلَحُ «عُلْوِيٍّ» إِلَى اتِّجَاهِ الرَّأْسِ، بَيْنَمَا يُشِيرُ مُصْطَلَحُ «سُفْلِيٍّ» إِلَى اتِّجَاهِ الْقَدَمَيْنِ. فَالرَّأْسُ يَقَعُ أَعْلَى الصَّدْرِ، وَالرُّكْبَةُ تَقَعُ أَسْفَلَ الْوَرِكِ.','Superior refers to the direction of the head, while inferior refers to the direction of the feet. The head lies above the chest, and the knee lies below the hip.'),
-  art:l=>`${BODY('32%','3%',44,
-   G(.6,AR(-18,100,-18,8,'#c6f432',2.4))+G(3,AR(-18,100,-18,192,'#ff5a36',2.4))+
-   G(6.6,'<circle cx="50" cy="16" r="13" style="fill:rgba(198,244,50,.25);stroke:#c6f432;stroke-width:2"/><path d="M36 50H64" style="stroke:#c6f432;stroke-width:5;stroke-opacity:.8"/>','pop')+
-   G(9,'<circle cx="41" cy="140" r="5" style="fill:#ff5a36"/><circle cx="59" cy="140" r="5" style="fill:#ff5a36"/><circle cx="40" cy="96" r="4" style="fill:#ffd166"/><circle cx="60" cy="96" r="4" style="fill:#ffd166"/>','pop'))}
-  ${lab('Superior','12%','4%','mid in lime',.6)}${lab('Inferior','12%','70%','mid in coral',3)}
-  ${chip('Head: superior to the chest','58%','26%','#c6f432','pop','transition-delay:6.6s')}
-  ${chip('Knee: inferior to the hip','58%','44%','#ff5a36','pop','transition-delay:9s')}`},
+  art:l=>`${IM('m3-p2/1anat')}${SV(`${F(.6,ARW(56,40,56,7,LI,1))}${LB('Superior',53,9,LI,.6,5,'end')}
+  ${F(2.2,ARW(56,44,56,74,CO,1))}${LB('Inferior',53,74,CO,2.2,5,'end')}
+  ${CH('Head: superior to the chest',100,18,LI,6.4,3.6)}${LN(99,17,81,9,LI,6.4)}${LN(99,17,80,22,LI,6.8)}
+  ${CH('Knee: inferior to the hip',100,54,CO,8.8,3.6)}${LN(99,53,84,58,CO,8.8)}${LN(99,53,84,43,CO,9.2)}`)}`},
  {dur:13.2,cap:L2('وَيُشِيرُ الْمُصْطَلَحُ الْأَمَامِيُّ إِلَى مُقَدِّمَةِ الْجِسْمِ، بَيْنَمَا يُشِيرُ الْمُصْطَلَحُ الْخَلْفِيُّ إِلَى مُؤَخِّرَتِهِ. فَعَضَلَاتُ الصَّدْرِ تَقَعُ فِي الْجَانِبِ الْأَمَامِيِّ مِنَ الْجِسْمِ، بَيْنَمَا تَقَعُ عَضَلَاتُ الظَّهْرِ فِي الْجَانِبِ الْخَلْفِيِّ.','Anterior refers to the front of the body, while posterior refers to its back. The chest muscles lie on the anterior side of the body, while the back muscles lie on the posterior side.'),
-  art:l=>`${SIDE('42%','3%',44,
-   G(.6,AR(72,56,108,56,'#c6f432',2.4))+G(3.2,AR(30,56,-6,56,'#ff5a36',2.4))+
-   G(6.6,'<path d="M57 40Q65 47 61 60Q55 55 54 42Z" style="fill:rgba(198,244,50,.7);stroke:#c6f432"/>','pop')+
-   G(9.6,'<path d="M44 38Q36 52 41 70Q47 56 47 40Z" style="fill:rgba(255,90,54,.7);stroke:#ff5a36"/>','pop'))}
-  ${lab('Anterior','68%','14%','mid in lime',.6)}${lab('Posterior','14%','14%','mid in coral',3.2)}
-  ${chip('Chest muscles: anterior','62%','48%','#c6f432','pop','transition-delay:6.6s')}
-  ${chip('Back muscles: posterior','8%','48%','#ff5a36','pop','transition-delay:9.6s')}`},
+  art:l=>`${IM('m3-p2/2side')}${SV(`${F(1,ARW(90,30,108,30,OR,1))}${LB('Anterior',112,31.5,OR,1,5.5)}
+  ${F(3.4,ARW(70,30,52,30,BL,1))}${LB('Posterior',48,31.5,BL,3.4,5.5,'end')}
+  ${CH('Chest muscles: anterior',100,48,OR,8,3.8)}${LN(100,46,83,21,OR,8)}
+  ${CH('Back muscles: posterior',6,48,BL,10.6,3.8)}${LN(59,46,75.5,20,BL,10.6)}`)}`},
  {dur:7.8,cap:L2('أَمَّا الِاتِّجَاهُ الْإِنْسِيُّ، فَهُوَ الِاتِّجَاهُ نَحْوَ خَطِّ مُنْتَصَفِ الْجِسْمِ، فِي حِينِ أَنَّ الِاتِّجَاهَ الْوَحْشِيَّ هُوَ الِابْتِعَادُ عَنْ هَذَا الْخَطِّ.','Medial is the direction toward the midline of the body, while lateral is the direction away from that line.'),
-  art:l=>`${BODY('39%','3%',42,
-   G(.4,'<path d="M50 -2V196" style="stroke:#c6f432;stroke-width:1.6;stroke-dasharray:4 3"/>')+
-   G(1.4,AR(120,60,88,60,'#c6f432',2.4))+G(4,AR(12,60,-20,60,'#ff5a36',2.4)))}
-  ${lab('Medial','62%','16%','mid in lime',1.4)}${lab('Lateral','20%','16%','mid in coral',4)}
-  ${chip('Midline','64%','46%','#c6f432','pop','transition-delay:.4s;border-inline-start-style:dashed')}`},
+  art:l=>`${IM('m3-p2/1anat')}${SV(`${F(.3,'<line x1="80" y1="6" x2="80" y2="77" style="stroke:#ffd84d;stroke-width:.5;stroke-dasharray:1.6 1.2"/>')}${LB('Midline',80,4.2,YE,.3,3.4,'middle')}
+  ${F(.8,ARW(110,52,95,52,LI,1))}${LB('Medial',113,53.5,LI,.8,5.5)}${LB('toward the midline',113,59,'#dfe5ff',1.6,3.4,'start',600)}
+  ${F(3.4,ARW(64,52,48,52,CO,1))}${LB('Lateral',45,53.5,CO,3.4,5.5,'end')}${LB('away from the midline',45,59,'#dfe5ff',4.2,3.4,'end',600)}`)}`},
  {dur:17.7,cap:L2('وَنَسْتَخْدِمُ مُصْطَلَحَيِ الدَّانِي وَالْقَاصِي لِتَحْدِيدِ مَدَى قُرْبِ جُزْءٍ مِنَ الطَّرَفِ أَوْ بُعْدِهِ عَنْ نُقْطَةِ اتِّصَالِ الطَّرَفِ بِالْجِذْعِ. فَالْمِرْفَقُ أَقْرَبُ إِلَى الْجِذْعِ مِنَ الرُّسْغِ، بَيْنَمَا تَقَعُ الْأَصَابِعُ فِي مَوْضِعٍ أَبْعَدَ مِنَ الرُّسْغِ.','We use the terms proximal and distal to describe how close a part of a limb is to, or how far it is from, the point where the limb attaches to the trunk. The elbow is closer to the trunk than the wrist, while the fingers lie farther away than the wrist.'),
-  art:l=>`<svg viewBox="0 0 1600 900" style="position:absolute;inset:0;width:100%;height:100%;stroke-linecap:round;stroke-linejoin:round">
-   <defs><linearGradient id="pd" gradientUnits="userSpaceOnUse" x1="340" y1="0" x2="1360" y2="0"><stop offset="0" stop-color="#c6f432"/><stop offset="1" stop-color="#ff5a36"/></linearGradient></defs>
-   <g class="pop d1"><rect x="120" y="120" width="210" height="470" rx="60" style="fill:rgba(255,255,255,.14);stroke:#fff;stroke-width:5"/>
-    <path d="M330 220L760 300L1150 330" style="fill:none;stroke:rgba(255,255,255,.85);stroke-width:46"/>
-    <path d="M1150 330L1300 336M1170 316L1300 318M1170 346L1295 356M1160 360L1270 382M1160 306L1230 280" style="fill:none;stroke:#fff;stroke-width:16"/></g>
-   ${G(4.5,'<circle cx="330" cy="220" r="30" style="fill:#c6f432"/>','pop')}
-   ${G(10,'<circle cx="760" cy="300" r="24" style="fill:#7fd3ff"/>','pop')}${G(11,'<circle cx="1150" cy="330" r="24" style="fill:#ffd166"/>','pop')}${G(13.5,'<circle cx="1290" cy="336" r="22" style="fill:#ff5a36"/>','pop')}
-   ${G(1.2,AR(340,560,1360,560,'url(#pd)',10))}
-  </svg>
-  ${lab('Attachment to the trunk','4%','4%','sm in lime',4.5)}
-  ${lab('Elbow','44%','40%','sm in',10)}${lab('Wrist','68%','44%','sm in',11)}${lab('Fingers','80%','26%','sm in',13.5)}
-  ${lab('Proximal','20%','66%','mid in lime',1.2)}${lab('Distal','80%','66%','mid in coral',2.4)}
-  ${chip('Elbow: proximal to the wrist','44%','6%','#7fd3ff','pop','transition-delay:10s')}
-  ${chip('Fingers: distal to the wrist','44%','17%','#ff5a36','pop','transition-delay:13.5s')}`},
+  art:l=>`${IM('m3-p7/1shoulder')}${SV(`${LB('Attachment to the trunk',96,12,'#fff',.8,3.8,'end')}${LN(97,12.5,100,21,'#fff',.8)}
+  ${LB('Elbow',62,37,'#fff',2.8,4,'middle')}${LN(62,33,62,27,'#fff',2.8)}
+  ${LB('Wrist',37,37,'#fff',3.4,4,'middle')}${LN(37,33,37,26,'#fff',3.4)}
+  ${LB('Fingers',16,37,'#fff',4,4,'middle')}${LN(16,33,16,27,'#fff',4)}
+  ${F(5.2,ARW(94,45,10,45,'#fff',.7))}${LB('Proximal',94,52,LI,5.2,5,'end')}${LB('Distal',10,52,CO,6.6,5)}
+  ${CH('Elbow: proximal to the wrist',10,64,LI,11.2,3.8)}${CH('Fingers: distal to the wrist',10,72,CO,14.2,3.8)}`)}`},
  {dur:16.2,cap:L2('وَأَخِيرًا، نَسْتَخْدِمُ مُصْطَلَحَيِ السَّطْحِيِّ وَالْعَمِيقِ لِوَصْفِ مَوْقِعِ التَّرَاكِيبِ التَّشْرِيحِيَّةِ بِالنِّسْبَةِ إِلَى سَطْحِ الْجِسْمِ. فَالْجِلْدُ أَكْثَرُ سَطْحِيَّةً مِنَ الْعَضَلَاتِ، وَالْعِظَامُ أَكْثَرُ عُمْقًا فِي مَوَاضِعَ كَثِيرَةٍ مِنَ الْجِسْمِ.','Finally, we use the terms superficial and deep to describe the location of anatomical structures relative to the surface of the body. The skin is more superficial than the muscles, and the bones lie deeper in many areas of the body.'),
-  art:l=>`<svg viewBox="0 0 1600 900" style="position:absolute;inset:0;width:100%;height:100%;stroke-linecap:round">
-   <defs><linearGradient id="sd" gradientUnits="userSpaceOnUse" x1="0" y1="90" x2="0" y2="600"><stop offset="0" stop-color="#c6f432"/><stop offset="1" stop-color="#ff5a36"/></linearGradient></defs>
-   <g class="pop d1"><circle cx="500" cy="380" r="300" style="fill:#ffb199"/><circle cx="500" cy="380" r="276" style="fill:#e8553a"/>
-    <path d="M500 104V656M224 380H776M305 185L695 575M695 185L305 575" style="stroke:rgba(255,255,255,.18);stroke-width:4"/>
-    <circle cx="500" cy="380" r="100" style="fill:#f4f1e8"/><circle cx="500" cy="380" r="45" style="fill:#e9d9a8"/></g>
-   ${G(8.5,'<path d="M790 140H1000" style="stroke:#ffb199;stroke-width:5"/>')}
-   ${G(10,'<path d="M740 300H1000" style="stroke:#ff5a36;stroke-width:5"/>')}
-   ${G(12.5,'<path d="M590 430L1000 460" style="stroke:#f4f1e8;stroke-width:5"/>')}
-   ${G(1.5,AR(1480,90,1480,600,'url(#sd)',10))}
-  </svg>
-  ${chip('Skin','63%','12%','#ffb199','pop','transition-delay:8.5s')}
-  ${chip('Muscles','63%','30%','#ff5a36','pop','transition-delay:10s')}
-  ${chip('Bone','63%','47%','#f4f1e8','pop','transition-delay:12.5s')}
-  ${lab('Superficial','80%','2%','sm in lime',1.5)}${lab('Deep','86%','70%','sm in coral',3)}`}
+  art:l=>`${IM('m3-p2/3layers')}${SV(`${LB('Superficial',145,10,LI,1.5,4.2,'middle')}${F(1.5,ARW(145,14,145,64,'#fff',.8))}${LB('Deep',145,70,CO,2.6,4.2,'middle')}
+  ${LB('Skin',100,21,'#ffd2c4',9.4,5)}${LN(98,20,78,22,'#ffd2c4',9.4)}
+  ${LB('Muscles',100,41,CO,10.6,5)}${LN(98,40,70,46,CO,10.6)}
+  ${LB('Bone',100,59,'#fff',12.8,5)}${LN(98,58,58,40,'#fff',12.8)}`)}`}
 ],
 quiz:[
 {q:L2('في الوضع التشريحي، راحتا اليدين تتجهان إلى:','In the anatomical position, the palms face:'),o:[L2('الخلف','Backward'),L2('الأمام','Forward'),L2('الجسم','The body'),L2('الأسفل','Downward')],a:1,w:L2('الراحتان إلى الأمام والإبهامان إلى الخارج.','Palms face forward and thumbs point outward.')},
