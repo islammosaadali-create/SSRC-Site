@@ -136,44 +136,53 @@ const ANAT=(x,y,h,o={})=>{const d=o.d||1;return `<svg viewBox="0 0 100 200" styl
  <g class="in d${d+3}" style="fill:rgba(255,90,54,.5);stroke:#ff5a36;stroke-width:1">${['M27 37q-4 6-2 12q5-2 6-10z','M73 37q4 6 2 12q-5-2-6-10z','M23 44q-3 8 0 15q3-6 2-15z','M77 44q3 8 0 15q-3-6-2-15z','M38 42q12 4 11 12q-9 0-12-6z','M62 42q-12 4-11 12q9 0 12-6z','M43 104q-4 16 0 32q5-14 3-32z','M57 104q4 16 0 32q-5-14-3-32z','M39 146q-2 14 1 26q3-12 1-26z','M61 146q2 14-1 26q-3-12-1-26z'].map(p=>`<path d="${p}"/>`).join('')}</g>
 </svg>`};
 const chip=(t,x,y,c,cls)=>`<div class="sm ${cls}" style="left:${x};top:${y};padding:.9cqw 1.6cqw;border-radius:1.2cqw;background:rgba(255,255,255,.12);border-inline-start:.6cqw solid ${c};white-space:nowrap">${t}</div>`;
+/* ---- 3D image scenes: drawing helpers (viewBox 160 x 90, labels kept above y 78 for the caption) ---- */
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c',YE='#ffd84d';
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c};paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CH=(t,x,y,c,d,s=4.2)=>{const w=t.replace(/&amp;/g,'&').length*s*.53+6.5;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(10,20,90,.55)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const BAND=(x,y,w,h)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="2" style="fill:rgba(4,8,40,.55)"/>`;
+const VD=n=>`<video class="bgv" src="media/${n}.mp4" poster="media/${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="media/${n}.jpg" alt="" aria-hidden="true">`;
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
 window.LESSON={
 id:'m3-p1',
 scenes:[
  {dur:12,cap:L2('هَلْ تَسَاءَلْتَ يَوْمًا عَمَّا يَحْدُثُ دَاخِلَ جِسْمِ الْإِنْسَانِ أَثْنَاءَ أَدَاءِ تَمْرِينٍ رِيَاضِيٍّ؟ مَاذَا يَحْدُثُ لِلْعَضَلَاتِ عِنْدَ رَفْعِ الْأَثْقَالِ؟ وَكَيْفَ تَتَحَرَّكُ الْمَفَاصِلُ أَثْنَاءَ الْجَرْيِ وَالْقَفْزِ؟','Have you ever wondered what happens inside the human body while performing an exercise? What happens to the muscles when lifting weights? And how do the joints move during running and jumping?'),
-  art:l=>`${fig('squat','6%','14%',20,'pop d1')}${fig('run','28%','14%',20,'pop d2')}${fig('jump','50%','14%',20,'pop d3')}${fig('lift','72%','14%',20,'pop d4')}
-  <div class="big in d5 lime" style="left:47%;top:56%">?</div>`},
+  art:l=>`${IM('m3-p1/1move')}${SV(`${LB('?',61,44,LI,.6,16,'middle',800)}
+  ${LB('Running',32,20,'#fff',8.4,5,'middle')}${LB('Jumping',96,30,'#fff',9.4,5)}${LB('Lifting',103,64,'#fff',5,5,'middle')}`)}`},
  {dur:7.4,cap:L2('وَكَيْفَ يَسْتَطِيعُ الْجِسْمُ إِنْتَاجَ الْقُوَّةِ، وَالْحِفَاظَ عَلَى التَّوَازُنِ، وَالتَّحَكُّمَ فِي الْحَرَكَةِ، فِي الْوَقْتِ ذَاتِهِ؟','And how can the body produce force, maintain balance, and control movement, all at the same time?'),
-  art:l=>`${fig('squat','36%','6%',30,'pop d1')}
-  ${chip('Force production','8%','24%','#ff5a36','pop d2')}${chip('Balance','70%','24%','#c6f432','pop d3')}${chip('Movement control','38%','56%','#7fd3ff','pop d4')}`},
+  art:l=>`${VD('m3-p11/1squat')}${SV(`${CH('Force production',106,26,CO,2.0,4.6)}${CH('Balance',106,38,LI,3.4,4.6)}${CH('Movement control',106,50,BL,4.6,4.6)}`)}`},
  {dur:13.5,cap:L2('خَلْفَ كُلِّ حَرَكَةٍ رِيَاضِيَّةٍ، مَهْمَا بَدَتْ بَسِيطَةً، تَعْمَلُ مَجْمُوعَةٌ مُتَكَامِلَةٌ مِنَ الْعِظَامِ، وَالْمَفَاصِلِ، وَالْعَضَلَاتِ، وَالْأَوْتَارِ، وَالْأَرْبِطَةِ، تَحْتَ سَيْطَرَةِ الْجِهَازِ الْعَصَبِيِّ.','Behind every athletic movement, however simple it may seem, an integrated group of bones, joints, muscles, tendons, and ligaments works under the control of the nervous system.'),
-  art:l=>`${ANAT('42%','3%',36)}
-  ${chip('Bones','12%','10%','#fff','pop d2')}${chip('Joints','12%','24%','#c6f432','pop d3')}${chip('Muscles','12%','38%','#ff5a36','pop d4')}
-  ${chip('Tendons','70%','10%','#ffb199','pop d5')}${chip('Ligaments','70%','24%','#ffd166','pop d6')}${chip('Nervous system','70%','38%','#7fd3ff','pop d7')}`},
+  art:l=>`${IM('m3-p1/2systems')}${SV(`${LB('Bones',44,19,'#fff',3.6,5,'end')}${LN(46,18,71,21,'#fff',3.6)}
+  ${LB('Joints',44,49,LI,4.6,5,'end')}${LN(46,48,71,56,LI,4.6)}
+  ${LB('Muscles',116,23,CO,5.6,5)}${LN(114,22,90,24,CO,5.6)}
+  ${LB('Tendons',116,47,'#ffb199',6.6,5)}${LN(114,46,93,42,'#ffb199',6.6)}
+  ${LB('Ligaments',44,64,YE,7.8,5,'end')}${LN(46,63,72,59,YE,7.8)}
+  ${LB('Nervous system',116,35,BL,10.4,5)}${LN(114,34,79,31,BL,10.4)}`)}`},
  {dur:18.7,cap:L2('وَلِكَيْ تَكُونَ مُدَرِّبًا مُحْتَرِفًا، عَلَيْكَ أَنْ تَفْهَمَ كَيْفَ يَعْمَلُ هَذَا النِّظَامُ الْمُتَكَامِلُ، وَكَيْفَ يُمْكِنُكَ تَوْظِيفُ هَذِهِ الْمَعْرِفَةِ فِي تَصْمِيمِ الْبَرَامِجِ التَّدْرِيبِيَّةِ، وَتَحْلِيلِ الْأَدَاءِ، وَتَطْوِيرِ الْقُدُرَاتِ الْبَدَنِيَّةِ. وَهُنَا تَبْدَأُ رِحْلَتُنَا فِي عَالَمِ التَّشْرِيحِ وَعِلْمِ الْحَرَكَةِ.','To be a professional coach, you need to understand how this integrated system works, and how you can apply this knowledge to designing training programs, analyzing performance, and developing physical abilities. And this is where our journey into the world of anatomy and kinesiology begins.'),
-  art:l=>`${SSRC.ico('log','#ff5a36','12%','14%',10,'pop d1')}${SSRC.ico('gauge','#1638d8;border:.3cqw solid #fff','44%','14%',10,'pop d2')}${SSRC.ico('up','#0d8f74','76%','14%',10,'pop d3')}
-  <div class="sm in d1" style="left:4%;top:36%;width:26cqw;text-align:center">Program design</div><div class="sm in d2" style="left:36%;top:36%;width:26cqw;text-align:center">Performance analysis</div><div class="sm in d3" style="left:68%;top:36%;width:26cqw;text-align:center">Developing physical abilities</div>
-  <div class="mid in d6 lime" style="left:10%;top:58%;width:80cqw;text-align:center">Anatomy &amp; Kinesiology</div>`},
+  art:l=>`${IM('m3-p1/3coach')}${SV(`${CH('Program design',94,30,CO,9.6,3.6)}${CH('Performance analysis',94,40,'#fff',11.2,3.6)}${CH('Developing physical abilities',94,50,LI,12.8,3.6)}
+  ${LB('Anatomy &amp; Kinesiology',125,66,LI,15.6,5.5,'middle')}`)}`},
  {dur:18.5,cap:L2('يَهْتَمُّ عِلْمُ التَّشْرِيحِ بِدِرَاسَةِ تَرْكِيبِ جِسْمِ الْإِنْسَانِ، وَالتَّعَرُّفِ عَلَى أَجْزَائِهِ الْمُخْتَلِفَةِ، وَأَشْكَالِهَا، وَمَوَاقِعِهَا، وَالْعَلَاقَاتِ فِيمَا بَيْنَهَا. أَمَّا عِلْمُ الْحَرَكَةِ، فَيَهْتَمُّ بِدِرَاسَةِ حَرَكَةِ جِسْمِ الْإِنْسَانِ، وَالْعَوَامِلِ الَّتِي تُنْتِجُ هَذِهِ الْحَرَكَةَ، وَتَتَحَكَّمُ فِيهَا.','Anatomy is the study of the structure of the human body: its different parts, their shapes, their locations, and the relationships between them. Kinesiology, on the other hand, is the study of human movement, and the factors that produce and control that movement.'),
-  art:l=>`<div class="pop d1" style="position:absolute;left:50%;top:6%;width:.4cqw;height:58%;background:rgba(255,255,255,.4)"></div>
-  ${ANAT('8%','5%',28)}<div class="mid in d2" style="left:30%;top:10%;direction:ltr">Anatomy</div><div class="sm in d2" style="left:30%;top:22%">Body structure</div>
-  ${fig('lunge','60%','8%',22,'pop d5')}<div class="mid in d5" style="left:56%;top:40%;direction:ltr">Kinesiology</div><div class="sm in d6" style="left:56%;top:52%">Human movement</div>
-  `},
+  art:l=>`${IM('m3-p1/3akin')}${SV(`${LB('Anatomy',75,22,'#fff',.6,6.5,'middle')}${LB('Structure of the body',75,28.5,'#dfe5ff',1.4,3.4,'middle',600)}
+  ${F(1.4,ARW(58,25,48,29,'#fff',.7))}
+  ${LB('Kinesiology',75,50,LI,10.2,6.5,'middle')}${LB('Movement and the factors',75,56.5,'#dfe5ff',11,3.4,'middle',600)}${LB('that produce and control it',75,61,'#dfe5ff',12.6,3.4,'middle',600)}
+  ${F(11,ARW(92,53,102,49,LI,.7))}`)}`},
  {dur:16.2,cap:L2('فَعِنْدَمَا تَدْرُسُ شَكْلَ عَظْمِ الْفَخِذِ، وَمَوْقِعَهُ، وَاتِّصَالَهُ بِالْعِظَامِ الْأُخْرَى، فَأَنْتَ تَدْرُسُ التَّشْرِيحَ. وَعِنْدَمَا تَدْرُسُ كَيْفَ يَتَحَرَّكُ هَذَا الْعَظْمُ أَثْنَاءَ أَدَاءِ تَمْرِينِ الْقُرْفُصَاءِ، وَمَا الْعَضَلَاتُ الْمَسْؤُولَةُ عَنْ هَذِهِ الْحَرَكَةِ، فَأَنْتَ تَدْرُسُ عِلْمَ الْحَرَكَةِ.','When you study the shape of the femur, its location, and how it connects to other bones, you are studying anatomy. And when you study how this bone moves during a squat, and which muscles are responsible for that movement, you are studying kinesiology.'),
-  art:l=>`<svg viewBox="0 0 1600 900" style="position:absolute;inset:0;width:100%;height:100%;fill:none;stroke-linecap:round;stroke-linejoin:round">
-   <g class="pop d1" stroke="#fff" stroke-width="10" fill="rgba(255,255,255,.1)"><path d="M300 150q-40-10-55 25q-10 35 25 50l25 10l40 380q-30 20-25 50q10 30 55 25q40-5 45-35q0-25-30-40l-40-380q15-20 5-50q-15-40-45-35z"/></g>
-   <g transform="translate(1010 170) scale(.8) translate(-1180 -170)"><g class="in d5" stroke="#fff" stroke-width="12"><circle cx="1110" cy="190" r="40"/><path d="M1100 230L1040 420"/><path d="M1040 420L1260 440L1220 640M1220 640H1300M1080 290L1300 330"/></g>
-   <path class="in d6" d="M1040 420L1260 440" stroke="#c6f432" stroke-width="26" stroke-opacity=".9"/>
-   <path class="in d7" d="M1060 360Q1150 380 1250 420" stroke="#ff5a36" stroke-width="20" stroke-opacity=".55"/></g>
-  </svg>
-  <div class="mid in d2" style="left:7%;top:6%">The femur</div>
-  ${chip('Shape','30%','22%','#fff','pop d2')}${chip('Location','30%','34%','#fff','pop d3')}${chip('Connections to other bones','30%','46%','#fff','pop d4')}
-  <div class="sm in d4 lime" style="left:7%;top:56%">Anatomy</div>
-  <div class="mid in d5" style="left:52%;top:6%">The squat</div>
-  ${chip('How the bone moves','71%','28%','#c6f432','pop d6')}${chip('Muscles responsible','71%','40%','#ff5a36','pop d7')}`},
+  art:l=>`${IM('m3-p1/4femsq')}${SV(`${LB('The femur',30,6.5,'#fff',.4,5,'middle')}
+  ${LB('Anatomy',42,17,LI,4.4,5)}${CH('Shape',42,25,'#fff',1.4,3.8)}${CH('Location',42,34,'#fff',2.4,3.8)}${CH('Connections to other bones',42,43,'#fff',3.6,3.8)}
+  ${LB('Kinesiology',52,57,LI,12.2,5)}${CH('How the bone moves',52,65,LI,9.6,3.8)}${CH('Muscles responsible',52,73,CO,11.2,3.8)}
+  ${LN(97,63,128,47,LI,9.6)}${LN(99,71,140,49,CO,11.2)}`)}`},
  {dur:10.6,cap:L2('وَمِنْ خِلَالِ الْجَمْعِ بَيْنَ هَذَيْنِ الْعِلْمَيْنِ، يُصْبِحُ الْمُدَرِّبُ أَكْثَرَ قُدْرَةً عَلَى فَهْمِ التَّمْرِينَاتِ، وَاخْتِيَارِهَا، وَتَوْجِيهِهَا بِمَا يَتَنَاسَبُ مَعَ أَهْدَافِ التَّدْرِيبِ.','By combining these two sciences, the coach becomes better able to understand exercises, select them, and coach them in line with the goals of training.'),
-  art:l=>`<div class="ico pop d1" style="left:22%;top:12%;width:22cqw;height:22cqw;background:rgba(255,255,255,.15);font:800 2.6cqw/1.2 Cairo;text-align:center">Anatomy</div>
-  <div class="ico pop d2" style="left:38%;top:12%;width:22cqw;height:22cqw;background:rgba(198,244,50,.35);font:800 2.6cqw/1.2 Cairo;text-align:center">Kinesiology</div>
-  ${chip('Understand exercises','8%','62%','#fff','pop d4')}${chip('Select them','40%','62%','#c6f432','pop d5')}${chip('Coach them','66%','62%','#ff5a36','pop d6')}`}
+  art:l=>`${IM('m3-p6/1musc')}${SV(`${LB('Anatomy + Kinesiology',118,26,LI,.8,5.5,'middle')}
+  ${CH('Understand exercises',92,40,'#fff',4.2,4.2)}${CH('Select them',92,50,LI,5.6,4.2)}${CH('Coach them',92,60,CO,6.8,4.2)}
+  ${LB('in line with the training goals',92,69,'#dfe5ff',8.2,3.4,'start',600)}`)}`}
 ],
 quiz:[
  {q:L2('عندما تدرس شكل عظم الفخذ وموقعه واتصاله بالعظام الأخرى، فأنت تدرس:','When you study the shape of the femur, its location and how it connects to other bones, you are studying:'),o:[L2('علم الحركة (Kinesiology)','Kinesiology'),L2('علم التشريح (Anatomy)','Anatomy'),L2('علم وظائف الأعضاء','Physiology'),L2('التغذية','Nutrition')],a:1,w:L2('الشكل والموقع والعلاقات بين الأجزاء هي موضوع علم التشريح.','Shape, location and relationships between parts are the subject of anatomy.')},

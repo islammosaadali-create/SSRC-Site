@@ -140,78 +140,56 @@ Object.assign(FIGS,{
  tennis:'<circle cx="44" cy="14" r="7"/><path d="M44 21L48 56M48 56L36 92M48 56L62 92M45 28L30 40M45 28L68 30L80 18"/><ellipse cx="86" cy="10" rx="6" ry="9" style="stroke-width:3"/><circle cx="96" cy="28" r="3" style="fill:#c6f432;stroke:none"/>',
  cut:'<circle cx="40" cy="16" r="7"/><path d="M42 23L52 54M52 54L74 70L82 92M52 54L36 76L30 92M44 32L28 44M44 32L64 30"/><circle cx="16" cy="88" r="6" style="stroke-width:3"/>'
 });
-const BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* colours now come from the shared scene helpers */
 const SAG=s=>G(s,`<polygon points="30,8 70,-18 70,186 30,212" style="fill:rgba(77,163,255,.35);stroke:${BL};stroke-width:1"/>`,'pop');
 const FRO=s=>G(s,`<polygon points="-22,4 122,4 122,200 -22,200" style="fill:rgba(61,220,132,.22);stroke:${GR};stroke-width:1"/>`,'pop');
 const TRA=s=>G(s,`<polygon points="-30,108 90,108 130,82 10,82" style="fill:rgba(255,159,28,.4);stroke:${OR};stroke-width:1"/>`,'pop');
 const TRIO=(a,b,c,la,lb,lc,col)=>`${fig(a,'8%','8%',22,'pop d1')}${fig(b,'39%','8%',22,'pop d2')}${fig(c,'70%','8%',22,'pop d3')}
   ${lab(la,'8%','50%','sm in',.8,'width:22cqw;text-align:center')}${lab(lb,'39%','50%','sm in',1.4,'width:22cqw;text-align:center')}${lab(lc,'70%','50%','sm in',2,'width:22cqw;text-align:center')}`;
+/* ---- 3D image scenes: drawing helpers (viewBox 160 x 90, labels kept above y 78 for the caption) ---- */
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c',YE='#ffd84d';
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c};paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CH=(t,x,y,c,d,s=4.2)=>{const w=t.replace(/&amp;/g,'&').length*s*.53+6.5;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(10,20,90,.55)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const BAND=(x,y,w,h)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="2" style="fill:rgba(4,8,40,.55)"/>`;
+const VD=n=>`<video class="bgv" src="media/${n}.mp4" poster="media/${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="media/${n}.jpg" alt="" aria-hidden="true">`;
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
 window.LESSON={
 id:'m3-p3',
 scenes:[
  {dur:10.6,cap:L2('يَتَحَرَّكُ جِسْمُ الْإِنْسَانِ فِي فَرَاغٍ ثُلَاثِيِّ الْأَبْعَادِ. وَلِتَسْهِيلِ دِرَاسَةِ هَذِهِ الْحَرَكَاتِ وَتَحْلِيلِهَا، نَسْتَخْدِمُ ثَلَاثَةَ مُسْتَوَيَاتٍ وَهْمِيَّةٍ رَئِيسِيَّةٍ.','The human body moves in three-dimensional space. To make these movements easier to study and analyze, we use three main imaginary planes.'),
-  art:l=>`${BODY('30%','6%',40,SAG(5.6)+FRO(6.4)+TRA(7.2))}
-  ${chip('3D space','64%','14%','#fff','pop','transition-delay:1s')}
-  ${lab('Three imaginary planes','62%','34%','mid in lime',5.2,'white-space:normal;width:30cqw')}`},
+  art:l=>`${IM('m3-p3/1tq')}${SV(`${F(5.6,'<polygon points="69,7 87,1 87,73 69,79" style="fill:rgba(77,163,255,.28);stroke:#4da3ff;stroke-width:.4"/>')}${F(6.6,'<polygon points="60,2 96,11 96,79 60,70" style="fill:rgba(61,220,132,.22);stroke:#3ddc84;stroke-width:.4"/>')}${F(7.6,'<polygon points="51,39 87,48 105,41 69,32" style="fill:rgba(255,159,28,.35);stroke:#ff9f1c;stroke-width:.4"/>')}${CH('3D space',112,30,'#fff',1,4.2)}${LB('Three imaginary planes',128,46,LI,5.6,5,'middle')}`)}`},
  {dur:10.7,cap:L2('وَيَرْتَبِطُ كُلُّ مُسْتَوًى بِمِحْوَرِ دَوَرَانٍ يَتَعَامَدُ مَعَهُ. وَلْنَتَعَرَّفْ إِلَى كُلِّ مُسْتَوًى مِنْ هَذِهِ الْمُسْتَوَيَاتِ، وَكَيْفَ يَظْهَرُ فِي التَّمْرِينَاتِ الرِّيَاضِيَّةِ.','Each plane is associated with an axis of rotation that is perpendicular to it. Let\'s look at each of these planes, and how it appears in sports exercises.'),
-  art:l=>`${BODY('22%','6%',40,
-   G(.6,`<path d="M-38 95H138" style="stroke:${BL};stroke-width:2.6"/><circle cx="-38" cy="95" r="3" fill="${BL}"/><circle cx="138" cy="95" r="3" fill="${BL}"/>`)+
-   G(1.6,`<path d="M14 120L86 70" style="stroke:${GR};stroke-width:2.6"/><circle cx="14" cy="120" r="3" fill="${GR}"/><circle cx="86" cy="70" r="3" fill="${GR}"/>`)+
-   G(2.6,`<path d="M50 -16V214" style="stroke:${OR};stroke-width:2.6;stroke-dasharray:5 3"/>`))}
-  ${lab('Plane ⟂ axis of rotation','56%','4%','mid in',.3)}
-  ${chip('Sagittal plane · transverse axis','56%','24%',BL,'pop','transition-delay:.6s')}
-  ${chip('Frontal plane · front-to-back axis','56%','38%',GR,'pop','transition-delay:1.6s')}
-  ${chip('Transverse plane · longitudinal axis','56%','52%',OR,'pop','transition-delay:2.6s')}`},
+  art:l=>`${IM('m3-p3/1tq')}${SV(`${F(0.3,'<polygon points="69,7 87,1 87,73 69,79" style="fill:rgba(77,163,255,.28);stroke:#4da3ff;stroke-width:.4"/>')}${F(0.3,'<polygon points="60,2 96,11 96,79 60,70" style="fill:rgba(61,220,132,.22);stroke:#3ddc84;stroke-width:.4"/>')}${F(0.3,'<polygon points="51,39 87,48 105,41 69,32" style="fill:rgba(255,159,28,.35);stroke:#ff9f1c;stroke-width:.4"/>')}${F(2.4,'<line x1="58" y1="35" x2="98" y2="45" style="stroke:#4da3ff;stroke-width:.8"/>')}${F(3.4,'<line x1="66" y1="44.7" x2="90" y2="35.3" style="stroke:#3ddc84;stroke-width:.8"/>')}${F(4.4,'<line x1="78" y1="2" x2="78" y2="77" style="stroke:#ff9f1c;stroke-width:.8"/>')}${LB('Plane ⊥ axis',130,22,'#fff',.6,6,'middle')}${CH('Sagittal · transverse axis',99,36,BL,2.4,3.4)}${CH('Frontal · front-to-back axis',99,46,GR,3.4,3.4)}${CH('Transverse · longitudinal axis',99,56,OR,4.4,3.4)}`)}`},
  {dur:8.6,cap:L2('أَوَّلًا، الْمُسْتَوَى السَّهْمِيُّ. يَقْسِمُ الْمُسْتَوَى السَّهْمِيُّ الْجِسْمَ إِلَى جُزْأَيْنِ، أَيْمَنَ وَأَيْسَرَ.','First, the sagittal plane. The sagittal plane divides the body into two parts, right and left.'),
-  art:l=>`${BODY('40%','6%',40,SAG(.6))}
-  ${lab('Sagittal plane','6%','8%','big in',.3,`color:${BL};font-size:5.4cqw`)}
-  ${chip('Right','24%','40%',BL,'pop','transition-delay:4.6s')}${chip('Left','66%','40%',BL,'pop','transition-delay:5.4s')}`},
+  art:l=>`${IM('m3-p3/1tq')}${SV(`${F(0.4,'<polygon points="69,7 87,1 87,73 69,79" style="fill:rgba(77,163,255,.28);stroke:#4da3ff;stroke-width:.4"/>')}${LB('Sagittal plane',130,22,BL,.4,6.5,'middle')}${LB('Right',62,46,'#fff',4,5,'end')}${LB('Left',96,46,'#fff',4.8,5)}`)}`},
  {dur:9.3,cap:L2('وَتَحْدُثُ فِي هَذَا الْمُسْتَوَى مُعْظَمُ حَرَكَاتِ الثَّنْيِ وَالْمَدِّ، حَوْلَ مِحْوَرٍ عَرْضِيٍّ يَمْتَدُّ مِنْ جَانِبِ الْجِسْمِ إِلَى الْجَانِبِ الْآخَرِ.','Most flexion and extension movements occur in this plane, around a transverse axis that runs from one side of the body to the other.'),
-  art:l=>`<svg class="pop d1" viewBox="0 0 100 100" style="position:absolute;left:6%;top:4%;width:32cqw;height:32cqw;fill:none;stroke-linecap:round;stroke-linejoin:round;overflow:visible">
-   <g style="stroke:#fff;stroke-width:5">${FIGS.squat}</g>
-   ${G(1,`<path d="M66 30A22 22 0 0 1 86 52" style="stroke:${BL};stroke-width:2.6"/>${AR(80,44,86,54,BL,2.2)}<circle cx="66" cy="52" r="5" style="fill:none;stroke:${BL};stroke-width:2.4"/><circle cx="66" cy="52" r="1.6" fill="${BL}"/>`)}</svg>
-  ${lab('Flexion ⇄ Extension','6%','64%','mid in',.8,`color:${BL}`)}
-  ${BODY('66%','6%',36,G(3.4,`<path d="M-38 95H138" style="stroke:${BL};stroke-width:2.6"/>${AR(100,95,138,95,BL,2.6)}${AR(0,95,-38,95,BL,2.6)}`))}
-  ${chip('Transverse axis: side to side','50%','68%',BL,'pop','transition-delay:3.4s')}`},
+  art:l=>`${VD('m3-p6/7arm')}${SV(`${F(4.4,'<circle cx="24" cy="62" r="1.9" style="fill:rgba(4,8,40,.6);stroke:#4da3ff;stroke-width:.5"/><circle cx="24" cy="62" r=".6" style="fill:#4da3ff"/>')}${LB('Flexion ⇄ Extension',128,28,LI,.6,6,'middle')}${CH('Transverse axis: side to side',100,44,BL,4.4,3.8)}${LN(100,43,26,61,BL,4.4)}`)}`},
  {dur:7.9,cap:L2('وَمِنْ أَمْثِلَةِ ذَلِكَ، ثَنِيُ الْمِرْفَقِ، وَمَدُّ الرُّكْبَةِ، وَحَرَكَاتُ الْوَرِكِ وَالرُّكْبَةِ أَثْنَاءَ أَدَاءِ تَمْرِينِ الْقُرْفُصَاءِ.','Examples include elbow flexion, knee extension, and the movements of the hip and knee during a squat.'),
-  art:l=>`${TRIO('curl','run','squat','Biceps curl','Running','Squat')}
-  ${chip('Elbow flexion','9%','64%',BL,'pop','transition-delay:1.6s')}${chip('Knee extension','40%','64%',BL,'pop','transition-delay:2.8s')}${chip('Hip &amp; knee','72%','64%',BL,'pop','transition-delay:4.2s')}`},
+  art:l=>`${VD('m3-p11/1squat')}${SV(`${CH('Elbow flexion',106,28,BL,1.6,4.4)}${CH('Knee extension',106,40,BL,2.8,4.4)}${CH('Hip &amp; knee in a squat',106,52,LI,4.6,4.2)}`)}`},
  {dur:8.2,cap:L2('ثَانِيًا، الْمُسْتَوَى الْجَبْهِيُّ. يَقْسِمُ الْمُسْتَوَى الْجَبْهِيُّ الْجِسْمَ إِلَى جُزْأَيْنِ، أَمَامِيٍّ وَخَلْفِيٍّ.','Second, the frontal plane. The frontal plane divides the body into two parts, front and back.'),
-  art:l=>`${BODY('52%','6%',40,FRO(.6))}
-  ${lab('Frontal plane','6%','8%','big in',.3,`color:${GR};font-size:5.4cqw`)}
-  ${chip('Front','80%','30%',GR,'pop','transition-delay:4.4s')}${chip('Back','80%','44%',GR,'pop','transition-delay:5.2s')}`},
+  art:l=>`${IM('m3-p3/1tq')}${SV(`${F(0.4,'<polygon points="60,2 96,11 96,79 60,70" style="fill:rgba(61,220,132,.22);stroke:#3ddc84;stroke-width:.4"/>')}${LB('Frontal plane',130,22,GR,.4,6.5,'middle')}${LB('Front',57,58,'#fff',4,5,'end')}${LB('Back',100,30,'#fff',4.8,5)}`)}`},
  {dur:10,cap:L2('وَتَحْدُثُ فِيهِ حَرَكَاتُ التَّبْعِيدِ وَالتَّقْرِيبِ، وَالثَّنْيِ الْجَانِبِيِّ لِلْجِذْعِ، حَوْلَ مِحْوَرٍ يَمْتَدُّ مِنَ الْأَمَامِ إِلَى الْخَلْفِ.','Abduction and adduction, and lateral flexion of the trunk, occur in this plane, around an axis that runs from front to back.'),
-  art:l=>`${BODY('40%','8%',38,
-   G(.4,`<path d="M14 100A66 66 0 0 1 -10 24" style="fill:none;stroke:${GR};stroke-width:2.6;stroke-dasharray:4 3"/>${AR(-6,34,-10,22,GR,2.4)}`)+
-   G(1.8,`<path d="M110 24A66 66 0 0 1 86 100" style="fill:none;stroke:${GR};stroke-width:2.6;stroke-dasharray:4 3"/>${AR(90,90,86,102,GR,2.4)}`)+
-   G(6.2,`<circle cx="33" cy="35" r="4.5" style="fill:none;stroke:${GR};stroke-width:2"/><circle cx="33" cy="35" r="1.4" fill="${GR}"/><circle cx="67" cy="35" r="4.5" style="fill:none;stroke:${GR};stroke-width:2"/><circle cx="67" cy="35" r="1.4" fill="${GR}"/>`,'pop'))}
-  ${lab('Abduction','12%','10%','mid in',.4,`color:${GR}`)}${lab('Adduction','70%','10%','mid in',1.8)}
-  ${chip('Lateral flexion of the trunk','6%','50%','#fff','pop','transition-delay:3.6s')}
-  ${chip('Axis: front to back','66%','50%',GR,'pop','transition-delay:6.2s')}`},
+  art:l=>`${IM('m3-p3/2jack')}${SV(`${F(5.2,'<circle cx="71.5" cy="17.6" r="1.9" style="fill:rgba(4,8,40,.6);stroke:#4da3ff;stroke-width:.5"/><circle cx="71.5" cy="17.6" r=".6" style="fill:#4da3ff"/>')}${F(5.4,'<circle cx="88.5" cy="17.6" r="1.9" style="fill:rgba(4,8,40,.6);stroke:#4da3ff;stroke-width:.5"/><circle cx="88.5" cy="17.6" r=".6" style="fill:#4da3ff"/>')}${F(5.6,'<circle cx="80" cy="42" r="1.9" style="fill:rgba(4,8,40,.6);stroke:#4da3ff;stroke-width:.5"/><circle cx="80" cy="42" r=".6" style="fill:#4da3ff"/>')}${CH('Abduction / adduction',104,36,LI,.6,4)}${CH('Lateral flexion of the trunk',100,46,OR,2.8,3.4)}${CH('Axis: front to back',104,56,BL,5.2,4)}`)}`},
  {dur:9.1,cap:L2('وَيُمْكِنُكَ مُلَاحَظَةُ هَذِهِ الْحَرَكَاتِ عِنْدَ رَفْعِ الذِّرَاعَيْنِ جَانِبًا، أَوْ تَبْعِيدِ السَّاقَيْنِ، أَوْ أَدَاءِ تَحَرُّكَاتٍ جَانِبِيَّةٍ.','You can see these movements when raising the arms out to the sides, spreading the legs apart, or performing side-to-side movements.'),
-  art:l=>`${TRIO('latraise','jack','latlunge','Lateral raise','Jumping jacks','Lateral lunge')}`},
+  art:l=>`${IM('m3-p3/3front3')}${SV(`${LB('Arms out to the sides',30,6.5,'#fff',2.4,4,'middle')}${LB('Legs apart',80,14,'#fff',4.8,4,'middle')}${LB('Side-to-side movements',132,11,'#fff',7,4,'middle')}`)}`},
  {dur:8.9,cap:L2('ثَالِثًا، الْمُسْتَوَى الْمُسْتَعْرِضُ. يَقْسِمُ الْمُسْتَوَى الْمُسْتَعْرِضُ الْجِسْمَ إِلَى جُزْأَيْنِ، عُلْوِيٍّ وَسُفْلِيٍّ.','Third, the transverse plane. The transverse plane divides the body into two parts, upper and lower.'),
-  art:l=>`${BODY('54%','6%',40,TRA(.6))}
-  ${lab('Transverse plane','4%','8%','big in',.3,`color:${OR};font-size:5.4cqw`)}
-  ${chip('Upper','84%','20%',OR,'pop','transition-delay:4.6s')}${chip('Lower','84%','56%',OR,'pop','transition-delay:5.4s')}`},
+  art:l=>`${IM('m3-p3/1tq')}${SV(`${F(0.4,'<polygon points="51,39 87,48 105,41 69,32" style="fill:rgba(255,159,28,.35);stroke:#ff9f1c;stroke-width:.4"/>')}${LB('Transverse plane',130,22,OR,.4,6,'middle')}${LB('Upper',112,30,'#fff',4,5)}${LB('Lower',112,56,'#fff',4.8,5)}`)}`},
  {dur:8.1,cap:L2('وَتَحْدُثُ فِيهِ الْكَثِيرُ مِنَ الْحَرَكَاتِ الدَّوَرَانِيَّةِ، حَوْلَ مِحْوَرٍ طُولِيٍّ يَمْتَدُّ مِنْ أَعْلَى إِلَى أَسْفَلَ.','Many rotational movements occur in this plane, around a longitudinal axis that runs from top to bottom.'),
-  art:l=>`${BODY('40%','6%',40,
-   G(.6,`<ellipse cx="50" cy="95" rx="52" ry="11" style="fill:none;stroke:${OR};stroke-width:2.6"/>${AR(30,105,40,106,OR,2.6)}`)+
-   G(3.4,`<path d="M50 -16V214" style="stroke:${OR};stroke-width:2.6;stroke-dasharray:5 3"/>`))}
-  ${lab('Rotation','12%','30%','mid in',.6,`color:${OR}`)}
-  ${chip('Longitudinal axis: top to bottom','4%','50%',OR,'pop','transition-delay:3.4s')}`},
+  art:l=>`${IM('m3-p3/1tq')}${SV(`${F(3.6,'<line x1="78" y1="2" x2="78" y2="77" style="stroke:#ff9f1c;stroke-width:.8"/>')}${F(1.2,'<ellipse cx="78" cy="40" rx="15" ry="3.5" style="fill:none;stroke:#ff9f1c;stroke-width:.8"/>'+ARW(82.5,43.5,74.25,43.57,'#ff9f1c',.8))}${LB('Rotation',130,26,OR,1.2,6.5,'middle')}${CH('Longitudinal axis: top to bottom',97,42,OR,3.6,3.4)}`)}`},
  {dur:8.2,cap:L2('وَمِنْ أَمْثِلَتِهَا، دَوَرَانُ الْجِذْعِ، وَدَوَرَانُ الْوَرِكِ، وَالْحَرَكَاتُ الدَّوَرَانِيَّةُ الْمُصَاحِبَةُ لِرَمْيِ الْكُرَةِ الطِّبِّيَّةِ.','Examples include trunk rotation, hip rotation, and the rotational movements that accompany a medicine ball throw.'),
-  art:l=>`${TRIO('trunkrot','mbthrow','tennis','Trunk rotation','Medicine ball throw','Tennis stroke')}
-  ${chip('Hip rotation','40%','64%',OR,'pop','transition-delay:2.6s')}`},
+  art:l=>`${IM('m3-p3/4throw')}${SV(`${F(0.6,'<line x1="56" y1="3" x2="56" y2="77" style="stroke:#ff9f1c;stroke-width:.8"/>')}${F(0.6,'<ellipse cx="56" cy="42" rx="12" ry="3" style="fill:none;stroke:#ff9f1c;stroke-width:.8"/>'+ARW(59.6,45,53.0,45.06,'#ff9f1c',.8))}${CH('Trunk rotation',100,30,OR,2.2,4.4)}${CH('Hip rotation',100,42,OR,3.4,4.4)}${CH('Medicine ball throw',100,54,LI,5.6,4.4)}`)}`},
  {dur:7.9,cap:L2('وَهُنَا، عَلَيْكَ أَنْ تَتَذَكَّرَ أَنَّ الْحَرَكَاتِ الرِّيَاضِيَّةَ الْمُرَكَّبَةَ غَالِبًا مَا تَجْمَعُ بَيْنَ أَكْثَرَ مِنْ مُسْتَوًى حَرَكِيٍّ فِي الْوَقْتِ نَفْسِهِ.','Here, remember that complex sports movements often combine more than one plane of motion at the same time.'),
-  art:l=>`${BODY('16%','6%',40,SAG(.4)+FRO(.8)+TRA(1.2))}
-  ${lab('Complex movements combine planes','52%','26%','mid in lime',1.8,'white-space:normal;width:40cqw;line-height:1.2')}`},
+  art:l=>`${IM('m3-p3/1tq')}${SV(`${F(1,'<polygon points="69,7 87,1 87,73 69,79" style="fill:rgba(77,163,255,.28);stroke:#4da3ff;stroke-width:.4"/>')}${F(1.6,'<polygon points="60,2 96,11 96,79 60,70" style="fill:rgba(61,220,132,.22);stroke:#3ddc84;stroke-width:.4"/>')}${F(2.2,'<polygon points="51,39 87,48 105,41 69,32" style="fill:rgba(255,159,28,.35);stroke:#ff9f1c;stroke-width:.4"/>')}${LB('Complex movements',130,32,LI,3,5.5,'middle')}${LB('combine planes',130,39.5,'#fff',3.6,4.6,'middle',600)}`)}`},
  {dur:11.4,cap:L2('فَعِنْدَمَا يُغَيِّرُ لَاعِبُ كُرَةِ الْقَدَمِ اتِّجَاهَهُ، تَتَدَاخَلُ حَرَكَاتُ الثَّنْيِ وَالْمَدِّ، وَالتَّبْعِيدِ وَالتَّقْرِيبِ، وَالدَّوَرَانِ، لِإِنْجَازِ الْحَرَكَةِ بِكَفَاءَةٍ.','When a soccer player changes direction, flexion and extension, abduction and adduction, and rotation all work together to complete the movement efficiently.'),
-  art:l=>`${fig('cut','8%','6%',34,'pop d1')}
-  ${lab('Change of direction','8%','70%','sm in',.6)}
-  ${chip('Flexion / extension','56%','14%',BL,'pop','transition-delay:3.4s')}
-  ${chip('Abduction / adduction','56%','30%',GR,'pop','transition-delay:5.4s')}
-  ${chip('Rotation','56%','46%',OR,'pop','transition-delay:7.6s')}`}
+  art:l=>`${IM('m3-p3/5cut')}${SV(`${LB('Change of direction',128,20,'#fff',.8,5.5,'middle')}${CH('Flexion / extension',100,34,BL,4,4.2)}${CH('Abduction / adduction',100,45,GR,5.6,4.2)}${CH('Rotation',100,56,OR,7.2,4.2)}`)}`}
 ],
 quiz:[
 {q:L2('يقسم المستوى السهمي (Sagittal plane) الجسم إلى:','The sagittal plane divides the body into:'),o:[L2('أمامي وخلفي','Front and back'),L2('يمين ويسار','Right and left'),L2('علوي وسفلي','Upper and lower'),L2('داخلي وخارجي','Inner and outer')],a:1,w:L2('المستوى السهمي يقسم الجسم إلى يمين ويسار.','The sagittal plane divides the body into right and left.')},
