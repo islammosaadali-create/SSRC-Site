@@ -51,6 +51,16 @@ COURSE = {
         {"title": "Exercise physiology", "lessons": [
             L("ep-l1", page="pft/ep-p1.html", minutes=8, title="Introduction to exercise physiology"),
             L("ep-l2", page="pft/ep-p2.html", minutes=10, title="The heart and circulation"),
+            L("ep-l3", page="pft/ep-p3.html", minutes=10, title="Heart Response to Exercise and VO₂max"),
+            L("ep-l4", page="pft/ep-p4.html", minutes=9, title="The Respiratory System During Exercise"),
+            L("ep-l5", page="pft/ep-p5.html", minutes=9, title="Energy Systems"),
+            L("ep-l6", page="pft/ep-p6.html", minutes=9, title="Oxygen, Lactate and Fuel Use"),
+            L("ep-l7", page="pft/ep-p7.html", minutes=9, title="Measuring Exercise Intensity"),
+            L("ep-l8", page="pft/ep-p8.html", minutes=10, title="Muscle: Contraction and Force"),
+            L("ep-l9", page="pft/ep-p9.html", minutes=9, title="Neural Control and Hormones"),
+            L("ep-l10", page="pft/ep-p10.html", minutes=9, title="Training Principles and Adaptations"),
+            L("ep-l11", page="pft/ep-p11.html", minutes=9, title="Recovery, Overtraining and Heat"),
+            L("ep-l12", page="pft/ep-p12.html", minutes=10, title="Age, Sex and Putting It All Together"),
         ]},
     ],
 }
