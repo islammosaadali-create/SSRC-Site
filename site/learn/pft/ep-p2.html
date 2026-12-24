@@ -19,7 +19,7 @@
   <div class="wrap hero" id="top">
     <h1><span class="ar">القلب والدورة الدموية</span><span class="en">The Heart and Circulation</span></h1>
     <div class="facts">
-      <span class="ar"><b>فيديو موشن جرافيك</b> 2.5 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2.5 minutes</span>
+      <span class="ar"><b>فيديو موشن جرافيك</b> 3.5 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 3.5 minutes</span>
       <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
       <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
     </div>
@@ -138,7 +138,7 @@
       <li>Brooks GA. The Science and Translation of Lactate Shuttle Theory. Cell Metab. 2018;27(4):757-85. <a href="https://doi.org/10.1016/j.cmet.2018.03.008">doi.org/10.1016/j.cmet.2018.03.008</a></li>
     </ol>
     <div class="lnav">
-      <a class="btn" href="ep-p1.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="../index.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ كل دروس الكورس</span><span class="en">← All course lessons</span></a>
+      <a class="btn" href="ep-p1.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="ep-p3.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي ←</span><span class="en">Next lesson →</span></a>
     </div>
     <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
   </div>
@@ -195,18 +195,26 @@ const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:
 /* row with a rising bar: name, y, colour, delay */
 const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
 const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
-const Z='ep-p2/',CIRC=Z+'1circ',CHEST=Z+'2chest',PERI=Z+'3peri',CUT=Z+'4cut',COND=Z+'5cond',VES=Z+'6ves',CAP=Z+'7cap',ALV=Z+'8alv',HRT=Z+'9heart',VEIN=Z+'10vein',BPI=Z+'11bp',HEAT=Z+'12heat';
 /* glowing area over a picture */
 const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
 /* dots that travel along a path without stopping */
 const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
 const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
 const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const Z='ep-p2/',CIRC=Z+'1circ',CHEST=Z+'2chest',PERI=Z+'3peri',CUT=Z+'4cut',COND=Z+'5cond',VES=Z+'6ves',CAP=Z+'7cap',ALV=Z+'8alv',HRT=Z+'9heart',VEIN=Z+'10vein',BPI=Z+'11bp',HEAT=Z+'12heat';
 /* dashboard of the four numbers: k = how many are lit */
 const N4=[['HR','heart rate','beats / min',CO],['SV','stroke volume','mL per beat',GR],['Q','cardiac output','L per minute',BL],['BP','blood pressure','mmHg',OR]];
 const BOARD=(k,all)=>N4.map(([a,b,u,c],i)=>{const on=all||i<k,x=8+i*37;return F(all?.3+i*.45:(i==k-1?.2:0),`<rect x="${x}" y="24" width="33" height="42" rx="3" style="fill:${on?'rgba(255,255,255,.12)':'rgba(255,255,255,.05)'};stroke:${on?c:'rgba(255,255,255,.25)'};stroke-width:.7"/>`+TX(a,x+16.5,43,11,on?c:'#8a93c8','middle',800)+TX(b,x+16.5,53,3.8,'#fff','middle',700)+TX(u,x+16.5,60,3.1,'#cfd6ff','middle',600))}).join('');
-/* trace of heart beats that runs across the screen */
-const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},(_,i)=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
 window.LESSON={
 id:'ep-p2',
 scenes:[
