@@ -31,10 +31,11 @@ COURSE = {
         "Describe body positions precisely with the anatomical position as the reference",
         "Analyse any exercise by its plane of motion and axis of rotation",
         "Name every basic joint movement, from flexion and extension to scapular, forearm, ankle and foot movements",
+        "Tell an acute training response from a chronic adaptation, and screen clients before they start",
         "Use the standard directional terms: superior, inferior, anterior, posterior, medial, lateral, proximal, distal, superficial and deep",
     ],
     "modules": [
-        {"title": "Module 1: Anatomy and kinesiology", "lessons": [
+        {"title": "Anatomy and kinesiology", "lessons": [
             L("pft-l1", page="pft/m3-p1.html", minutes=7, title="Introduction to anatomy and kinesiology"),
             L("pft-l2", page="pft/m3-p2.html", minutes=8, title="Anatomical position and directional terms"),
             L("pft-l3", page="pft/m3-p3.html", minutes=8, title="Planes of motion and axes of rotation"),
@@ -46,6 +47,9 @@ COURSE = {
             L("pft-l9", page="pft/m3-p9.html", minutes=8, title="The spine and trunk muscles"),
             L("pft-l10", page="pft/m3-p10.html", minutes=8, title="Levers in human movement"),
             L("pft-l11", page="pft/m3-p11.html", minutes=9, title="Applying it: analysing the squat"),
+        ]},
+        {"title": "Exercise physiology", "lessons": [
+            L("ep-l1", page="pft/ep-p1.html", minutes=8, title="Introduction to exercise physiology"),
         ]},
     ],
 }
