@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Measuring Exercise Intensity | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · فسيولوجيا التمرينات · الدرس 7</span><span class="en">Professional Fitness Trainer · Exercise Physiology · Lesson 7</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">قياس شدة التمرين</span><span class="en">Measuring Exercise Intensity</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2.5 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2.5 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">قياس شدة التمرين</span><span class="en">Measuring Exercise Intensity</span></h2>
+    <p class="sn-lead"><span class="ar">نفس السرعة قد تكون سهلة على متدرب وصعبة جدًا على آخر. لذلك نقيس الشدة بالنسبة إلى كل شخص (Relative intensity)، ونستخدم أكثر من أداة معًا لأن كل واحدة لها حدودها.</span><span class="en">The same speed may be easy for one client and very hard for another. So we measure intensity relative to each person (relative intensity), and we use more than one tool together, because each has its limits.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">ثلاث أدوات بسيطة</span><span class="en">Three simple tools</span></h3></div>
+<div class="sn-cards"><div class="sn-card" style="--c:#ff5a36"><b><span class="ar">النبض (Heart rate)</span><span class="en">Heart rate</span></b><small><span class="ar">رقم واضح، لكنه تقدير، وتؤثر فيه بعض الأدوية.</span><span class="en">A clear number, but an estimate, and some medicines affect it.</span></small></div><div class="sn-card" style="--c:#ffb020"><b><span class="ar">الإحساس بالجهد (RPE)</span><span class="en">Rating of perceived exertion (RPE)</span></b><small><span class="ar">سؤال واحد: ما صعوبة هذا الجهد؟ حدد دائمًا أي مقياس تستخدم.</span><span class="en">One question: how hard is this effort? Always say which scale you are using.</span></small></div><div class="sn-card" style="--c:#4da3ff"><b><span class="ar">اختبار الكلام (Talk test)</span><span class="en">Talk test</span></b><small><span class="ar">بدون أي جهاز، ويرتبط جيدًا بالعتبة التنفسية.</span><span class="en">No equipment, and closely related to the ventilatory threshold.</span></small></div></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">حساب النبض المستهدف (Karvonen Method)</span><span class="en">Target heart rate (Karvonen method)</span></h3></div>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/ep-p7/2watch.jpg" alt="" loading="lazy"><figcaption><span class="ar">مثال: متدرب عمره 40 سنة، ونبضه في الراحة 70</span><span class="en">Example: a 40-year-old client with a resting heart rate of 70</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d o">1</span><div><b><span class="ar">أقصى نبض (HRmax)</span><span class="en">Maximum heart rate (HRmax)</span></b><small><span class="ar">180 نبضة في الدقيقة</span><span class="en">180 beats per minute</span></small></div></li><li><span class="d g">2</span><div><b><span class="ar">احتياطي النبض (HRR)</span><span class="en">Heart rate reserve (HRR)</span></b><small><span class="ar">110 نبضات</span><span class="en">110 beats</span></small></div></li><li><span class="d b">3</span><div><b><span class="ar">النبض المستهدف</span><span class="en">Target heart rate</span></b><small><span class="ar">من 114 إلى 135 للشدة المتوسطة</span><span class="en">114 to 135 for moderate intensity</span></small></div></li></ul>
+    </div>
+<p style="margin:14px 0;text-align:center;font-size:1.25em;font-weight:800;direction:ltr">HRmax = 208 − (0.7 × 40) = 180 bpm</p>
+<p style="margin:14px 0;text-align:center;font-size:1.25em;font-weight:800;direction:ltr">HRR = 180 − 70 = 110 bpm</p>
+<p style="margin:14px 0;text-align:center;font-size:1.25em;font-weight:800;direction:ltr">Moderate: (110 × 0.40) + 70 = 114 &nbsp;→&nbsp; (110 × 0.59) + 70 = 135 bpm</p>
+<p style="margin:14px 0;text-align:center;font-size:1.25em;font-weight:800;direction:ltr">Vigorous: (110 × 0.60) + 70 = 136 &nbsp;→&nbsp; (110 × 0.89) + 70 = 168 bpm</p>
+<svg class="sn-svg" viewBox="0 0 640 170" role="img" style="color:var(--ink)"><rect x="40" y="60" width="560" height="44" rx="8" fill="currentColor" opacity=".13"/><rect x="264" y="60" width="107" height="44" fill="#ffb020"/><rect x="376" y="60" width="163" height="44" fill="#ff7a59"/><g font-weight="800" fill="currentColor" text-anchor="middle" font-size="16"><text x="40" y="128">70</text><text x="264" y="128">114</text><text x="358" y="128">135</text><text x="390" y="128">136</text><text x="539" y="128">168</text><text x="600" y="128">180</text></g><text class="ar" x="317" y="46" text-anchor="middle" style="font-size:14.5px;font-weight:700;fill:#c98a00">متوسطة (Moderate)</text><text class="en" x="317" y="46" text-anchor="middle" style="font-size:14.5px;font-weight:700;fill:#c98a00">Moderate</text><text class="fr" x="317" y="46" text-anchor="middle" style="font-size:14.5px;font-weight:700;fill:#c98a00">Modérée (Moderate)</text><text class="es" x="317" y="46" text-anchor="middle" style="font-size:14.5px;font-weight:700;fill:#c98a00">Moderada (Moderate)</text><text class="de" x="317" y="46" text-anchor="middle" style="font-size:14.5px;font-weight:700;fill:#c98a00">Moderat (Moderate)</text><text class="ar" x="462" y="46" text-anchor="middle" style="font-size:14.5px;font-weight:700;fill:#d9441f">شديدة (Vigorous)</text><text class="en" x="462" y="46" text-anchor="middle" style="font-size:14.5px;font-weight:700;fill:#d9441f">Vigorous</text><text class="fr" x="462" y="46" text-anchor="middle" style="font-size:14.5px;font-weight:700;fill:#d9441f">Intense (Vigorous)</text><text class="es" x="462" y="46" text-anchor="middle" style="font-size:14.5px;font-weight:700;fill:#d9441f">Intensa (Vigorous)</text><text class="de" x="462" y="46" text-anchor="middle" style="font-size:14.5px;font-weight:700;fill:#d9441f">Intensiv (Vigorous)</text><text class="ar" x="62" y="152" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">الراحة</text><text class="en" x="62" y="152" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Rest</text><text class="fr" x="62" y="152" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Repos</text><text class="es" x="62" y="152" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Reposo</text><text class="de" x="62" y="152" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Ruhe</text><text class="ar" x="585" y="152" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">الأقصى</text><text class="en" x="585" y="152" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Maximum</text><text class="fr" x="585" y="152" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Maximum</text><text class="es" x="585" y="152" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Máximo</text><text class="de" x="585" y="152" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Maximum</text></svg>
+<p style="margin:14px 0"><span class="ar">المعادلة المشهورة 220 ناقص العمر تقلل التقدير عند كبار السن، و<b>معادلة تاناكا</b> أدق في المتوسط. لكنها تقدير أيضًا، وقد تختلف عن الحقيقة بأكثر من <b>10 نبضات</b>. وبعض الأدوية مثل حاصرات بيتا (Beta blockers) تخفض النبض، فلا تعتمد عليه وحده مع من يتناولها.</span><span class="en">The well-known formula, 220 minus age, underestimates in older adults, and the <b>Tanaka formula</b> is more accurate on average. But it is also an estimate, and may differ from the true value by more than <b>10 beats</b>. Some medicines, such as beta blockers, lower heart rate, so do not rely on it alone with people who take them.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">جدول الشدة</span><span class="en">Intensity table</span></h3></div>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">الشدة</span><span class="en">Intensity</span></th><th><span class="ar">من احتياطي النبض (HRR)</span><span class="en">Of heart rate reserve (HRR)</span></th><th><span class="ar">من أقصى نبض (HRmax)</span><span class="en">Of maximum heart rate (HRmax)</span></th><th><span class="ar">الإحساس بالجهد من 6 إلى 20 (RPE)</span><span class="en">RPE (6 to 20)</span></th><th><span class="ar">اختبار الكلام</span><span class="en">Talk test</span></th></tr></thead><tbody><tr><th><span class="ar">خفيفة (Light)</span><span class="en">Light</span></th><td><span class="ar">30 إلى 39%</span><span class="en">30–39%</span></td><td><span class="ar">57 إلى 63%</span><span class="en">57–63%</span></td><td><span class="ar">9 إلى 11</span><span class="en">9–11</span></td><td><span class="ar">يتكلم ويغني</span><span class="en">Can talk and sing</span></td></tr><tr><th><span class="ar">متوسطة (Moderate)</span><span class="en">Moderate</span></th><td><span class="ar">40 إلى 59%</span><span class="en">40–59%</span></td><td><span class="ar">64 إلى 76%</span><span class="en">64–76%</span></td><td><span class="ar">12 إلى 13</span><span class="en">12–13</span></td><td><span class="ar">يتكلم ولا يغني</span><span class="en">Can talk but not sing</span></td></tr><tr><th><span class="ar">شديدة (Vigorous)</span><span class="en">Vigorous</span></th><td><span class="ar">60 إلى 89%</span><span class="en">60–89%</span></td><td><span class="ar">77 إلى 95%</span><span class="en">77–95%</span></td><td><span class="ar">14 إلى 17</span><span class="en">14–17</span></td><td><span class="ar">كلمات قليلة</span><span class="en">A few words</span></td></tr><tr><th><span class="ar">قريبة من القصوى (Near-maximal)</span><span class="en">Near-maximal</span></th><td><span class="ar">90% أو أكثر</span><span class="en">≥ 90%</span></td><td><span class="ar">96% أو أكثر</span><span class="en">≥ 96%</span></td><td><span class="ar">18 أو أكثر</span><span class="en">≥ 18</span></td><td><span class="ar">لا يستطيع الكلام</span><span class="en">Cannot talk</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar">على مقياس الإحساس بالجهد <b>من 0 إلى 10</b>، الشدة المتوسطة حوالي 3 إلى 4، والشدة العالية من 5 إلى 7، وما فوقها جهد قريب من الأقصى.</span><span class="en">On the RPE scale <b>from 0 to 10</b>, moderate intensity is about 3 to 4, high intensity is 5 to 7, and above that is close to maximal effort.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">شدة تمارين المقاومة</span><span class="en">Intensity in resistance training</span></h3></div>
+<p style="margin:14px 0"><span class="ar">نقيسها بطريقتين: النسبة من <b>أقصى وزن لتكرار واحد</b> (One-repetition maximum, 1RM)، أو <b>التكرارات المتبقية</b> (Repetitions in reserve, RIR)، أي كم تكرارًا كان المتدرب يستطيع أن يضيف قبل الفشل.</span><span class="en">We measure it in two ways: a percentage of the <b>one-repetition maximum</b> (1RM), or <b>repetitions in reserve</b> (RIR), which is how many more repetitions the client could have done before failure.</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">الإحساس بالجهد من 10 (RPE)</span><span class="en">Effort out of 10 (RPE)</span></th><th><span class="ar">التكرارات المتبقية (RIR)</span><span class="en">Repetitions left (RIR)</span></th></tr></thead><tbody><tr><th><span class="ar">10</span><span class="en">10</span></th><td><span class="ar">0</span><span class="en">0</span></td></tr><tr><th><span class="ar">9</span><span class="en">9</span></th><td><span class="ar">1</span><span class="en">1</span></td></tr><tr><th><span class="ar">8</span><span class="en">8</span></th><td><span class="ar">2</span><span class="en">2</span></td></tr><tr><th><span class="ar">7</span><span class="en">7</span></th><td><span class="ar">3</span><span class="en">3</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar">هذه الطريقة سهلة، لكن المبتدئ يحتاج إلى تدريب حتى يقدرها بدقة.</span><span class="en">This method is easy, but a beginner needs practice to estimate it accurately.</span></p>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>مثال للمدرب:</b> متدربة عمرها 60 سنة تتناول دواء للضغط من حاصرات بيتا. الساعة تقول إن نبضها 98 فقط، لكنها لا تستطيع أن تكمل جملة. اعتمد على اختبار الكلام والإحساس بالجهد وخفف الشدة، ولا تطلب منها أن تصل إلى نبض محسوب. ولا تغير دواءها أو توقفه، فهذا قرار الطبيب.</span><span class="en"><b>An example for coaches:</b> a 60-year-old client takes a beta blocker for blood pressure. Her watch says her heart rate is only 98, but she cannot finish a sentence. Rely on the talk test and perceived exertion, and lower the intensity. Do not ask her to reach a calculated heart rate. And do not change or stop her medicine: that is the doctor’s decision.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><rect x="66" y="8" width="68" height="112" rx="16" fill="none" stroke="currentColor" stroke-width="6"/><rect x="76" y="34" width="48" height="60" rx="8" fill="currentColor" opacity=".12"/><path d="M80 78h10l5 -14l8 24l6 -14h12" stroke="#ff5a36" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="100" y="56" text-anchor="middle" font-weight="800" font-size="20" fill="currentColor">98</text><text class="ar" x="100" y="142" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">النبض وحده لا يكفي</text><text class="en" x="100" y="142" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Heart rate alone is not enough</text><text class="fr" x="100" y="142" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">La fréquence seule ne suffit pas</text><text class="es" x="100" y="142" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">La frecuencia sola no basta</text><text class="de" x="100" y="142" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Herzfrequenz allein reicht nicht</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>الشدة نسبية: نفس السرعة قد تكون سهلة على متدرب وصعبة على آخر.</li><li>النبض المستهدف = (احتياطي النبض × النسبة) + نبض الراحة.</li><li>استخدم النبض والإحساس بالجهد واختبار الكلام معًا، خصوصًا مع من يتناول حاصرات بيتا.</li><li>في تمارين المقاومة: تكراران متبقيان يعني جهد 8 من 10.</li></ul>
+      <ul class="en"><li>Intensity is relative: the same speed may be easy for one client and hard for another.</li><li>Target heart rate = (heart rate reserve × percentage) + resting heart rate.</li><li>Use heart rate, perceived exertion and the talk test together, especially with people who take beta blockers.</li><li>In resistance training, two repetitions left means an effort of 8 out of 10.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">احسب منطقة الشدة المتوسطة لنفسك أو لمتدرب تعرفه: قدر أقصى نبض بمعادلة تاناكا، وقس نبض الراحة، ثم احسب 40% و59% من الاحتياطي. بعد ذلك امشِ مشيًا سريعًا 5 دقائق، وسجل النبض والإحساس بالجهد من 0 إلى 10 ونتيجة اختبار الكلام. هل تتفق الأدوات الثلاث؟</span><span class="en">Calculate the moderate zone for yourself or a client you know: estimate maximum heart rate with the Tanaka formula, measure resting heart rate, then calculate 40% and 59% of the reserve. Next, walk briskly for 5 minutes and record heart rate, effort from 0 to 10, and the talk test result. Do the three tools agree?</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Tanaka H, et al. Age-predicted maximal heart rate revisited. J Am Coll Cardiol. 2001;37(1):153-6. <a href="https://doi.org/10.1016/s0735-1097(00)01054-8">doi.org/10.1016/s0735-1097(00)01054-8</a></li>
+      <li>Garber CE, et al. ACSM position stand: Quantity and quality of exercise. Med Sci Sports Exerc. 2011;43(7):1334-59. <a href="https://doi.org/10.1249/MSS.0b013e318213fefb">doi.org/10.1249/MSS.0b013e318213fefb</a></li>
+      <li>Reed JL, Pipe AL. The talk test. Curr Opin Cardiol. 2014;29(5):475-80. <a href="https://doi.org/10.1097/HCO.0000000000000097">doi.org/10.1097/HCO.0000000000000097</a></li>
+      <li>Bok D, et al. RPE and the talk test as measures of exercise intensity. Sports Med. 2022;52:2085-109. <a href="https://doi.org/10.1007/s40279-022-01690-3">doi.org/10.1007/s40279-022-01690-3</a></li>
+      <li>Zourdos MC, et al. Novel resistance training-specific RPE scale measuring repetitions in reserve. J Strength Cond Res. 2016;30(1):267-75. <a href="https://doi.org/10.1519/JSC.0000000000001049">doi.org/10.1519/JSC.0000000000001049</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="ep-p6.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="../index.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ كل دروس الكورس</span><span class="en">← All course lessons</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-ep-p7.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c};paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const Z='ep-p7/',TRD=Z+'1tread',WAT=Z+'2watch',BEN=Z+'3bench',TLK='ep-p4/6talk',COA='ep-p1/4coach',REST='ep-p5/5rest',SQT='ep-p9/6squat',R4='ep-p5/2run';
+const EQN=(t,y,d,s=6,c='#fff')=>LB(t,80,y,c,d,s,'middle',800);
+/* heart rate scale from 70 to 180 beats */
+const HX=h=>20+(h-70)/110*120;
+const HSC=(y=44)=>`<rect x="20" y="${y}" width="120" height="12" rx="2" style="fill:rgba(255,255,255,.16)"/>`+TX('70',20,y+18.5,4.6,'#fff','middle',700)+TX('180',140,y+18.5,4.6,'#fff','middle',700)+TX('rest',20,y+23.5,3.8,'#cfd6ff','middle',600)+TX('maximum',140,y+23.5,3.8,'#cfd6ff','middle',600);
+const HZ=(a,b,c,d,t,y=44)=>F(d,`<rect x="${HX(a)}" y="${y}" width="${HX(b)-HX(a)}" height="12" rx="1" style="fill:${c}"/>`+TX(t,(HX(a)+HX(b))/2,y-3,5,c,'middle',800)+TX(a,HX(a),y+18.5,4.6,c,'middle',800)+TX(b,HX(b),y+18.5,4.6,c,'middle',800));
+/* 0-10 effort scale; cells from a to b light up at d */
+const RC=i=>i<3?GR:i<5?YE:i<8?OR:CO;
+const RPE=(a,b,d,y=40)=>Array.from({length:11},(_,i)=>`<rect x="${10+i*12.8}" y="${y}" width="12" height="14" rx="1.6" style="fill:${RC(i)};fill-opacity:.25"/>`+TX(i,16+i*12.8,y+9.4,6.4,'#cfd6ff','middle',800)).join('')+F(d,Array.from({length:b-a+1},(_,k)=>{const i=a+k;return `<rect x="${10+i*12.8}" y="${y}" width="12" height="14" rx="1.6" style="fill:${RC(i)};stroke:#fff;stroke-width:.7"/>`+TX(i,16+i*12.8,y+9.4,6.4,'#fff','middle',800)}).join(''));
+/* speech bubble */
+const SAY=(t,x,y,w,d,c='#fff')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="13" rx="4" style="fill:rgba(10,16,40,.75);stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+8.4,4.8,'#fff','middle',700));
+window.LESSON={
+id:'ep-p7',
+scenes:[
+ {dur:5.1,cap:L2("نفس السرعة قد تكون سهلة على متدرب وصعبة جدًا على آخر.","The same speed may be easy for one client, and very hard for another."),art:l=>VD(TRD)+SV(LB('Same speed',4,40,'#fff',.2,7)+LB('easy',78,11,GR,1.4,6,'middle')+LB('very hard',137,11,CO,2.8,6,'middle'))},
+ {dur:4.1,cap:L2("لذلك نحتاج إلى طريقة تقيس الجهد بالنسبة إلى كل شخص.","So we need a way to measure effort relative to each person."),art:l=>VD(TRD)+SV(LB('Relative',4,38,LI,.4,8)+LB('intensity',4,48,LI,.6,8)+[[78,.35,GR],[106,.6,YE],[137,.95,CO]].map(([x,v,c],i)=>BAR(x-10,8,20,4.5,v,c,1+i*.5,1)).join(''))},
+ {dur:6.7,cap:L2("ولديك ثلاث أدوات بسيطة: النبض، ومقياس الإحساس بالجهد، واختبار الكلام.","You have three simple tools: heart rate, the rating of perceived exertion, and the talk test."),art:l=>IM(COA)+SV(HD('Three simple tools',5.8)+CH('Heart rate',4,33,CO,1.6,5)+CH('Perceived exertion',4,46,YE,2.8,5)+CH('Talk test',4,59,BL,4.6,5))},
+ {dur:4.3,cap:L2("واستخدم أكثر من أداة معًا، لأن كل واحدة لها حدودها.","Use more than one tool together, because each has its limits."),art:l=>IM(COA)+SV(HD('Use them together',5.8)+F(.4,`<circle cx="22" cy="44" r="13" style="fill:${CO};fill-opacity:.55"/><circle cx="38" cy="44" r="13" style="fill:${YE};fill-opacity:.5"/><circle cx="30" cy="57" r="13" style="fill:${BL};fill-opacity:.55"/>`)+LB('each has limits',4,76,'#fff',2,4.8,'start',700))},
+ {dur:3.3,cap:L2("نبدأ بتقدير أقصى معدل لضربات القلب.","We start by estimating maximum heart rate."),art:l=>IM(WAT)+SV(HD('Step 1',6)+LB('Maximum',4,40,'#fff',.6,8)+LB('heart rate',4,50,CO,.9,8))},
+ {dur:6.6,cap:L2("المعادلة المشهورة هي 220 ناقص العمر، لكنها تقلل التقدير عند كبار السن.","The well-known formula is 220 minus age, but it underestimates in older adults."),art:l=>IM(WAT)+SV(HD('Well-known formula',5.4)+LB('220 \u2212 age',4,40,'#fff',1,10)+LB('too low for',4,54,OR,3.6,5.4,'start',700)+LB('older adults',4,62,OR,3.9,6.4))},
+ {dur:7.4,cap:L2("ومعادلة تاناكا أدق في المتوسط: 208 ناقص 0.7 مضروبة في العمر.","The Tanaka formula is more accurate on average: 208 minus 0.7 times age."),art:l=>SV(MID('Tanaka formula',15,7)+EQN('208 \u2212 (0.7 \u00d7 age)',46,2.8,13)+LB('more accurate on average',80,62,GR,1.2,5.4,'middle',700))},
+ {dur:4.8,cap:L2("لمتدرب عمره 40 سنة، تكون النتيجة 180 نبضة في الدقيقة.","For a 40-year-old client, the result is 180 beats per minute."),art:l=>SV(MID('Client: 40 years old',15,6.4)+EQN('208 \u2212 (0.7 \u00d7 40)',34,.3,8)+EQN('208 \u2212 28',46,1.2,8)+EQN('= 180 bpm',64,2.2,14,LI))},
+ {dur:5.9,cap:L2("ثم نحسب احتياطي النبض، وهو أقصى نبض ناقص نبض الراحة.","Then we calculate heart rate reserve, which is maximum heart rate minus resting heart rate."),art:l=>SV(MID('Step 2: heart rate reserve',15,6.4)+HSC(38)+F(2,`<rect x="20" y="38" width="120" height="12" rx="2" style="fill:${GR}"/>`+TX('reserve',80,46.6,6.4,'#fff','middle',800))+LB('maximum \u2212 rest',80,72,'#fff',2.8,6,'middle'))},
+ {dur:4.4,cap:L2("إذا كان نبض الراحة 70، يكون الاحتياطي 110.","If resting heart rate is 70, the reserve is 110."),art:l=>SV(MID('Heart rate reserve',15,6.4)+EQN('180 \u2212 70',38,.6,10)+EQN('= 110 bpm',60,2.2,14,GR))},
+ {dur:5.0,cap:L2("والشدة المتوسطة بين 40 و59% من الاحتياطي.","Moderate intensity is between 40 and 59 percent of the reserve."),art:l=>SV(MID('Moderate intensity',15,6.8,YE)+EQN('40\u201359%',46,1.4,20,YE)+LB('of heart rate reserve',80,60,'#fff',2.6,5.4,'middle',700))},
+ {dur:5.1,cap:L2("نضرب 110 في النسبة، ثم نضيف نبض الراحة.","We multiply 110 by the percentage, then add resting heart rate."),art:l=>SV(MID('Step 3: target heart rate',15,6.4)+EQN('(110 \u00d7 0.40) + 70 = 114',40,.6,9)+EQN('(110 \u00d7 0.59) + 70 = 135',57,2.2,9))},
+ {dur:5.4,cap:L2("فتكون المنطقة المتوسطة بين 114 و135 نبضة تقريبًا.","So the moderate zone is about 114 to 135 beats."),art:l=>SV(MID('Client: 40 years, resting 70',15,6)+HSC()+HZ(114,135,YE,1.4,'moderate'))},
+ {dur:6.0,cap:L2("والمنطقة الشديدة بين 136 و168 نبضة تقريبًا.","And the vigorous zone is about 136 to 168 beats."),art:l=>SV(MID('Client: 40 years, resting 70',15,6)+HSC()+F(0,`<rect x="${HX(114)}" y="44" width="${HX(135)-HX(114)}" height="12" rx="1" style="fill:${YE}"/>`+TX('moderate',(HX(114)+HX(135))/2,41,5,YE,'middle',800)+TX('114',HX(114),62.5,4.6,YE,'middle',800))+HZ(136,168,OR,1.6,'vigorous'))},
+ {dur:7.4,cap:L2("وتذكر أن أقصى نبض هنا تقدير، وقد يختلف عن الحقيقة بأكثر من 10 نبضات.","Remember that maximum heart rate here is an estimate, and it may differ from the true value by more than 10 beats."),art:l=>IM(WAT)+SV(HD('Only an estimate',6)+LB('180 bpm',4,42,'#fff',1.4,10)+LB('may be off by',4,54,'#fff',4,4.8,'start',700)+LB('more than 10 beats',4,62,OR,5,6))},
+ {dur:7.3,cap:L2("وبعض الأدوية، مثل حاصرات بيتا، تخفض النبض، فلا تعتمد عليه وحده مع من يتناولها.","Some medicines, such as beta blockers, lower heart rate, so do not rely on it alone with people who take them."),art:l=>IM(WAT)+SV(HD('Beta blockers',6.4,17,OR)+F(1.8,ARW(9,34,9,50,CO,2.4))+LB('lower heart rate',16,44,'#fff',1.8,5.4)+LB('Do not rely on',4,60,'#fff',3.6,5,'start',700)+LB('heart rate alone',4,67.5,CO,4,6))},
+ {dur:6.4,cap:L2("مقياس الإحساس بالجهد يسأل المتدرب سؤالًا واحدًا: ما صعوبة هذا الجهد؟","The rating of perceived exertion asks the client one question: how hard is this effort?"),art:l=>IM(COA)+SV(HD('Perceived exertion',5.8)+LB('(RPE)',4,25,'#cfd6ff',.8,5,'start',700)+LB('How hard is',4,46,'#fff',3.6,7.6)+LB('this effort?',4,56,LI,4,7.6))},
+ {dur:5.5,cap:L2("على مقياس من 0 إلى 10، الشدة المتوسطة حوالي 3 إلى 4.","On a scale from 0 to 10, moderate intensity is about 3 to 4."),art:l=>SV(MID('Scale from 0 to 10',15,6.6)+RPE(3,4,2.4)+LB('moderate',61.2,64,YE,2.6,6.6,'middle'))},
+ {dur:5.6,cap:L2("والشدة العالية من 5 إلى 7، وما فوقها جهد قريب من الأقصى.","High intensity is 5 to 7, and above that is close to maximal effort."),art:l=>SV(MID('Scale from 0 to 10',15,6.6)+RPE(5,7,.8)+F(3,[8,9,10].map(i=>`<rect x="${10+i*12.8}" y="40" width="12" height="14" rx="1.6" style="fill:${CO};stroke:#fff;stroke-width:.7"/>`+TX(i,16+i*12.8,49.4,6.4,'#fff','middle',800)).join(''))+LB('high',93,64,OR,1,6.6,'middle')+LB('near maximal',131,64,CO,3.2,5.6,'middle'))},
+ {dur:5.4,cap:L2("وهناك مقياس آخر من 6 إلى 20، فحدد دائمًا أي مقياس تستخدم.","There is another scale from 6 to 20, so always say which one you are using."),art:l=>SV(MID('Two scales',15,7)+BOX(14,28,60,24,YE,.2,TX('0 \u2013 10',44,44,12,YE,'middle',800))+BOX(86,28,60,24,BL,1.2,TX('6 \u2013 20',116,44,12,BL,'middle',800))+LB('Say which one you use',80,68,'#fff',2.8,6,'middle'))},
+ {dur:2.8,cap:L2("أما اختبار الكلام فلا يحتاج إلى أي جهاز.","The talk test needs no equipment."),art:l=>IM(TLK)+SV(HD('Talk test',8,18,BL)+LB('no equipment',4,42,'#fff',.8,6.4))},
+ {dur:4.9,cap:L2("إذا استطاع المتدرب أن يتحدث براحة، فهو في شدة خفيفة أو متوسطة.","If the client can talk comfortably, they are at light or moderate intensity."),art:l=>IM(TLK)+SV(HD('Talk test',7,17,BL)+SAY('I can talk easily.',4,28,52,.5,GR)+LB('light or moderate',4,58,GR,2.4,6.4))},
+ {dur:4.4,cap:L2("وإذا لم يستطع أن يقول إلا كلمات قليلة، فقد دخل الشدة العالية.","If they can say only a few words, they have entered high intensity."),art:l=>VD(R4)+SV(HD('Talk test',7,17,BL)+SAY('Only\u2026 a few\u2026',4,28,46,.5,CO)+LB('high intensity',4,58,CO,2,7))},
+ {dur:5.2,cap:L2("وقد أظهرت المراجعات أن الاختبار يرتبط جيدًا بالعتبة التنفسية.","Reviews have shown that the test is closely related to the ventilatory threshold."),art:l=>SV(MID('Talk test and breathing',14,6.4)+AX(24,24,112,44)+TX('exercise intensity',136,73.2,3.6,'#cfd6ff','end',700)+TX('breathing',25.5,22,3.6,'#cfd6ff','start',700)+CUR('M26 62C52 58 74 53 86 48C104 42 120 34 132 26',125,BL,.4,2.4,2.4)+F(2.4,`<path d="M86 26V68" style="stroke:${LI};stroke-width:.9;stroke-dasharray:2 2"/><circle cx="86" cy="48" r="2.4" style="fill:${LI};stroke:#fff;stroke-width:.6"/>`)+LB('talks easily',54,45,GR,1,5,'middle')+LB('a few words',114,60,CO,1.8,5,'middle')+LB('ventilatory threshold',84,32,LI,3,4.8,'end'))},
+ {dur:4.3,cap:L2("في تمارين المقاومة نقيس الشدة بطريقة مختلفة.","In resistance training, we measure intensity in a different way."),art:l=>IM(BEN)+SV(HD('Resistance training',5.4)+LB('two ways',4,42,LI,1.6,9))},
+ {dur:5.2,cap:L2("الأولى هي النسبة من أقصى وزن يرفعه المتدرب مرة واحدة.","The first is a percentage of the maximum weight that the client can lift once."),art:l=>IM(BEN)+SV(TX('1',4,22,14,YE,'start',800)+LB('% of 1RM',4,40,'#fff',.8,9)+LB('the most weight',4,54,YE,2.2,5,'start',700)+LB('lifted once',4,61.5,YE,2.6,5.6))},
+ {dur:7.0,cap:L2("والثانية هي التكرارات المتبقية، أي كم تكرارًا كان يستطيع أن يضيف قبل الفشل.","The second is repetitions in reserve: how many more repetitions they could have done before failure."),art:l=>IM(BEN)+SV(TX('2',4,22,14,GR,'start',800)+LB('Repetitions',4,38,'#fff',.8,7)+LB('in reserve (RIR)',4,47,GR,1.2,6.4)+LB('how many more',4,60,'#fff',2.8,5,'start',700)+LB('before failure?',4,67,'#fff',3.2,5,'start',700))},
+ {dur:6.1,cap:L2("إذا أنهى المجموعة وبقي لديه تكراران، فالإحساس بالجهد 8 من 10.","If they finish the set with two repetitions left, the perceived exertion is 8 out of 10."),art:l=>IM(SQT)+SV(HD('2 repetitions left',5.6)+F(.6,Array.from({length:4},(_,i)=>`<circle cx="${8+i*9}" cy="36" r="3.6" style="fill:${GR}"/>`).join('')+[4,5].map(i=>`<circle cx="${8+i*9}" cy="36" r="3.4" style="fill:none;stroke:${YE};stroke-width:1.1;stroke-dasharray:1.6 1.2"/>`).join(''))+LB('RPE 8',4,62,OR,3,13))},
+ {dur:4.6,cap:L2("وإذا لم يبق لديه أي تكرار، فالجهد 10 من 10.","And if they have no repetitions left, the effort is 10 out of 10."),art:l=>IM(SQT)+SV(HD('0 repetitions left',5.6)+F(.4,Array.from({length:6},(_,i)=>`<circle cx="${8+i*9}" cy="36" r="3.6" style="fill:${CO}"/>`).join(''))+LB('RPE 10',4,62,CO,1.8,13))},
+ {dur:5.3,cap:L2("هذه الطريقة سهلة، لكن المبتدئ يحتاج إلى تدريب حتى يقدرها بدقة.","This method is easy, but a beginner needs practice to estimate it accurately."),art:l=>IM(BEN)+SV(HD('An easy method, but',5.2)+LB('beginners',4,42,'#fff',1.6,7)+LB('need practice',4,52,LI,2.4,7.4))},
+],
+quiz:[
+{q:L2("متدرب عمره 40 سنة. ما تقدير أقصى نبض له بمعادلة تاناكا؟","A client is 40 years old. What is their maximum heart rate by the Tanaka formula?"),o:[L2("150","150"),L2("180","180"),L2("208","208"),L2("220","220")],a:1,w:L2("⁦208 − (0.7 × 40) = 180⁩","208 − (0.7 × 40) = 180")},
+{q:L2("أقصى نبض 180 ونبض الراحة 70. كم احتياطي النبض؟","Maximum heart rate is 180 and resting heart rate is 70. What is the reserve?"),o:[L2("70","70"),L2("250","250"),L2("110","110"),L2("126","126")],a:2,w:L2("⁦180 − 70 = 110⁩","180 − 70 = 110")},
+{q:L2("ما نسبة الشدة المتوسطة من احتياطي النبض؟","What percentage of heart rate reserve is moderate intensity?"),o:[L2("10 إلى 20%","10–20%"),L2("40 إلى 59%","40–59%"),L2("60 إلى 89%","60–89%"),L2("90% أو أكثر","≥ 90%")],a:1,w:L2("ومن 60 إلى 89% تكون الشدة عالية.","From 60 to 89% is vigorous intensity.")},
+{q:L2("لماذا لا نعتمد على النبض وحده مع من يتناول حاصرات بيتا؟","Why should we not rely on heart rate alone with people who take beta blockers?"),o:[L2("لأنها تخفض النبض","Because they lower heart rate"),L2("لأنها ترفع النبض جدًا","Because they raise heart rate a lot"),L2("لأنها توقف الكلام","Because they stop people talking"),L2("لأنها تمنع التمرين دائمًا","Because they always rule out exercise")],a:0,w:L2("استخدم اختبار الكلام والإحساس بالجهد، ولا تغير دواء المتدرب أبدًا.","Use the talk test and perceived exertion, and never change a client’s medicine.")},
+{q:L2("المتدرب لا يستطيع أن يقول إلا كلمات قليلة. ما الشدة؟","The client can say only a few words. What is the intensity?"),o:[L2("راحة","Rest"),L2("خفيفة","Light intensity"),L2("متوسطة","Moderate intensity"),L2("عالية","High intensity")],a:3,w:L2("إذا استطاع أن يتحدث براحة، فهو في شدة خفيفة أو متوسطة.","If they can talk comfortably, the intensity is light or moderate.")},
+{q:L2("على مقياس من 0 إلى 10، ما الرقم المناسب للشدة المتوسطة؟","On a scale from 0 to 10, which number fits moderate intensity?"),o:[L2("0 إلى 1","0–1"),L2("3 إلى 4","3–4"),L2("7 إلى 8","7–8"),L2("10","10")],a:1,w:L2("ومن 5 إلى 7 تكون الشدة عالية.","From 5 to 7 is high intensity.")},
+{q:L2("أنهى المتدرب المجموعة وبقي لديه تكراران. كم الجهد من 10؟","The client finished the set with two repetitions left. What is the effort out of 10?"),o:[L2("2","2"),L2("5","5"),L2("8","8"),L2("10","10")],a:2,w:L2("كل تكرار متبقٍ يخفض الرقم درجة واحدة من 10.","Each repetition left lowers the number by one from 10.")},
+{q:L2("ماذا نفعل عندما نستخدم مقياس الإحساس بالجهد؟","What should we do when we use an effort scale?"),o:[L2("نجيب بدلًا من المتدرب","Answer for the client"),L2("نستخدمه بدون شرح","Use it without explaining it"),L2("نحدد هل هو من 0 إلى 10 أم من 6 إلى 20","Say whether it is 0 to 10 or 6 to 20"),L2("نلغي باقي الأدوات","Drop the other tools")],a:2,w:L2("الرقم 7 مثلًا يعني جهدًا عاليًا على المقياس الأول، وجهدًا خفيفًا جدًا على الثاني.","The number 7, for example, means high effort on the first scale and very light effort on the second.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("معادلة تاناكا","Tanaka formula"),c:0},{t:L2("احتياطي النبض","Heart rate reserve"),c:1},{t:L2("اختبار الكلام","Talk test"),c:2},{t:L2("أقصى وزن لتكرار واحد (1RM)","One-repetition maximum (1RM)"),c:3},{t:L2("التكرارات المتبقية (RIR)","Repetitions in reserve (RIR)"),c:4}],right:[L2("تقدير أقصى نبض","Estimates maximum heart rate"),L2("أقصى نبض ناقص نبض الراحة","Maximum heart rate minus resting heart rate"),L2("لا يحتاج إلى أي جهاز","Needs no equipment"),L2("أكبر وزن يرفعه المتدرب مرة واحدة","The most weight a client can lift once"),L2("ما كان يمكن إضافته قبل الفشل","What could still be done before failure")],order:[3, 0, 4, 2, 1],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("معادلة تاناكا","Tanaka formula"),b:L2("أقصى نبض = 208 ناقص (0.7 × العمر). أدق في المتوسط من 220 ناقص العمر.","Maximum heart rate = 208 minus (0.7 × age). More accurate on average than 220 minus age.")},{f:L2("احتياطي النبض","Heart rate reserve"),b:L2("أقصى نبض ناقص نبض الراحة. الشدة المتوسطة 40 إلى 59% منه.","Maximum heart rate minus resting heart rate. Moderate intensity is 40 to 59% of it.")},{f:L2("الإحساس بالجهد (RPE)","Rating of perceived exertion (RPE)"),b:L2("كم الجهد صعب في رأي المتدرب. له مقياسان: 0 إلى 10، و6 إلى 20.","How hard the effort feels to the client. There are two scales: 0 to 10 and 6 to 20.")},{f:L2("اختبار الكلام","Talk test"),b:L2("يتحدث براحة: خفيفة أو متوسطة. كلمات قليلة فقط: عالية.","Talks comfortably: light or moderate. Only a few words: high.")},{f:L2("التكرارات المتبقية (RIR)","Repetitions in reserve (RIR)"),b:L2("صفر متبقٍ = 10 من 10، وواحد = 9، واثنان = 8، وثلاثة = 7.","0 left = 10 out of 10, 1 = 9, 2 = 8, 3 = 7.")},{f:L2("حاصرات بيتا","Beta blockers"),b:L2("أدوية تخفض النبض. لا تعتمد على النبض وحده، ولا تغير الدواء أبدًا.","Medicines that lower heart rate. Do not rely on heart rate alone, and never change the medicine.")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>
