@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neural Control and Hormones | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · فسيولوجيا التمرينات · الدرس 9</span><span class="en">Professional Fitness Trainer · Exercise Physiology · Lesson 9</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">التحكم العصبي والهرمونات</span><span class="en">Neural Control and Hormones</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 3 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 3 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">التحكم العصبي والهرمونات</span><span class="en">Neural Control and Hormones</span></h2>
+    <p class="sn-lead"><span class="ar">كل حركة تبدأ بإشارة عصبية، وكل تمرين يغير الهرمونات. في هذا الدرس نعرف كيف يتحكم الجهاز العصبي في القوة، ولماذا تزيد القوة قبل حجم العضلة، وهل ارتفاع الهرمونات بعد الجلسة هو الذي يبني العضلات.</span><span class="en">Every movement starts with a nerve signal, and every workout changes hormones. This lesson shows how the nervous system controls force, why strength grows before muscle size, and whether the hormone rise after a session is what builds muscle.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">خريطة الجهاز العصبي</span><span class="en">The nervous system map</span></h3></div>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/ep-p9/1nerv.jpg" alt="" loading="lazy"><span class="pin o" style="left:70.6%;top:8.9%">1</span><span class="pin b" style="left:66.9%;top:62.2%">2</span><figcaption><span class="ar">مركز التحكم في الحركة</span><span class="en">The control center of movement</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d o">1</span><div><b><span class="ar">المركزي (Central nervous system, CNS)</span><span class="en">Central nervous system (CNS)</span></b><small><span class="ar">المخ والحبل الشوكي</span><span class="en">The brain and spinal cord</span></small></div></li><li><span class="d b">2</span><div><b><span class="ar">الطرفي (Peripheral nervous system, PNS)</span><span class="en">Peripheral nervous system (PNS)</span></b><small><span class="ar">الأعصاب التي تصل إلى باقي الجسم</span><span class="en">The nerves that reach the rest of the body</span></small></div></li></ul>
+    </div>
+<p style="margin:14px 0"><span class="ar">الجهاز الطرفي فيه جزء <b>جسدي</b> (Somatic) يتحكم في العضلات الإرادية، وجزء <b>ذاتي</b> (Autonomic) ينظم القلب والتنفس والهضم دون تفكير منا. وللجزء الذاتي فرعان:</span><span class="en">The peripheral system has a <b>somatic</b> part that controls the voluntary muscles, and an <b>autonomic</b> part that regulates the heart, breathing and digestion without us thinking about it. The autonomic part has two branches:</span></p>
+<div class="sn-cards"><div class="sn-card" style="--c:#ff5a36"><b><span class="ar">السمبثاوي (Sympathetic)</span><span class="en">Sympathetic</span></b><small><span class="ar">ينشط الجسم أثناء الجهد، فيرتفع النبض مع بداية التمرين.</span><span class="en">Activates the body during effort, so heart rate rises when exercise starts.</span></small></div><div class="sn-card" style="--c:#4da3ff"><b><span class="ar">الباراسمبثاوي (Parasympathetic)</span><span class="en">Parasympathetic</span></b><small><span class="ar">يساعد الجسم على العودة إلى الهدوء، فينخفض النبض في التهدئة.</span><span class="en">Helps the body return to calm, so heart rate falls in the cool-down.</span></small></div></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">الوحدات الحركية ومبدأ الحجم (Size Principle)</span><span class="en">Motor units and the size principle</span></h3></div>
+<p style="margin:14px 0"><span class="ar"><b>الوحدة الحركية (Motor unit)</b> هي خلية عصبية حركية وكل الألياف التي تغذيها. قد تضم أليافًا قليلة في عضلات العين، أو مئات الألياف في عضلات الفخذ.</span><span class="en">A <b>motor unit</b> is one motor nerve cell and all the fibers it supplies. It may have only a few fibers in the eye muscles, or hundreds in the thigh muscles.</span></p>
+<svg class="sn-svg" viewBox="0 0 640 210" role="img" style="color:var(--ink)"><g fill="#3ddc84"><circle cx="110" cy="150" r="14"/></g><g fill="#ffb020"><circle cx="300" cy="126" r="22"/></g><g fill="#ff7a59"><circle cx="510" cy="92" r="34"/></g><path d="M50 176H600M600 176l-14 -8M600 176l-14 8" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M126 142L272 128M324 118L472 98" stroke="currentColor" stroke-width="2.5" stroke-dasharray="6 6" opacity=".6"/><text class="ar" x="110" y="122" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">وحدات صغيرة أولًا</text><text class="en" x="110" y="122" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Small units first</text><text class="fr" x="110" y="122" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Petites unités d’abord</text><text class="es" x="110" y="122" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Primero las pequeñas</text><text class="de" x="110" y="122" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Zuerst kleine Einheiten</text><text class="ar" x="300" y="90" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">ثم المتوسطة</text><text class="en" x="300" y="90" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Then medium ones</text><text class="fr" x="300" y="90" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Puis les moyennes</text><text class="es" x="300" y="90" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Luego las medianas</text><text class="de" x="300" y="90" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Dann mittlere</text><text class="ar" x="510" y="44" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">ثم الكبيرة</text><text class="en" x="510" y="44" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Then the large ones</text><text class="fr" x="510" y="44" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Puis les grandes</text><text class="es" x="510" y="44" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Luego las grandes</text><text class="de" x="510" y="44" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Dann große</text><text class="ar" x="325" y="200" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">زيادة احتياج القوة</text><text class="en" x="325" y="200" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">More force needed</text><text class="fr" x="325" y="200" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Besoin de force croissant</text><text class="es" x="325" y="200" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Más fuerza necesaria</text><text class="de" x="325" y="200" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Mehr Kraftbedarf</text></svg>
+<p style="margin:14px 0"><span class="ar">الأوزان الثقيلة تجند الوحدات الكبيرة <b>مبكرًا</b>، والأوزان الأخف تجندها <b>عندما تقترب المجموعة من الفشل</b>. ويتحكم الجهاز العصبي في القوة أيضًا بتغيير سرعة الإشارات (Rate coding).</span><span class="en">Heavy weights recruit the large units <b>early</b>; lighter weights recruit them <b>when the set gets close to failure</b>. The nervous system also controls force by changing how fast the signals are sent (rate coding).</span></p>
+<p style="margin:14px 0"><span class="ar">وفي الأسابيع الأولى تزداد القوة بسرعة قبل أن يكبر حجم العضلة بوضوح، لأن الجهاز العصبي يتعلم كيف ينشط العضلة بصورة أفضل.</span><span class="en">In the first weeks, strength increases quickly before muscle size clearly grows, because the nervous system learns to activate the muscle better.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">الإحساس العميق (Proprioception)</span><span class="en">Proprioception</span></h3></div>
+<p style="margin:14px 0"><span class="ar">هو قدرتك على معرفة وضع جسمك وحركته دون أن تنظر. وتأتي معلوماته من مستقبلات في العضلات والأوتار والمفاصل.</span><span class="en">It is your ability to know your body’s position and movement without looking. Its information comes from receptors in the muscles, tendons and joints.</span></p>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/ep-p9/4spindle.jpg" alt="" loading="lazy"><span class="pin o" style="left:72.5%;top:52.2%">1</span><span class="pin b" style="left:66.2%;top:80.0%">2</span><figcaption><span class="ar">مستقبلان مهمان في الذراع</span><span class="en">Two important receptors in the arm</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d o">1</span><div><b><span class="ar">مغزل العضلة (Muscle spindle)</span><span class="en">Muscle spindle</span></b><small><span class="ar">يستشعر تغير الطول وسرعته. والإطالة السريعة قد تسبب انقباضًا انعكاسيًا</span><span class="en">Senses changes in length and their speed. A fast stretch may cause a reflex contraction</span></small></div></li><li><span class="d b">2</span><div><b><span class="ar">عضو جولجي الوتري (Golgi tendon organ, GTO)</span><span class="en">Golgi tendon organ (GTO)</span></b><small><span class="ar">يستشعر مقدار القوة في الوتر، ويساعد على ضبطها</span><span class="en">Senses the amount of force in the tendon and helps adjust it</span></small></div></li></ul>
+    </div>
+<p style="margin:14px 0"><span class="ar">يمكنك أن تدرب هذا النظام بتمارين التوازن والتحكم البطيء في الحركة. ابدأ من <b>وضع ثابت وآمن</b>، ثم زد الصعوبة بالتدريج.</span><span class="en">You can train this system with balance exercises and slow, controlled movement. Start from a <b>stable, safe position</b>, then increase the difficulty gradually.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">الهرمونات والتمرين</span><span class="en">Hormones and exercise</span></h3></div>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">الهرمون</span><span class="en">Hormone</span></th><th><span class="ar">دوره أثناء التمرين</span><span class="en">Role during exercise</span></th></tr></thead><tbody><tr><th><span class="ar">الأدرينالين (Epinephrine)</span><span class="en">Adrenaline (epinephrine)</span></th><td><span class="ar">يزيد النبض ويطلق الطاقة</span><span class="en">Raises heart rate and releases energy</span></td></tr><tr><th><span class="ar">الأنسولين (Insulin)</span><span class="en">Insulin</span></th><td><span class="ar">ينظم دخول الجلوكوز إلى الخلايا، وينخفض عادة أثناء التمرين الهوائي</span><span class="en">Regulates glucose entry into cells; usually falls during aerobic exercise</span></td></tr><tr><th><span class="ar">الجلوكاجون (Glucagon)</span><span class="en">Glucagon</span></th><td><span class="ar">يساعد الكبد على إطلاق الجلوكوز</span><span class="en">Helps the liver release glucose</span></td></tr><tr><th><span class="ar">الكورتيزول (Cortisol)</span><span class="en">Cortisol</span></th><td><span class="ar">يساعد في توفير الطاقة، ويرتفع مع الجهد القوي أو الطويل</span><span class="en">Helps supply energy; rises with hard or long effort</span></td></tr><tr><th><span class="ar">هرمون النمو (Growth hormone)</span><span class="en">Growth hormone</span></th><td><span class="ar">يرتفع لفترة قصيرة، ويشارك في استخدام الدهون</span><span class="en">Rises for a short time and takes part in the use of fat</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar">كان الاعتقاد أن الارتفاع القصير في هرمون النمو والتستوستيرون هو الذي يبني العضلات. لكن دراسة على متدربين لمدة <b>12 أسبوعًا</b> لم تجد علاقة بينه وبين زيادة القوة أو حجم العضلة. فركز على <b>الحمل المناسب، والحجم الكافي، والنوم، والتغذية</b>.</span><span class="en">It was once believed that the short rise in growth hormone and testosterone builds muscle. But a <b>12-week</b> study of trained men found no link between it and gains in strength or muscle size. So focus on <b>the right load, enough volume, sleep and nutrition</b>.</span></p>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>مثال للمدرب:</b> متدرب مبتدئ زاد وزنه في تمرين الصدر من 40 إلى 50 كيلوجرامًا في 4 أسابيع، لكنه محبط لأن شكل العضلة لم يتغير. اشرح له أن جهازه العصبي تحسن أولًا، وأن زيادة الحجم تحتاج إلى وقت أطول. اعرض عليه أرقامه، وحدد موعد قياس المحيطات بعد 8 إلى 12 أسبوعًا.</span><span class="en"><b>An example for coaches:</b> a beginner went from 40 to 50 kilograms on the chest press in 4 weeks, but is disappointed because the muscle looks the same. Explain that their nervous system improved first, and that growth takes longer. Show them their numbers, and set a date to measure circumferences after 8 to 12 weeks.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><path d="M24 14V120H184" stroke="currentColor" stroke-width="3" fill="none" opacity=".5"/><path d="M28 112C50 60 90 44 180 32" stroke="#1f9d5b" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M28 116C90 114 130 98 180 74" stroke="#ff9f1c" stroke-width="6" fill="none" stroke-linecap="round"/><text class="ar" x="100" y="26" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#1f9d5b">القوة</text><text class="en" x="100" y="26" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#1f9d5b">Strength</text><text class="fr" x="100" y="26" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#1f9d5b">Force</text><text class="es" x="100" y="26" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#1f9d5b">Fuerza</text><text class="de" x="100" y="26" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#1f9d5b">Kraft</text><text class="ar" x="138" y="112" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#c96f00">حجم العضلة</text><text class="en" x="138" y="112" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#c96f00">Muscle size</text><text class="fr" x="138" y="112" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#c96f00">Volume</text><text class="es" x="138" y="112" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#c96f00">Tamaño</text><text class="de" x="138" y="112" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#c96f00">Muskelgröße</text><text class="ar" x="104" y="142" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">الأسابيع</text><text class="en" x="104" y="142" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Weeks</text><text class="fr" x="104" y="142" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Semaines</text><text class="es" x="104" y="142" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Semanas</text><text class="de" x="104" y="142" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Wochen</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>السمبثاوي ينشط الجسم أثناء الجهد، والباراسمبثاوي يعيده إلى الهدوء.</li><li>مبدأ الحجم: الوحدات الصغيرة أولًا، ثم الأكبر مع زيادة القوة.</li><li>مغزل العضلة يستشعر الطول والسرعة، وعضو جولجي يستشعر القوة.</li><li>لا تختر التمارين لأنها ترفع الهرمونات، وركز على الحمل والحجم والنوم والتغذية.</li></ul>
+      <ul class="en"><li>The sympathetic branch activates the body during effort; the parasympathetic branch brings it back to calm.</li><li>The size principle: small units first, then larger ones as more force is needed.</li><li>The muscle spindle senses length and speed; the Golgi tendon organ senses force.</li><li>Do not choose exercises because they raise hormones; focus on load, volume, sleep and nutrition.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">قف على ساق واحدة 20 ثانية وعيناك مفتوحتان بجوار حائط، ثم كرر على الساق الأخرى. لاحظ الحركات الصغيرة في الكاحل، واكتب أي مستقبلات تساعدك هنا. ثم صمم ثلاث خطوات متدرجة لتدريب التوازن لمتدرب مبتدئ، تبدأ من وضع ثابت وآمن.</span><span class="en">Stand on one leg for 20 seconds with your eyes open, next to a wall, then repeat on the other leg. Notice the small movements at the ankle, and write which receptors are helping you. Then design three progressive steps of balance training for a beginner, starting from a stable, safe position.</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Del Vecchio A, et al. The increase in muscle force after 4 weeks of strength training is mediated by adaptations in motor unit recruitment and rate coding. J Physiol. 2019;597(7):1873-87. <a href="https://doi.org/10.1113/JP277250">doi.org/10.1113/JP277250</a></li>
+      <li>Proske U, Gandevia SC. The proprioceptive senses. Physiol Rev. 2012;92:1651-97. <a href="https://doi.org/10.1152/physrev.00048.2011">doi.org/10.1152/physrev.00048.2011</a></li>
+      <li>Duchateau J, Enoka RM. Neural control of lengthening contractions. J Exp Biol. 2016;219:197-204. <a href="https://doi.org/10.1242/jeb.123158">doi.org/10.1242/jeb.123158</a></li>
+      <li>Kraemer WJ, Ratamess NA. Hormonal responses and adaptations to resistance exercise and training. Sports Med. 2005;35(4):339-61. <a href="https://doi.org/10.2165/00007256-200535040-00004">doi.org/10.2165/00007256-200535040-00004</a></li>
+      <li>Mennitti C, et al. How does physical activity modulate hormone responses? Biomolecules. 2024;14(11):1418. <a href="https://doi.org/10.3390/biom14111418">doi.org/10.3390/biom14111418</a></li>
+      <li>Morton RW, et al. Neither load nor systemic hormones determine resistance training-mediated hypertrophy or strength gains. J Appl Physiol. 2016;121(1):129-38. <a href="https://doi.org/10.1152/japplphysiol.00154.2016">doi.org/10.1152/japplphysiol.00154.2016</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="ep-p8.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="ep-p10.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي ←</span><span class="en">Next lesson →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-ep-p9.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c};paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const Z='ep-p9/',NRV=Z+'1nerv',UNIT=Z+'2unit',BAL=Z+'3balance',SPN=Z+'4spindle',ENDO=Z+'5endo',SQT=Z+'6squat',RUN='ep-p1/1run',CYC='ep-p5/3cycle',COA='ep-p1/4coach',BEN='ep-p7/3bench',LEG='ep-p3/1legs',CURL='ep-p8/2curl';
+const CHART=(x,y,w,h,ax,ay)=>AX(x,y,w,h)+TX(ax,x+w,y+h+5.2,3.6,'#cfd6ff','end',700)+TX(ay,x+1.5,y-2,3.6,'#cfd6ff','start',700);
+/* a motor unit: nerve cell of size r with n fibers */
+const MU=(x,r,n,c,d,t)=>`<g>`+Array.from({length:n},(_,i)=>`<rect x="${x-n*2.3+i*4.6}" y="50" width="3.8" height="16" rx="1.4" style="fill:rgba(255,255,255,.13);stroke:#8d95b8;stroke-width:.4"/>`).join('')+`<circle cx="${x}" cy="28" r="${r}" style="fill:rgba(255,255,255,.13);stroke:#8d95b8;stroke-width:.6"/><path d="M${x} ${28+r}V44M${x-n*2.3+2} 49L${x} 44L${x+n*2.3-2.6} 49" style="fill:none;stroke:#8d95b8;stroke-width:1"/></g>`+(d==null?'':F(d,Array.from({length:n},(_,i)=>`<rect x="${x-n*2.3+i*4.6}" y="50" width="3.8" height="16" rx="1.4" style="fill:${c}"/>`).join('')+`<circle cx="${x}" cy="28" r="${r}" style="fill:${c};stroke:#fff;stroke-width:.7"/><path d="M${x} ${28+r}V44M${x-n*2.3+2} 49L${x} 44L${x+n*2.3-2.6} 49" style="fill:none;stroke:${c};stroke-width:1.4"/>`))+TX(t,x,73.5,4.8,'#fff','middle',700);
+const THREE=(a,b,c)=>MU(28,4,2,GR,a,'small')+MU(70,6,5,YE,b,'medium')+MU(122,8.5,9,CO,c,'large');
+const UPA=(x,y,c,d)=>F(d,ARW(x,y+12,x,y,c,2.4)),DNA=(x,y,c,d)=>F(d,ARW(x,y,x,y+12,c,2.4));
+window.LESSON={
+id:'ep-p9',
+scenes:[
+ {dur:3.8,cap:L2("الجهاز العصبي هو مركز التحكم في الحركة.","The nervous system is the control center of movement."),art:l=>IM(NRV)+SV(LB('Nervous system',4,38,LI,.3,8)+LB('controls movement',4,48,'#fff',1.4,5.8,'start',700)+FLOW('M113 10V44',LI,1.8,5,1,.4)+FLOW('M113 44C108 52 107 64 107 76',BL,1.8,3,1,.8)+FLOW('M113 44C118 52 119 64 119 76',BL,1.8,3,1,.8))},
+ {dur:4.4,cap:L2("الجهاز العصبي المركزي يضم المخ والحبل الشوكي.","The central nervous system includes the brain and the spinal cord."),art:l=>IM(NRV)+SV(HD('Central (CNS)',7.4,17,YE)+LB('Brain',4,36,'#fff',1.8,6.4)+LN(26,34,109,9,YE,1.9)+LB('Spinal cord',4,52,'#fff',2.6,6.4)+LN(46,50,112.5,34,YE,2.7))},
+ {dur:4.9,cap:L2("والجهاز العصبي الطرفي يضم الأعصاب التي تصل إلى باقي الجسم.","The peripheral nervous system includes the nerves that reach the rest of the body."),art:l=>IM(NRV)+SV(HD('Peripheral (PNS)',6.8,17,BL)+LB('Nerves to the',4,40,'#fff',1.8,6)+LB('rest of the body',4,48,'#fff',2,6)+LN(58,38,101,30,BL,2.2)+LN(58,46,107.5,56,BL,2.4))},
+ {dur:3.8,cap:L2("الجزء الجسدي منه يتحكم في العضلات الإرادية.","Its somatic part controls the voluntary muscles."),art:l=>IM(CURL)+SV(HD('Somatic part',7,17,BL)+LB('muscles you',4,40,'#fff',1,5.8,'start',700)+LB('move on purpose',4,49,LI,1.6,6.4)+GL(114,44,6,10,LI,1.4,8))},
+ {dur:6.2,cap:L2("والجزء الذاتي ينظم القلب والتنفس والهضم دون تفكير منا.","Its autonomic part regulates the heart, breathing, and digestion without us thinking about it."),art:l=>IM(ENDO)+SV(HD('Autonomic part',6.8,17,OR)+CH('Heart',4,34,CO,1.6,5)+CH('Breathing',4,47,BL,2.4,5)+CH('Digestion',4,60,GR,3.2,5)+LB('without thinking',4,74,'#fff',4.2,5,'start',700))},
+ {dur:5.7,cap:L2("وله فرعان: السمبثاوي ينشط الجسم أثناء الجهد.","It has two branches. The sympathetic branch activates the body during effort."),art:l=>VD(RUN)+SV(HD('Two branches',6)+LB('Sympathetic',4,40,CO,1.6,8)+LB('activates the body',4,49,'#fff',2.8,5.4,'start',700)+UPA(9,56,CO,3.2)+LB('effort',16,64,CO,3.4,5.4))},
+ {dur:4.3,cap:L2("والباراسمبثاوي يساعده على العودة إلى الهدوء بعده.","The parasympathetic branch helps it return to calm afterward."),art:l=>VD('ep-p6/2recov')+SV(HD('Two branches',6)+LB('Parasympathetic',4,40,BL,.6,7.4)+LB('back to calm',4,49,'#fff',1.8,5.4,'start',700)+DNA(9,54,BL,2.2)+LB('recovery',16,62,BL,2.4,5.4))},
+ {dur:5.4,cap:L2("لذلك يرتفع النبض مع بداية التمرين، وينخفض في التهدئة.","That is why heart rate rises when exercise starts, and falls in the cool-down."),art:l=>SV(MID('Heart rate in a session',14,6.4)+CHART(24,24,112,44,'time','heart rate')+CUR('M26 62H40C48 48 54 36 66 34H96',90,CO,.4,2.2,2.4)+CUR('M96 34C106 38 112 54 134 59',50,BL,2.4,3.8,2.4)+LB('sympathetic',27,31,CO,1,4.6)+LB('parasympathetic',118,31,BL,2.8,4.8,'middle')+TX('start',42,73,4,'#fff','middle',700)+TX('cool-down',100,73,4,'#fff','middle',700))},
+ {dur:5.3,cap:L2("الوحدة الحركية هي خلية عصبية حركية وكل الألياف التي تغذيها.","A motor unit is one motor nerve cell and all the fibers it supplies."),art:l=>IM(UNIT)+SV(HD('Motor unit',8)+LB('1 nerve cell',4,40,YE,1.4,6.4)+LN(50,37,99,25,YE,1.5)+LB('+ all its fibers',4,60,CO,3,6.4)+LN(54,59,103,74,CO,3.1))},
+ {dur:5.5,cap:L2("قد تضم أليافًا قليلة في عضلات العين، أو مئات الألياف في عضلات الفخذ.","It may have only a few fibers in the eye muscles, or hundreds in the thigh muscles."),art:l=>SV(MID('Fibers in one motor unit',14,6.4)+BOX(12,24,60,42,BL,.4,TX('Eye muscles',42,33,5.4,BL,'middle',800)+[0,1,2,3,4].map(i=>`<circle cx="${28+i*7}" cy="48" r="2.4" style="fill:${CO}"/>`).join('')+TX('a few',42,62,5,'#fff','middle',700))+BOX(88,24,60,42,OR,2.4,TX('Thigh muscles',118,33,5.4,OR,'middle',800)+Array.from({length:60},(_,i)=>`<circle cx="${94+(i%15)*3.4}" cy="${40+Math.floor(i/15)*4.4}" r="1.35" style="fill:${CO}"/>`).join('')+TX('hundreds',118,62.6,5,'#fff','middle',700)))},
+ {dur:4.8,cap:L2("عندما تحتاج العضلة إلى قوة صغيرة، يبدأ الجسم بالوحدات الصغيرة.","When a muscle needs a small force, the body starts with the small units."),art:l=>SV(MID('Small force',13,6.6,GR)+THREE(1.6,null,null))},
+ {dur:3.8,cap:L2("وكلما زاد احتياج القوة، أضاف الوحدات الأكبر.","As more force is needed, it adds the larger ones."),art:l=>SV(MID('More force',13,6.6,CO)+THREE(0,.8,1.9))},
+ {dur:2.8,cap:L2("ونسمي هذا مبدأ الحجم.","We call this the size principle."),art:l=>SV(MID('The size principle',13,7)+THREE(0,.4,.8))},
+ {dur:3.3,cap:L2("والأوزان الثقيلة تجند الوحدات الكبيرة مبكرًا.","Heavy weights recruit the large units early."),art:l=>IM(SQT)+SV(HD('Heavy weight',6.6,17,CO)+LB('large units',4,40,'#fff',1,6.4)+LB('from the start',4,49,CO,1.8,6.4))},
+ {dur:3.9,cap:L2("والأوزان الأخف تجندها عندما تقترب المجموعة من الفشل.","Lighter weights recruit them when the set gets close to failure."),art:l=>IM(BEN)+SV(HD('Lighter weight',6.2,17,BL)+LB('large units',4,40,'#fff',1,6.4)+LB('near failure',4,49,BL,2.2,7)+BAR(4,56,54,6,.92,BL,.6,2.2))},
+ {dur:5.8,cap:L2("وفي الأسابيع الأولى يزداد مستوى القوة بسرعة، قبل أن يكبر حجم العضلة بوضوح.","In the first weeks, strength increases quickly, before muscle size clearly grows."),art:l=>SV(MID('The first weeks',14,6.8)+CHART(24,24,112,44,'weeks of training','gain')+CUR('M26 66C42 44 60 36 134 28',130,LI,.6,2.8,2.6)+CUR('M26 67C70 66 96 56 134 42',118,OR,2.4,4.6,2.6)+LB('Strength',62,30,LI,1.6,5.6,'middle')+LB('Muscle size',106,63,OR,3.4,5.4,'middle'))},
+ {dur:4.5,cap:L2("والسبب أن الجهاز العصبي يتعلم كيف ينشط العضلة بصورة أفضل.","The reason is that the nervous system learns to activate the muscle better."),art:l=>IM(LEG)+SV(LB('The nervous system',4,36,'#fff',.6,5.6)+LB('learns first',4,47,LI,1.6,8.4))},
+ {dur:5.7,cap:L2("الإحساس العميق هو قدرتك على معرفة وضع جسمك وحركته دون أن تنظر.","Proprioception is your ability to know your body’s position and movement without looking."),art:l=>VD(BAL)+SV(HD('Proprioception',7)+LB('position and movement',4,38,'#fff',1.8,5.2,'start',700)+LB('without looking',4,48,LI,3.6,6.4))},
+ {dur:5.1,cap:L2("وتأتي معلوماته من مستقبلات في العضلات والأوتار والمفاصل.","Its information comes from receptors in the muscles, tendons, and joints."),art:l=>IM(SPN)+SV(HD('Receptors in',6)+CH('Muscles',4,32,CO,1.6,5)+CH('Tendons',4,44,BL,2.6,5)+CH('Joints',4,56,'#fff',3.4,5))},
+ {dur:5.1,cap:L2("مغزل العضلة يستشعر تغير طول العضلة وسرعته.","The muscle spindle senses changes in muscle length, and how fast they happen."),art:l=>IM(SPN)+SV(HD('Muscle spindle',6.6,17,YE)+RING(116,47,YE,.3,8)+LN(56,15,108,42,YE,.5)+LB('length',4,38,'#fff',1.6,7)+LB('and speed',4,47,'#fff',3,7))},
+ {dur:6.1,cap:L2("فإذا تمددت بسرعة، قد يسبب انقباضًا انعكاسيًا يقاوم الإطالة.","If the muscle is stretched quickly, it may cause a reflex contraction that resists the stretch."),art:l=>IM(SPN)+SV(HD('Muscle spindle',6.6,17,YE)+RING(116,47,YE,0,8)+LB('Fast stretch',4,36,'#fff',.8,6)+F(2,ARW(12,41,12,50,LI,2))+LB('Reflex contraction',4,59,LI,2.4,5.8)+GL(116,46,9,20,CO,2.6,14))},
+ {dur:4.4,cap:L2("أما عضو جولجي الوتري فيستشعر مقدار القوة في الوتر.","The Golgi tendon organ senses the amount of force in the tendon."),art:l=>IM(SPN)+SV(HD('Golgi tendon organ',5.8,17,BL)+RING(106.5,72,BL,.3,6)+LN(40,20,101,69,BL,.5)+LB('force',4,40,'#fff',1.8,8)+LB('in the tendon',4,49,'#fff',2.6,5.6,'start',700))},
+ {dur:4.3,cap:L2("ويرسل هذه المعلومة ليساعد الجهاز العصبي على ضبط القوة.","It sends this information to help the nervous system adjust force."),art:l=>SV(MID('A constant conversation',14,6.2)+BOX(10,34,52,20,BL,.2,TX('Golgi tendon',36,42.5,5.2,BL,'middle',800)+TX('organ',36,49.5,5.2,BL,'middle',800))+BOX(98,34,52,20,YE,.8,TX('Nervous',124,42.5,5.2,YE,'middle',800)+TX('system',124,49.5,5.2,YE,'middle',800))+FLOW('M63 39H97',BL,1.6,4,1.2,1)+FLOW('M97 49H63',YE,1.6,4,1.2,2.2)+LB('force signal',80,32,BL,1.2,4.6,'middle',700)+LB('adjusts force',80,59,YE,2.4,4.6,'middle',700))},
+ {dur:5.4,cap:L2("ويمكنك أن تدرب هذا النظام بتمارين التوازن والتحكم البطيء في الحركة.","You can train this system with balance exercises and slow, controlled movement."),art:l=>VD(BAL)+SV(HD('Train it with',6.2)+CH('Balance exercises',4,38,LI,1.6,5)+CH('Slow, controlled',4,52,BL,3,5)+LB('movement',4,62,'#fff',3.4,4.8,'start',700))},
+ {dur:5.9,cap:L2("ابدأ من وضع ثابت وآمن، ثم زد الصعوبة بالتدريج.","Start from a stable, safe position, then increase the difficulty gradually."),art:l=>VD(BAL)+SV(HD('Step by step',6.4)+['Stable and safe','Harder','Harder still'].map((t,i)=>F(.6+i*1.3,`<rect x="${4+i*6}" y="${58-i*14}" width="${56-i*3}" height="10" rx="2" style="fill:${[GR,YE,OR][i]};fill-opacity:.3;stroke:${[GR,YE,OR][i]};stroke-width:.6"/>`+TX(t,8+i*6,65-i*14,4.8,'#fff','start',700))).join(''))},
+ {dur:3.6,cap:L2("الهرمونات رسائل كيميائية ينقلها الدم.","Hormones are chemical messages carried by the blood."),art:l=>IM(ENDO)+SV(HD('Hormones',8.4)+LB('chemical messages',4,40,'#fff',1,5.8)+LB('in the blood',4,48,CO,1.8,5.8)+FLOW('M119 17C119 30 116 38 119 48C122 58 116 66 119 76',LI,2.8,7,1.1,.6))},
+ {dur:6.4,cap:L2("أثناء التمرين يرتفع الأدرينالين، فيزيد النبض ويطلق الطاقة المخزنة.","During exercise, adrenaline rises, which increases heart rate and releases stored energy."),art:l=>IM(ENDO)+SV(HD('Adrenaline',8,18,CO)+UPA(60,8,CO,1)+RING(113.5,64,CO,.4,4)+RING(123.5,64,CO,.4,4)+CH('Heart rate up',4,40,CO,2.4,5)+CH('Releases energy',4,54,YE,3.8,5))},
+ {dur:3.9,cap:L2("وينخفض الأنسولين عادة أثناء التمرين الهوائي.","Insulin usually falls during aerobic exercise."),art:l=>IM(ENDO)+SV(HD('Insulin',8,18,BL)+DNA(42,8,BL,.8)+RING(120,69,BL,.3,6)+LB('usually falls in',4,42,'#fff',1,5.2,'start',700)+LB('aerobic exercise',4,50,BL,1.6,6))},
+ {dur:4.9,cap:L2("ومع ذلك تسحب العضلات العاملة الجلوكوز من الدم بكفاءة.","Even so, the working muscles take up glucose from the blood efficiently."),art:l=>VD(CYC)+SV(HD('Working muscles',6)+LB('take up glucose',4,40,YE,1.2,6.4)+LB('efficiently',4,48.5,'#fff',2.6,5.6,'start',700)+FLOW('M112 25C116 32 118 40 115 51',YE,2,4,1.3,1.2))},
+ {dur:5.8,cap:L2("ويرتفع الكورتيزول مع الجهد القوي أو الطويل، وهذا جزء طبيعي من الاستجابة.","Cortisol rises with hard or long effort, and this is a normal part of the response."),art:l=>IM(ENDO)+SV(HD('Cortisol',8,18,OR)+UPA(50,8,OR,.8)+RING(113.5,64,OR,.3,4)+RING(123.5,64,OR,.3,4)+LB('hard or long effort',4,42,'#fff',1.2,5.2,'start',700)+OK(8,55,3.2,1,GR)+LB('normal response',15,57,GR,3.2,5.6))},
+ {dur:5.2,cap:L2("ويرتفع هرمون النمو والتستوستيرون لفترة قصيرة بعد تمارين المقاومة.","Growth hormone and testosterone rise for a short time after resistance training."),art:l=>SV(MID('After resistance training',14,6.2)+CHART(24,24,112,44,'time after the session','hormone level')+CUR('M26 60C34 60 40 36 50 32C62 30 72 54 90 59H134',160,YE,.6,3.4,2.6)+LB('growth hormone, testosterone',72,33,YE,1.6,4.8)+LB('a short rise',72,41,'#fff',3,5.4,'start',700))},
+ {dur:4.2,cap:L2("وكان الاعتقاد أن هذا الارتفاع القصير هو الذي يبني العضلات.","It was once believed that this short rise is what builds muscle."),art:l=>IM(SQT)+SV(HD('The old belief',6,17,'#cfd6ff')+LB('short hormone rise',4,38,YE,.8,5)+F(1.6,ARW(12,43,12,52,'#fff',1.8))+LB('more muscle?',4,63,'#fff',2,7))},
+ {dur:6.9,cap:L2("لكن دراسة على متدربين لمدة 12 أسبوعًا لم تجد علاقة بينه وبين زيادة القوة أو حجم العضلة.","But a 12-week study of trained men found no link between it and gains in strength or muscle size."),art:l=>SV(MID('A 12-week study of trained men',14,6)+BOX(10,34,56,22,YE,.6,TX('Hormone rise',38,47,6,YE,'middle',800))+BOX(94,34,56,22,GR,1.6,TX('Strength, size',122,47,6,GR,'middle',800))+F(2.6,`<path d="M68 45H92" style="stroke:#fff;stroke-width:1.4;stroke-dasharray:2.4 2"/>`)+NO(80,45,3.2,1.6)+LB('no link found',80,71,CO,3.6,7,'middle'))},
+ {dur:4.2,cap:L2("فلا تختر التمارين على أساس أنها ترفع الهرمونات.","So do not choose exercises because they raise hormones."),art:l=>IM(COA)+SV(NO(9,38,.4,1.5)+LB('“It raises',18,37,'#fff',.6,6)+LB('hormones”',18,45,'#fff',.8,6))},
+ {dur:5.2,cap:L2("ركز على الحمل المناسب، والحجم الكافي، والنوم، والتغذية.","Focus on the right load, enough volume, sleep, and nutrition."),art:l=>IM(COA)+SV(HD('Focus on',7.4)+['Right load','Enough volume','Sleep','Nutrition'].map((t,i)=>OK(8,31+i*12,1+i*.75,.8)+LB(t,15,33+i*12,'#fff',1+i*.75,5.8)).join(''))},
+],
+quiz:[
+{q:L2("ما مكونات الجهاز العصبي المركزي؟","What makes up the central nervous system?"),o:[L2("القلب والرئتان","The heart and lungs"),L2("المخ والحبل الشوكي","The brain and spinal cord"),L2("العضلات والأوتار","The muscles and tendons"),L2("الأعصاب الطرفية فقط","Only the peripheral nerves")],a:1,w:L2("والأعصاب التي تصل إلى باقي الجسم هي الجهاز الطرفي.","The nerves that reach the rest of the body form the peripheral system.")},
+{q:L2("أي فرع ينشط الجسم أثناء الجهد؟","Which branch activates the body during effort?"),o:[L2("الباراسمبثاوي","The parasympathetic branch"),L2("الجهاز الهضمي","The digestive system"),L2("السمبثاوي","The sympathetic branch"),L2("عضو جولجي","The Golgi tendon organ")],a:2,w:L2("والباراسمبثاوي يساعد الجسم على العودة إلى الهدوء.","The parasympathetic branch helps the body return to calm.")},
+{q:L2("ما هي الوحدة الحركية؟","What is a motor unit?"),o:[L2("خلية عصبية حركية وكل الألياف التي تغذيها","One motor nerve cell and all the fibers it supplies"),L2("ليفة عضلية واحدة فقط","Only one muscle fiber"),L2("العضلة كلها","The whole muscle"),L2("جزء من المخ","A part of the brain")],a:0,w:L2("قد تضم أليافًا قليلة أو مئات الألياف، حسب العضلة.","It may have a few fibers or hundreds, depending on the muscle.")},
+{q:L2("ماذا يقول مبدأ الحجم؟","What does the size principle say?"),o:[L2("الوحدات الكبيرة تعمل أولًا دائمًا","Large units always work first"),L2("كل الوحدات تعمل دائمًا معًا","All units always work together"),L2("العضلة الكبيرة أضعف","A larger muscle is weaker"),L2("يبدأ الجسم بالوحدات الصغيرة، ثم يضيف الأكبر","The body starts with small units, then adds larger ones")],a:3,w:L2("والأوزان الخفيفة تجند الوحدات الكبيرة عندما تقترب المجموعة من الفشل.","Light weights recruit the large units when the set gets close to failure.")},
+{q:L2("لماذا تزيد قوة المبتدئ بسرعة في الأسابيع الأولى؟","Why does a beginner's strength rise quickly in the first weeks?"),o:[L2("لأن العضلة تضاعف حجمها","Because the muscle doubles in size"),L2("لأن الجهاز العصبي ينشط العضلة بصورة أفضل","Because the nervous system activates the muscle better"),L2("لأن العظام تصبح أطول","Because the bones get longer"),L2("بسبب ارتفاع هرمون واحد","Because of one hormone rising")],a:1,w:L2("أما زيادة حجم العضلة بوضوح فتحتاج إلى وقت أطول.","Clear growth in muscle size takes longer.")},
+{q:L2("ماذا يستشعر عضو جولجي الوتري؟","What does the Golgi tendon organ sense?"),o:[L2("سكر الدم","Blood sugar"),L2("طول العظم","The length of the bone"),L2("مقدار القوة في الوتر","The amount of force in the tendon"),L2("درجة حرارة الجلد","Skin temperature")],a:2,w:L2("أما مغزل العضلة فيستشعر تغير الطول وسرعته.","The muscle spindle senses changes in length and their speed.")},
+{q:L2("ماذا يحدث للأنسولين عادة أثناء التمرين الهوائي؟","What usually happens to insulin during aerobic exercise?"),o:[L2("ينخفض","It falls"),L2("يرتفع جدًا","It rises a lot"),L2("يختفي تمامًا","It disappears"),L2("يتحول إلى أدرينالين","It turns into adrenaline")],a:0,w:L2("ومع ذلك تسحب العضلات العاملة الجلوكوز من الدم بكفاءة.","Even so, the working muscles take up glucose from the blood efficiently.")},
+{q:L2("متدرب يريد تمارين «ترفع الهرمونات» ليبني العضلات. ماذا تقول له؟","A client wants exercises that “raise hormones” to build muscle. What do you tell them?"),o:[L2("هذه أفضل طريقة لبناء العضلات","That is the best way to build muscle"),L2("لا تتمرن بأوزان أبدًا","Never train with weights"),L2("خذ هرمونات","Take hormones"),L2("ركز على الحمل والحجم والنوم والتغذية","Focus on load, volume, sleep and nutrition")],a:3,w:L2("دراسة 12 أسبوعًا لم تجد علاقة بين الارتفاع القصير وزيادة القوة أو الحجم.","A 12-week study found no link between the short rise and gains in strength or size.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("السمبثاوي","Sympathetic branch"),c:0},{t:L2("الباراسمبثاوي","Parasympathetic branch"),c:1},{t:L2("مغزل العضلة","Muscle spindle"),c:2},{t:L2("عضو جولجي الوتري","Golgi tendon organ"),c:3},{t:L2("الأدرينالين","Adrenaline"),c:4}],right:[L2("ينشط الجسم أثناء الجهد","Activates the body during effort"),L2("يعيد الجسم إلى الهدوء","Brings the body back to calm"),L2("تغير الطول وسرعته","Changes in length and their speed"),L2("مقدار القوة في الوتر","The amount of force in the tendon"),L2("يزيد النبض ويطلق الطاقة","Raises heart rate and releases energy")],order:[3, 0, 4, 2, 1],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("الوحدة الحركية","Motor unit"),b:L2("خلية عصبية حركية وكل الألياف التي تغذيها.","One motor nerve cell and all the fibers it supplies.")},{f:L2("مبدأ الحجم","Size principle"),b:L2("الوحدات الصغيرة تعمل أولًا، ثم تنضم الأكبر مع زيادة احتياج القوة.","Small units work first, then larger ones join as more force is needed.")},{f:L2("معدل إطلاق الإشارات","Rate coding"),b:L2("تغيير سرعة الإشارات العصبية إلى الألياف. إشارات أسرع تعني قوة أكبر.","Changing how fast nerve signals reach the fibers. Faster signals mean more force.")},{f:L2("الإحساس العميق","Proprioception"),b:L2("معرفة وضع الجسم وحركته دون أن تنظر. ندربه بالتوازن والتحكم البطيء.","Knowing your body’s position and movement without looking. Train it with balance and slow control.")},{f:L2("الكورتيزول","Cortisol"),b:L2("يرتفع مع الجهد القوي أو الطويل. هذا جزء طبيعي من الاستجابة.","Rises with hard or long effort. This is a normal part of the response.")},{f:L2("الارتفاع القصير للهرمونات بعد المقاومة","The short hormone rise after resistance training"),b:L2("لم تجد دراسة 12 أسبوعًا علاقة بينه وبين زيادة القوة أو حجم العضلة.","A 12-week study found no link between it and gains in strength or muscle size.")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>
