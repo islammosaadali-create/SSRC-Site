@@ -50,6 +50,7 @@ COURSE = {
         ]},
         {"title": "Exercise physiology", "lessons": [
             L("ep-l1", page="pft/ep-p1.html", minutes=8, title="Introduction to exercise physiology"),
+            L("ep-l2", page="pft/ep-p2.html", minutes=10, title="The heart and circulation"),
         ]},
     ],
 }
