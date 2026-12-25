@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Understanding Health | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · مفاهيم الصحة واللياقة · الدرس 2</span><span class="en">Professional Fitness Trainer · Health and Fitness Concepts · Lesson 2</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">مفهوم الصحة</span><span class="en">Understanding Health</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">مفهوم الصحة</span><span class="en">Understanding Health</span></h2>
+    <p class="sn-lead"><span class="ar">الصحة أكبر من نتيجة تحليل. في هذا الدرس تتعلم تعريف منظمة الصحة العالمية، والنظرة الحديثة للصحة، وأبعادها، وحدود دور المدرب فيها.</span><span class="en">Health is bigger than a lab result. In this lesson you learn the World Health Organization’s definition, the modern view of health, its dimensions, and the limits of the coach’s role.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">تعريف منظمة الصحة العالمية</span><span class="en">The World Health Organization definition</span></h3></div>
+<p style="margin:14px 0"><span class="ar">الصحة هي <b>حالة من اكتمال السلامة بدنيًا وعقليًا واجتماعيًا</b> (Well-being)، وليست مجرد غياب المرض أو العجز.</span><span class="en">Health is <b>a state of complete physical, mental, and social well-being</b>, and not merely the absence of disease or infirmity.</span></p>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/hf-p2/2night.jpg" alt="" loading="lazy"><figcaption><span class="ar">تحاليل سليمة، لكن بلا نوم</span><span class="en">Normal lab results, but no sleep</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d b">1</span><div><b><span class="ar">هل يتحرك؟</span><span class="en">Do they move?</span></b><small><span class="ar">الجانب البدني</span><span class="en">The physical side</span></small></div></li><li><span class="d o">2</span><div><b><span class="ar">هل ينام ويهدأ؟</span><span class="en">Do they sleep and relax?</span></b><small><span class="ar">الجانب العقلي</span><span class="en">The mental side</span></small></div></li><li><span class="d g">3</span><div><b><span class="ar">هل لديه من يدعمه؟</span><span class="en">Do they have support?</span></b><small><span class="ar">الجانب الاجتماعي</span><span class="en">The social side</span></small></div></li></ul>
+    </div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">النظرة الحديثة: القدرة على التكيف</span><span class="en">The modern view: the ability to adapt</span></h3></div>
+<p style="margin:14px 0"><span class="ar">تعرضت كلمة «اكتمال» للنقد، لأنها تجعل معظمنا غير أصحاء معظم الوقت. في 2011 اقترح باحثون في المجلة الطبية البريطانية (BMJ) أن الصحة هي <b>القدرة على التكيف (Adaptation) وإدارة النفس (Self-management)</b> أمام التحديات البدنية والعاطفية والاجتماعية.</span><span class="en">The word “complete” was criticized, because it makes most of us unhealthy most of the time. In 2011, researchers in the BMJ proposed that health is <b>the ability to adapt and self-manage</b> in the face of physical, emotional, and social challenges.</span></p>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/hf-p2/4diab.jpg" alt="" loading="lazy"><figcaption><span class="ar">متدرب مصاب بالسكري يعيش حياة نشطة</span><span class="en">A client with diabetes living an active life</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d g">✓</span><div><b><span class="ar">الحالة المزمنة لا تلغي الصحة</span><span class="en">A chronic condition does not cancel health</span></b><small><span class="ar">يمكن للمتدرب أن يدير حالته ويتحرك</span><span class="en">The client can manage the condition and be active</span></small></div></li><li><span class="d b">✓</span><div><b><span class="ar">الطبيب يقود العلاج</span><span class="en">The doctor leads the treatment</span></b><small><span class="ar">وأنت تدعم الحركة ضمن تعليماته</span><span class="en">You support movement within the doctor’s advice</span></small></div></li></ul>
+    </div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">أبعاد الصحة</span><span class="en">Dimensions of health</span></h3></div>
+<div class="sn-cards"><div class="sn-card" style="--c:#4da3ff"><b><span class="ar">البدني (Physical)</span><span class="en">Physical</span></b><small><span class="ar">كيف يعمل القلب والرئتان والعضلات وبقية الأجهزة</span><span class="en">How the heart, lungs, muscles, and other systems work</span></small></div><div class="sn-card" style="--c:#ff9f1c"><b><span class="ar">العقلي والنفسي (Mental and emotional)</span><span class="en">Mental and emotional</span></b><small><span class="ar">كيف نفكر، وكيف نتعامل مع الضغوط</span><span class="en">How we think, and how we deal with stress</span></small></div><div class="sn-card" style="--c:#1f9d5b"><b><span class="ar">الاجتماعي (Social)</span><span class="en">Social</span></b><small><span class="ar">جودة علاقاتنا بالآخرين</span><span class="en">The quality of our relationships</span></small></div><div class="sn-card" style="--c:#e0a800"><b><span class="ar">الروحي (Spiritual)</span><span class="en">Spiritual</span></b><small><span class="ar">القيم والمعنى والهدف</span><span class="en">Values, meaning, and purpose</span></small></div><div class="sn-card" style="--c:#ff7a59"><b><span class="ar">البيئي (Environmental)</span><span class="en">Environmental</span></b><small><span class="ar">الهواء والماء وسلامة المكان</span><span class="en">Air, water, and a safe place</span></small></div></div>
+<p style="margin:14px 0"><span class="ar">الأبعاد الثلاثة الأولى موجودة في تعريف المنظمة. أما البعدان الروحي والبيئي فهما <b>إضافة شائعة</b>.</span><span class="en">The first three dimensions are in the WHO definition. The spiritual and environmental dimensions are <b>a common addition</b>.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">دور المدرب في الصحة</span><span class="en">The coach’s role in health</span></h3></div>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">الموقف</span><span class="en">Situation</span></th><th><span class="ar">دورك</span><span class="en">Your role</span></th><th><span class="ar">ليس دورك</span><span class="en">Not your role</span></th></tr></thead><tbody><tr><th><span class="ar">قبل البدء</span><span class="en">Before you start</span></th><td><span class="ar">تسأل عن التاريخ الصحي</span><span class="en">Ask about health history</span></td><td><span class="ar">تفسير التحاليل الطبية</span><span class="en">Interpreting medical tests</span></td></tr><tr><th><span class="ar">كل أسبوع</span><span class="en">Every week</span></th><td><span class="ar">تشجع الحركة والعادات الصحية</span><span class="en">Encourage movement and healthy habits</span></td><td><span class="ar">علاج المرض</span><span class="en">Treating disease</span></td></tr><tr><th><span class="ar">علامة مقلقة</span><span class="en">A worrying sign</span></th><td><span class="ar">تقول ما لاحظته، وتحيله إلى الطبيب (Referral)</span><span class="en">Say what you noticed, and refer to a doctor</span></td><td><span class="ar">التشخيص أو التخمين</span><span class="en">Diagnosing or guessing</span></td></tr></tbody></table></div>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>مثال للمدرب:</b> متدربة تتمرن بانتظام لكنها مرهقة دائمًا. قبل أن تزيد الحمل، اسأل عن النوم وضغط العمل. وإذا استمر الإرهاق بلا سبب واضح، انصحها بزيارة الطبيب.</span><span class="en"><b>An example for coaches:</b> a client trains regularly but is always exhausted. Before you add load, ask about sleep and work stress. If the exhaustion continues without a clear reason, recommend a visit to the doctor.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><g fill-opacity=".3" stroke-width="4"><circle cx="78" cy="55" r="42" fill="#4da3ff" stroke="#4da3ff"/><circle cx="122" cy="55" r="42" fill="#ff9f1c" stroke="#ff9f1c"/><circle cx="100" cy="92" r="42" fill="#1f9d5b" stroke="#1f9d5b"/></g><text class="ar" x="100" y="158" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">اسأل عن الجوانب الثلاثة</text><text class="en" x="100" y="158" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Ask about all three sides</text><text class="fr" x="100" y="158" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Demandez les trois côtés</text><text class="es" x="100" y="158" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Pregunta por los tres lados</text><text class="de" x="100" y="158" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Frage nach allen drei Seiten</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>الصحة سلامة بدنية وعقلية واجتماعية، وليست غياب المرض فقط.</li><li>النظرة الحديثة: الصحة هي القدرة على التكيف وإدارة النفس.</li><li>يضيف كثيرون بعدين: الروحي والبيئي.</li><li>المدرب يسأل ويلاحظ ويحيل، ولا يشخص.</li></ul>
+      <ul class="en"><li>Health is physical, mental, and social well-being, and not only the absence of disease.</li><li>The modern view: health is the ability to adapt and self-manage.</li><li>Many people add two dimensions: spiritual and environmental.</li><li>A coach asks, notices, and refers, but does not diagnose.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">اختر متدربًا أو صديقًا، واكتب سؤالًا واحدًا لكل بعد من أبعاد الصحة الخمسة. اسأله الأسئلة، ثم حدد البعد الذي يحتاج إلى أكبر دعم. بعد ذلك اكتب جملة واحدة تقولها إذا لاحظت علامة تحتاج إلى طبيب، دون تشخيص.</span><span class="en">Choose a client or a friend, and write one question for each of the five dimensions of health. Ask the questions, then decide which dimension needs the most support. After that, write one sentence you would say if you noticed a sign that needs a doctor, without diagnosing.</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>World Health Organization. Constitution of the World Health Organization. <a href="https://www.who.int/about/governance/constitution">www.who.int/about/governance/constitution</a></li>
+      <li>Huber M, et al. How should we define health? BMJ. 2011;343:d4163. <a href="https://doi.org/10.1136/bmj.d4163">doi.org/10.1136/bmj.d4163</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="hf-p1.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="hf-p3.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي ←</span><span class="en">Next lesson →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-hf-p2.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c};paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-shift}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+const Z='hf-p2/',STD=Z+'1stand',NIG=Z+'2night',PAT=Z+'3path',DIA=Z+'4diab',MIN=Z+'5mind',FRI=Z+'6friends',SUN=Z+'7sunrise',PAR=Z+'8park',LIS=Z+'9listen',BOD='ep-p1/2sys',COA='ep-p1/4coach',DOC='ep-p2/11bp';
+window.LESSON={
+id:'hf-p2',
+scenes:[
+ {dur:3.1,cap:L2("هل الصحة هي ألا تكون مريضًا؟","Is health simply not being sick?"),art:l=>IM(STD)+SV(ST(38,['Health',LI,.2,12],['= not sick?','#fff',1.2,9]))},
+ {dur:4.3,cap:L2("منظمة الصحة العالمية تقول إن الصحة أكبر من ذلك.","The World Health Organization says that health is more than that."),art:l=>IM(STD)+SV(ST(32,['World Health','#fff',.3,6.6],['Organization','#fff',.5,6.6],['Health is',LI,2,10],['more',YE,2.8,13]))},
+ {dur:8.1,cap:L2("هي حالة من اكتمال السلامة بدنيًا وعقليًا واجتماعيًا، وليست مجرد غياب المرض أو العجز.","It is a state of complete physical, mental, and social well-being, and not merely the absence of disease or infirmity."),art:l=>IM(STD)+SV(GL(98,34,17,24,BL,1.6)+GL(112,34,17,24,OR,2.4)+GL(105,56,17,22,GR,3)+HD('Complete well-being',5.8,18)+CS(33,['Physical',BL,1.6],['Mental',OR,2.4],['Social',GR,3])+LB('more than no disease',4,73,'#fff',4.6,5.2))},
+ {dur:6.0,cap:L2("قد تكون تحاليل المتدرب ممتازة، لكنه لا ينام، أو يعيش في عزلة.","Your client's lab results may be excellent, but they don't sleep, or they live in isolation."),art:l=>IM(NIG)+SV(TK(32,7.4,[1,'Lab results',.8],[0,'Sleep',3.1],[0,'Social life',4.4]))},
+ {dur:2.6,cap:L2("لذلك لا تنظر إلى الجسم وحده.","So don't look at the body alone."),art:l=>IM(NIG)+SV(ST(38,['Look beyond','#fff',.2,8],['the body',LI,1,12]))},
+ {dur:4.0,cap:L2("كلمة «اكتمال» في التعريف تعرضت للنقد.","The word complete in this definition has been criticized."),art:l=>IM(DOC)+SV(ST(36,['“Complete”',YE,.4,10],['has been criticized','#fff',2.2,6]))},
+ {dur:4.0,cap:L2("فبهذا المعيار، معظمنا غير أصحاء معظم الوقت.","By this standard, most of us are unhealthy most of the time."),art:l=>IM(DOC)+SV(ST(32,['Most of us','#fff',.9,8],['unhealthy',CO,1.7,10.5],['most of the time?','#fff',2.5,6.4]))},
+ {dur:5.3,cap:L2("في عام 2011 اقترح باحثون في المجلة الطبية البريطانية فكرة أخرى.","In twenty eleven, researchers in the British Medical Journal proposed another idea."),art:l=>IM(PAT)+SV(ST(34,['2011',YE,.2,15],['British Medical Journal','#fff',2,5],['a new idea',LI,3.6,9]))},
+ {dur:7.3,cap:L2("الصحة هي القدرة على التكيف وإدارة النفس أمام التحديات البدنية والعاطفية والاجتماعية.","Health is the ability to adapt and self-manage in the face of physical, emotional, and social challenges."),art:l=>IM(PAT)+SV(LB('Health is the ability to','4',18,'#fff',.1,5,'start',700)+ST(31,['Adapt',LI,1.5,11],['Self-manage',LI,2.3,9])+[['Physical',BL,4],['Emotional',OR,4.7],['Social',GR,5.6]].map(([t,c,d],i)=>CH(t,4,56+i*10,c,d,4.4)).join(''))},
+ {dur:3.0,cap:L2("وهذه الفكرة مهمة لك كمدرب.","And this idea matters to you as a coach."),art:l=>IM(COA)+SV(ST(38,['It matters','#fff',.4,8],['to you as a coach',LI,1.2,7.4]))},
+ {dur:5.5,cap:L2("فالمتدرب المصاب بالسكري يمكن أن يعيش حياة نشطة، ويدير حالته مع طبيبه.","A client with diabetes can live an active life, and manage the condition with their doctor."),art:l=>IM(DIA)+SV(ST(28,['Diabetes','#fff',.5,8])+TK(46,7.4,[1,'Active life',1.6],[1,'With the doctor',3.6]))},
+ {dur:2.9,cap:L2("الصحة لها أكثر من بعد.","Health has more than one dimension."),art:l=>IM(BOD)+SV(ST(38,['Health has','#fff',.2,7],['more than one','#fff',.8,6],['dimension',LI,1.6,7.6]))},
+ {dur:6.4,cap:L2("البعد البدني: كيف يعمل القلب والرئتان والعضلات وبقية الأجهزة.","The physical dimension: how the heart, the lungs, the muscles, and the other systems work."),art:l=>IM(BOD)+SV(HD('Physical',9,22,BL)+CS(38,['Heart',CO,2.2],['Lungs',BL,2.9],['Muscles',OR,3.6]))},
+ {dur:5.6,cap:L2("البعد العقلي والنفسي: كيف نفكر، وكيف نتعامل مع الضغوط.","The mental and emotional dimension: how we think, and how we deal with stress."),art:l=>VD(MIN)+SV(ST(24,['Mental and',OR,.3,8.4],['emotional',OR,.6,8.4])+CS(52,['How we think','#fff',2.2],['Handling stress',YE,3.6]))},
+ {dur:4.7,cap:L2("البعد الاجتماعي: جودة علاقاتنا بالآخرين.","The social dimension: the quality of our relationships with others."),art:l=>IM(FRI)+SV(ST(38,['Social',GR,.4,12])+CS(56,['Relationships','#fff',2.4]))},
+ {dur:3.1,cap:L2("ويضيف كثيرون بعدين آخرين.","And many people add two more dimensions."),art:l=>SV(MID('Dimensions of health',16,7)+[['Physical',BL],['Mental',OR],['Social',GR],['Spiritual',YE],['Environment',CO]].map(([t,c],i)=>BOX(5+i*30.4,30,28.4,32,c,i<3?.1:1.3+(i-3)*.4,`<circle cx="${19.2+i*30.4}" cy="42" r="6" style="fill:${c};fill-opacity:.85"/>`+(i<3?'':TX('+',19.2+i*30.4,45,9,'#0a1a7a','middle',800))+TX(t,19.2+i*30.4,57,3.9,'#fff','middle',800))).join(''))},
+ {dur:4.7,cap:L2("البعد الروحي: القيم والمعنى والهدف.","The spiritual dimension: values, meaning, and purpose."),art:l=>IM(SUN)+SV(HD('Spiritual',9,22,YE)+CS(38,['Values','#fff',1.6],['Meaning','#fff',2.4],['Purpose','#fff',3.3]))},
+ {dur:6.3,cap:L2("والبعد البيئي: الهواء والماء وسلامة المكان الذي نعيش فيه.","And the environmental dimension: the air, the water, and the safety of the place where we live."),art:l=>IM(PAR)+SV(HD('Environmental',8.4,22,CO)+CS(38,['Air',BL,2.1],['Water',BL,2.9],['A safe place',GR,3.9]))},
+ {dur:4.5,cap:L2("أنت لا تعالج المرض، لكنك تؤثر في الصحة كل يوم.","You don't treat disease, but you influence health every day."),art:l=>IM(COA)+SV(TK(36,7,[0,'Treat disease',.5],[1,'Influence health',2.1])+LB('every day',15,60,LI,3.2,7))},
+ {dur:3.7,cap:L2("تشجع على الحركة، وعلى عادات صحية بسيطة.","You encourage movement, and simple healthy habits."),art:l=>IM(COA)+SV(ST(28,['You encourage',LI,.2,7.6])+CS(44,['Movement',GR,.9],['Healthy habits',YE,2]))},
+ {dur:3.2,cap:L2("وتسأل عن التاريخ الصحي قبل البدء.","You ask about health history before you start."),art:l=>IM(LIS)+SV(ST(36,['Ask about','#fff',.2,7.6],['health history',LI,.9,9],['before you start','#fff',1.9,6]))},
+ {dur:3.4,cap:L2("وقد تلاحظ علامة تحتاج إلى متخصص.","And you may notice a sign that needs a specialist."),art:l=>IM(LIS)+SV(ST(38,['A sign?',YE,.8,11],['It needs a specialist','#fff',1.6,6]))},
+ {dur:3.8,cap:L2("هنا لا تشخص، ولا تخمّن.","Here, you don't diagnose, and you don't guess."),art:l=>IM(LIS)+SV(TK(40,9,[0,'Diagnose',.7],[0,'Guess',2.2]))},
+ {dur:3.7,cap:L2("قل ما لاحظته، وانصح بزيارة الطبيب.","Say what you noticed, and recommend a visit to the doctor."),art:l=>IM(DOC)+SV(TK(38,6,[1,'Say what you saw',.3],[1,'Refer to a doctor',1.8]))},
+ {dur:4.2,cap:L2("بهذا تدعم الصحة وأنت داخل حدود دورك.","This way, you support health and stay within your role."),art:l=>IM(COA)+SV(ST(38,['Support health',LI,.8,8.4],['within your role','#fff',2.2,7]))},
+],
+quiz:[
+{q:L2("ما الصحة حسب منظمة الصحة العالمية؟","What is health, according to the World Health Organization?"),o:[L2("غياب المرض فقط","Only the absence of disease"),L2("اكتمال السلامة بدنيًا وعقليًا واجتماعيًا","Complete physical, mental, and social well-being"),L2("وزن مثالي وعضلات قوية","An ideal weight and strong muscles"),L2("نتائج تحاليل سليمة","Normal lab results")],a:1,w:L2("التعريف يقول صراحة إن الصحة ليست مجرد غياب المرض.","The definition says clearly that health is not merely the absence of disease.")},
+{q:L2("لماذا تعرضت كلمة «اكتمال» للنقد؟","Why was the word “complete” criticized?"),o:[L2("لأنها كلمة طبية صعبة","Because it is a difficult medical word"),L2("لأنها تهتم بالجسم فقط","Because it is only about the body"),L2("لأنها تخص الرياضيين","Because it is for athletes"),L2("لأنها تجعل معظمنا غير أصحاء معظم الوقت","Because it makes most of us unhealthy most of the time")],a:3,w:L2("لذلك اقترح باحثون تعريفًا يركز على القدرة على التكيف.","So researchers proposed a definition that focuses on the ability to adapt.")},
+{q:L2("ما فكرة الصحة التي اقتُرحت في 2011؟","What idea of health was proposed in 2011?"),o:[L2("القدرة على التكيف وإدارة النفس","The ability to adapt and self-manage"),L2("القدرة على رفع الأوزان","The ability to lift weights"),L2("عدم زيارة الطبيب أبدًا","Never visiting a doctor"),L2("النوم 10 ساعات يوميًا","Sleeping 10 hours a day")],a:0,w:L2("التحديات قد تكون بدنية أو عاطفية أو اجتماعية.","The challenges can be physical, emotional, or social.")},
+{q:L2("متدرب مصاب بالسكري ويتابع مع طبيبه. ما الصحيح؟","A client has diabetes and sees their doctor regularly. What is correct?"),o:[L2("يجب أن يتوقف عن الحركة","They must stop moving"),L2("يمكنك تغيير دوائه","You can change their medicine"),L2("يمكنه أن يعيش حياة نشطة","They can live an active life"),L2("التمرين يغني عن الطبيب","Exercise replaces the doctor")],a:2,w:L2("يدير حالته مع طبيبه، وأنت تدعم حركته بأمان.","They manage the condition with their doctor, and you support safe movement.")},
+{q:L2("أي بعدين يضيفهما كثيرون إلى تعريف المنظمة؟","Which two dimensions do many people add to the WHO definition?"),o:[L2("البدني والعقلي","Physical and mental"),L2("الروحي والبيئي","Spiritual and environmental"),L2("الاجتماعي والبدني","Social and physical"),L2("المالي والرياضي","Financial and athletic")],a:1,w:L2("البدني والعقلي والاجتماعي موجودة في التعريف نفسه.","Physical, mental, and social are in the definition itself.")},
+{q:L2("أي العوامل التالية يؤثر سلبًا على الصحة النفسية؟","Which of these factors has a negative effect on mental health?"),o:[L2("التمارين المنتظمة","Regular exercise"),L2("التغذية المتوازنة","Balanced nutrition"),L2("التواصل الاجتماعي الإيجابي","Positive social contact"),L2("قلة النوم المزمنة","Chronic lack of sleep")],a:3,w:L2("لذلك اسأل عن النوم، وليس عن التمرين فقط.","So ask about sleep, and not only about exercise.")},
+{q:L2("لاحظت علامة مقلقة لدى متدرب. ماذا تفعل؟","You notice a worrying sign in a client. What do you do?"),o:[L2("تخبره باسم المرض","Tell them the name of the disease"),L2("تتجاهلها حتى لا يقلق","Ignore it so they don’t worry"),L2("تقول ما لاحظته، وتنصحه بزيارة الطبيب","Say what you noticed, and recommend a doctor"),L2("تزيد شدة التمرين","Increase the training intensity")],a:2,w:L2("الملاحظة والإحالة دورك. التشخيص دور الطبيب.","Noticing and referring is your role. Diagnosis is the doctor’s role.")},
+{q:L2("متدربة منتظمة لكنها مرهقة دائمًا. ما أول خطوة؟","A client trains regularly but is always exhausted. What is the first step?"),o:[L2("تسأل عن النوم وضغط العمل","Ask about sleep and work stress"),L2("تزيد الحمل","Add load"),L2("تضيف يوم تمرين","Add a training day"),L2("تنهي البرنامج","End the program")],a:0,w:L2("وإذا استمر الإرهاق بلا سبب واضح، انصحها بزيارة الطبيب.","If the exhaustion continues without a clear reason, recommend a doctor.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("البعد البدني","The physical dimension"),c:0},{t:L2("البعد العقلي","The mental dimension"),c:1},{t:L2("البعد الاجتماعي","The social dimension"),c:2},{t:L2("البعد الروحي","The spiritual dimension"),c:3},{t:L2("البعد البيئي","The environmental dimension"),c:4}],right:[L2("كيف يعمل القلب والعضلات","How the heart and muscles work"),L2("التعامل مع الضغوط","Dealing with stress"),L2("العلاقات بالآخرين","Relationships with others"),L2("المعنى والهدف","Meaning and purpose"),L2("الهواء والماء وسلامة المكان","Air, water, and a safe place")],order:[2, 4, 1, 0, 3],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("الصحة (تعريف المنظمة)","Health (WHO definition)"),b:L2("اكتمال السلامة بدنيًا وعقليًا واجتماعيًا، وليست مجرد غياب المرض.","Complete physical, mental, and social well-being, not merely the absence of disease.")},{f:L2("الصحة (النظرة الحديثة)","Health (modern view)"),b:L2("القدرة على التكيف وإدارة النفس أمام التحديات.","The ability to adapt and self-manage in the face of challenges.")},{f:L2("التكيف","Adaptation"),b:L2("أن تعدّل حياتك عندما تتغير الظروف.","Adjusting your life when circumstances change.")},{f:L2("الإدارة الذاتية","Self-management"),b:L2("أن يتابع الشخص حالته ويتخذ قرارات يومية جيدة، مع طبيبه عند الحاجة.","Following your condition and making good daily decisions, with a doctor when needed.")},{f:L2("الإحالة","Referral"),b:L2("توجيه المتدرب إلى الطبيب أو المتخصص المناسب.","Directing the client to the right doctor or specialist.")},{f:L2("هل المدرب يشخص؟","Does a coach diagnose?"),b:L2("لا. يسأل ويلاحظ ويحيل.","No. A coach asks, notices, and refers.")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>
