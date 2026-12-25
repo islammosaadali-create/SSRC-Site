@@ -316,7 +316,7 @@ def build_course():
     prev_note = '<p class="note"><b>Open preview:</b> every lesson is open for now. Click a lesson to start.</p>' if prev else ""
     buy = f"""<div class="buy"><p class="price">{E(c['price'])}</p><p class="pnote">{E(c['price_note'])}</p>
 <form method="post" action="/api/checkout"><button class="btn" type="submit">Enrol now</button></form>
-<p class="pnote"><a href="learn/{c['free_lesson']}">Try lesson 1 free →</a></p>
+<p class="pnote"><a href="learn/{c['free_lesson']}">Try a free lesson →</a></p>
 <p class="pnote">Secure payment by Stripe. Already enrolled? <a href="course-access.html">Access your course</a>.</p></div>"""
     body = f"""<section class="hero"><div class="wrap hgrid">
 <div class="htext"><p class="kick">SSRC online course</p><h1>{E(c['title'])}</h1>
@@ -345,7 +345,7 @@ def build_access():
 </form>
 <p>Not enrolled yet? <a href="course.html">See the course</a>.</p>
 </div>
-<script>{const m={sent:"If that email has a paid enrolment, a sign-in link is on its way. Check your inbox and spam folder. The link works for 30 minutes.",expired:"That sign-in link has expired or is not valid. Enter your email to get a new one.",unpaid:"We could not confirm that payment. If you were charged, contact SSRC and we will sort it out.",signin:"Please sign in to open the course.",cancel:"Payment was cancelled. You have not been charged.",soon:"Enrolment opens very soon. In the meantime, try lesson 1 for free from the course page.",error:"Something went wrong on our side. Please try again in a minute."};const k=new URLSearchParams(location.search).get("m");const n=document.getElementById("acc-note");if(m[k]){n.textContent=m[k];n.hidden=false}}</script>"""
+<script>{const m={sent:"If that email has a paid enrolment, a sign-in link is on its way. Check your inbox and spam folder. The link works for 30 minutes.",expired:"That sign-in link has expired or is not valid. Enter your email to get a new one.",unpaid:"We could not confirm that payment. If you were charged, contact SSRC and we will sort it out.",signin:"Please sign in to open the course.",cancel:"Payment was cancelled. You have not been charged.",soon:"Enrolment opens very soon. In the meantime, try the free lesson from the course page.",error:"Something went wrong on our side. Please try again in a minute."};const k=new URLSearchParams(location.search).get("m");const n=document.getElementById("acc-note");if(m[k]){n.textContent=m[k];n.hidden=false}}</script>"""
     return page("course-access.html", "Access your course | SSRC", "Sign in to the SSRC online course.", body, "course.html", NOINDEX)
 
 def lesson_nav(i):

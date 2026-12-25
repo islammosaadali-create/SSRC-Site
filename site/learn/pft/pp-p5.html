@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Models | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · الممارسة المهنية للمدرب الشخصي · الدرس 5</span><span class="en">Professional Fitness Trainer · Professional Practice · Lesson 5</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">نماذج العمل</span><span class="en">Business Models</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">نماذج العمل</span><span class="en">Business Models</span></h2>
+    <p class="sn-lead"><span class="ar">كيف ستعمل؟ هناك ثلاثة نماذج رئيسية: الموظف، والإيجار، والترخيص. لا يوجد نموذج أفضل للجميع، بل نموذج يناسب مرحلتك وميزانيتك.</span><span class="en">How will you work? There are three main models: employee, rent, and license. No model is best for everyone; the right one suits your stage and your budget.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">نموذج الموظف</span><span class="en">The employee model</span></h3></div>
+<p style="margin:14px 0"><span class="ar">تعمل في النادي وتحصل على <b>راتب</b> (Base salary)، وقد تضاف إليه عمولة (Commission). النادي يهتم بالتسويق والأجهزة والإدارة، ودخل الجلسات يذهب إليه. هذا النموذج مناسب للبداية، لأنك تتعلم بمخاطرة أقل.</span><span class="en">You work in the gym and receive <b>a salary</b>, sometimes with a commission on top. The gym takes care of marketing, equipment, and administration, and the session income goes to it. This model suits beginners, because you learn with less risk.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">الإيجار والترخيص</span><span class="en">Rent and license models</span></h3></div>
+<div class="sn-cards"><div class="sn-card" style="--c:#4da3ff"><b><span class="ar">الإيجار (Rent model)</span><span class="en">Rent model</span></b><small><span class="ar">تدفع للنادي مقابل استخدام المكان، وتحتفظ بدخل متدربيك، وتدير كل شيء بنفسك</span><span class="en">You pay the gym to use the space, keep your clients’ income, and manage everything yourself</span></small></div><div class="sn-card" style="--c:#1f9d5b"><b><span class="ar">الترخيص (License model)</span><span class="en">License model</span></b><small><span class="ar">تعمل تحت اسم علامة معروفة، وتدفع رسومًا، وتحصل على دعم</span><span class="en">You work under a known brand, pay fees, and get support</span></small></div><div class="sn-card" style="--c:#ff9f1c"><b><span class="ar">الامتياز التجاري (Franchise)</span><span class="en">Franchise</span></b><small><span class="ar">قريب من الترخيص، لكنه ليس الشيء نفسه قانونيًا في كل بلد</span><span class="en">Close to a license, but not legally the same in every country</span></small></div></div>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">المقارنة</span><span class="en">Comparison</span></th><th><span class="ar">الموظف (Employee)</span><span class="en">Employee</span></th><th><span class="ar">الترخيص (License)</span><span class="en">License</span></th><th><span class="ar">الإيجار (Rent)</span><span class="en">Rent</span></th></tr></thead><tbody><tr><th><span class="ar">من يحصل على دخل الجلسات؟</span><span class="en">Who gets the session income?</span></th><td><span class="ar">النادي</span><span class="en">The gym</span></td><td><span class="ar">المدرب بعد الرسوم</span><span class="en">The trainer, after fees</span></td><td><span class="ar">المدرب بعد الإيجار</span><span class="en">The trainer, after rent</span></td></tr><tr><th><span class="ar">الدعم</span><span class="en">Support</span></th><td><span class="ar">كبير</span><span class="en">High</span></td><td><span class="ar">متوسط</span><span class="en">Medium</span></td><td><span class="ar">قليل</span><span class="en">Low</span></td></tr><tr><th><span class="ar">الحرية</span><span class="en">Freedom</span></th><td><span class="ar">أقل</span><span class="en">Less</span></td><td><span class="ar">متوسطة</span><span class="en">Moderate</span></td><td><span class="ar">أكبر</span><span class="en">More</span></td></tr><tr><th><span class="ar">المخاطرة المالية</span><span class="en">Financial risk</span></th><td><span class="ar">أقل</span><span class="en">Less</span></td><td><span class="ar">متوسطة</span><span class="en">Moderate</span></td><td><span class="ar">أكبر</span><span class="en">More</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar"><b>اقرأ العقد جيدًا قبل التوقيع.</b> اسأل: من يملك بيانات المتدربين؟ وماذا يحدث إذا انتهى الاتفاق؟</span><span class="en"><b>Read the contract carefully before you sign.</b> Ask: who owns the client data? And what happens if the agreement ends?</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">هل أنت موظف أم مستقل؟</span><span class="en">Employee or self-employed?</span></h3></div>
+<p style="margin:14px 0"><span class="ar">كلمة «مستقل» في العقد <b>لا تكفي وحدها</b>. الجهات الضريبية تنظر إلى طريقة العمل الفعلية، ووكالة الإيرادات الكندية (CRA) مثال على ذلك. لا يوجد سؤال واحد يحسم الأمر، بل الصورة كلها.</span><span class="en">The word “self-employed” in a contract is <b>not enough by itself</b>. Tax authorities look at how the work is really done; the Canada Revenue Agency (CRA) is one example. No single question decides it; the whole picture does.</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">السؤال</span><span class="en">Question</span></th><th><span class="ar">أقرب إلى الموظف</span><span class="en">Closer to employee</span></th><th><span class="ar">أقرب إلى المستقل</span><span class="en">Closer to self-employed</span></th></tr></thead><tbody><tr><th><span class="ar">من يحدد المواعيد وطريقة العمل؟ (Control)</span><span class="en">Who sets the schedule and the way of working?</span></th><td><span class="ar">النادي</span><span class="en">The gym</span></td><td><span class="ar">أنت</span><span class="en">You</span></td></tr><tr><th><span class="ar">من يملك الأدوات؟</span><span class="en">Who owns the tools?</span></th><td><span class="ar">النادي</span><span class="en">The gym</span></td><td><span class="ar">أنت</span><span class="en">You</span></td></tr><tr><th><span class="ar">هل يمكن أن تخسر أو تزيد ربحك؟</span><span class="en">Can you lose money or increase your profit?</span></th><td><span class="ar">لا</span><span class="en">No</span></td><td><span class="ar">نعم</span><span class="en">Yes</span></td></tr><tr><th><span class="ar">هل يمكنك إرسال مدرب بديل؟</span><span class="en">Can you send a substitute?</span></th><td><span class="ar">لا</span><span class="en">No</span></td><td><span class="ar">نعم</span><span class="en">Yes</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar">القواعد تختلف حسب البلد، فاستشر <b>محاسبًا</b> قبل أن توقع.</span><span class="en">The rules differ by country, so talk to <b>an accountant</b> before you sign.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">كيف تختار النموذج؟</span><span class="en">How to choose your model</span></h3></div>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/pp-p5/calc.jpg" alt="" loading="lazy"><figcaption><span class="ar">احسب قبل أن تقرر</span><span class="en">Do the math before you decide</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d o">1</span><div><b><span class="ar">في البداية وتحتاج إلى دخل ثابت؟</span><span class="en">Just starting and need a steady income?</span></b><small><span class="ar">ابدأ موظفًا</span><span class="en">Start as an employee</span></small></div></li><li><span class="d b">2</span><div><b><span class="ar">لديك متدربون ثابتون وتعرف الإدارة؟</span><span class="en">Do you have regular clients and know how to manage?</span></b><small><span class="ar">فكر في الإيجار</span><span class="en">Think about renting</span></small></div></li><li><span class="d g">3</span><div><b><span class="ar">تريد الاستقلال مع دعم؟</span><span class="en">Do you want independence with support?</span></b><small><span class="ar">ادرس الترخيص</span><span class="en">Look into a license</span></small></div></li></ul>
+    </div>
+<p style="margin:14px 0"><span class="ar"><b>دخلك الحقيقي</b> (Net income) هو ما يتبقى بعد أن تطرح الإيجار، والتأمين، والضرائب، والتسويق، ووقت الانتقال.</span><span class="en"><b>Your real income</b> (net income) is what is left after you subtract rent, insurance, taxes, marketing, and travel time.</span></p>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>مثال للمدرب:</b> 80 جلسة في الشهر بسعر 60 دولارًا تساوي 4,800. اطرح إيجارًا 1,200، وتأمينًا وتسويقًا ومصروفات 400. يتبقى 3,200 قبل الضرائب. قارن هذا الرقم براتب الموظف، وليس الرقم الأول. الأرقام للتوضيح فقط.</span><span class="en"><b>An example for coaches:</b> 80 sessions a month at $60 make 4,800. Subtract 1,200 for rent and 400 for insurance, marketing, and expenses. 3,200 is left before taxes. Compare this number with an employee’s salary, not the first one. The numbers are only an illustration.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><g><rect x="22" y="20" width="44" height="112" rx="5" fill="#4da3ff"/><rect x="78" y="20" width="44" height="28" rx="5" fill="#ff5a5f"/><rect x="78" y="51" width="44" height="9" rx="3" fill="#ff9f1c"/><rect x="134" y="57" width="44" height="75" rx="5" fill="#1f9d5b"/></g><g font-family="inherit" font-weight="800" font-size="15" text-anchor="middle" fill="currentColor"><text x="44" y="15">4,800</text><text x="100" y="15">−1,200</text><text x="100" y="78">−400</text><text x="156" y="51">3,200</text></g><path d="M14 133H186" stroke="currentColor" stroke-width="3"/><text class="ar" x="100" y="157" text-anchor="middle" style="font-size:12.5px;font-weight:700;fill:currentColor">الرقم المهم هو ما يتبقى</text><text class="en" x="100" y="157" text-anchor="middle" style="font-size:12.5px;font-weight:700;fill:currentColor">What is left is what counts</text><text class="fr" x="100" y="157" text-anchor="middle" style="font-size:12.5px;font-weight:700;fill:currentColor">C’est le reste qui compte</text><text class="es" x="100" y="157" text-anchor="middle" style="font-size:12.5px;font-weight:700;fill:currentColor">Lo que cuenta es lo que queda</text><text class="de" x="100" y="157" text-anchor="middle" style="font-size:12.5px;font-weight:700;fill:currentColor">Entscheidend ist, was bleibt</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>ثلاثة نماذج: الموظف، والإيجار، والترخيص، ولكل منها دعم وحرية ومخاطرة مختلفة.</li><li>كلمة «مستقل» في العقد لا تكفي، فالجهات الضريبية تنظر إلى طريقة العمل الفعلية.</li><li>اقرأ العقد، واسأل عن بيانات المتدربين ونهاية الاتفاق، واستشر محاسبًا.</li><li>قارن ما يتبقى بعد التكاليف، وليس الدخل الأول.</li></ul>
+      <ul class="en"><li>Three models: employee, rent, and license, each with different support, freedom, and risk.</li><li>The word “self-employed” is not enough; tax authorities look at how the work is really done.</li><li>Read the contract, ask about client data and how the agreement ends, and talk to an accountant.</li><li>Compare what is left after costs, not the first figure.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">احسب دخلك الحقيقي بنموذجين. اكتب عدد الجلسات في الشهر والسعر في منطقتك، ثم اطرح الإيجار، والتأمين، والتسويق، ووقت الانتقال. قارن ما يتبقى براتب مدرب موظف في ناد قريب. ثم اكتب ثلاثة أسئلة ستطرحها على النادي قبل أن توقع أي عقد.</span><span class="en">Work out your real income with two models. Write the number of sessions a month and the price in your area, then subtract rent, insurance, marketing, and travel time. Compare what is left with the salary of an employed trainer in a nearby gym. Then write three questions you will ask the gym before you sign any contract.</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>EuropeActive. EuropeActive’s Essentials for Personal Trainers. Human Kinetics (excerpt: Personal training business expansion). <a href="https://us.humankinetics.com/blogs/excerpt/personal-training-business-expansion">us.humankinetics.com/blogs/excerpt/personal-training-business-expansion</a></li>
+      <li>Canada Revenue Agency. RC4110 Employee or Self-employed? <a href="https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4110/employee-self-employed.html">www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4110/employee-self-employed.html</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="pp-p4.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="pp-p6.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي ←</span><span class="en">Next lesson →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-pp-p5.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c};paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const Z='pp-p5/',SCH=Z+'schedule',DOR=Z+'door',CON=Z+'contract',CAL=Z+'calc',ACC=Z+'account',TRI=Z+'doors',COA='pp-p1/1coach',TRA='pp-p1/4trainer',FLO='pp-p1/7floor';
+/* names above the three coloured doors */
+const DN=(d,on=[1,1,1])=>[['Employee',91,YE],['License',116.5,GR],['Rent',142,BL]].map(([t,x,c],i)=>on[i]?LB(t,x,11.5,c,d[i],5,'middle'):'').join('');
+/* one tax question: answer a points to employee, answer b to self-employed */
+const TQ=(q1,q2,a,b,d)=>LB(q1,4,17,'#fff',.1,6.6)+LB(q2,4,27,LI,.3,6.6)+LB('closer to',62,35,'#fff',d,4.2,'end',600)+BOX(4,38,60,15,YE,d,TX(a,8,47.8,5.4,'#fff','start',800)+TX('Employee',61,47.6,4.5,YE,'end',800))+BOX(4,57,60,15,BL,d+.4,TX(b,8,66.8,5.4,'#fff','start',800)+TX('Self-employed',61,66.6,4.5,BL,'end',800));
+window.LESSON={
+id:'pp-p5',
+scenes:[
+ {dur:3.8,cap:L2("كيف ستعمل؟ هناك ثلاثة نماذج رئيسية.","How will you work? There are three main models."),art:l=>IM(TRI)+SV(LB('How will',4,32,'#fff',.1,8)+LB('you work?',4,43,'#fff',.3,8)+LB('3 models',4,60,LI,1.6,11)+DN([2,2.3,2.6]))},
+ {dur:3.3,cap:L2("الأول أن تكون موظفًا في النادي.","The first is to be an employee of a gym."),art:l=>IM(SCH)+SV(TX('1',4,33,24,YE,'start',800)+LB('Employee',4,50,YE,.9,11))},
+ {dur:3.9,cap:L2("تحصل على راتب، وقد تضاف إليه عمولة.","You receive a salary, and sometimes a commission on top."),art:l=>IM(SCH)+SV(HD('Employee',7,18,YE)+CH('Salary',4,36,GR,.6,7)+LB('+',12,51,'#fff',1.6,8)+CH('Commission',4,62,BL,2,6)+LB('sometimes',12,72,'#fff',2.4,4.6,'start',600))},
+ {dur:4.2,cap:L2("النادي يهتم بالتسويق والأجهزة والإدارة.","The gym takes care of marketing, equipment, and administration."),art:l=>IM(SCH)+SV(HD('The gym handles',6.2,18,YE)+CH('Marketing',4,34,YE,1.2,6)+CH('Equipment',4,49,GR,2,6)+CH('Administration',4,64,BL,2.8,6))},
+ {dur:3.2,cap:L2("ودخل الجلسات يذهب إلى النادي.","And the income from the sessions goes to the gym."),art:l=>IM(SCH)+SV(LB('Session income',4,32,'#fff',.2,6.8)+F(1,ARW(12,39,12,50,YE,1.6))+LB('The gym',4,64,YE,1.6,10))},
+ {dur:5.3,cap:L2("هذا النموذج مناسب للبداية، لأنك تتعلم وتكتسب خبرة بمخاطرة أقل.","This model suits beginners, because you learn and gain experience with less risk."),art:l=>VD(COA)+SV(HD('Good for beginners',6,20)+OK(8,35,1.8,.9)+LB('Learn',16,37.4,'#fff',1.8,7)+OK(8,49,2.6,.9)+LB('Experience',16,51.4,'#fff',2.6,7)+OK(8,63,3.8,.9)+LB('Less risk',16,65.4,GR,3.8,7))},
+ {dur:4.9,cap:L2("في نموذج الإيجار تدفع للنادي مبلغًا متفقًا عليه مقابل استخدام المكان.","In the rent model, you pay the gym an agreed amount to use the space."),art:l=>IM(DOR)+SV(HD('Rent model',7.4,24,BL)+LB('You pay',4,41,'#fff',1.4,7)+LB('to use the space',4,53,LI,3,6.6))},
+ {dur:8.0,cap:L2("وتحتفظ بدخل متدربيك، لكنك تدير كل شيء بنفسك: التسويق، والعقود، والحسابات، والضرائب.","You keep the income from your clients, but you manage everything yourself: marketing, contracts, accounts, and taxes."),art:l=>IM(DOR)+SV(OK(8,16,.6,.85)+LB('Keep the income',15,18.2,GR,.6,5.8)+LB('Manage yourself:',4,30,'#fff',2.6,5.2,'start',700)+CH('Marketing',4,39,YE,4,4.8)+CH('Contracts',4,49.5,OR,4.8,4.8)+CH('Accounts',4,60,BL,5.6,4.8)+CH('Taxes',4,70.5,CO,6.4,4.8))},
+ {dur:4.3,cap:L2("وفي نموذج الترخيص تعمل تحت اسم علامة معروفة.","In the license model, you work under the name of a known brand."),art:l=>IM(TRA)+SV(HD('License model',7,26,GR)+LB('under a',4,42,'#fff',1.4,6.4)+LB('known brand',4,54,LI,2.4,8))},
+ {dur:5.5,cap:L2("تدفع رسومًا، وتحصل على دعم في التسويق والتدريب والنماذج الجاهزة.","You pay fees, and you get support with marketing, training, and ready-made forms."),art:l=>IM(TRA)+SV(LB('You pay fees',4,20,OR,.2,6.8)+LB('You get support:',4,33,GR,1.4,5.8)+CH('Marketing',4,43,YE,2.6,5.4)+CH('Training',4,54.5,GR,3.2,5.4)+CH('Ready-made forms',4,66,BL,3.9,5.2))},
+ {dur:3.3,cap:L2("اقرأ العقد جيدًا قبل التوقيع.","Read the contract carefully before you sign."),art:l=>IM(CON)+SV(LB('Read first',4,38,LI,.2,10)+LB('then sign',4,52,'#fff',1.6,8))},
+ {dur:5.3,cap:L2("اسأل: من يملك بيانات المتدربين؟ وماذا يحدث إذا انتهى الاتفاق؟","Ask: who owns the client data? And what happens if the agreement ends?"),art:l=>IM(CON)+SV(HD('Ask',8,18)+LB('Who owns the',4,34,'#fff',.7,6.4)+LB('client data?',4,43,YE,1.1,6.8)+LB('What happens',4,59,'#fff',2.6,6.4)+LB('when it ends?',4,68,YE,3.2,6.8))},
+ {dur:4.8,cap:L2("كلمة مستقل في العقد لا تكفي وحدها.","The word self-employed in a contract is not enough by itself."),art:l=>IM(CON)+SV(HD('“Self-employed”',6.8,30,BL)+LB('one word',4,45,'#fff',1.4,7)+LB('is not enough',4,57,CO,2.4,7.4))},
+ {dur:3.7,cap:L2("الجهات الضريبية تنظر إلى طريقة العمل الفعلية.","Tax authorities look at how the work is really done."),art:l=>VD(ACC)+SV(HD('Tax authorities',6.8,30)+LB('look at',4,44,'#fff',.9,6.4)+LB('the real work',4,56,YE,1.6,8))},
+ {dur:3.0,cap:L2("من يحدد مواعيدك وطريقة عملك؟","Who sets your schedule and the way you work?"),art:l=>VD(ACC)+SV(TQ('Who sets','your schedule?','The gym','You',1))},
+ {dur:2.0,cap:L2("من يملك الأدوات؟","Who owns the tools?"),art:l=>VD(ACC)+SV(TQ('Who owns','the tools?','The gym','You',.5))},
+ {dur:3.2,cap:L2("هل تتحمل خسارة، أو يمكنك أن تزيد ربحك؟","Can you lose money, or increase your profit?"),art:l=>VD(ACC)+SV(TQ('Can you','lose or profit?','No','Yes',1))},
+ {dur:2.9,cap:L2("هل يمكنك أن ترسل مدربًا بديلًا؟","Can you send another trainer in your place?"),art:l=>VD(ACC)+SV(TQ('Can you send','a substitute?','No','Yes',.8))},
+ {dur:4.3,cap:L2("في كندا تنظر وكالة الإيرادات إلى أسئلة من هذا النوع.","In Canada, the Revenue Agency looks at questions of this kind."),art:l=>VD(ACC)+SV(LB('In Canada',4,34,'#fff',.1,8)+LB('CRA',4,54,LI,.9,18)+LB('asks these questions',4,66,'#fff',2,5.4,'start',700))},
+ {dur:4.7,cap:L2("القواعد تختلف حسب البلد، فاستشر محاسبًا قبل أن توقع.","The rules differ by country, so talk to an accountant before you sign."),art:l=>VD(ACC)+SV(LB('Rules differ',4,32,'#fff',.2,7.6)+LB('Ask an',4,49,YE,2,8)+LB('accountant',4,60,YE,2.4,8.6))},
+ {dur:3.0,cap:L2("لا يوجد نموذج أفضل للجميع.","There is no best model for everyone."),art:l=>IM(TRI)+SV(LB('No best model',4,38,'#fff',.2,7.6)+LB('for everyone',4,51,LI,1.4,7.8)+DN([0,0,0]))},
+ {dur:4.5,cap:L2("إذا كنت في البداية وتحتاج إلى دخل ثابت، فابدأ موظفًا.","If you are just starting and need a steady income, start as an employee."),art:l=>IM(TRI)+SV(CH('Just starting',4,28,'#fff',.5,5.6)+CH('Steady income',4,42,'#fff',1.6,5.6)+F(2.6,ARW(12,50,12,58,YE,1.5))+LB('Employee',4,71,YE,3,9)+DN([3,0,0],[1,0,0]))},
+ {dur:4.4,cap:L2("إذا كان لديك متدربون ثابتون وتعرف الإدارة، ففكر في الإيجار.","If you have regular clients and know how to manage, think about renting."),art:l=>IM(TRI)+SV(CH('Regular clients',4,28,'#fff',.8,5.6)+CH('You can manage',4,42,'#fff',1.8,5.6)+F(2.6,ARW(12,50,12,58,BL,1.5))+LB('Rent',4,71,BL,3,9)+DN([0,0,3],[0,0,1]))},
+ {dur:4.3,cap:L2("وإذا كنت تريد الاستقلال مع دعم، فادرس الترخيص.","And if you want independence with support, look into a license."),art:l=>IM(TRI)+SV(CH('Independence',4,28,'#fff',.9,5.6)+CH('With support',4,42,'#fff',1.7,5.6)+F(2.4,ARW(12,50,12,58,GR,1.5))+LB('License',4,71,GR,2.8,9)+DN([0,2.8,0],[0,1,0]))},
+ {dur:2.6,cap:L2("احسب قبل القرار.","Do the math before you decide."),art:l=>VD(CAL)+SV(LB('Do the math',4,40,LI,.1,8.8)+LB('before you decide',4,53,'#fff',1,6))},
+ {dur:6.1,cap:L2("اطرح من دخلك الإيجار، والتأمين، والضرائب، والتسويق، ووقت الانتقال.","From your income, subtract rent, insurance, taxes, marketing, and travel time."),art:l=>VD(CAL)+SV(LB('Income',4,17,GR,.3,7)+[['Rent',1.6],['Insurance',2.2],['Taxes',2.9],['Marketing',3.5],['Travel time',4.2]].map(([t,d],i)=>LB('−',4,29+i*10.6,CO,d,7)+LB(t,12,29+i*10.6,'#fff',d,6)).join(''))},
+ {dur:3.0,cap:L2("ما يتبقى هو دخلك الحقيقي.","What is left is your real income."),art:l=>VD(CAL)+SV(LB('What is left',4,34,'#fff',.1,6.8)+LB('Your real',4,49,LI,.9,9)+LB('income',4,60,LI,1.1,9))},
+],
+quiz:[
+{q:L2("في نموذج الموظف، من يحصل على دخل الجلسات؟","In the employee model, who gets the session income?"),o:[L2("المدرب كله","The trainer, all of it"),L2("المحاسب","The accountant"),L2("النادي، والمدرب يحصل على راتب","The gym, and the trainer gets a salary"),L2("المتدرب","The client")],a:2,w:L2("وقد تضاف إلى الراتب عمولة.","A commission is sometimes added to the salary.")},
+{q:L2("ما الذي تفعله بنفسك في نموذج الإيجار؟","What do you do yourself in the rent model?"),o:[L2("التسويق والعقود والحسابات والضرائب","Marketing, contracts, accounts, and taxes"),L2("لا شيء، النادي يفعل كل شيء","Nothing, the gym does everything"),L2("كتابة قوانين الضرائب","Writing the tax laws"),L2("دفع رواتب موظفي النادي","Paying the gym staff")],a:0,w:L2("تحتفظ بدخل متدربيك بعد الإيجار، وتتحمل إدارة كل شيء.","You keep your clients’ income after rent, and you handle everything.")},
+{q:L2("ما الذي تحصل عليه غالبًا في نموذج الترخيص مقابل الرسوم؟","What do you usually get for the fees in the license model?"),o:[L2("راتبًا ثابتًا مدى الحياة","A fixed salary for life"),L2("متدربين مجانًا دائمًا","Free clients forever"),L2("إعفاء من الضرائب","No taxes"),L2("اسمًا معروفًا ودعمًا في التسويق والتدريب","A known name, and support with marketing and training")],a:3,w:L2("ومعه نماذج جاهزة. اقرأ شروط الرسوم في العقد.","Plus ready-made forms. Read the fee terms in the contract.")},
+{q:L2("مكتوب في عقدك «مستقل». هل يكفي هذا؟","Your contract says “self-employed.” Is that enough?"),o:[L2("نعم، دائمًا","Yes, always"),L2("لا، تنظر الجهات الضريبية إلى طريقة العمل الفعلية","No, tax authorities look at how the work is really done"),L2("نعم، إذا كان الخط كبيرًا","Yes, if it is in large print"),L2("لا يهم أبدًا","It never matters")],a:1,w:L2("مثل من يحدد المواعيد، ومن يملك الأدوات.","For example, who sets the schedule and who owns the tools.")},
+{q:L2("أي إجابة أقرب إلى العمل المستقل؟","Which answer is closer to self-employment?"),o:[L2("أحدد مواعيدي، وأستطيع أن أرسل مدربًا بديلًا","I set my own schedule and can send a substitute"),L2("النادي يحدد كل مواعيدي","The gym sets my whole schedule"),L2("النادي يملك كل الأدوات ويحدد طريقة العمل","The gym owns all the tools and decides how I work"),L2("لا يمكن أن أخسر أو أزيد ربحي","I cannot lose money or increase my profit")],a:0,w:L2("لا يوجد سؤال واحد يحسم الأمر، فاستشر محاسبًا في بلدك.","No single question decides it, so talk to an accountant in your country.")},
+{q:L2("مدرب جديد يحتاج إلى دخل ثابت. ما النموذج الأنسب؟","A new trainer needs a steady income. Which model suits them best?"),o:[L2("الإيجار","Renting"),L2("استوديو خاص","A private studio"),L2("الموظف","Being an employee"),L2("شراء امتياز تجاري","Buying a franchise")],a:2,w:L2("يتعلم ويكتسب خبرة بمخاطرة أقل.","They learn and gain experience with less risk.")},
+{q:L2("80 جلسة بسعر 60، والإيجار 1,200، والمصروفات 400. كم يتبقى قبل الضرائب؟","80 sessions at 60, rent 1,200, expenses 400. How much is left before taxes?"),o:[L2("4,800","4,800"),L2("3,200","3,200"),L2("3,600","3,600"),L2("1,600","1,600")],a:1,w:L2("80 × 60 = 4,800، ثم 4,800 − 1,200 − 400 = 3,200.","80 × 60 = 4,800, then 4,800 − 1,200 − 400 = 3,200.")},
+{q:L2("ما السؤال المهم قبل أن توقع عقدًا مع ناد؟","What is an important question before you sign a contract with a gym?"),o:[L2("ما لون الجدران؟","What color are the walls?"),L2("كم مرآة في الصالة؟","How many mirrors are in the gym?"),L2("ما اسم موظف الاستقبال؟","What is the receptionist’s name?"),L2("من يملك بيانات المتدربين إذا انتهى الاتفاق؟","Who owns the client data if the agreement ends?")],a:3,w:L2("هذا السؤال يحدد هل تستطيع أن تكمل مع متدربيك بعد أن تترك النادي.","The answer tells you whether you can keep working with your clients after you leave.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("نموذج الموظف","Employee model"),c:0},{t:L2("نموذج الإيجار","Rent model"),c:1},{t:L2("نموذج الترخيص","License model"),c:2},{t:L2("العمولة","Commission"),c:3},{t:L2("صافي الدخل","Net income"),c:4}],right:[L2("راتب، ومخاطرة أقل","A salary and less risk"),L2("تدفع مقابل المكان وتدير كل شيء","You pay for the space and manage everything"),L2("رسوم مقابل اسم معروف ودعم","Fees in return for a known name and support"),L2("مبلغ إضافي فوق الراتب","Extra pay on top of the salary"),L2("ما يتبقى بعد التكاليف","What is left after costs")],order:[3, 0, 4, 2, 1],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("نموذج الموظف","Employee model"),b:L2("راتب وقد تضاف عمولة، والنادي يهتم بالتسويق والأجهزة والإدارة.","A salary, sometimes with commission; the gym handles marketing, equipment, and administration.")},{f:L2("نموذج الإيجار","Rent model"),b:L2("تدفع للنادي مقابل المكان، وتحتفظ بدخل متدربيك، وتدير عملك.","You pay the gym for the space, keep your clients’ income, and run your business.")},{f:L2("نموذج الترخيص","License model"),b:L2("تعمل تحت اسم علامة معروفة مقابل رسوم.","You work under a known brand in return for fees.")},{f:L2("العامل المستقل","Self-employed contractor"),b:L2("من يعمل لحسابه. تحدده طريقة العمل الفعلية، وليس كلمة في العقد.","Someone who works for themselves. The real way of working decides, not a word in the contract.")},{f:L2("التكاليف","Expenses"),b:L2("الإيجار، والتأمين، والتسويق، والضرائب، ووقت الانتقال.","Rent, insurance, marketing, taxes, and travel time.")},{f:L2("صافي الدخل","Net income"),b:L2("ما يتبقى لك بعد كل التكاليف. هذا هو الرقم الذي تقارن به.","What is left after all costs. This is the number to compare.")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>
