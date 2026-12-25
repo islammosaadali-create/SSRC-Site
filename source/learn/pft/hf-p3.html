@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Understanding Wellness | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · مفاهيم الصحة واللياقة · الدرس 3</span><span class="en">Professional Fitness Trainer · Health and Fitness Concepts · Lesson 3</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">مفهوم العافية</span><span class="en">Understanding Wellness</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">مفهوم العافية</span><span class="en">Understanding Wellness</span></h2>
+    <p class="sn-lead"><span class="ar">العافية (Wellness) ليست نتيجة نهائية، بل طريقة يومية للاختيار. في هذا الدرس تتعرف على أبعادها الستة، والفرق بينها وبين الصحة، وكيف تنظر إلى المتدرب كإنسان كامل.</span><span class="en">Wellness is not an end result, but a daily way of choosing. In this lesson you learn its six dimensions, how it differs from health, and how to see the client as a whole person.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">ما هي العافية؟</span><span class="en">What is wellness?</span></h3></div>
+<p style="margin:14px 0"><span class="ar">العافية <b>عملية نشطة ومستمرة</b> (Active process) من الوعي والاختيار، تتكرر كل يوم.</span><span class="en">Wellness is <b>an active, ongoing process</b> of awareness and choice that is repeated every day.</span></p>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/hf-p3/1choice.jpg" alt="" loading="lazy"><figcaption><span class="ar">قرار صغير يتكرر كل يوم</span><span class="en">A small decision, repeated every day</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d o">1</span><div><b><span class="ar">الوعي</span><span class="en">Awareness</span></b><small><span class="ar">ماذا أفعل الآن؟</span><span class="en">What am I doing now?</span></small></div></li><li><span class="d g">2</span><div><b><span class="ar">الاختيار</span><span class="en">Choice</span></b><small><span class="ar">ما القرار الأفضل لي؟</span><span class="en">What is the best decision for me?</span></small></div></li><li><span class="d b">3</span><div><b><span class="ar">التكرار</span><span class="en">Repetition</span></b><small><span class="ar">السلم، والنوم مبكرًا، ومكالمة صديق</span><span class="en">The stairs, an early night, a call to a friend</span></small></div></li></ul>
+    </div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">الأبعاد الستة للعافية</span><span class="en">The six dimensions of wellness</span></h3></div>
+<p style="margin:14px 0"><span class="ar">هذا نموذج المعهد الوطني للعافية في أمريكا (National Wellness Institute). وبعض الجامعات تضيف بعدين: البيئي والمالي.</span><span class="en">This is the model of the National Wellness Institute in the United States. Some universities add two dimensions: environmental and financial.</span></p>
+<svg class="sn-svg" viewBox="0 0 640 300" role="img" style="color:var(--ink)"><polygon points="320,45 411,97 411,203 320,255 229,203 229,97" fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".4" stroke-width="3"/><g stroke="#fff" stroke-width="3"><circle cx="320" cy="45" r="17" fill="#4da3ff"/><circle cx="411" cy="97" r="17" fill="#ff9f1c"/><circle cx="411" cy="203" r="17" fill="#1f9d5b"/><circle cx="320" cy="255" r="17" fill="#ff7a59"/><circle cx="229" cy="203" r="17" fill="#e0a800"/><circle cx="229" cy="97" r="17" fill="#7a5cff"/></g><text class="ar" x="320" y="20" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">الجسدي</text><text class="en" x="320" y="20" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Physical</text><text class="fr" x="320" y="20" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Physique</text><text class="es" x="320" y="20" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Física</text><text class="de" x="320" y="20" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Körperlich</text><text class="ar" x="510" y="103" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">العاطفي</text><text class="en" x="510" y="103" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Emotional</text><text class="fr" x="510" y="103" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Émotionnelle</text><text class="es" x="510" y="103" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Emocional</text><text class="de" x="510" y="103" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Emotional</text><text class="ar" x="510" y="209" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">الاجتماعي</text><text class="en" x="510" y="209" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Social</text><text class="fr" x="510" y="209" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Sociale</text><text class="es" x="510" y="209" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Social</text><text class="de" x="510" y="209" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Sozial</text><text class="ar" x="320" y="294" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">المهني</text><text class="en" x="320" y="294" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Occupational</text><text class="fr" x="320" y="294" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Professionnelle</text><text class="es" x="320" y="294" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Ocupacional</text><text class="de" x="320" y="294" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Beruflich</text><text class="ar" x="130" y="209" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">الروحي</text><text class="en" x="130" y="209" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Spiritual</text><text class="fr" x="130" y="209" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Spirituelle</text><text class="es" x="130" y="209" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Espiritual</text><text class="de" x="130" y="209" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Spirituell</text><text class="ar" x="130" y="103" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">الفكري</text><text class="en" x="130" y="103" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Intellectual</text><text class="fr" x="130" y="103" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Intellectuelle</text><text class="es" x="130" y="103" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Intelectual</text><text class="de" x="130" y="103" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Intellektuell</text></svg>
+<div class="sn-cards"><div class="sn-card" style="--c:#4da3ff"><b><span class="ar">الجسدي (Physical)</span><span class="en">Physical</span></b><small><span class="ar">الحركة والغذاء والنوم</span><span class="en">Movement, food, and sleep</span></small></div><div class="sn-card" style="--c:#ff9f1c"><b><span class="ar">العاطفي (Emotional)</span><span class="en">Emotional</span></b><small><span class="ar">فهم المشاعر وإدارتها</span><span class="en">Understanding and managing feelings</span></small></div><div class="sn-card" style="--c:#1f9d5b"><b><span class="ar">الاجتماعي (Social)</span><span class="en">Social</span></b><small><span class="ar">علاقات داعمة ومجتمع تنتمي إليه</span><span class="en">Supportive relationships and a community</span></small></div><div class="sn-card" style="--c:#ff7a59"><b><span class="ar">المهني (Occupational)</span><span class="en">Occupational</span></b><small><span class="ar">عمل يمنحك الرضا</span><span class="en">Work that gives you satisfaction</span></small></div><div class="sn-card" style="--c:#e0a800"><b><span class="ar">الروحي (Spiritual)</span><span class="en">Spiritual</span></b><small><span class="ar">معنى وهدف وقيم</span><span class="en">Meaning, purpose, and values</span></small></div><div class="sn-card" style="--c:#7a5cff"><b><span class="ar">الفكري (Intellectual)</span><span class="en">Intellectual</span></b><small><span class="ar">تعلم مستمر وإبداع</span><span class="en">Continuous learning and creativity</span></small></div></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">الصحة والعافية: ما الفرق؟</span><span class="en">Health and wellness: what is the difference?</span></h3></div>
+<p style="margin:14px 0"><span class="ar">تخيل سيارة: <b>الصحة هي المؤشرات أمامك، والعافية هي طريقة القيادة</b>. يمكن لشخص لديه مرض مزمن أن يعيش بعافية عالية، ويمكن لشخص تحاليله سليمة أن تكون عاداته سيئة.</span><span class="en">Imagine a car: <b>health is the dashboard, and wellness is the way you drive</b>. A person with a chronic disease can live with a high level of wellness, and a person with normal lab results can have poor habits.</span></p>
+<figure class="sn-fig"><img src="media/hf-p3/7drive.jpg" alt="" loading="lazy"><figcaption><span class="ar">المؤشرات هي الصحة، والقيادة هي العافية</span><span class="en">The dashboard is health, and driving is wellness</span></figcaption></figure>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">المقارنة</span><span class="en">Comparison</span></th><th><span class="ar">الصحة (Health)</span><span class="en">Health</span></th><th><span class="ar">العافية (Wellness)</span><span class="en">Wellness</span></th></tr></thead><tbody><tr><th><span class="ar">المعنى</span><span class="en">Meaning</span></th><td><span class="ar">حالة بدنية وعقلية واجتماعية</span><span class="en">A physical, mental, and social state</span></td><td><span class="ar">عملية مستمرة من الوعي والاختيار</span><span class="en">An ongoing process of awareness and choice</span></td></tr><tr><th><span class="ar">السؤال</span><span class="en">The question</span></th><td><span class="ar">كيف حالك الآن؟</span><span class="en">How are you now?</span></td><td><span class="ar">ماذا تفعل كل يوم؟</span><span class="en">What do you do every day?</span></td></tr><tr><th><span class="ar">كيف تتابعها؟</span><span class="en">How do you follow it?</span></th><td><span class="ar">قياسات طبية وإحساس الشخص بحالته</span><span class="en">Medical measurements and how the person feels</span></td><td><span class="ar">العادات ونمط الحياة</span><span class="en">Habits and lifestyle</span></td></tr><tr><th><span class="ar">مثال</span><span class="en">Example</span></th><td><span class="ar">ضغط الدم</span><span class="en">Blood pressure</span></td><td><span class="ar">المشي بعد العشاء</span><span class="en">A walk after dinner</span></td></tr></tbody></table></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">المتدرب كإنسان كامل</span><span class="en">Seeing the whole client</span></h3></div>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/hf-p2/9listen.jpg" alt="" loading="lazy"><figcaption><span class="ar">الاستماع يأتي قبل البرنامج</span><span class="en">Listening comes before the program</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d b">1</span><div><b><span class="ar">اسأل عن حياته</span><span class="en">Ask about their life</span></b><small><span class="ar">النوم، وضغط العمل، ومن يشجعه في البيت</span><span class="en">Sleep, work pressure, and who encourages them at home</span></small></div></li><li><span class="d g">2</span><div><b><span class="ar">اختر معه عادة واحدة صغيرة</span><span class="en">Choose one small habit together</span></b><small><span class="ar">عادة سهلة تستمر، أفضل من خطة كبيرة تتوقف</span><span class="en">An easy habit that lasts is better than a big plan that stops</span></small></div></li><li><span class="d o">3</span><div><b><span class="ar">تذكر حدودك</span><span class="en">Remember your limits</span></b><small><span class="ar">المشكلات النفسية والأنظمة الغذائية العلاجية للمتخصص</span><span class="en">Mental health problems and therapeutic diets are for a specialist</span></small></div></li></ul>
+    </div>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>مثال للمدرب:</b> اطلب من المتدرب أن يعطي كل بعد من الأبعاد الستة درجة من 1 إلى 10. ثم اسأله: أي بعد تريد أن تبدأ به؟ دعه يختار بنفسه. هذا تمرين للحوار، وليس اختبارًا للتشخيص.</span><span class="en"><b>An example for coaches:</b> ask the client to give each of the six dimensions a score from 1 to 10. Then ask: which one do you want to start with? Let them choose. This is an exercise for conversation, not a diagnostic test.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><g fill="currentColor" fill-opacity=".12"><rect x="20" y="10" width="160" height="13" rx="6"/><rect x="20" y="31" width="160" height="13" rx="6"/><rect x="20" y="52" width="160" height="13" rx="6"/><rect x="20" y="73" width="160" height="13" rx="6"/><rect x="20" y="94" width="160" height="13" rx="6"/><rect x="20" y="115" width="160" height="13" rx="6"/></g><rect x="20" y="10" width="112" height="13" rx="6" fill="#4da3ff"/><rect x="20" y="31" width="64" height="13" rx="6" fill="#ff9f1c"/><rect x="20" y="52" width="128" height="13" rx="6" fill="#1f9d5b"/><rect x="20" y="73" width="80" height="13" rx="6" fill="#ff7a59"/><rect x="20" y="94" width="144" height="13" rx="6" fill="#e0a800"/><rect x="20" y="115" width="96" height="13" rx="6" fill="#7a5cff"/><text class="ar" x="100" y="156" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">من أين تريد أن تبدأ؟</text><text class="en" x="100" y="156" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Where do you want to start?</text><text class="fr" x="100" y="156" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Par où commencer ?</text><text class="es" x="100" y="156" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">¿Por dónde empezar?</text><text class="de" x="100" y="156" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Womit anfangen?</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>العافية عملية نشطة ومستمرة من الوعي والاختيار.</li><li>أبعادها الستة: الجسدي والعاطفي والاجتماعي والمهني والروحي والفكري.</li><li>الصحة تصف حالتك الآن، والعافية تصف ما تفعله كل يوم.</li><li>ابدأ مع المتدرب بعادة واحدة صغيرة.</li></ul>
+      <ul class="en"><li>Wellness is an active, ongoing process of awareness and choice.</li><li>Its six dimensions: physical, emotional, social, occupational, spiritual, and intellectual.</li><li>Health describes your state now, and wellness describes what you do every day.</li><li>Start with one small habit.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">أعط نفسك درجة من 1 إلى 10 في كل بعد من أبعاد العافية الستة. اختر بعدًا واحدًا، واكتب عادة صغيرة تستطيع تنفيذها كل يوم لمدة أسبوع. في نهاية الأسبوع راجع: كم يومًا نفذتها؟ وما الذي ساعدك أو أوقفك؟</span><span class="en">Give yourself a score from 1 to 10 in each of the six dimensions of wellness. Choose one dimension, and write a small habit you can do every day for a week. At the end of the week, review it: how many days did you do it? What helped you, or stopped you?</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>National Wellness Institute. The Six Dimensions of Wellness (Hettler B), fact sheet. <a href="https://www.lindenwood.edu/files/resources/nwi-six-dimensions-fact-sheet.pdf">www.lindenwood.edu/files/resources/nwi-six-dimensions-fact-sheet.pdf</a></li>
+      <li>Physiopedia. The Concept of Wellness. <a href="https://www.physio-pedia.com/The_Concept_of_Wellness">www.physio-pedia.com/The_Concept_of_Wellness</a></li>
+      <li>UC Davis Student Health and Counseling Services. Eight Dimensions of Wellness. <a href="https://shcs.ucdavis.edu/health-and-wellness/eight-dimensions-wellness">shcs.ucdavis.edu/health-and-wellness/eight-dimensions-wellness</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="hf-p2.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="hf-p4.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي ←</span><span class="en">Next lesson →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-hf-p3.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c};paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-shift}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+const Z='hf-p3/',CHO=Z+'1choice',BED=Z+'2bed',CAL=Z+'3call',GRP=Z+'4group',CAR=Z+'5carp',PAI=Z+'6paint',DRI=Z+'7drive',SOF=Z+'8sofa',PSY=Z+'9psych',DIA='hf-p2/4diab',MIN='hf-p2/5mind',SUN='hf-p2/7sunrise',LIS='hf-p2/9listen',COA='ep-p1/4coach',TALK='hf-p1/5talk',STA='hf-p1/4stairs',FOO='ep-p5/4food';
+/* six dimensions around a hexagon */
+const SIX=[['Physical',BL],['Emotional',OR],['Social',GR],['Occupational',CO],['Spiritual',YE],['Intellectual',LI]];
+const HEX=(cx,cy,r,d0,st)=>{const p=SIX.map((_,i)=>{const a=(i*60-90)*Math.PI/180;return[cx+r*Math.cos(a),cy+r*Math.sin(a)]});return `<polygon points="${p.map(q=>q.map(v=>v.toFixed(1)).join(',')).join(' ')}" style="fill:rgba(255,255,255,.07);stroke:rgba(255,255,255,.5);stroke-width:.7"/>`+SIX.map(([t,c],i)=>{const[x,y]=p[i],m=i%3===0;return F(d0+i*st,`<circle cx="${x}" cy="${y}" r="5" style="fill:${c};stroke:#fff;stroke-width:.6"/>`+TX(t,m?x:x+(i<3?7.5:-7.5),m?(i?y+10.5:y-7.5):y+1.7,4.8,c,m?'middle':i<3?'start':'end',800))}).join('')};
+window.LESSON={
+id:'hf-p3',
+scenes:[
+ {dur:4.0,cap:L2("العافية ليست حالة تصل إليها ثم تتوقف.","Wellness is not a state that you reach, and then stop."),art:l=>IM(CHO)+SV(ST(36,['Wellness',LI,.1,11],['is not a finish line','#fff',1.3,6]))},
+ {dur:3.4,cap:L2("هي عملية نشطة ومستمرة.","It is an active and ongoing process."),art:l=>IM(CHO)+SV(ST(34,['An active',LI,.4,10],['ongoing process','#fff',1.4,7.6]))},
+ {dur:3.7,cap:L2("تبدأ بالوعي: ماذا أفعل الآن؟","It starts with awareness: what am I doing now?"),art:l=>IM(CHO)+SV(ST(32,['1. Awareness',YE,.6,9],['“What am I','#fff',1.6,6],['doing now?”','#fff',1.8,6]))},
+ {dur:4.3,cap:L2("ثم بالاختيار: ما القرار الأفضل لي؟","Then comes choice: what is the best decision for me?"),art:l=>IM(CHO)+SV(ST(32,['2. Choice',GR,.6,10],['“What is best','#fff',1.8,6],['for me?”','#fff',2.2,6]))},
+ {dur:2.9,cap:L2("وتتكرر هذه الخطوة كل يوم.","And this step is repeated every day."),art:l=>IM(CHO)+SV(ST(38,['Repeat',LI,.8,11],['every day','#fff',1.4,8]))},
+ {dur:6.7,cap:L2("اختيار السلم، أو النوم مبكرًا، أو مكالمة صديق، كلها قرارات عافية.","Taking the stairs, going to bed early, or calling a friend: these are all wellness decisions."),art:l=>SV(MID('Wellness decisions',13,6.6)+PIC('w1',STA,6,28,'Stairs',YE,.2)+PIC('w2',BED,57,28,'Early sleep',BL,1.6)+PIC('w3',CAL,108,28,'A friend',GR,3))},
+ {dur:5.7,cap:L2("المعهد الوطني للعافية في أمريكا يستخدم نموذجًا من ستة أبعاد.","The National Wellness Institute in the United States uses a model with six dimensions."),art:l=>SV(HEX(101,41,25,2.6,.3)+LB('6',4,42,LI,2.6,20)+LB('dimensions',4,51,'#fff',3.1,5))},
+ {dur:4.2,cap:L2("البعد الجسدي: الحركة والغذاء والنوم.","The physical dimension: movement, food, and sleep."),art:l=>IM(FOO)+SV(HD('Physical',9,22,BL)+CS(38,['Movement','#fff',1.4],['Food','#fff',2.2],['Sleep','#fff',2.9]))},
+ {dur:4.6,cap:L2("البعد العاطفي: فهم المشاعر وإدارتها.","The emotional dimension: understanding feelings, and managing them."),art:l=>VD(MIN)+SV(HD('Emotional',9,24,OR)+CS(42,['Understand feelings','#fff',1.6,5.2],['Manage them','#fff',3.1,5.2]))},
+ {dur:5.4,cap:L2("البعد الاجتماعي: علاقات داعمة ومجتمع تنتمي إليه.","The social dimension: supportive relationships, and a community that you belong to."),art:l=>IM(GRP)+SV(HD('Social',10,24,GR)+CS(42,['Relationships','#fff',1.8],['Community','#fff',3]))},
+ {dur:4.4,cap:L2("البعد المهني: عمل يمنحك الرضا.","The occupational dimension: work that gives you satisfaction."),art:l=>IM(CAR)+SV(HD('Occupational',7.8,24,CO)+CS(42,['Satisfying work','#fff',2,5.2]))},
+ {dur:4.7,cap:L2("البعد الروحي: معنى وهدف وقيم.","The spiritual dimension: meaning, purpose, and values."),art:l=>IM(SUN)+SV(HD('Spiritual',9,22,YE)+CS(38,['Meaning','#fff',1.6],['Purpose','#fff',2.5],['Values','#fff',3.3]))},
+ {dur:4.9,cap:L2("والبعد الفكري: تعلم مستمر وإبداع.","And the intellectual dimension: continuous learning, and creativity."),art:l=>IM(PAI)+SV(HD('Intellectual',8.6,24,LI)+CS(42,['Learning','#fff',2],['Creativity','#fff',3.3]))},
+ {dur:5.1,cap:L2("وبعض الجامعات تضيف بعدين: البيئي والمالي.","Some universities add two more: environmental and financial."),art:l=>SV(MID('Some universities add two more',15,6)+BOX(14,25,60,44,GR,2,`<path d="M44 31C32 38 33 51 44 55C55 51 56 38 44 31Z" style="fill:${GR}"/><path d="M44 36V60" style="stroke:#0a1a7a;stroke-width:1.2"/>`+TX('Environmental',44,65.5,5.6,'#fff','middle',800))+BOX(86,25,60,44,YE,3,[0,1,2].map(i=>`<ellipse cx="116" cy="${52-i*6}" rx="12" ry="4.4" style="fill:${YE};stroke:#0a1a7a;stroke-width:.8"/>`).join('')+TX('Financial',116,65.5,5.6,'#fff','middle',800)))},
+ {dur:3.8,cap:L2("الكلمتان قريبتان، لكنهما ليستا الشيء نفسه.","The two words are close, but they are not the same thing."),art:l=>IM(DRI)+SV(ST(36,['Health',GR,.2,10],['Wellness',YE,.5,10],['not the same','#fff',1.9,6.4]))},
+ {dur:2.7,cap:L2("الصحة تصف حالتك الآن.","Health describes your state now."),art:l=>IM(DRI)+SV(ST(40,['Health',GR,.1,11],['your state now','#fff',1,7]))},
+ {dur:3.1,cap:L2("والعافية تصف ما تفعله كل يوم.","Wellness describes what you do every day."),art:l=>IM(DRI)+SV(ST(36,['Wellness',YE,.1,11],['what you do','#fff',1.1,7],['every day','#fff',1.6,7]))},
+ {dur:6.4,cap:L2("تخيل سيارة: الصحة هي المؤشرات أمامك، والعافية هي طريقة القيادة.","Imagine a car: health is the dashboard in front of you, and wellness is the way you drive."),art:l=>IM(DRI)+SV(LB('Health',4,28,GR,1.6,9)+LB('the dashboard',4,37,'#fff',2,5.6)+LN(46,35,109,43,GR,2.2)+LB('Wellness',4,56,YE,3.7,9)+LB('the way you drive',4,65,'#fff',4.4,5.6)+LN(56,58,97,56,YE,4.6))},
+ {dur:4.5,cap:L2("يمكن لشخص لديه مرض مزمن أن يعيش بعافية عالية.","A person with a chronic disease can live with a high level of wellness."),art:l=>IM(DIA)+SV(ST(36,['Chronic disease','#fff',.6,7],['High wellness',LI,2.6,9]))},
+ {dur:4.2,cap:L2("ويمكن لشخص تحاليله سليمة أن تكون عاداته سيئة.","And a person with normal lab results can have poor habits."),art:l=>IM(SOF)+SV(TK(34,6,[1,'Lab results',1],[0,'Habits',2.6]))},
+ {dur:3.1,cap:L2("المدرب يعمل غالبًا على العادات.","A coach works mostly on habits."),art:l=>IM(COA)+SV(ST(38,['A coach works on','#fff',.2,6.4],['habits',LI,1.7,13]))},
+ {dur:4.1,cap:L2("في أول لقاء، اسأل أكثر من: كم وزنك؟","In the first meeting, ask more than: how much do you weigh?"),art:l=>IM(TALK)+SV(ST(36,['Ask more than','#fff',.9,7],['“How much do',YE,2.1,7],['you weigh?”',YE,2.5,7]))},
+ {dur:5.2,cap:L2("كيف نومك؟ كيف ضغط العمل؟ من يشجعك في البيت؟","How is your sleep? How is the pressure at work? Who encourages you at home?"),art:l=>IM(TALK)+SV(CS(30,['Sleep?',BL,.4,6],['Work pressure?',OR,1.6,6],['Support at home?',GR,3.2,6]))},
+ {dur:3.9,cap:L2("الإجابات تساعدك على اختيار برنامج يناسب حياته.","The answers help you choose a program that fits their life."),art:l=>IM(LIS)+SV(ST(38,['A program','#fff',1.1,9],['that fits their life',LI,2.1,6.6]))},
+ {dur:4.3,cap:L2("ثم اختر معه عادة واحدة صغيرة يبدأ بها.","Then choose one small habit together, as a starting point."),art:l=>IM(LIS)+SV(ST(36,['One small',YE,.9,10],['habit',YE,1.3,10],['to start with','#fff',2.6,6.4]))},
+ {dur:2.2,cap:L2("لكن تذكر حدودك.","But remember your limits."),art:l=>IM(PSY)+SV(ST(38,['Remember','#fff',.2,8],['your limits',CO,.9,10]))},
+ {dur:5.9,cap:L2("مشكلة نفسية أو نظام غذائي علاجي؟ المتخصص هو المكان المناسب.","A mental health problem, or a therapeutic diet? A specialist is the right place."),art:l=>IM(PSY)+SV(CS(28,['Mental health problem',OR,.3,5],['Therapeutic diet',YE,1.8,5])+LB('A specialist',4,63,LI,3.4,9.6))},
+ {dur:2.9,cap:L2("أنت تدعم، ولا تعالج.","You support. You don't treat."),art:l=>IM(COA)+SV(TK(38,10,[1,'Support',.3],[0,'Treat',1.6]))},
+],
+quiz:[
+{q:L2("ما أفضل وصف للعافية؟","What best describes wellness?"),o:[L2("نتيجة تحليل دم","A blood test result"),L2("حالة تصل إليها ثم تتوقف","A state you reach, and then stop"),L2("عملية نشطة ومستمرة","An active, ongoing process"),L2("جلسة استرخاء","A relaxation session")],a:2,w:L2("تبدأ بالوعي، ثم الاختيار، وتتكرر كل يوم.","It starts with awareness, then choice, and it is repeated every day.")},
+{q:L2("كم بعدًا في نموذج المعهد الوطني للعافية؟","How many dimensions are in the National Wellness Institute model?"),o:[L2("ثلاثة","Three"),L2("أربعة","Four"),L2("عشرة","Ten"),L2("ستة","Six")],a:3,w:L2("وبعض الجامعات تضيف البعدين البيئي والمالي.","Some universities add the environmental and financial dimensions.")},
+{q:L2("«عمل يمنحك الرضا» ينتمي إلى أي بعد؟","“Work that gives you satisfaction” belongs to which dimension?"),o:[L2("المهني","Occupational"),L2("الروحي","Spiritual"),L2("الجسدي","Physical"),L2("العاطفي","Emotional")],a:0,w:L2("البعد المهني يهتم بالرضا والمعنى في العمل.","The occupational dimension is about satisfaction and meaning at work.")},
+{q:L2("في مثال السيارة، ماذا تمثل طريقة القيادة؟","In the car example, what does the way you drive stand for?"),o:[L2("الصحة","Health"),L2("العافية","Wellness"),L2("المرض","Disease"),L2("الوزن","Weight")],a:1,w:L2("الصحة هي المؤشرات أمامك الآن، والعافية هي ما تفعله كل يوم.","Health is the dashboard in front of you now, and wellness is what you do every day.")},
+{q:L2("أي عبارة صحيحة؟","Which statement is correct?"),o:[L2("المرض المزمن يمنع العافية","Chronic disease prevents wellness"),L2("التحاليل السليمة تعني عادات جيدة","Normal lab results mean good habits"),L2("شخص لديه مرض مزمن يمكن أن يعيش بعافية عالية","A person with a chronic disease can have a high level of wellness"),L2("الصحة والعافية كلمتان بالمعنى نفسه","Health and wellness mean the same thing")],a:2,w:L2("العافية ترتبط بالعادات اليومية، وليس بغياب المرض.","Wellness is linked to daily habits, not to the absence of disease.")},
+{q:L2("أي سؤال يساعدك أكثر في أول لقاء؟","Which question helps you most in the first meeting?"),o:[L2("لماذا لست رشيقًا؟","Why aren’t you slim?"),L2("كم وزنك فقط","Only your weight"),L2("هل تريد أصعب برنامج؟","Do you want the hardest program?"),L2("كيف نومك وضغط عملك؟","How are your sleep and your work pressure?")],a:3,w:L2("الإجابات تساعدك على اختيار برنامج يناسب حياته.","The answers help you choose a program that fits the client’s life.")},
+{q:L2("كيف تبدأ التغيير مع المتدرب؟","How do you start change with a client?"),o:[L2("بعادة واحدة صغيرة","With one small habit"),L2("بتغيير كل شيء في أسبوع","By changing everything in a week"),L2("بقائمة ممنوعات طويلة","With a long list of forbidden things"),L2("بانتظار الحماس","By waiting for motivation")],a:0,w:L2("العادة الصغيرة أسهل في التكرار.","A small habit is easier to repeat.")},
+{q:L2("متدرب يطلب منك نظامًا غذائيًا علاجيًا. ماذا تفعل؟","A client asks you for a therapeutic diet. What do you do?"),o:[L2("تكتبه له من الإنترنت","Write one from the internet"),L2("تحيله إلى المتخصص","Refer them to a specialist"),L2("تطلب منه أن يصوم","Ask them to fast"),L2("ترفض العمل معه","Refuse to work with them")],a:1,w:L2("أنت تدعم، ولا تعالج.","You support, but you don’t treat.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("البعد العاطفي","The emotional dimension"),c:0},{t:L2("البعد المهني","The occupational dimension"),c:1},{t:L2("البعد الفكري","The intellectual dimension"),c:2},{t:L2("الصحة","Health"),c:3},{t:L2("العافية","Wellness"),c:4}],right:[L2("فهم المشاعر وإدارتها","Understanding and managing feelings"),L2("عمل يمنحك الرضا","Work that gives you satisfaction"),L2("تعلم مستمر وإبداع","Continuous learning and creativity"),L2("حالتك الآن","Your state now"),L2("ما تفعله كل يوم","What you do every day")],order:[3, 0, 4, 2, 1],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("العافية","Wellness"),b:L2("عملية نشطة ومستمرة من الوعي والاختيار.","An active, ongoing process of awareness and choice.")},{f:L2("الأبعاد الستة","The six dimensions"),b:L2("الجسدي، والعاطفي، والاجتماعي، والمهني، والروحي، والفكري.","Physical, emotional, social, occupational, spiritual, and intellectual.")},{f:L2("العافية المهنية","Occupational wellness"),b:L2("الرضا والمعنى في العمل.","Satisfaction and meaning at work.")},{f:L2("العافية الفكرية","Intellectual wellness"),b:L2("التعلم المستمر والإبداع.","Continuous learning and creativity.")},{f:L2("النظرة الشاملة","Holistic approach"),b:L2("أن تنظر إلى حياة المتدرب كاملة، وليس إلى جسمه فقط.","Looking at the client’s whole life, not only at the body.")},{f:L2("كيف تفرق بين الصحة والعافية؟","How do you tell health from wellness?"),b:L2("الصحة: كيف حالك الآن؟ العافية: ماذا تفعل كل يوم؟","Health: how are you now? Wellness: what do you do every day?")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>
