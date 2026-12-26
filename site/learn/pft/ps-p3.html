@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Shapes Health Behavior? | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · الجوانب النفسية والاجتماعية للصحة واللياقة · الدرس 3</span><span class="en">Professional Fitness Trainer · Psychosocial Aspects of Health and Fitness · Lesson 3</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">ما الذي يشكل السلوك الصحي؟</span><span class="en">What Shapes Health Behavior?</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">ما الذي يشكل السلوك الصحي؟</span><span class="en">What Shapes Health Behavior?</span></h2>
+    <p class="sn-lead"><span class="ar">«أدخن منذ سنوات، ولم يحدث لي شيء». هذه الجملة ليست جهلًا، بل طريقة مختلفة في الحساب. في هذا الدرس تتعلم كيف يحسب الناس قرارهم، وكيف تبني ثقتهم، وكيف تجعل المكان والناس من حولهم في صفهم.</span><span class="en">“I have smoked for years, and nothing has happened to me.” This sentence is not ignorance, it is a different way of doing the math. In this lesson you learn how people weigh a decision, how to build their confidence, and how to get people and places on their side.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">كيف يحسب الناس قرارهم؟</span><span class="en">How do people weigh a decision?</span></h3></div>
+<p style="margin:14px 0"><span class="ar">نموذج المعتقدات الصحية (Health Belief Model) يفسر السلوك الصحي من خلال <b>ما يعتقده الشخص</b> عن الخطر، وعن مكاسب التغيير وعوائقه.</span><span class="en">The Health Belief Model explains health behavior through <b>what a person believes</b> about the danger, and about the benefits and barriers of change.</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">السؤال</span><span class="en">Question</span></th><th><span class="ar">ما يدور في ذهن الشخص</span><span class="en">What the person is thinking</span></th></tr></thead><tbody><tr><th><span class="ar">الخطر (Susceptibility)</span><span class="en">Risk</span></th><td><span class="ar">هل يمكن أن يحدث هذا لي؟</span><span class="en">Can this happen to me?</span></td></tr><tr><th><span class="ar">الخطورة (Severity)</span><span class="en">Seriousness</span></th><td><span class="ar">إذا حدث، فهل هو خطير؟</span><span class="en">If it happens, is it serious?</span></td></tr><tr><th><span class="ar">الفوائد (Benefits)</span><span class="en">Benefits</span></th><td><span class="ar">ماذا سأكسب إذا تغيرت؟</span><span class="en">What do I gain if I change?</span></td></tr><tr><th><span class="ar">العوائق (Barriers)</span><span class="en">Barriers</span></th><td><span class="ar">ما الذي يمنعني؟</span><span class="en">What stops me?</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar">في مراجعة لثماني عشرة دراسة، كانت <b>الفوائد والعوائق</b> أقوى ما يتنبأ بالسلوك. لذلك لا تكتفِ بالتحذير.</span><span class="en">In a review of eighteen studies, <b>benefits and barriers</b> were the strongest predictors of behavior. So do not only warn people.</span></p>
+<svg class="sn-svg" viewBox="0 0 640 230" role="img" style="color:var(--ink)"><g stroke="currentColor" stroke-width="7" stroke-linecap="round" fill="none"><path d="M320 78V196M260 198H380"/><path d="M130 112L510 44"/></g><circle cx="320" cy="78" r="10" fill="#1f9d5b"/><rect x="30" y="122" width="200" height="56" rx="10" fill="#1f9d5b"/><rect x="435" y="54" width="150" height="42" rx="10" fill="#ff9f1c"/><text class="ar" x="130" y="157" text-anchor="middle" style="font-size:21px;font-weight:800;fill:#fff">الفوائد</text><text class="en" x="130" y="157" text-anchor="middle" style="font-size:21px;font-weight:800;fill:#fff">Benefits</text><text class="fr" x="130" y="157" text-anchor="middle" style="font-size:21px;font-weight:800;fill:#fff">Bénéfices</text><text class="es" x="130" y="157" text-anchor="middle" style="font-size:21px;font-weight:800;fill:#fff">Beneficios</text><text class="de" x="130" y="157" text-anchor="middle" style="font-size:21px;font-weight:800;fill:#fff">Nutzen</text><text class="ar" x="510" y="81" text-anchor="middle" style="font-size:17px;font-weight:800;fill:#0a1a7a">العوائق</text><text class="en" x="510" y="81" text-anchor="middle" style="font-size:17px;font-weight:800;fill:#0a1a7a">Barriers</text><text class="fr" x="510" y="81" text-anchor="middle" style="font-size:17px;font-weight:800;fill:#0a1a7a">Obstacles</text><text class="es" x="510" y="81" text-anchor="middle" style="font-size:17px;font-weight:800;fill:#0a1a7a">Barreras</text><text class="de" x="510" y="81" text-anchor="middle" style="font-size:17px;font-weight:800;fill:#0a1a7a">Hürden</text><text class="ar" x="130" y="208" text-anchor="middle" style="font-size:16px;font-weight:700;fill:currentColor">كبّرها</text><text class="en" x="130" y="208" text-anchor="middle" style="font-size:16px;font-weight:700;fill:currentColor">Make them bigger</text><text class="fr" x="130" y="208" text-anchor="middle" style="font-size:16px;font-weight:700;fill:currentColor">À agrandir</text><text class="es" x="130" y="208" text-anchor="middle" style="font-size:16px;font-weight:700;fill:currentColor">Hazlos más grandes</text><text class="de" x="130" y="208" text-anchor="middle" style="font-size:16px;font-weight:700;fill:currentColor">Größer machen</text><text class="ar" x="510" y="126" text-anchor="middle" style="font-size:16px;font-weight:700;fill:currentColor">صغّرها</text><text class="en" x="510" y="126" text-anchor="middle" style="font-size:16px;font-weight:700;fill:currentColor">Make them smaller</text><text class="fr" x="510" y="126" text-anchor="middle" style="font-size:16px;font-weight:700;fill:currentColor">À réduire</text><text class="es" x="510" y="126" text-anchor="middle" style="font-size:16px;font-weight:700;fill:currentColor">Hazlas más pequeñas</text><text class="de" x="510" y="126" text-anchor="middle" style="font-size:16px;font-weight:700;fill:currentColor">Kleiner machen</text></svg>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">الكفاءة الذاتية: «أستطيع أن أفعل هذا»</span><span class="en">Self-efficacy: “I can do this”</span></h3></div>
+<p style="margin:14px 0"><span class="ar">الكفاءة الذاتية (Self-efficacy) هي ثقة الشخص بأنه يستطيع تنفيذ <b>سلوك محدد</b>. وهي تختلف عن تقدير الذات (Self-esteem)، الذي يصف نظرة الشخص إلى نفسه بشكل عام.</span><span class="en">Self-efficacy is a person’s confidence that they can carry out <b>a specific behavior</b>. It is different from self-esteem, which describes how a person sees themselves in general.</span></p>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/ps-p3/steps.jpg" alt="" loading="lazy"><figcaption><span class="ar">كل نجاح صغير يضيء الدرجة التالية</span><span class="en">Every small success lights the next step</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d g">1</span><div><b><span class="ar">نجاح سابق</span><span class="en">Past success</span></b><small><span class="ar">ذكّره بما نجح فيه من قبل</span><span class="en">Remind the client of what they have succeeded in before</span></small></div></li><li><span class="d g">2</span><div><b><span class="ar">شخص يشبهه</span><span class="en">Someone like them</span></b><small><span class="ar">دعه يرى شخصًا في مثل ظروفه ينجح (Vicarious experience)</span><span class="en">Let the client see someone in a similar situation succeed (vicarious experience)</span></small></div></li><li><span class="d o">3</span><div><b><span class="ar">الكلام وحده</span><span class="en">Words alone</span></b><small><span class="ar">أضعف من الطريقتين السابقتين</span><span class="en">Weaker than the two methods above</span></small></div></li></ul>
+    </div>
+<p style="margin:14px 0"><span class="ar">هذه النتيجة من مراجعة لسبع وعشرين دراسة، وهي تصف <b>ارتباطًا</b> بين الطريقة ومستوى الثقة.</span><span class="en">This finding comes from a review of twenty-seven studies, and it describes <b>a link</b> between the method and the level of confidence.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">الناس والأماكن</span><span class="en">People and places</span></h3></div>
+<p style="margin:14px 0"><span class="ar">السلوك لا يحدث في فراغ. اسأل من يعيش مع المتدرب، ومن يتمرن معه، وهل يوجد مكان آمن للمشي. الدعم المرتبط <b>مباشرة بالنشاط</b> يساعد أكثر من الدعم العام.</span><span class="en">Behavior does not happen in a vacuum. Ask who lives with the client, who exercises with them, and whether there is a safe place to walk. Support that is <b>directly about activity</b> helps more than general support.</span></p>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/ps-p3/mother.jpg" alt="" loading="lazy"><figcaption><span class="ar">أربعون دقيقة من المساعدة قد تساوي أكثر من كلمة تشجيع</span><span class="en">Forty minutes of help may be worth more than a word of encouragement</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d g">✓</span><div><b><span class="ar">دعم عملي</span><span class="en">Practical support</span></b><small><span class="ar">شخص يهتم بالأطفال وقت التمرين</span><span class="en">Someone looks after the children during the workout</span></small></div></li><li><span class="d b">✓</span><div><b><span class="ar">رفيق تمرين</span><span class="en">A workout partner</span></b><small><span class="ar">موعد مشترك مع صديق أو قريب</span><span class="en">A shared time with a friend or relative</span></small></div></li><li><span class="d o">✓</span><div><b><span class="ar">مكان مناسب</span><span class="en">A suitable place</span></b><small><span class="ar">ممر آمن ومضيء للمشي</span><span class="en">A safe, well-lit path for walking</span></small></div></li></ul>
+    </div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">العوائق التي لا يقولها المتدرب</span><span class="en">Barriers that clients do not mention</span></h3></div>
+<p style="margin:14px 0"><span class="ar">الخوف من الفشل، والشعور بأن الجميع ينظر إليه، وضعف الثقة بالنفس: هذه <b>عوائق نفسية</b>. لا تقل «لا تخف»، بل غيّر الموقف.</span><span class="en">Fear of failure, feeling watched, and low self-confidence are <b>psychological barriers</b>. Do not say “don’t be afraid.” Change the situation.</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">ما يشعر به</span><span class="en">What they feel</span></th><th><span class="ar">ما تفعله أنت</span><span class="en">What you do</span></th></tr></thead><tbody><tr><th><span class="ar">«أخاف أن أفشل مرة أخرى»</span><span class="en">“I am afraid I will fail again”</span></th><td><span class="ar">ابدأ بثلاثة تمارين سهلة ينجح فيها</span><span class="en">Start with three easy exercises that they can succeed in</span></td></tr><tr><th><span class="ar">«أشعر أن الجميع ينظر إليّ»</span><span class="en">“I feel that everyone is looking at me”</span></th><td><span class="ar">اختر وقتًا هادئًا</span><span class="en">Choose a quiet time</span></td></tr><tr><th><span class="ar">«لا أعرف كيف أستخدم الأجهزة»</span><span class="en">“I don’t know how to use the machines”</span></th><td><span class="ar">خذه في جولة قصيرة، واشرح جهازًا واحدًا</span><span class="en">Give a short tour, and explain one machine</span></td></tr></tbody></table></div>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>نصيحة للمدرب:</b> اسأل المتدرب: «ما أفضل شيء ستكسبه إذا انتظمت؟ وما أصعب شيء سيقف أمامك؟». ثم اعمل على العائق الأول قبل زيادة أي تمرين.</span><span class="en"><b>Coach tip:</b> ask the client: “What is the best thing you will gain if you keep going? And what is the hardest thing in your way?” Then work on the first barrier before you add any exercise.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><g fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 112V52M30 72L50 50L70 72" stroke="#1f9d5b"/><path d="M150 50V110M130 90L150 112L170 90" stroke="#e8590c"/></g><path d="M100 36V122" stroke="currentColor" stroke-opacity=".3" stroke-width="4"/><text class="ar" x="50" y="30" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">الفوائد</text><text class="en" x="50" y="30" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">Benefits</text><text class="fr" x="50" y="30" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">Bénéfices</text><text class="es" x="50" y="30" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">Beneficios</text><text class="de" x="50" y="30" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">Nutzen</text><text class="ar" x="150" y="30" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">العوائق</text><text class="en" x="150" y="30" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">Barriers</text><text class="fr" x="150" y="30" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">Obstacles</text><text class="es" x="150" y="30" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">Barreras</text><text class="de" x="150" y="30" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">Hürden</text><text class="ar" x="100" y="157" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:currentColor">ابدأ بالعائق الأول</text><text class="en" x="100" y="157" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:currentColor">Start with the first barrier</text><text class="fr" x="100" y="157" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:currentColor">Commencez par le premier obstacle</text><text class="es" x="100" y="157" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:currentColor">Empieza por la primera barrera</text><text class="de" x="100" y="157" text-anchor="middle" style="font-size:11.2px;font-weight:700;fill:currentColor">Beginne mit der ersten Hürde</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>الناس يوازنون بين الفوائد والعوائق، والتحذير وحده لا يكفي.</li><li>الكفاءة الذاتية هي الثقة بتنفيذ سلوك محدد، وتُبنى بالنجاح السابق وبرؤية شخص مشابه ينجح.</li><li>الدعم العملي المرتبط بالنشاط يساعد أكثر من الدعم العام.</li><li>هدف أول جلسة أن يخرج المتدرب وهو يقول: «أستطيع أن أعود».</li></ul>
+      <ul class="en"><li>People weigh benefits against barriers, and a warning alone is not enough.</li><li>Self-efficacy is confidence in a specific behavior, and past success and seeing someone similar succeed help build it.</li><li>Practical support that is about activity helps more than general support.</li><li>The goal of the first session is that the client leaves saying: “I can come back.”</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">اختر شخصًا يريد أن يتمرن ولم يبدأ. اكتب معه فائدتين مهمتين له وعائقين، وحدد أي العائقين عملي وأيهما نفسي. ثم اكتب خطوة واحدة تصغّر العائق الأول هذا الأسبوع.</span><span class="en">Choose someone who wants to exercise but has not started. Write down with them two benefits that matter to them and two barriers, and mark which barrier is practical and which is psychological. Then write one step that makes the first barrier smaller this week.</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Carpenter CJ. A meta-analysis of the effectiveness of health belief model variables in predicting behavior. Health Commun. 2010;25(8):661-9. <a href="https://doi.org/10.1080/10410236.2010.521906">doi.org/10.1080/10410236.2010.521906</a></li>
+      <li>Bandura A. Self-efficacy: toward a unifying theory of behavioral change. Psychol Rev. 1977;84(2):191-215. <a href="https://doi.org/10.1037/0033-295X.84.2.191">doi.org/10.1037/0033-295X.84.2.191</a></li>
+      <li>Ashford S, et al. What is the best way to change self-efficacy to promote lifestyle and recreational physical activity? Br J Health Psychol. 2010;15(2):265-88. <a href="https://doi.org/10.1348/135910709X461752">doi.org/10.1348/135910709X461752</a></li>
+      <li>Lindsay Smith G, et al. The association between social support and physical activity in older adults: a systematic review. Int J Behav Nutr Phys Act. 2017;14:56. <a href="https://doi.org/10.1186/s12966-017-0509-8">doi.org/10.1186/s12966-017-0509-8</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="ps-p2.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="ps-p4.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي ←</span><span class="en">Next lesson →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-ps-p3.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c};paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-shift}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+const Z='ps-p3/',SMO=Z+'smoker',STP=Z+'steps',DOU=Z+'doubt',MOT=Z+'mother',DOR=Z+'gymdoor',MAC=Z+'machine',PEE=Z+'peer',HI5='hf-p8/4highfive',OPN='pp-p5/door';
+/* balance: l and r = [word, colour]; kf = [[second, angle]...], a positive angle lowers the right side */
+const SCL=(l,r,kf)=>{const s=a=>46*Math.sin(a*Math.PI/180),at=(g,o)=>kf.map(([t,a])=>`${t}:${(o+g*s(a)).toFixed(1)}`).join(' ');
+return `<path d="M80 34V70M66 71H94" style="stroke:#fff;stroke-width:2;stroke-linecap:round"/><g data-r="80,34|${kf.map(([t,a])=>t+':'+a).join(' ')}"><path d="M34 34H126" style="stroke:#fff;stroke-width:2.4;stroke-linecap:round"/></g><circle cx="80" cy="34" r="2.6" style="fill:${LI}"/>`+[[l,34,-1],[r,126,1]].map(([[t,c],x,g])=>`<rect x="${x-24}" width="48" height="14" rx="3" data-at="y|${at(g,38)}" style="fill:${c};fill-opacity:.3;stroke:${c};stroke-width:.9"/><text x="${x}" text-anchor="middle" data-at="y|${at(g,47.2)}" style="font:800 6px Archivo,sans-serif;fill:#fff">${t}</text>`).join('')};
+/* the four questions of the health belief model; d = delay of each card */
+const HBM=d=>MID('Health Belief Model',13,6.6)+[['Risk','Can it happen to me?',CO,6,20],['Seriousness','How bad is it?',OR,83,20],['Benefits','What do I gain?',GR,6,48],['Barriers','What stops me?',YE,83,48]].map(([t,q,c,x,y],i)=>BOX(x,y,71,25,c,d[i],TX(t,x+35.5,y+11,7,c,'middle',800)+TX(q,x+35.5,y+20,4.8,'#fff','middle',600))).join('');
+window.LESSON={
+id:'ps-p3',
+scenes:[
+ {dur:5.4,cap:L2("مدخن يقول: أدخن منذ سنوات ولم يحدث لي شيء.","A smoker says: I have smoked for years, and nothing has happened to me."),art:l=>IM(SMO)+SV(LB('“Nothing',4,38,'#fff',2.6,8)+LB('has happened',4,49,'#fff',2.9,7.4)+LB('to me”',4,61,CO,3.5,9))},
+ {dur:5.3,cap:L2("هو لا ينقصه الكلام عن الخطر. هو يحسب الأمر بطريقة مختلفة.","He does not need more talk about the danger. He is doing the math in a different way."),art:l=>IM(SMO)+SV(NO(8,34,1,1)+LB('More warnings',15,36.4,'#fff',.9,6)+LB('He does',4,52,'#fff',2.9,7)+LB('the math',4,62,YE,3.3,9.4)+LB('differently',4,72,YE,4,7))},
+ {dur:3.4,cap:L2("نموذج المعتقدات الصحية يشرح هذا الحساب.","The health belief model explains this math."),art:l=>IM(SMO)+SV(LB('Health',4,36,LI,.3,10)+LB('Belief',4,48,LI,.6,10)+LB('Model',4,60,LI,.9,10))},
+ {dur:3.3,cap:L2("هل أنا معرض للخطر؟ وهل هو خطير؟","Am I at risk? And is it serious?"),art:l=>SV(HBM([.2,1.6,99,99]))},
+ {dur:4.2,cap:L2("ما الفائدة إذا تغيرت؟ وما العوائق؟","What do I gain if I change? And what are the barriers?"),art:l=>SV(HBM([-1,-1,.3,2.3]))},
+ {dur:6.3,cap:L2("وفي مراجعة لثماني عشرة دراسة، كانت الفوائد والعوائق أقوى ما يتنبأ بالسلوك.","In a review of eighteen studies, benefits and barriers were the strongest predictors of behavior."),art:l=>SV(MID('A review of 18 studies',16,7)+SCL(['Benefits',GR],['Barriers',YE],[[0,0],[1.5,0],[2.4,6],[3.4,-6],[4.4,3],[5.2,0]])+LB('strongest predictors',80,27,'#fff',3.4,5.4,'middle'))},
+ {dur:5.9,cap:L2("إذن لا تكتفِ بالتخويف. كبّر الفائدة، وصغّر العائق.","So do not only warn people. Make the benefit bigger, and make the barrier smaller."),art:l=>SV(MID('Do not only warn',16,7)+SCL(['Benefits',GR],['Barriers',YE],[[0,8],[2.2,8],[3.4,0],[4.6,-10]])+LB('bigger',34,70,GR,2.7,6,'middle')+LB('smaller',126,62,YE,4.3,6,'middle'))},
+ {dur:5.2,cap:L2("الكفاءة الذاتية هي ثقتك بأنك تستطيع تنفيذ سلوك معين.","Self-efficacy is your confidence that you can carry out a specific behavior."),art:l=>VD(STP)+SV(LB('Self-efficacy',4,28,LI,.1,9)+LB('“I can do',4,46,'#fff',1.9,7.4)+LB('this”',4,57,GR,2.8,10))},
+ {dur:3.0,cap:L2("وهي ليست تقدير الذات.","And it is not the same as self-esteem."),art:l=>SV(MID('Two different things',18,7)+BOX(10,30,62,40,GR,.1,TX('Self-efficacy',41,47,7,GR,'middle',800)+TX('“I can do this”',41,59,5,'#fff','middle',600))+LB('≠',80,54,'#fff',.6,11,'middle')+BOX(88,30,62,40,BL,1.3,TX('Self-esteem',119,47,7,BL,'middle',800)+TX('“I like who I am”',119,59,5,'#fff','middle',600)))},
+ {dur:5.4,cap:L2("قد يحب الشخص نفسه، لكنه غير واثق أنه يستطيع الجري خمس دقائق.","A person may like who they are, but not feel confident that they can run for five minutes."),art:l=>IM(DOU)+SV(TK(36,5.6,[1,'Likes who',.7])+LB('they are',15,44,'#fff',1,5.6)+LB('Run 5 minutes?',4,60,YE,3.4,6.6)+LB('Not sure',4,71,CO,2.4,7))},
+ {dur:1.7,cap:L2("كيف تبنيها؟","How do you build it?"),art:l=>IM(STP)+SV(LB('How do you',4,42,'#fff',.05,8)+LB('build it?',4,56,LI,.4,11))},
+ {dur:3.1,cap:L2("ذكّره بما نجح فيه من قبل.","Remind them of what they have succeeded in before."),art:l=>VD(STP)+SV(LB('1',4,36,GR,.1,12)+LB('Past',4,50,'#fff',.8,9)+LB('success',4,62,GR,1.1,11))},
+ {dur:3.0,cap:L2("ودعه يرى شخصًا يشبهه ينجح.","And let them see someone like them succeed."),art:l=>VD(PEE)+SV(LB('2',4,36,YE,.1,12)+LB('Someone',4,50,'#fff',.7,9)+LB('like them',4,62,YE,1.1,9.4))},
+ {dur:6.4,cap:L2("في مراجعة لسبع وعشرين دراسة، كانت هاتان الطريقتان مرتبطتين بأعلى ثقة.","In a review of twenty-seven studies, these two methods were linked to the highest confidence."),art:l=>SV(MID('A review of 27 studies',13,6.6)+PIC('c1',STP,24,21,'Past success',GR,2.5,42,35)+PIC('c2',PEE,94,20,'Someone like them',YE,3,42,35)+LB('Highest confidence',80,76,LI,4.4,6,'middle'))},
+ {dur:3.1,cap:L2("أما الإقناع بالكلام وحده، فكان أضعف.","Persuasion with words alone was weaker."),art:l=>IM('hf-p1/5talk')+SV(LB('Words alone',4,42,'#fff',.4,8.4)+LB('weaker',4,56,CO,1.7,11))},
+ {dur:3.0,cap:L2("السلوك لا يحدث في فراغ.","Behavior does not happen in a vacuum."),art:l=>SV([['Place',GR,74,25,46],['Friends',BL,56,20,26],['Home',YE,38,14,8]].map(([t,c,rx,ry],i)=>F(1.6-i*.5,`<ellipse cx="80" cy="42" rx="${rx}" ry="${ry+9}" style="fill:${c};fill-opacity:.14;stroke:${c};stroke-width:.9"/>`+TX(t,80+rx-9,42.0+1.8,4,c,'middle',800))).join('')+F(.1,`<circle cx="80" cy="42" r="13" style="fill:${LI}"/><text x="80" y="44" text-anchor="middle" style="font:800 5.4px Archivo,sans-serif;fill:#0a1a7a">Person</text>`))},
+ {dur:5.6,cap:L2("من يعيش معك؟ من يتمرن معك؟ وهل يوجد مكان آمن للمشي؟","Who lives with you? Who exercises with you? And is there a safe place to walk?"),art:l=>SV(MID('Look around the person',13,6.6)+PIC('h1',MOT,6,24,'Home',YE,.2)+PIC('h2','hf-p2/6friends',57,27,'Friends',BL,1.6)+PIC('h3','hf-p2/8park',108,28,'A safe place',GR,3.2))},
+ {dur:4.9,cap:L2("الدعم المرتبط بالنشاط مباشرة يساعد أكثر من الدعم العام.","Support that is directly about activity helps more than general support."),art:l=>VD('hf-p8/10group')+SV(LB('Support',4,34,'#fff',.1,9)+LB('for activity',4,46,GR,1.2,9)+LB('helps more',4,59,LI,2.5,7.4))},
+ {dur:5.0,cap:L2("عند كبار السن مثلًا، ظهر الارتباط أوضح مع دعم الأسرة.","In older adults, for example, the link was clearer with support from family."),art:l=>VD(PEE)+SV(LB('Older adults',4,38,'#fff',.2,7.4)+LB('Family',4,52,YE,3.4,12)+LB('support',4,63,YE,3.6,9))},
+ {dur:2.9,cap:L2("والدعم ليس كلامًا فقط.","And support is not only words."),art:l=>IM(MOT)+SV(LB('Not only',4,34,'#fff',.8,8.4)+LB('words',4,47,CO,1.5,12))},
+ {dur:5.4,cap:L2("قد يكون شخصًا يرعى الأطفال أربعين دقيقة حتى تتمرن الأم.","It may be someone who looks after the children for forty minutes, so that their mother can exercise."),art:l=>IM(MOT)+SV(LB('40 min',4,34,LI,2,13)+LB('of childcare',4,46,'#fff',2.6,7))},
+ {dur:6.3,cap:L2("الوقت والمال عوائق نعرفها. لكن هناك عوائق لا يقولها المتدرب بسهولة.","Time and money are barriers we know. But there are barriers that clients do not say easily."),art:l=>IM(DOR)+SV(CH('Time',4,28,YE,.2,6)+CH('Money',4,42,YE,.7,6)+LB('Hidden',4,60,CO,3,10)+LB('barriers',4,71,CO,3.3,9))},
+ {dur:2.7,cap:L2("أخاف أن أفشل مرة أخرى.","I am afraid I will fail again."),art:l=>IM(DOR)+SV(LB('“I will',4,42,'#fff',.6,9)+LB('fail again”',4,55,CO,1,9.6))},
+ {dur:2.7,cap:L2("أشعر أن الجميع ينظر إلي.","I feel that everyone is looking at me."),art:l=>IM(DOR)+SV(LB('“Everyone',4,42,CO,.6,9)+LB('is looking”',4,55,'#fff',1.1,8.6))},
+ {dur:2.6,cap:L2("لا أعرف كيف أستخدم الأجهزة.","I don't know how to use the machines."),art:l=>IM(MAC)+SV(LB('“I don’t',4,36,'#fff',.1,8.4)+LB('know the',4,47,'#fff',.4,8.4)+LB('machines”',4,60,CO,1.2,10))},
+ {dur:2.8,cap:L2("لا تقل: لا تخف.","Do not say: don't be afraid."),art:l=>IM(OPN)+SV(NO(8,40,.2,1.1)+LB('“Don’t be',16,42,'#fff',.9,7)+LB('afraid”',16,53,CO,1.3,9))},
+ {dur:5.7,cap:L2("ابدأ بوقت هادئ، وعرّفه على المكان، واختر ثلاثة تمارين سهلة.","Start at a quiet time, show them around, and choose three easy exercises."),art:l=>IM(OPN)+SV(TK(34,6,[1,'Quiet time',.4],[1,'A short tour',1.7],[1,'3 easy exercises',3]))},
+ {dur:4.9,cap:L2("الهدف من أول جلسة أن يخرج وهو يقول: أستطيع أن أعود.","The goal of the first session is that they leave saying: I can come back."),art:l=>IM(HI5)+SV(LB('Session 1',4,36,'#fff',.6,7)+LB('“I can',4,51,GR,3.2,12)+LB('come back”',4,64,GR,3.5,9.4))},
+],
+quiz:[
+{q:L2("ماذا يقول نموذج المعتقدات الصحية؟","What does the Health Belief Model say?"),o:[L2("ما يعتقده الشخص عن الخطر والفوائد والعوائق يؤثر في سلوكه","What a person believes about risk, benefits, and barriers affects their behavior"),L2("الوراثة وحدها تحدد السلوك","Genetics alone decides behavior"),L2("القوة العضلية تحدد القرار","Muscle strength decides the choice"),L2("كل الناس يتغيرون بعد التحذير","Everyone changes after a warning")],a:0,w:L2("كانت الفوائد والعوائق أقوى ما يتنبأ بالسلوك في مراجعة لثماني عشرة دراسة.","Benefits and barriers were the strongest predictors of behavior in a review of eighteen studies.")},
+{q:L2("ما اسم اعتقاد الشخص بأنه قادر على تنفيذ سلوك محدد؟","What is the name for a person’s belief that they can carry out a specific behavior?"),o:[L2("تقدير الذات (Self-esteem)","Self-esteem"),L2("الدافع الخارجي (Extrinsic motivation)","Extrinsic motivation"),L2("الكفاءة الذاتية (Self-efficacy)","Self-efficacy"),L2("الدعم الاجتماعي (Social support)","Social support")],a:2,w:L2("الكفاءة الذاتية مرتبطة بسلوك محدد، أما تقدير الذات فهو نظرة الشخص العامة إلى نفسه.","Self-efficacy is about a specific behavior, while self-esteem is a person’s general view of themselves.")},
+{q:L2("أي مما يلي عائق نفسي؟","Which of these is a psychological barrier?"),o:[L2("الصالة بعيدة","The gym is far away"),L2("ضعف الثقة بالنفس","Low self-confidence"),L2("ثمن الاشتراك","The price of membership"),L2("ساعات العمل الطويلة","Long working hours")],a:1,w:L2("المسافة والثمن والوقت عوائق عملية.","Distance, price, and time are practical barriers.")},
+{q:L2("أي مما يلي يساعد على الاستمرار في التمرين؟","Which of these helps a person keep exercising?"),o:[L2("العزلة","Isolation"),L2("النقد أمام الآخرين","Criticism in front of others"),L2("تجاهل العوائق","Ignoring barriers"),L2("الدعم الاجتماعي","Social support")],a:3,w:L2("الدعم الاجتماعي عامل مهم، لكنه ليس العامل الوحيد.","Social support is an important factor, but it is not the only one.")},
+{q:L2("ما أفضل طريقة لتقليل قلق المبتدئ؟","What is the best way to reduce a beginner’s anxiety?"),o:[L2("وضعه في وسط الصالة وقت الزحام","Putting them in the middle of a crowded gym"),L2("أن تقول له: «لا تخف»","Saying: “Don’t be afraid”"),L2("توفير بيئة داعمة لا تشعره بالتهديد","Providing a supportive environment that does not feel threatening"),L2("مقارنته بالمتقدمين","Comparing them with advanced clients")],a:2,w:L2("ابدأ في وقت هادئ، وخذه في جولة، واختر ثلاثة تمارين سهلة.","Start at a quiet time, give a tour, and choose three easy exercises.")},
+{q:L2("متدربة تقول: «لن أستطيع». ما الأقوى لبناء ثقتها؟","A client says: “I won’t be able to do it.” What is strongest for building her confidence?"),o:[L2("أن تذكرها بشيء نجحت فيه من قبل","Reminding her of something she has succeeded in before"),L2("أن تكرر لها أن الأمر سهل","Repeating that it is easy"),L2("أن تختار لها أصعب تمرين","Choosing the hardest exercise for her"),L2("أن تحذرها من خطر الخمول","Warning her about inactivity")],a:0,w:L2("الإقناع بالكلام وحده كان أضعف من تذكر النجاح السابق ورؤية شخص مشابه ينجح.","Persuasion with words alone was weaker than recalling past success and seeing someone similar succeed.")},
+{q:L2("أي مثال هو دعم عملي مرتبط بالنشاط؟","Which example is practical support for activity?"),o:[L2("«أتمنى لك يومًا سعيدًا»","“Have a nice day”"),L2("الاهتمام بالأطفال أربعين دقيقة حتى تتمرن الأم","Looking after the children for forty minutes so the mother can exercise"),L2("إرسال صورة لشخص مشهور","Sending a picture of a celebrity"),L2("سؤالها كل يوم عن وزنها","Asking about her weight every day")],a:1,w:L2("الدعم المرتبط مباشرة بالنشاط يساعد أكثر من الدعم العام.","Support that is directly about activity helps more than general support.")},
+{q:L2("ما هدف الجلسة الأولى مع شخص خائف؟","What is the goal of the first session with someone who is afraid?"),o:[L2("أن يتعب إلى أقصى حد","To get as tired as possible"),L2("أن يتعلم كل الأجهزة","To learn every machine"),L2("أن يفقد وزنًا","To lose weight"),L2("أن يخرج وهو يشعر أنه يستطيع العودة","To leave feeling that they can come back")],a:3,w:L2("النجاح في أول جلسة يبني الثقة للجلسة التالية.","Success in the first session builds confidence for the next one.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("الكفاءة الذاتية","Self-efficacy"),c:0},{t:L2("تقدير الذات","Self-esteem"),c:1},{t:L2("التعلم من نجاح الآخرين","Vicarious experience"),c:2},{t:L2("عائق عملي","Practical barrier"),c:3},{t:L2("عائق نفسي","Psychological barrier"),c:4}],right:[L2("«أستطيع أن أمشي عشر دقائق»","“I can walk for ten minutes”"),L2("«أحب نفسي كما أنا»","“I like who I am”"),L2("أرى شخصًا يشبهني ينجح","I see someone like me succeed"),L2("الصالة بعيدة عن البيت","The gym is far from home"),L2("«الجميع ينظر إليّ»","“Everyone is looking at me”")],order:[3, 0, 4, 2, 1],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("نموذج المعتقدات الصحية","Health Belief Model"),b:L2("يفسر السلوك بما يعتقده الشخص عن الخطر والخطورة والفوائد والعوائق.","Explains behavior by what a person believes about risk, seriousness, benefits, and barriers.")},{f:L2("الكفاءة الذاتية","Self-efficacy"),b:L2("ثقة الشخص بأنه يستطيع تنفيذ سلوك محدد.","A person’s confidence that they can carry out a specific behavior.")},{f:L2("كيف تبني الكفاءة الذاتية؟","How do you build self-efficacy?"),b:L2("بالتذكير بنجاح سابق، وبرؤية شخص مشابه ينجح.","By recalling past success, and by seeing someone similar succeed.")},{f:L2("الدعم الاجتماعي","Social support"),b:L2("مساعدة من الأسرة أو الأصدقاء، وأقواها ما يرتبط بالنشاط نفسه.","Help from family or friends, most useful when it is about the activity itself.")},{f:L2("العوائق النفسية","Psychological barriers"),b:L2("مثل الخوف من الفشل، والشعور بأن الآخرين يراقبونه، وضعف الثقة.","Such as fear of failure, feeling watched, and low confidence.")},{f:L2("هدف الجلسة الأولى","The goal of the first session"),b:L2("أن يخرج المتدرب وهو يقول: «أستطيع أن أعود».","The client leaves saying: “I can come back.”")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>

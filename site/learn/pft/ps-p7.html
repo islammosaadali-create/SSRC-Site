@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stress and Exercise | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · الجوانب النفسية والاجتماعية للصحة واللياقة · الدرس 7</span><span class="en">Professional Fitness Trainer · Psychosocial Aspects of Health and Fitness · Lesson 7</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">الضغط النفسي والتمرين</span><span class="en">Stress and Exercise</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2.5 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2.5 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">الضغط النفسي والتمرين</span><span class="en">Stress and Exercise</span></h2>
+    <p class="sn-lead"><span class="ar">ضربات قلبك تتسارع قبل السباق، وهذا قد يساعدك. لكن عندما يستمر الضغط أسابيع دون راحة، تتغير الصورة. في هذا الدرس تلاحظ علامات الضغط، وتعرف أثره على التدريب، وتعدّل الجلسة بدل أن تلغيها.</span><span class="en">Your heart speeds up before a race, and that may help you. But when stress goes on for weeks without rest, the picture changes. In this lesson you notice the signs of stress, learn how it affects training, and adjust a session instead of canceling it.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">ضغط قصير وضغط طويل</span><span class="en">Short stress and long stress</span></h3></div>
+<p style="margin:14px 0"><span class="ar">الضغط النفسي (Stress) استجابة طبيعية لموقف صعب. <b>المشكلة في استمراره أسابيع دون راحة</b>. يشبه وتر الجيتار: قليل من الشد يعطي نغمة، وكثير منه يقطعه.</span><span class="en">Stress is a natural response to a difficult situation. <b>The problem is when it goes on for weeks without rest.</b> It is like a guitar string: a little tension gives a note, and too much breaks it.</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">النوع</span><span class="en">Kind of stress</span></th><th><span class="ar">مثال</span><span class="en">Example</span></th><th><span class="ar">ما يحدث</span><span class="en">What happens</span></th></tr></thead><tbody><tr><th><span class="ar">ضغط حاد (Acute Stress)</span><span class="en">Acute stress</span></th><td><span class="ar">قبل سباق أو عرض مهم</span><span class="en">Before a race or an important talk</span></td><td><span class="ar">ينتهي، ويعود الجسم إلى الهدوء</span><span class="en">It ends, and the body returns to calm</span></td></tr><tr><th><span class="ar">ضغط مزمن (Chronic Stress)</span><span class="en">Chronic stress</span></th><td><span class="ar">ضغط عمل مستمر لأسابيع</span><span class="en">Work pressure that lasts for weeks</span></td><td><span class="ar">راحة غير كافية، وقد يتأثر النوم والتمرين</span><span class="en">Not enough rest, and sleep and exercise may suffer</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar">الضغط المستمر مرتبط أيضًا بصحة القلب على المدى الطويل، لذلك يستحق الاهتمام.</span><span class="en">Ongoing stress is also linked to heart health over the long term, so it deserves attention.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">ثلاث مجموعات من العلامات</span><span class="en">Three groups of signs</span></h3></div>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/ps-p7/signs.jpg" alt="" loading="lazy"><figcaption><span class="ar">لاحظ العلامات، ثم اسأل</span><span class="en">Notice the signs, then ask</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d o">1</span><div><b><span class="ar">في الجسم</span><span class="en">In the body</span></b><small><span class="ar">صداع، وألم، واضطراب المعدة، وتعب</span><span class="en">Headaches, pain, an upset stomach, and tiredness</span></small></div></li><li><span class="d b">2</span><div><b><span class="ar">في المشاعر والتفكير</span><span class="en">In feelings and thinking</span></b><small><span class="ar">قلق، وعصبية، وصعوبة في التركيز</span><span class="en">Worry, irritability, and difficulty concentrating</span></small></div></li><li><span class="d g">3</span><div><b><span class="ar">في السلوك</span><span class="en">In behavior</span></b><small><span class="ar">نوم سيئ، وتغير الشهية، وجلسات فائتة</span><span class="en">Poor sleep, changes in appetite, and missed sessions</span></small></div></li></ul>
+    </div>
+<p style="margin:14px 0"><span class="ar">علامة واحدة لا تثبت شيئًا، وقد يكون لها سبب طبي. <b>أنت تلاحظ وتسأل، ولا تشخّص.</b></span><span class="en">One sign does not prove anything, and it may have a medical cause. <b>You notice, and you ask. You do not diagnose.</b></span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">كيف يؤثر الضغط على التدريب؟</span><span class="en">How does stress affect training?</span></h3></div>
+<p style="margin:14px 0"><span class="ar">في مراجعة كبيرة، ارتبط الضغط <b>بنشاط بدني أقل</b> في نحو ثلاثة أرباع الدراسات التي تابعت الناس مع الوقت. وفي دراسة صغيرة على 31 طالبًا، عادت القوة <b>ببطء أكبر</b> عند من لديهم ضغط أعلى.</span><span class="en">In a large review, stress was linked to <b>less physical activity</b> in about three quarters of the studies that followed people over time. And in a small study of 31 students, strength <b>recovered more slowly</b> in those with higher stress.</span></p>
+<svg class="sn-svg" viewBox="0 0 640 260" role="img" style="color:var(--ink)"><path d="M70 30V200H600" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M76 180C180 174 190 66 330 58H590" fill="none" stroke="#1f9d5b" stroke-width="7" stroke-linecap="round"/><path d="M76 180C240 178 320 116 590 100" fill="none" stroke="#e8590c" stroke-width="7" stroke-linecap="round"/><text class="ar" x="470" y="42" text-anchor="middle" style="font-size:18px;font-weight:800;fill:#1f9d5b">ضغط أقل</text><text class="en" x="470" y="42" text-anchor="middle" style="font-size:18px;font-weight:800;fill:#1f9d5b">Lower stress</text><text class="fr" x="470" y="42" text-anchor="middle" style="font-size:18px;font-weight:800;fill:#1f9d5b">Moins de stress</text><text class="es" x="470" y="42" text-anchor="middle" style="font-size:18px;font-weight:800;fill:#1f9d5b">Menos estrés</text><text class="de" x="470" y="42" text-anchor="middle" style="font-size:18px;font-weight:800;fill:#1f9d5b">Weniger Stress</text><text class="ar" x="480" y="144" text-anchor="middle" style="font-size:18px;font-weight:800;fill:#e8590c">ضغط أعلى</text><text class="en" x="480" y="144" text-anchor="middle" style="font-size:18px;font-weight:800;fill:#e8590c">Higher stress</text><text class="fr" x="480" y="144" text-anchor="middle" style="font-size:18px;font-weight:800;fill:#e8590c">Plus de stress</text><text class="es" x="480" y="144" text-anchor="middle" style="font-size:18px;font-weight:800;fill:#e8590c">Más estrés</text><text class="de" x="480" y="144" text-anchor="middle" style="font-size:18px;font-weight:800;fill:#e8590c">Mehr Stress</text><text class="ar" x="335" y="240" text-anchor="middle" style="font-size:17px;font-weight:700;fill:currentColor">عودة القوة بعد التمرين (رسم توضيحي)</text><text class="en" x="335" y="240" text-anchor="middle" style="font-size:17px;font-weight:700;fill:currentColor">Strength returning after exercise (schematic)</text><text class="fr" x="335" y="240" text-anchor="middle" style="font-size:17px;font-weight:700;fill:currentColor">Retour de la force après l’exercice (schéma)</text><text class="es" x="335" y="240" text-anchor="middle" style="font-size:17px;font-weight:700;fill:currentColor">Recuperación de la fuerza tras el ejercicio (esquema)</text><text class="de" x="335" y="240" text-anchor="middle" style="font-size:17px;font-weight:700;fill:currentColor">Rückkehr der Kraft nach dem Training (Schema)</text></svg>
+<p style="margin:14px 0"><span class="ar"><b>وماذا عن الكورتيزول والوزن؟</b> العلاقة أضعف مما يُقال. في تحليل لدراسات طويلة، كان أثر الضغط على زيادة الدهون صغيرًا جدًا، فلا تقل للمتدرب إن الكورتيزول هو ما يمنعه من فقدان الوزن.</span><span class="en"><b>And what about cortisol and weight?</b> The link is weaker than people say. In an analysis of long-term studies, the effect of stress on fat gain was very small, so do not tell a client that cortisol is what stops them from losing weight.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">ما الذي يساعد؟</span><span class="en">What helps?</span></h3></div>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">الأداة</span><span class="en">Tool</span></th><th><span class="ar">ماذا نعرف عنها</span><span class="en">What we know</span></th></tr></thead><tbody><tr><th><span class="ar">الحركة</span><span class="en">Movement</span></th><td><span class="ar">تقلل أعراض القلق والضيق بدرجة متوسطة، وتحسن جودة النوم</span><span class="en">Reduces symptoms of anxiety and distress by a moderate amount, and improves sleep quality</span></td></tr><tr><th><span class="ar">التأمل واليقظة الذهنية (Mindfulness)</span><span class="en">Meditation and mindfulness</span></th><td><span class="ar">قد تساعد بعض الناس، والدليل على أثرها في القلق متوسط</span><span class="en">May help some people, with moderate evidence for anxiety</span></td></tr><tr><th><span class="ar">الأساسيات</span><span class="en">The basics</span></th><td><span class="ar">نوم منتظم، وطعام متوازن، وشخص يثق به</span><span class="en">Regular sleep, balanced food, and someone they trust</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar"><b>هل السبب هو الإندورفين؟</b> الصورة أعقد. في تجربة على عدّائين، بقي تحسن المزاج حتى بعد منع تأثير الإندورفين.</span><span class="en"><b>Is the reason endorphins?</b> The picture is more complex. In an experiment on runners, the improvement in mood remained, even after the effect of endorphins was blocked.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">5</span><h3><span class="ar">عدّل الجلسة</span><span class="en">Adjust the session</span></h3></div>
+<p style="margin:14px 0"><span class="ar">متدرب نام أربع ساعات ولديه اجتماع صعب. لا تلغِ الجلسة تلقائيًا، ولا تصر على الخطة كما هي. اسأل: <b>«من صفر إلى عشرة، كيف طاقتك اليوم؟»</b>.</span><span class="en">A client slept for four hours and has a difficult meeting. Do not cancel the session automatically, and do not insist on the plan as it is. Ask: <b>“From zero to ten, how is your energy today?”</b></span></p>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/ps-p7/lighter.jpg" alt="" loading="lazy"><figcaption><span class="ar">جلسة أخف أفضل من جلسة لا تحدث</span><span class="en">A lighter session is better than a session that does not happen</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d o">↓</span><div><b><span class="ar">قلل</span><span class="en">Reduce</span></b><small><span class="ar">الأوزان أو المجموعات</span><span class="en">The weights or the sets</span></small></div></li><li><span class="d g">↑</span><div><b><span class="ar">زد</span><span class="en">Add</span></b><small><span class="ar">الراحة بين المجموعات</span><span class="en">Rest between sets</span></small></div></li><li><span class="d b">↔</span><div><b><span class="ar">أو بدّل</span><span class="en">Or switch</span></b><small><span class="ar">مشي وبعض التمارين السهلة</span><span class="en">A walk and some easy exercises</span></small></div></li></ul>
+    </div>
+<p style="margin:14px 0"><span class="ar">لا توجد قاعدة ثابتة لمقدار التخفيض، فاعتمد على إجابة المتدرب وعلى ما تراه في الإحماء. <b>واهتم بنفسك أيضًا</b>، فالمدرب المرهق يصعب عليه أن يدعم غيره.</span><span class="en">There is no fixed rule for how much to reduce, so go by the client’s answer and by what you see in the warm-up. <b>And look after yourself too</b>, because an exhausted coach finds it hard to support others.</span></p>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>نصيحة للمدرب:</b> أضف ثلاثة أسئلة قبل كل جلسة: النوم والطاقة والضغط، من صفر إلى عشرة. تابع التغير عند الشخص نفسه، ولا تقارنه بغيره.</span><span class="en"><b>Coach tip:</b> add three questions before every session: sleep, energy, and stress, from zero to ten. Follow the changes in the same person, and do not compare them with others.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><g stroke="currentColor" stroke-opacity=".3" stroke-width="6" stroke-linecap="round"><path d="M24 44H176M24 86H176M24 128H176"/></g><circle cx="130" cy="44" r="11" fill="#4da3ff"/><circle cx="88" cy="86" r="11" fill="#1f9d5b"/><circle cx="150" cy="128" r="11" fill="#e8590c"/><text class="ar" x="100" y="27" text-anchor="middle" style="font-size:14px;font-weight:800;fill:currentColor">النوم</text><text class="en" x="100" y="27" text-anchor="middle" style="font-size:14px;font-weight:800;fill:currentColor">Sleep</text><text class="fr" x="100" y="27" text-anchor="middle" style="font-size:14px;font-weight:800;fill:currentColor">Sommeil</text><text class="es" x="100" y="27" text-anchor="middle" style="font-size:14px;font-weight:800;fill:currentColor">Sueño</text><text class="de" x="100" y="27" text-anchor="middle" style="font-size:14px;font-weight:800;fill:currentColor">Schlaf</text><text class="ar" x="100" y="69" text-anchor="middle" style="font-size:14px;font-weight:800;fill:currentColor">الطاقة</text><text class="en" x="100" y="69" text-anchor="middle" style="font-size:14px;font-weight:800;fill:currentColor">Energy</text><text class="fr" x="100" y="69" text-anchor="middle" style="font-size:14px;font-weight:800;fill:currentColor">Énergie</text><text class="es" x="100" y="69" text-anchor="middle" style="font-size:14px;font-weight:800;fill:currentColor">Energía</text><text class="de" x="100" y="69" text-anchor="middle" style="font-size:14px;font-weight:800;fill:currentColor">Energie</text><text class="ar" x="100" y="111" text-anchor="middle" style="font-size:14px;font-weight:800;fill:currentColor">الضغط</text><text class="en" x="100" y="111" text-anchor="middle" style="font-size:14px;font-weight:800;fill:currentColor">Stress</text><text class="fr" x="100" y="111" text-anchor="middle" style="font-size:14px;font-weight:800;fill:currentColor">Stress</text><text class="es" x="100" y="111" text-anchor="middle" style="font-size:14px;font-weight:800;fill:currentColor">Estrés</text><text class="de" x="100" y="111" text-anchor="middle" style="font-size:14px;font-weight:800;fill:currentColor">Stress</text><text class="ar" x="100" y="157" text-anchor="middle" style="font-size:12.0px;font-weight:700;fill:currentColor">ثلاثة أسئلة قبل الجلسة</text><text class="en" x="100" y="157" text-anchor="middle" style="font-size:12.0px;font-weight:700;fill:currentColor">Three questions before a session</text><text class="fr" x="100" y="157" text-anchor="middle" style="font-size:12.0px;font-weight:700;fill:currentColor">Trois questions avant la séance</text><text class="es" x="100" y="157" text-anchor="middle" style="font-size:12.0px;font-weight:700;fill:currentColor">Tres preguntas antes de la sesión</text><text class="de" x="100" y="157" text-anchor="middle" style="font-size:12.0px;font-weight:700;fill:currentColor">Drei Fragen vor der Einheit</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>الضغط القصير طبيعي، والمشكلة في ضغط يستمر أسابيع دون راحة.</li><li>لاحظ العلامات الجسدية والعاطفية والسلوكية، واسأل، ولا تشخّص.</li><li>الحركة تساعد على تخفيف أعراض القلق وعلى تحسين النوم.</li><li>في يوم متعب، خفف الجلسة بدل أن تلغيها.</li></ul>
+      <ul class="en"><li>Short stress is natural, and the problem is stress that goes on for weeks without rest.</li><li>Notice physical, emotional, and behavioral signs, ask, and do not diagnose.</li><li>Movement helps reduce symptoms of anxiety and improve sleep.</li><li>On a tiring day, make the session lighter instead of canceling it.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">سجّل نومك وطاقتك وضغطك من صفر إلى عشرة لمدة أسبوع، قبل كل تمرين. ثم خذ جلسة من برنامجك، واكتب لها نسختين: نسخة كاملة، ونسخة أخف ليوم طاقتك فيه ثلاثة من عشرة.</span><span class="en">Record your sleep, energy, and stress from zero to ten for a week, before every workout. Then take one session from your program and write two versions: a full one, and a lighter one for a day when your energy is three out of ten.</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>World Health Organization. Stress: questions and answers. <a href="https://www.who.int/news-room/questions-and-answers/item/stress">www.who.int/news-room/questions-and-answers/item/stress</a></li>
+      <li>Stults-Kolehmainen MA, Sinha R. The effects of stress on physical activity and exercise. Sports Med. 2014;44(1):81-121. <a href="https://doi.org/10.1007/s40279-013-0090-5">doi.org/10.1007/s40279-013-0090-5</a></li>
+      <li>Stults-Kolehmainen MA, et al. Chronic psychological stress impairs recovery of muscular function and somatic sensations over a 96-hour period. J Strength Cond Res. 2014;28(7):2007-17. <a href="https://doi.org/10.1519/JSC.0000000000000335">doi.org/10.1519/JSC.0000000000000335</a></li>
+      <li>Wardle J, et al. Stress and adiposity: a meta-analysis of longitudinal studies. Obesity. 2011;19(4):771-8. <a href="https://doi.org/10.1038/oby.2010.241">doi.org/10.1038/oby.2010.241</a></li>
+      <li>Singh B, et al. Effectiveness of physical activity interventions for improving depression, anxiety and distress: an overview of systematic reviews. Br J Sports Med. 2023;57(18):1203-9. <a href="https://doi.org/10.1136/bjsports-2022-106195">doi.org/10.1136/bjsports-2022-106195</a></li>
+      <li>Kredlow MA, et al. The effects of physical activity on sleep: a meta-analytic review. J Behav Med. 2015;38(3):427-49. <a href="https://doi.org/10.1007/s10865-015-9617-6">doi.org/10.1007/s10865-015-9617-6</a></li>
+      <li>Siebers M, et al. Exercise-induced euphoria and anxiolysis do not depend on endogenous opioids in humans. Psychoneuroendocrinology. 2021;126:105173. <a href="https://doi.org/10.1016/j.psyneuen.2021.105173">doi.org/10.1016/j.psyneuen.2021.105173</a></li>
+      <li>Goyal M, et al. Meditation programs for psychological stress and well-being. JAMA Intern Med. 2014;174(3):357-68. <a href="https://doi.org/10.1001/jamainternmed.2013.13018">doi.org/10.1001/jamainternmed.2013.13018</a></li>
+      <li>Kivimaki M, Steptoe A. Effects of stress on the development and progression of cardiovascular disease. Nat Rev Cardiol. 2018;15(4):215-29. <a href="https://doi.org/10.1038/nrcardio.2017.189">doi.org/10.1038/nrcardio.2017.189</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="ps-p6.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="ps-p8.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي ←</span><span class="en">Next lesson →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-ps-p7.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c};paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-shift}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+const Z='ps-p7/',STR=Z+'start',GUI=Z+'guitar',SGN=Z+'signs',LIG=Z+'lighter',NIG='hf-p2/2night',BED='hf-p3/2bed',FRI='hf-p2/6friends';
+/* ruler from 0 to 10; the marker goes from a to b at second d */
+const RUL=(a,b,d,y=50,c=YE)=>{const X=v=>16+v*12.8;return `<path d="M16 ${y}H144" style="stroke:#fff;stroke-width:1.6;stroke-linecap:round"/>`+Array.from({length:11},(_,i)=>`<path d="M${X(i)} ${y-3}V${y+3}" style="stroke:#fff;stroke-width:.9"/>`+TX(i,X(i),y+11,5.4,'#fff','middle',800)).join('')+`<circle cy="${y}" r="4.6" data-at="cx|0:${X(a)} ${d}:${X(a)} ${d+1}:${X(b)}" style="fill:${c};stroke:#0a1a7a;stroke-width:1"/>`};
+/* three groups of signs: k = the active one, listed at the left with its examples */
+const SGC=[['Body',CO],['Feelings',BL],['Behavior',YE]];
+const SGS=(k,...r)=>SGC.map(([t,c],i)=>`<rect x="${4+i*24}" y="10" width="21" height="8" rx="4" style="fill:${c};fill-opacity:${i==k?.55:.08};stroke:${c};stroke-width:.6"/>`+TX(t,14.5+i*24,15.4,3.7,'#fff','middle',800)).join('')+CS(32,...r.map(([t,d])=>[t,SGC[k][1],d,5]));
+/* slider: the knob goes from share a to share b at second d */
+const SLD=(t,y,a,b,d,c)=>TX(t,14,y+2.4,7,'#fff','start',800)+`<path d="M58 ${y}H146" style="stroke:rgba(255,255,255,.35);stroke-width:2.4;stroke-linecap:round"/><circle cy="${y}" r="5.4" data-at="cx|0:${58+88*a} ${d}:${58+88*a} ${d+1}:${58+88*b}" style="fill:${c};stroke:#fff;stroke-width:1"/>`;
+window.LESSON={
+id:'ps-p7',
+scenes:[
+ {dur:5.6,cap:L2("قلبك يسرع قبل سباق. هذا ضغط، وقد يساعدك.","Your heart speeds up before a race. This is stress, and it may help you."),art:l=>IM(STR)+SV(LB('This is',4,38,'#fff',2.7,8)+LB('stress',4,53,YE,3.1,15)+LB('It may help you',4,66,GR,4,6.6))},
+ {dur:4.2,cap:L2("الضغط النفسي استجابة طبيعية لموقف صعب.","Stress is a natural response to a difficult situation."),art:l=>IM(STR)+SV(LB('A natural',4,42,GR,1,10)+LB('response',4,55,GR,1.4,10))},
+ {dur:4.4,cap:L2("إذا كان قصيرًا وانتهى، يعود الجسم إلى هدوئه.","If it is short and then it ends, the body returns to calm."),art:l=>SV(MID('Short stress',16,8,GR)+`<path d="M12 70H148" style="stroke:rgba(255,255,255,.5);stroke-width:.8"/>`+CUR('M12 62H36C48 62 48 28 60 28C74 28 78 62 98 62H148',190,GR,.2,3,2.4)+LB('stress',60,24.6,'#fff',.9,5.4,'middle')+LB('calm again',124,56,GR,2.6,6,'middle'))},
+ {dur:3.8,cap:L2("المشكلة عندما يستمر أسابيع دون راحة.","The problem is when it goes on for weeks without rest."),art:l=>SV(MID('Long stress',16,8,CO)+`<path d="M12 70H148" style="stroke:rgba(255,255,255,.5);stroke-width:.8"/>`+CUR('M12 62H26C38 62 38 30 50 30C60 30 64 40 74 38C86 36 90 26 102 27C116 28 120 36 148 32',190,CO,.2,2.6,2.4)+LB('weeks without rest',98,56,CO,1.8,6.4,'middle'))},
+ {dur:5.9,cap:L2("مثل الوتر: قليل من الشد يعطي نغمة، والكثير يقطعه.","It is like a guitar string: a little tension gives a note, and too much breaks it."),art:l=>IM(GUI)+SV(LB('A little',4,34,GR,1.5,9)+LB('a clear note',4,45,'#fff',2.3,7)+LB('Too much',4,60,CO,3.6,9)+LB('it breaks',4,71,'#fff',4.4,7))},
+ {dur:2.8,cap:L2("الضغط يظهر بثلاث طرق.","Stress shows in three ways."),art:l=>IM(SGN)+SV(SGC.map(([t,c],i)=>F(.5+i*.45,`<rect x="4" y="${26+i*16}" width="52" height="12.5" rx="3" style="fill:${c};fill-opacity:.25;stroke:${c};stroke-width:.8"/>`+TX(t,30,34.4+i*16,6.6,c,'middle',800))).join(''))},
+ {dur:5.5,cap:L2("في الجسم: صداع، وآلام، ومعدة مضطربة، وتعب.","In the body: headaches, pain, an upset stomach, and tiredness."),art:l=>IM(SGN)+SV(SGS(0,['Headaches, pain',1],['Upset stomach',2.7],['Tiredness',4]))},
+ {dur:6.0,cap:L2("في المشاعر والتفكير: قلق، وعصبية، وصعوبة في التركيز.","In feelings and thinking: worry, irritability, and difficulty concentrating."),art:l=>IM(SGN)+SV(SGS(1,['Worry',1.6],['Irritability',2.6],['Hard to concentrate',3.6]))},
+ {dur:5.9,cap:L2("وفي السلوك: نوم سيئ، وتغير في الشهية، وغياب عن التمرين.","And in behavior: poor sleep, changes in appetite, and missed sessions."),art:l=>IM(SGN)+SV(SGS(2,['Poor sleep',1.3],['Appetite changes',2.7],['Missed sessions',4.2]))},
+ {dur:4.7,cap:L2("علامة واحدة لا تثبت شيئًا، وقد يكون لها سبب طبي.","One sign does not prove anything, and it may have a medical cause."),art:l=>IM('pp-p2/doctor')+SV(LB('One sign',4,34,YE,.1,9)+LB('is not proof',4,46,'#fff',.8,7.6)+LB('Medical cause?',4,64,BL,2.9,7))},
+ {dur:4.3,cap:L2("أنت تلاحظ وتسأل. أنت لا تشخص.","You notice, and you ask. You do not diagnose."),art:l=>VD('pp-p2/listen')+SV(TK(36,7.4,[1,'Notice',.4],[1,'Ask',1.4],[0,'Diagnose',2.7]))},
+ {dur:8.0,cap:L2("في مراجعة كبيرة، ارتبط الضغط بنشاط بدني أقل في ثلاثة أرباع الدراسات المتابعة تقريبًا.","In a large review, stress was linked to less physical activity in about three quarters of the studies that followed people over time."),art:l=>SV(MID('A large review',17,7.4)+[0,1,2,3].map(i=>F(i<3?1.2+i*.3:.6,`<rect x="${23+i*29}" y="26" width="25" height="25" rx="4" style="fill:${i<3?CO:'#fff'};fill-opacity:${i<3?.85:.12};stroke:${i<3?CO:'rgba(255,255,255,.5)'};stroke-width:.8"/>`)).join('')+LB('About 3 in 4 studies',80,64,'#fff',4.4,6.6,'middle')+LB('more stress, less activity',80,75,CO,2.2,6.6,'middle'))},
+ {dur:6.5,cap:L2("وفي دراسة على واحد وثلاثين طالبًا، تعافت القوة أبطأ عند من لديهم ضغط أعلى.","And in a study of thirty-one students, strength recovered more slowly in those with higher stress."),art:l=>SV(MID('Strength recovery',15,7.4)+`<path d="M20 22V68H150" style="stroke:#fff;stroke-width:1;fill:none"/>`+TX('Hours after exercise',150,75,4.2,'#fff','end',600)+CUR('M22 62C44 60 48 30 84 28H148',150,GR,1.4,3.2,2.2)+CUR('M22 62C62 61 84 44 148 40',140,CO,3.2,5,2.2)+LB('Lower stress',118,25,GR,2.8,5,'middle')+LB('Higher stress',120,52,CO,4.6,5,'middle')+LB('31 students',26,30,'#fff',1,4.8)+TX('Schematic',22,75,4,'rgba(255,255,255,.7)','start',600))},
+ {dur:2.6,cap:L2("وماذا عن الكورتيزول والوزن؟","And what about cortisol and weight?"),art:l=>IM('hf-p8/6desk')+SV(LB('Cortisol',4,34,OR,.5,11)+LB('and weight?',4,46,'#fff',1.1,7.4))},
+ {dur:2.9,cap:L2("العلاقة أضعف مما يقال.","The link is weaker than people say."),art:l=>IM('hf-p8/6desk')+SV(LB('Weaker than',4,34,OR,.6,7.4)+LB('people say',4,45,'#fff',1.4,7.4))},
+ {dur:6.3,cap:L2("في تحليل لدراسات طويلة، كان أثر الضغط على زيادة الدهون صغيرًا جدًا.","In an analysis of long-term studies, the effect of stress on fat gain was very small."),art:l=>SV(MID('Stress and fat gain',20,8)+[['Very small',20],['Small',60],['Moderate',100],['Large',140]].map(([t,x],i)=>`<rect x="${x-18.5}" y="36" width="37" height="14" rx="3" style="fill:${i==0?OR:'#fff'};fill-opacity:${i==0?.4:.08};stroke:${i==0?OR:'rgba(255,255,255,.4)'};stroke-width:.8"/>`+TX(t,x,45,5.4,i==0?'#fff':'rgba(255,255,255,.55)','middle',800)).join('')+LB('Long-term studies',80,67,'#fff',1.2,6.4,'middle'))},
+ {dur:5.2,cap:L2("فلا تقل للمتدرب: الكورتيزول هو الذي يمنعك من فقدان الوزن.","So do not tell your client: cortisol is what stops you from losing weight."),art:l=>IM('hf-p1/5talk')+SV(NO(8,29,.6,1.1)+LB('“Cortisol',4,45,OR,1.9,8.4)+LB('stops you from',4,56,'#fff',2.5,6.6)+LB('losing weight”',4,66,'#fff',3.2,6.6))},
+ {dur:7.0,cap:L2("الحركة من أفضل الأدوات. فهي تخفف أعراض القلق والضيق النفسي بدرجة متوسطة.","Movement is one of the best tools. It reduces symptoms of anxiety and distress by a moderate amount."),art:l=>VD('hf-p5/1walkers')+SV(LB('Movement',4,28,GR,.1,10.4)+LB('Less',4,43,'#fff',2.8,7)+CS(53,['Anxiety',BL,3.6,5.2],['Distress',CO,4.3,5.2]))},
+ {dur:3.1,cap:L2("وتحسن جودة النوم أيضًا.","And it also improves sleep quality."),art:l=>IM(BED)+SV(LB('Better',4,40,'#fff',.6,9)+LB('sleep',4,54,BL,1.1,14))},
+ {dur:4.3,cap:L2("هل السبب هو الإندورفين؟ الصورة أعقد.","Is the reason endorphins? The picture is more complex."),art:l=>SV(LB('Endorphins?',80,40,YE,.5,15,'middle')+LB('It is more complex',80,60,'#fff',2,8,'middle'))},
+ {dur:7.1,cap:L2("في تجربة على العدائين، بقي تحسن المزاج حتى بعد منع تأثيره.","In an experiment on runners, the improvement in mood remained, even after the effect of endorphins was blocked."),art:l=>SV(MID('Experiment on runners',18,7.4)+BOX(10,28,66,40,CO,3.6,TX('Endorphins',43,45,7.4,'#fff','middle',800)+TX('blocked',43,57,7.4,CO,'middle',800))+BOX(84,28,66,40,GR,1.6,TX('Better mood',117,45,7.4,'#fff','middle',800)+TX('still there',117,57,7.4,GR,'middle',800)))},
+ {dur:6.0,cap:L2("التأمل قد يساعد بعض الناس، وأثره على القلق متوسط الدليل.","Meditation may help some people, and there is moderate evidence for its effect on anxiety."),art:l=>VD('hf-p2/5mind')+SV(LB('Meditation',4,34,LI,.1,9.6)+LB('may help some',4,46,'#fff',.7,6.6)+CH('Moderate evidence',4,62,BL,2.7,5.2))},
+ {dur:5.8,cap:L2("وأضف الأساسيات: نوم منتظم، وطعام متوازن، وشخص يثق به.","And add the basics: regular sleep, balanced food, and someone they trust."),art:l=>SV(MID('The basics',13,6.8)+PIC('z1',BED,6,28,'Regular sleep',BL,1.3)+PIC('z2','pp-p2/food',57,28,'Balanced food',GR,2.5)+PIC('z3',FRI,108,27,'Someone to trust',CO,3.8,46))},
+ {dur:4.3,cap:L2("المتدرب نام أربع ساعات، ولديه اجتماع صعب.","The client slept for four hours, and has a difficult meeting."),art:l=>IM(NIG)+SV(LB('4 hours',4,38,CO,.7,12)+LB('of sleep',4,49,'#fff',.9,7.4)+LB('A hard meeting',4,65,YE,2.4,6.8))},
+ {dur:5.7,cap:L2("لا تلغِ الجلسة تلقائيًا، ولا تصر على الخطة كما هي.","Do not cancel the session automatically, and do not insist on the plan as it is."),art:l=>IM(NIG)+SV(NO(8,38,.3,1)+LB('Cancel at once',15,40.4,'#fff',.5,6.4)+NO(8,56,2.9,1)+LB('Force the plan',15,58.4,'#fff',3.1,6.4))},
+ {dur:4.2,cap:L2("اسأله: من صفر إلى عشرة، كيف طاقتك اليوم؟","Ask: from zero to ten, how is your energy today?"),art:l=>SV(MID('Your energy today?',26,9)+RUL(0,3,1.8,50,GR))},
+ {dur:4.8,cap:L2("إذا كانت منخفضة، قلل الأوزان أو المجموعات، وزد الراحة.","If it is low, reduce the weights or the sets, and add more rest."),art:l=>SV(MID('Low energy: adjust',16,7.4)+SLD('Weights',32,.75,.4,.9,OR)+SLD('Sets',49,.75,.45,1.6,YE)+SLD('Rest',66,.35,.75,2.9,GR))},
+ {dur:3.3,cap:L2("أو اختر مشيًا وتمارين سهلة.","Or choose a walk and some easy exercises."),art:l=>VD('hf-p8/9walk')+SV(LB('A walk',4,40,GR,.3,11)+LB('+ easy exercises',4,54,'#fff',1.1,6.4))},
+ {dur:3.9,cap:L2("جلسة أخف أفضل من جلسة لا تحدث.","A lighter session is better than a session that does not happen."),art:l=>VD(LIG)+SV(LB('Lighter',4,38,GR,.1,11)+LB('is better than',4,50,'#fff',1,6.6)+LB('nothing',4,64,CO,2.2,11))},
+ {dur:5.6,cap:L2("وانتبه لنفسك أيضًا. المدرب المرهق يصعب عليه أن يدعم غيره.","And look after yourself too. An exhausted coach finds it hard to support others."),art:l=>IM('pp-p7/tired')+SV(LB('Look after',4,42,'#fff',.1,9)+LB('yourself too',4,55,LI,.8,9.4))},
+],
+quiz:[
+{q:L2("متى يصبح الضغط النفسي مشكلة؟","When does stress become a problem?"),o:[L2("عندما يظهر قبل سباق","When it appears before a race"),L2("عندما ينتهي بسرعة","When it ends quickly"),L2("دائمًا، حتى لو كان قصيرًا","Always, even if it is short"),L2("عندما يستمر أسابيع دون راحة","When it goes on for weeks without rest")],a:3,w:L2("الضغط القصير استجابة طبيعية، ثم يعود الجسم إلى الهدوء.","Short stress is a natural response, and then the body returns to calm.")},
+{q:L2("أي مما يلي علامة سلوكية؟","Which of these is a sign in behavior?"),o:[L2("تفويت الجلسات","Missing sessions"),L2("الصداع","A headache"),L2("القلق","Worry"),L2("ألم المعدة","Stomach pain")],a:0,w:L2("الصداع وألم المعدة علامات جسدية، والقلق علامة عاطفية.","Headaches and stomach pain are physical signs, and worry is an emotional sign.")},
+{q:L2("لاحظت أن متدربًا متعب وعصبي منذ أسبوعين. ماذا تفعل أولًا؟","You notice that a client has been tired and irritable for two weeks. What do you do first?"),o:[L2("تخبره أن لديه اكتئابًا","Tell them they have depression"),L2("تزيد شدة التمرين","Raise the training intensity"),L2("تسأله بهدوء كيف حاله","Ask them calmly how they are"),L2("تتجاهل الأمر","Ignore it")],a:2,w:L2("أنت تلاحظ وتسأل، وقد يكون للعلامة سبب طبي يحتاج إلى مختص.","You notice and ask, and the sign may have a medical cause that needs a specialist.")},
+{q:L2("ماذا وجدت الدراسة على 31 طالبًا؟","What did the study of 31 students find?"),o:[L2("الضغط زاد القوة فورًا","Stress raised strength at once"),L2("عادت القوة ببطء أكبر مع الضغط الأعلى","Strength recovered more slowly with higher stress"),L2("لم يؤثر النوم على أي شيء","Sleep affected nothing"),L2("كل الطلاب توقفوا عن التمرين","All the students stopped exercising")],a:1,w:L2("الدراسة صغيرة، لكنها تذكرنا بأن نراعي ضغط المتدرب عند تخطيط الراحة.","The study is small, but it reminds us to consider a client’s stress when planning recovery.")},
+{q:L2("ما الجملة الأدق عن الكورتيزول والوزن؟","Which sentence about cortisol and weight is more accurate?"),o:[L2("الكورتيزول يمنع فقدان الوزن دائمًا","Cortisol always stops weight loss"),L2("لا علاقة بين الضغط والصحة","Stress has nothing to do with health"),L2("الحل هو مكملات غذائية","The answer is supplements"),L2("أثر الضغط على زيادة الدهون كان صغيرًا جدًا في الدراسات الطويلة","The effect of stress on fat gain was very small in long-term studies")],a:3,w:L2("لا تعطِ المتدرب سببًا واحدًا بسيطًا لموضوع معقد.","Do not give a client one simple cause for a complex topic.")},
+{q:L2("ماذا تقول الأدلة عن الحركة والصحة النفسية؟","What does the evidence say about movement and mental health?"),o:[L2("تقلل أعراض القلق والضيق بدرجة متوسطة","It reduces symptoms of anxiety and distress by a moderate amount"),L2("تعالج كل الأمراض النفسية","It cures every mental illness"),L2("لا تفيد إلا الرياضيين","It helps only athletes"),L2("تزيد القلق دائمًا","It always raises anxiety")],a:0,w:L2("الحركة أداة مفيدة، لكنها لا تحل محل العلاج عند الحاجة إليه.","Movement is a useful tool, but it does not replace treatment when treatment is needed.")},
+{q:L2("طاقة المتدرب اليوم ثلاثة من عشرة. ما التعديل المناسب؟","The client’s energy today is three out of ten. Which change fits?"),o:[L2("إضافة تمارين أصعب","Adding harder exercises"),L2("إلغاء الاشتراك","Canceling the membership"),L2("أوزان أو مجموعات أقل، وراحة أكثر","Lighter weights or fewer sets, and more rest"),L2("الجلسة نفسها دون أي سؤال","The same session with no questions")],a:2,w:L2("الجلسة الأخف تحافظ على الاستمرار وتراعي حالة المتدرب.","A lighter session keeps the routine going and respects how the client feels.")},
+{q:L2("ماذا حدث عندما مُنع تأثير الإندورفين عند العدّائين؟","What happened when the effect of endorphins was blocked in runners?"),o:[L2("اختفى تحسن المزاج تمامًا","The better mood disappeared completely"),L2("بقي تحسن المزاج","The better mood remained"),L2("توقف العدّاؤون عن الجري","The runners stopped running"),L2("زاد الألم فقط","Only pain increased")],a:1,w:L2("لذلك لا نقول إن الإندورفين هو السبب الوحيد لتحسن المزاج.","So we do not say that endorphins are the only reason for a better mood.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("ضغط حاد","Acute stress"),c:0},{t:L2("ضغط مزمن","Chronic stress"),c:1},{t:L2("علامة جسدية","Physical sign"),c:2},{t:L2("علامة عاطفية","Emotional sign"),c:3},{t:L2("الجاهزية اليومية","Daily readiness"),c:4}],right:[L2("توتر قبل سباق، ثم هدوء","Tension before a race, then calm"),L2("ضغط يستمر أسابيع دون راحة","Pressure that lasts for weeks without rest"),L2("صداع","A headache"),L2("عصبية","Irritability"),L2("«من صفر إلى عشرة، كيف طاقتك اليوم؟»","“From zero to ten, how is your energy today?”")],order:[3, 0, 4, 2, 1],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("الضغط الحاد","Acute stress"),b:L2("ضغط قصير ينتهي ويعود بعده الجسم إلى الهدوء.","Short stress that ends, after which the body returns to calm.")},{f:L2("الضغط المزمن","Chronic stress"),b:L2("ضغط يستمر أسابيع أو أكثر دون راحة كافية.","Stress that goes on for weeks or longer without enough rest.")},{f:L2("ما المجموعات الثلاث للعلامات؟","What are the three groups of signs?"),b:L2("جسدية، وعاطفية، وسلوكية.","Physical, emotional, and behavioral.")},{f:L2("دور المدرب مع الضغط","The coach’s role with stress"),b:L2("يلاحظ ويسأل ويعدّل الجلسة، ولا يشخّص.","Notices, asks, and adjusts the session, but does not diagnose.")},{f:L2("تعديل الحمل","Load adjustment"),b:L2("أوزان أو مجموعات أقل، وراحة أكثر، في يوم طاقته منخفضة.","Lighter weights or fewer sets, and more rest, on a low-energy day.")},{f:L2("الجاهزية اليومية","Daily readiness"),b:L2("النوم والطاقة والضغط قبل الجلسة، من صفر إلى عشرة.","Sleep, energy, and stress before the session, from zero to ten.")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>
