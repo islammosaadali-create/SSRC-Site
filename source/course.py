@@ -29,6 +29,8 @@ COURSE = {
     "outcomes": [
         "Work within a trainer's scope of practice, refer when needed, and prepare the safety and paperwork before the first session",
         "Choose a business model, set prices, manage your client numbers and market your service honestly",
+        "Tell health, wellness, physical activity, exercise and fitness apart, and explain the current activity guidelines to a client",
+        "Choose the health-related and skill-related fitness components that serve a client's goal, and turn their barriers into a specific plan",
         "Use anatomy and kinesiology to understand, select and coach exercises",
         "Describe body positions precisely with the anatomical position as the reference",
         "Analyse any exercise by its plane of motion and axis of rotation",
@@ -46,6 +48,16 @@ COURSE = {
             L("pp-l6", page="pft/pp-p6.html", minutes=10, title="Quality and ethics"),
             L("pp-l7", page="pft/pp-p7.html", minutes=10, title="Managing clients and pricing"),
             L("pp-l8", page="pft/pp-p8.html", minutes=10, title="Marketing and building your business"),
+        ]},
+        {"title": "Health and fitness concepts", "lessons": [
+            L("hf-l1", page="pft/hf-p1.html", minutes=10, title="Key concepts"),
+            L("hf-l2", page="pft/hf-p2.html", minutes=10, title="Understanding health"),
+            L("hf-l3", page="pft/hf-p3.html", minutes=10, title="Understanding wellness"),
+            L("hf-l4", page="pft/hf-p4.html", minutes=10, title="Benefits of physical activity"),
+            L("hf-l5", page="pft/hf-p5.html", minutes=10, title="Physical activity guidelines"),
+            L("hf-l6", page="pft/hf-p6.html", minutes=10, title="Health-related fitness components"),
+            L("hf-l7", page="pft/hf-p7.html", minutes=10, title="Skill-related fitness components"),
+            L("hf-l8", page="pft/hf-p8.html", minutes=10, title="From concept to plan: barriers and motivation"),
         ]},
         {"title": "Anatomy and kinesiology", "lessons": [
             L("pft-l1", page="pft/m3-p1.html", minutes=7, title="Introduction to anatomy and kinesiology"),
