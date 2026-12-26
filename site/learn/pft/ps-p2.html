@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motivation Tools for Trainers | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · الجوانب النفسية والاجتماعية للصحة واللياقة · الدرس 2</span><span class="en">Professional Fitness Trainer · Psychosocial Aspects of Health and Fitness · Lesson 2</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">أدوات التحفيز للمدرب</span><span class="en">Motivation Tools for Trainers</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">أدوات التحفيز للمدرب</span><span class="en">Motivation Tools for Trainers</span></h2>
+    <p class="sn-lead"><span class="ar">القميص والشهادة أدوات بسيطة، لكن الكلمة المناسبة قد تكون أقوى منها. في هذا الدرس تتعلم متى تساعد المكافآت، وكيف تعطي ملاحظة مفيدة، وكيف تستخدم حديث النفس (Self-talk) والتصور العقلي (Imagery).</span><span class="en">A T-shirt and a certificate are simple tools, but the right words may do more. In this lesson you learn when rewards help, how to give useful feedback, and how to use self-talk and imagery.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">المكافآت: متى تساعد؟</span><span class="en">Rewards: when do they help?</span></h3></div>
+<p style="margin:14px 0"><span class="ar">الحوافز المالية زادت الخطوات اليومية بنحو <b>600 خطوة</b> أثناء البرنامج. لكن المكافأة المادية المتوقعة قد <b>تقلل الاهتمام بالنشاط نفسه</b>، أما التعليق الإيجابي الصادق فزاد هذا الاهتمام.</span><span class="en">Financial incentives raised daily steps by about <b>600 steps</b> during the program. But an expected, tangible reward may <b>reduce interest in the activity itself</b>, while honest, positive feedback increased that interest.</span></p>
+<figure class="sn-fig"><img src="media/ps-p2/shirt.jpg" alt="" loading="lazy"><figcaption><span class="ar">قميص يحتفل بما أنجزه المتدرب</span><span class="en">A shirt that celebrates what the client achieved</span></figcaption></figure>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">نوع التشجيع</span><span class="en">Type of encouragement</span></th><th><span class="ar">كيف تستخدمه</span><span class="en">How to use it</span></th></tr></thead><tbody><tr><th><span class="ar">مكافأة رمزية (Symbolic Reward)</span><span class="en">Symbolic reward</span></th><td><span class="ar">احتفل بها بإنجاز حدث فعلًا، مثل 50 جلسة</span><span class="en">Celebrate something already achieved, such as 50 sessions</span></td></tr><tr><th><span class="ar">جائزة مقابل الحضور</span><span class="en">A prize for showing up</span></th><td><span class="ar">لا تعتمد عليها وحدها، فقد يقل الاهتمام بالنشاط</span><span class="en">Do not rely on it alone, because interest in the activity may drop</span></td></tr><tr><th><span class="ar">تعليق إيجابي (Positive Feedback)</span><span class="en">Positive feedback</span></th><td><span class="ar">صادق، ومحدد، ومرتبط بما فعله المتدرب</span><span class="en">Honest, specific, and linked to what the client did</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar"><b>حدود الدليل:</b> المراجعة التي قارنت المكافآت بالتعليق الإيجابي شملت أطفالًا وطلاب جامعة، ولم تكن خاصة بالتمرين.</span><span class="en"><b>Limits of the evidence:</b> the review that compared rewards and feedback included children and college students, and it was not specific to exercise.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">ملاحظة مفيدة</span><span class="en">Feedback that helps</span></h3></div>
+<p style="margin:14px 0"><span class="ar">قل ما تغير بالضبط، وقارن المتدرب <b>بنفسه</b>. تابع أكثر من مؤشر، ولا تجعل الوزن هو المقياس الوحيد، لأن التركيز عليه قد يضر من لديه خطر اضطراب الأكل.</span><span class="en">Say exactly what changed, and compare the client <b>with themselves</b>. Track more than one sign, and do not make weight the only measure, because focusing on it may harm someone at risk of an eating disorder.</span></p>
+<svg class="sn-svg" viewBox="0 0 640 210" role="img" style="color:var(--ink)"><g fill="none" stroke="currentColor" stroke-opacity=".25" stroke-width="2"><path d="M190 30V160"/></g><rect x="190" y="42" width="260" height="38" rx="8" fill="#4da3ff"/><rect x="190" y="102" width="390" height="38" rx="8" fill="#1f9d5b"/><text class="ar" x="98" y="68" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">الشهر الماضي</text><text class="en" x="98" y="68" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">Last month</text><text class="fr" x="98" y="68" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">Le mois dernier</text><text class="es" x="98" y="68" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">El mes pasado</text><text class="de" x="98" y="68" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">Letzten Monat</text><text class="ar" x="98" y="128" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">اليوم</text><text class="en" x="98" y="128" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">Today</text><text class="fr" x="98" y="128" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">Aujourd’hui</text><text class="es" x="98" y="128" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">Hoy</text><text class="de" x="98" y="128" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">Heute</text><text class="ar" x="425" y="68" text-anchor="middle" style="font-size:20px;font-weight:800;fill:#0a1a7a">8</text><text class="en" x="425" y="68" text-anchor="middle" style="font-size:20px;font-weight:800;fill:#0a1a7a">8</text><text class="fr" x="425" y="68" text-anchor="middle" style="font-size:20px;font-weight:800;fill:#0a1a7a">8</text><text class="es" x="425" y="68" text-anchor="middle" style="font-size:20px;font-weight:800;fill:#0a1a7a">8</text><text class="de" x="425" y="68" text-anchor="middle" style="font-size:20px;font-weight:800;fill:#0a1a7a">8</text><text class="ar" x="552" y="128" text-anchor="middle" style="font-size:20px;font-weight:800;fill:#fff">12</text><text class="en" x="552" y="128" text-anchor="middle" style="font-size:20px;font-weight:800;fill:#fff">12</text><text class="fr" x="552" y="128" text-anchor="middle" style="font-size:20px;font-weight:800;fill:#fff">12</text><text class="es" x="552" y="128" text-anchor="middle" style="font-size:20px;font-weight:800;fill:#fff">12</text><text class="de" x="552" y="128" text-anchor="middle" style="font-size:20px;font-weight:800;fill:#fff">12</text><text class="ar" x="320" y="190" text-anchor="middle" style="font-size:17px;font-weight:700;fill:currentColor">عدد التكرارات للشخص نفسه</text><text class="en" x="320" y="190" text-anchor="middle" style="font-size:17px;font-weight:700;fill:currentColor">Repetitions by the same person</text><text class="fr" x="320" y="190" text-anchor="middle" style="font-size:17px;font-weight:700;fill:currentColor">Répétitions de la même personne</text><text class="es" x="320" y="190" text-anchor="middle" style="font-size:17px;font-weight:700;fill:currentColor">Repeticiones de la misma persona</text><text class="de" x="320" y="190" text-anchor="middle" style="font-size:17px;font-weight:700;fill:currentColor">Wiederholungen derselben Person</text></svg>
+<ul class="sn-list"><li><span class="d g">✓</span><div><b><span class="ar">قل</span><span class="en">Say</span></b><small><span class="ar">«الشهر الماضي عملت ثمانية تكرارات، واليوم اثني عشر»</span><span class="en">“Last month you did eight repetitions, and today you did twelve”</span></small></div></li><li><span class="d o">✕</span><div><b><span class="ar">لا تكتفِ بـ</span><span class="en">Do not stop at</span></b><small><span class="ar">«أحسنت» وحدها</span><span class="en">“Well done” on its own</span></small></div></li><li><span class="d g">✓</span><div><b><span class="ar">تابع</span><span class="en">Track</span></b><small><span class="ar">القوة والنوم والطاقة، وليس الوزن فقط</span><span class="en">Strength, sleep, and energy, not only weight</span></small></div></li><li><span class="d b">?</span><div><b><span class="ar">استأذن</span><span class="en">Ask first</span></b><small><span class="ar">صور «قبل وبعد» قرار المتدرب وحده</span><span class="en">Before and after photos are the client’s decision</span></small></div></li></ul>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">حديث النفس</span><span class="en">Using self-talk</span></h3></div>
+<p style="margin:14px 0"><span class="ar">ما يقوله الشخص لنفسه حسّن الأداء الرياضي <b>بدرجة متوسطة</b> في تحليل واحد جمع دراسات كثيرة. اختر النوع حسب المهمة.</span><span class="en">What a person says to themselves improved sports performance by a <b>moderate amount</b> in an analysis that combined many studies. Choose the type to fit the task.</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">نوع الحديث</span><span class="en">Self-talk type</span></th><th><span class="ar">مثال</span><span class="en">Example</span></th><th><span class="ar">متى يناسب</span><span class="en">When it fits</span></th></tr></thead><tbody><tr><th><span class="ar">تعليمي (Instructional)</span><span class="en">Instructional</span></th><td><span class="ar">«ادفع الأرض»</span><span class="en">“Push the floor”</span></td><td><span class="ar">المهارات الدقيقة</span><span class="en">Precise skills</span></td></tr><tr><th><span class="ar">تحفيزي (Motivational)</span><span class="en">Motivational</span></th><td><span class="ar">«أستطيع، تكرار واحد فقط»</span><span class="en">“I can do this, just one more rep”</span></td><td><span class="ar">عندما يحتاج إلى دفعة وثقة</span><span class="en">When they need energy and confidence</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar"><b>انتبه:</b> العبارات العامة مثل «أنا شخص رائع» جعلت بعض من لديهم تقدير منخفض للذات يشعرون بسوء أكبر. اختر جملة صغيرة يصدقها المتدرب.</span><span class="en"><b>Be careful:</b> general statements such as “I am a lovable person” made some people with low self-esteem feel worse. Choose a small sentence that the client believes.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">تخيّل العائق أيضًا، واجعل التمرين ممتعًا</span><span class="en">Imagine the obstacle too, and make exercise enjoyable</span></h3></div>
+<p style="margin:14px 0"><span class="ar">تخيل النجاح وحده لا يكفي. طريقة تخيل الهدف والعائق (Mental contrasting) مع خطة «إذا وفسوف» لها أثر <b>صغير إلى متوسط</b> على تحقيق الأهداف.</span><span class="en">Imagining success alone is not enough. Mental contrasting with an if-then plan has a <b>small to moderate</b> effect on reaching goals.</span></p>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/ps-p2/rain.jpg" alt="" loading="lazy"><figcaption><span class="ar">تخيل المطر، وجهّز خطة بديلة</span><span class="en">Imagine the rain, and prepare another plan</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d g">1</span><div><b><span class="ar">الهدف</span><span class="en">The goal</span></b><small><span class="ar">أريد أن أمشي مساءً</span><span class="en">I want to walk in the evening</span></small></div></li><li><span class="d o">2</span><div><b><span class="ar">العائق</span><span class="en">The obstacle</span></b><small><span class="ar">قد تمطر</span><span class="en">It may rain</span></small></div></li><li><span class="d b">3</span><div><b><span class="ar">الخطة</span><span class="en">The plan</span></b><small><span class="ar">إذا أمطرت، فسوف أتمرن في البيت</span><span class="en">If it rains, I will exercise at home</span></small></div></li></ul>
+    </div>
+<p style="margin:14px 0"><span class="ar">لزيادة المتعة، غيّر المكان، أو أضف جلسة جماعية، أو دع المتدرب يختار الموسيقى. التنويع مفيد، لكن <b>حافظ على التمارين الأساسية</b> حتى يظهر التقدم.</span><span class="en">For more enjoyment, change the place, add a group session, or let the client choose the music. Variety is useful, but <b>keep the main exercises</b> until progress appears.</span></p>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>نصيحة للمدرب:</b> بعد كل جلسة، قل للمتدرب ملاحظة واحدة محددة عن شيء تحسن، واكتبها في سجله. بعد شهر سيكون لديكما قائمة حقيقية بالتقدم.</span><span class="en"><b>Coach tip:</b> after every session, tell the client one specific thing that improved, and write it in their record. After a month, you will both have a real list of progress.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><rect x="46" y="12" width="108" height="122" rx="10" fill="none" stroke="currentColor" stroke-width="6"/><g stroke="currentColor" stroke-opacity=".35" stroke-width="5" stroke-linecap="round"><path d="M92 44H134M92 73H134M92 102H134"/></g><g fill="none" stroke="#1f9d5b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M62 43L69 50L81 36M62 72L69 79L81 65M62 101L69 108L81 94"/></g><text class="ar" x="100" y="157" text-anchor="middle" style="font-size:12.0px;font-weight:700;fill:currentColor">ملاحظة واحدة بعد كل جلسة</text><text class="en" x="100" y="157" text-anchor="middle" style="font-size:12.0px;font-weight:700;fill:currentColor">One note after every session</text><text class="fr" x="100" y="157" text-anchor="middle" style="font-size:12.0px;font-weight:700;fill:currentColor">Une note après chaque séance</text><text class="es" x="100" y="157" text-anchor="middle" style="font-size:12.0px;font-weight:700;fill:currentColor">Una nota después de cada sesión</text><text class="de" x="100" y="157" text-anchor="middle" style="font-size:12.0px;font-weight:700;fill:currentColor">Eine Notiz nach jeder Einheit</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>استخدم المكافأة للاحتفال بإنجاز، وليس ثمنًا للحضور.</li><li>الملاحظة المفيدة محددة، وصادقة، وتقارن المتدرب بنفسه.</li><li>حديث النفس التعليمي يناسب المهارات الدقيقة، والجملة يجب أن يصدقها المتدرب.</li><li>تخيل العائق مع النجاح، ونوّع دون أن تغير التمارين الأساسية بسرعة.</li></ul>
+      <ul class="en"><li>Use a reward to celebrate an achievement, not as a price for showing up.</li><li>Useful feedback is specific and honest, and it compares the client with themselves.</li><li>Instructional self-talk suits precise skills, and the client has to believe the sentence.</li><li>Imagine the obstacle as well as the success, and add variety without changing the main exercises too soon.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">اكتب ثلاث ملاحظات محددة لثلاثة أشخاص تعرفهم أو تدربهم، وقارن كل شخص بنفسه. ثم اكتب لكل واحد جملة قصيرة يقولها قبل تكرار صعب، وحدد نوعها: تعليمية أو تحفيزية.</span><span class="en">Write three specific pieces of feedback for three people you know or train, comparing each person with themselves. Then write a short sentence that each one can say before a hard repetition, and name its type: instructional or motivational.</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Mitchell MS, et al. Financial incentives for physical activity in adults: systematic review and meta-analysis. Br J Sports Med. 2020;54(21):1259-68. <a href="https://doi.org/10.1136/bjsports-2019-100633">doi.org/10.1136/bjsports-2019-100633</a></li>
+      <li>Deci EL, et al. A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation. Psychol Bull. 1999;125(6):627-68. <a href="https://doi.org/10.1037/0033-2909.125.6.627">doi.org/10.1037/0033-2909.125.6.627</a></li>
+      <li>National Eating Disorders Collaboration (Australia). Sports and Fitness Professionals. <a href="https://nedc.com.au/eating-disorders/early-intervention/sports-and-fitness-professionals">nedc.com.au/eating-disorders/early-intervention/sports-and-fitness-professionals</a></li>
+      <li>Hatzigeorgiadis A, et al. Self-talk and sports performance: a meta-analysis. Perspect Psychol Sci. 2011;6(4):348-56. <a href="https://doi.org/10.1177/1745691611413136">doi.org/10.1177/1745691611413136</a></li>
+      <li>Wood JV, et al. Positive self-statements: power for some, peril for others. Psychol Sci. 2009;20(7):860-6. <a href="https://doi.org/10.1111/j.1467-9280.2009.02370.x">doi.org/10.1111/j.1467-9280.2009.02370.x</a></li>
+      <li>A meta-analysis of the effects of mental contrasting with implementation intentions on goal attainment. Front Psychol. 2021;12:565202. <a href="https://doi.org/10.3389/fpsyg.2021.565202">doi.org/10.3389/fpsyg.2021.565202</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="ps-p1.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="ps-p3.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي ←</span><span class="en">Next lesson →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-ps-p2.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c};paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-shift}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+const Z='ps-p2/',SHI=Z+'shirt',LIF=Z+'lift',RAI=Z+'rain',EYE=Z+'eyes',OUT=Z+'outdoor',MUS=Z+'music',PRO='ps-p1/12progress',GRP='ps-p1/13group',HI5='hf-p8/4highfive',LIS='pp-p2/listen',DOU='ps-p3/doubt';
+/* balance: l and r = [word, colour]; kf = [[second, angle]...], a positive angle lowers the right side */
+const SCL=(l,r,kf)=>{const s=a=>46*Math.sin(a*Math.PI/180),at=(g,o)=>kf.map(([t,a])=>`${t}:${(o+g*s(a)).toFixed(1)}`).join(' ');
+return `<path d="M80 34V70M66 71H94" style="stroke:#fff;stroke-width:2;stroke-linecap:round"/><g data-r="80,34|${kf.map(([t,a])=>t+':'+a).join(' ')}"><path d="M34 34H126" style="stroke:#fff;stroke-width:2.4;stroke-linecap:round"/></g><circle cx="80" cy="34" r="2.6" style="fill:${LI}"/>`+[[l,34,-1],[r,126,1]].map(([[t,c],x,g])=>`<rect x="${x-24}" width="48" height="14" rx="3" data-at="y|${at(g,38)}" style="fill:${c};fill-opacity:.3;stroke:${c};stroke-width:.9"/><text x="${x}" text-anchor="middle" data-at="y|${at(g,47.2)}" style="font:800 6px Archivo,sans-serif;fill:#fff">${t}</text>`).join('')};
+window.LESSON={
+id:'ps-p2',
+scenes:[
+ {dur:7.0,cap:L2("قميص بعد خمسين جلسة. شهادة. جلسة مجانية. هل تنجح المكافآت؟","A T-shirt after fifty sessions. A certificate. A free session. Do rewards work?"),art:l=>IM(SHI)+SV(LB('Rewards',4,20,OR,.1,10)+CS(32,['50-session shirt',OR,.6,5.4],['Certificate',YE,2.3,5.4],['Free session',GR,3.6,5.4])+LB('Do they work?',4,74,'#fff',5.1,7))},
+ {dur:7.0,cap:L2("في مراجعة لدراسات الحوافز المالية، زادت الخطوات اليومية نحو ستمئة خطوة أثناء البرنامج.","In a review of studies on financial incentives, daily steps went up by about six hundred during the program."),art:l=>VD('hf-p5/1walkers')+SV(LB('Financial incentives',4,24,OR,1.2,5.6)+LB('+ 600',4,46,LI,3.7,17)+LB('steps a day',4,58,'#fff',3,7)+LB('during the program',4,68,YE,5.2,5.2))},
+ {dur:6.6,cap:L2("لكن مراجعة أخرى وجدت أن المكافآت المادية المتوقعة قد تقلل الاهتمام بالنشاط نفسه.","But another review found that expected, tangible rewards can reduce interest in the activity itself."),art:l=>SV(MID('Rewards and interest',16,7)+SCL(['Prize',OR],['Interest',GR],[[0,8],[2.4,8],[4.4,-9]])+LB('Expected, tangible',34,74,OR,2,4.8,'middle')+LB('may go down',126,74,GR,3.8,4.8,'middle'))},
+ {dur:3.8,cap:L2("أما التعليق الإيجابي الصادق، فزاد هذا الاهتمام.","Honest, positive feedback increased that interest."),art:l=>IM(HI5)+SV(LB('Honest, positive',4,38,'#fff',.1,7)+LB('feedback',4,51,YE,1,12)+LB('more interest',4,64,GR,1.9,7))},
+ {dur:6.7,cap:L2("إذن استخدم المكافأة كاحتفال رمزي بما أنجزه، وليس كثمن للحضور.","So use a reward as a symbolic celebration of what they achieved, and not as a price for showing up."),art:l=>IM(SHI)+SV(TK(40,6.6,[1,'A celebration',1.6],[0,'A price',4.4])+LB('for showing up',15,64,'#fff',5,5.4))},
+ {dur:4.9,cap:L2("المتدرب لا يرى تقدمه دائمًا. أنت تساعده على رؤيته.","Clients do not always see their own progress. You help them see it."),art:l=>IM(PRO)+SV(LB('Progress',4,38,YE,1.4,11)+LB('Help them',4,52,'#fff',3,7.6)+LB('see it',4,63,LI,3.5,9))},
+ {dur:2.1,cap:L2("قل شيئًا محددًا.","Say something specific."),art:l=>VD(LIS)+SV(LB('Be',4,40,'#fff',.1,9)+LB('specific',4,55,YE,.5,13))},
+ {dur:2.2,cap:L2("ليس فقط: أحسنت.","Not just: well done."),art:l=>VD(LIS)+SV(LB('Not just',4,36,'#fff',.1,7)+LB('“Well done”',4,50,CO,.6,9))},
+ {dur:5.4,cap:L2("بل: الشهر الماضي نفذت ثمانية تكرارات، واليوم اثني عشر.","But: last month you did eight repetitions, and today you did twelve."),art:l=>SV(MID('Repetitions',18,7)+TX('Last month',12,37,6,'#fff','start',700)+BAR(58,30,80,10,.6667,BL,1.2,.8)+LB('8',116,38,BL,1.8,9)+TX('Today',12,59,6,'#fff','start',700)+BAR(58,52,80,10,1,YE,2.9,.8)+LB('12',142,60,YE,3.6,9))},
+ {dur:3.6,cap:L2("قارنه بنفسه، وليس بغيره.","Compare them with themselves, and not with other people."),art:l=>SV(MID('Compare',18,8)+BOX(10,30,66,40,GR,.3,TX('with themselves',43,46,6,'#fff','middle',800))+OK(43,60,1,1.5)+BOX(84,30,66,40,CO,1.7,TX('with other people',117,46,6,'#fff','middle',800))+NO(117,60,2.1,1.3))},
+ {dur:4.4,cap:L2("وتابع القوة والنوم والطاقة، وليس الوزن وحده.","And track strength, sleep, and energy, not only weight."),art:l=>SV(MID('Not only weight',13,6.6)+PIC('k1',LIF,6,24,'Strength',YE,.5)+PIC('k2','hf-p3/2bed',57,28,'Sleep',BL,1.1)+PIC('k3','hf-p8/9walk',108,18,'Energy',GR,1.7))},
+ {dur:6.0,cap:L2("صور قبل وبعد اختيار للمتدرب. اطلب موافقته، ولا تفرضها.","Before and after photos are the client's choice. Ask for permission, and do not push."),art:l=>IM('pp-p3/photo')+SV(LB('Before / after',4,28,'#fff',.1,6.6)+LB('Their choice',4,40,YE,1.5,8)+TK(56,6.4,[1,'Ask first',3],[0,'Don’t push',4.4]))},
+ {dur:4.0,cap:L2("ماذا تقول لنفسك قبل تكرار صعب؟","What do you say to yourself before a hard repetition?"),art:l=>IM(LIF)+SV(LB('What do you',4,38,'#fff',.1,7)+LB('say to',4,49,LI,.8,9)+LB('yourself?',4,61,LI,1.1,10))},
+ {dur:5.0,cap:L2("هذا هو الحديث الذاتي، ويحسن الأداء الرياضي بدرجة متوسطة.","This is self-talk, and it improves sports performance by a moderate amount."),art:l=>IM(LIF)+SV(LB('Self-talk',4,36,LI,.5,12)+LB('Performance',4,52,'#fff',2,7)+CH('moderate effect',4,67,GR,3.2,5.4))},
+ {dur:5.3,cap:L2("النوع الأول تعليمي: ادفع الأرض، ظهرك ثابت.","The first type is instructional: push the floor, keep your back steady."),art:l=>VD(LIF)+SV(LB('Instructional',4,30,YE,.7,8.4)+CS(48,['“Push the floor”',YE,2.1,5.2],['“Back steady”',YE,3.4,5.2]))},
+ {dur:5.3,cap:L2("والنوع الثاني تحفيزي: أستطيع، تكرار واحد فقط.","The second type is motivational: I can do this, just one more rep."),art:l=>VD('hf-p6/2pushup')+SV(LB('Motivational',4,26,CO,.8,8.4)+CS(42,['“I can do this”',CO,2.2,4.8],['“One more rep”',CO,3.6,4.8]))},
+ {dur:4.3,cap:L2("التعليمي أنسب للمهارات الدقيقة.","Instructional self-talk is a better fit for precise skills."),art:l=>VD('pp-p6/ask')+SV(LB('Precise skills?',4,38,'#fff',2,7)+LB('Use',4,51,'#fff',2.3,7)+LB('instructional',4,62,YE,2.5,8))},
+ {dur:7.8,cap:L2("لكن انتبه. في تجارب على أشخاص تقديرهم لذواتهم منخفض، جعلتهم العبارات الإيجابية العامة أسوأ حالًا.","But be careful. In experiments on people with low self-esteem, general positive statements made them feel worse."),art:l=>IM(DOU)+SV(LB('Be careful',4,28,CO,.1,8)+LB('Low self-esteem',4,43,'#fff',2.6,5.8)+LB('General positive',4,54,YE,4.4,5.8)+LB('statements',4,62,YE,4.8,5.8)+LB('felt worse',4,74,CO,6,7.4))},
+ {dur:3.7,cap:L2("لذلك اختر عبارة صغيرة يصدقها المتدرب.","So choose a small sentence that the client believes."),art:l=>IM(EYE)+SV(LB('A small',4,38,'#fff',.7,8)+LB('sentence',4,49,'#fff',1.1,8)+LB('they believe',4,63,LI,2.1,9))},
+ {dur:3.4,cap:L2("تخيل النجاح وحده لا يكفي.","Imagining success alone is not enough."),art:l=>IM(EYE)+SV(LB('Success alone',4,42,GR,.6,8)+LB('is not enough',4,56,CO,1.7,7.4))},
+ {dur:4.4,cap:L2("تخيل أيضًا العائق، وما ستفعله عندما يظهر.","Imagine the obstacle too, and what you will do when it appears."),art:l=>IM(RAI)+SV(LB('Imagine',4,34,'#fff',.1,8)+LB('the obstacle',4,46,OR,.6,9.6)+LB('and your answer',4,60,GR,2.2,7.4))},
+ {dur:7.2,cap:L2("مثلًا: أريد أن أمشي مساءً. قد تمطر. إذا أمطرت، سأتمرن في البيت.","For example: I want to walk in the evening. It may rain. If it rains, I will exercise at home."),art:l=>SV(MID('One goal, one obstacle, one plan',13,6)+PIC('w1','hf-p1/9walk',6,28,'Evening walk',LI,.8)+PIC('w2',RAI,57,26,'It may rain',OR,3)+PIC('w3','ps-p5/home',108,24,'Exercise at home',GR,5))},
+ {dur:4.2,cap:L2("هذه الطريقة لها أثر صغير إلى متوسط في تحقيق الأهداف.","This method has a small to moderate effect on reaching goals."),art:l=>SV(MID('Effect on reaching goals',22,7)+[['Small',GR,30],['Moderate',GR,80],['Large','#fff',130]].map(([t,c,x],i)=>`<rect x="${x-23}" y="40" width="46" height="13" rx="3" style="fill:${i<2?GR:'#fff'};fill-opacity:${i<2?.3:.08};stroke:${i<2?GR:'rgba(255,255,255,.4)'};stroke-width:.8"/>`+TX(t,x,48.8,6,i<2?'#fff':'rgba(255,255,255,.55)','middle',800)).join('')+F(1.2,`<path d="M8 59V63H102V59" style="fill:none;stroke:${LI};stroke-width:1.4"/>`)+LB('this method',55,73,LI,1.4,6.4,'middle'))},
+ {dur:3.0,cap:L2("ثم اجعل التمرين ممتعًا.","Then make exercise enjoyable."),art:l=>IM(MUS)+SV(LB('Make it',4,42,'#fff',.4,9)+LB('enjoyable',4,56,GR,1,12))},
+ {dur:4.6,cap:L2("غيّر المكان، أو أضف جلسة جماعية، أو دعه يختار الموسيقى.","Change the place, add a group session, or let them choose the music."),art:l=>SV(MID('Small changes',13,6.6)+PIC('v1',OUT,6,28,'New place',GR,.2)+PIC('v2',GRP,57,28,'Group session',YE,1.4)+PIC('v3',MUS,108,28,'Their music',BL,2.9))},
+ {dur:5.4,cap:L2("التنوع مفيد، لكن حافظ على التمارين الأساسية حتى يظهر التقدم.","Variety is useful, but keep the main exercises until progress appears."),art:l=>VD('pp-p7/plan')+SV(LB('Variety',4,34,GR,.1,9)+LB('Keep the',4,50,'#fff',1.9,7)+LB('main exercises',4,60,YE,2.4,7.4)+LB('until you see progress',4,70,'#fff',3.6,5))},
+],
+quiz:[
+{q:L2("ما المقصود بالتعزيز الإيجابي؟","What does positive reinforcement mean?"),o:[L2("تجاهل المتدرب عندما ينجح","Ignoring the client when they succeed"),L2("معاقبة المتدرب عندما يغيب","Punishing the client when they are absent"),L2("تقديم مكافأة بعد السلوك حتى يزيد احتمال تكراره","Giving a reward after a behavior so that it is more likely to happen again"),L2("زيادة شدة التمرين كل يوم","Raising exercise intensity every day")],a:2,w:L2("المكافأة قد تكون كلمة صادقة، وليست هدية فقط.","The reward may be an honest word, and not only a gift.")},
+{q:L2("ماذا قد يحدث مع مكافأة مادية متوقعة؟","What may happen with an expected, tangible reward?"),o:[L2("يقل الاهتمام بالنشاط نفسه","Interest in the activity itself drops"),L2("تتحسن التقنية فورًا","Technique improves at once"),L2("يختفي كل عائق","Every barrier disappears"),L2("يصبح التمرين عادة دائمة","Exercise becomes a permanent habit")],a:0,w:L2("لذلك نستخدمها كاحتفال رمزي بإنجاز، وليس ثمنًا للحضور.","So we use it as a symbolic celebration of an achievement, not as a price for showing up.")},
+{q:L2("أي ملاحظة هي الأفضل؟","Which feedback is the best?"),o:[L2("«أحسنت»","“Well done”"),L2("«أنت أفضل من صديقك»","“You are better than your friend”"),L2("«يجب أن تفقد وزنًا أكثر»","“You must lose more weight”"),L2("«الشهر الماضي عملت 8 تكرارات، واليوم 12»","“Last month you did 8 repetitions, and today 12”")],a:3,w:L2("هذه الملاحظة محددة، وتقارن المتدرب بنفسه.","This feedback is specific, and it compares the client with themselves.")},
+{q:L2("«ادفع الأرض، وثبّت ظهرك». ما نوع هذا الحديث؟","“Push the floor, keep your back steady.” What type of self-talk is this?"),o:[L2("تحفيزي (Motivational)","Motivational"),L2("تعليمي (Instructional)","Instructional"),L2("سلبي","Negative"),L2("خيالي","Imaginary")],a:1,w:L2("الحديث التعليمي يوجه الحركة، وهو أنسب للمهارات الدقيقة.","Instructional self-talk directs the movement, and it is a better fit for precise skills.")},
+{q:L2("متدرب لديه تقدير منخفض للذات. ما أفضل جملة له؟","A client has low self-esteem. What is the best sentence for them?"),o:[L2("«أنا الأفضل في العالم»","“I am the best in the world”"),L2("«لن أفشل أبدًا»","“I will never fail”"),L2("جملة صغيرة يصدقها، مثل «أستطيع أن أكمل هذه المجموعة»","A small sentence they believe, such as “I can finish this set”"),L2("أي جملة إيجابية عامة","Any general positive statement")],a:2,w:L2("العبارات الإيجابية العامة جعلت أشخاصًا لديهم تقدير منخفض للذات يشعرون بسوء أكبر.","General positive statements made people with low self-esteem feel worse.")},
+{q:L2("ماذا تضيف إلى تخيل النجاح؟","What do you add to imagining success?"),o:[L2("لا شيء، فتخيل النجاح يكفي","Nothing, because imagining success is enough"),L2("تخيل نجاح شخص آخر","Imagining another person’s success"),L2("تخيل أسوأ نتيجة ممكنة فقط","Imagining only the worst possible result"),L2("تخيل العائق، وما ستفعله عندما يظهر","Imagining the obstacle, and what you will do when it appears")],a:3,w:L2("مثال: «إذا أمطرت، فسوف أتمرن في البيت».","Example: “If it rains, I will exercise at home.”")},
+{q:L2("كيف تساعد المتدرب على التغلب على الملل؟","How do you help a client overcome boredom?"),o:[L2("أضف تنويعًا وتحديات جديدة، مع الحفاظ على التمارين الأساسية","Add variety and new challenges, and keep the main exercises"),L2("غيّر كل التمارين كل يوم","Change every exercise every day"),L2("كرر الجلسة نفسها لسنة كاملة","Repeat the same session for a full year"),L2("أوقف البرنامج","Stop the program")],a:0,w:L2("التنويع يزيد المتعة، وثبات التمارين الأساسية يسمح لك برؤية التقدم.","Variety adds enjoyment, and stable main exercises let you see progress.")},
+{q:L2("متى تُستخدم صور «قبل وبعد»؟","When are before and after photos used?"),o:[L2("مع كل متدرب دون سؤال","With every client, without asking"),L2("عندما يختارها المتدرب بنفسه بعد أن تستأذنه","When the client chooses them after you ask permission"),L2("كعقوبة لمن يغيب","As a punishment for absence"),L2("بدلًا من كل المؤشرات الأخرى","Instead of all other signs of progress")],a:1,w:L2("القرار للمتدرب، وهناك مؤشرات أخرى مثل القوة والنوم والطاقة.","The decision belongs to the client, and there are other signs such as strength, sleep, and energy.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("مكافأة رمزية","Symbolic reward"),c:0},{t:L2("ملاحظة محددة","Specific feedback"),c:1},{t:L2("حديث تعليمي","Instructional self-talk"),c:2},{t:L2("حديث تحفيزي","Motivational self-talk"),c:3},{t:L2("تخيل الهدف والعائق","Mental contrasting"),c:4}],right:[L2("قميص بعد 50 جلسة","A shirt after 50 sessions"),L2("«زادت تكراراتك من 8 إلى 12»","“Your repetitions went from 8 to 12”"),L2("«ادفع الأرض»","“Push the floor”"),L2("«تكرار واحد فقط»","“Just one more rep”"),L2("أتخيل المشي، وأتخيل المطر أيضًا","I imagine the walk, and I imagine the rain too")],order:[2, 4, 1, 0, 3],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("التعزيز الإيجابي","Positive reinforcement"),b:L2("مكافأة تأتي بعد السلوك وتزيد احتمال تكراره.","A reward that follows a behavior and makes it more likely to happen again.")},{f:L2("الملاحظة المفيدة","Useful feedback"),b:L2("صادقة، ومحددة، وتقارن الشخص بنفسه.","Honest, specific, and compares the person with themselves.")},{f:L2("حديث النفس","Self-talk"),b:L2("ما يقوله الشخص لنفسه قبل الأداء أو أثناءه.","What a person says to themselves before or during performance.")},{f:L2("الحديث التعليمي","Instructional self-talk"),b:L2("كلمات توجه الحركة، وتناسب المهارات الدقيقة.","Words that direct the movement, and suit precise skills.")},{f:L2("الحديث التحفيزي","Motivational self-talk"),b:L2("كلمات تعطي دفعة وثقة، مثل «أستطيع».","Words that give energy and confidence, such as “I can do this.”")},{f:L2("تخيل الهدف والعائق","Mental contrasting"),b:L2("أن تتخيل النجاح، ثم العائق، ثم ما ستفعله.","Imagining success, then the obstacle, then what you will do.")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>

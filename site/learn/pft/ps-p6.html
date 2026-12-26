@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rapport and Communication | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · الجوانب النفسية والاجتماعية للصحة واللياقة · الدرس 6</span><span class="en">Professional Fitness Trainer · Psychosocial Aspects of Health and Fitness · Lesson 6</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">بناء الثقة والتواصل</span><span class="en">Rapport and Communication</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2.5 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2.5 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">بناء الثقة والتواصل</span><span class="en">Rapport and Communication</span></h2>
+    <p class="sn-lead"><span class="ar">المتدرب الجديد لا يسأل أولًا عن شهاداتك، بل يسأل نفسه: هل أرتاح مع هذا الشخص؟ في هذا الدرس تتعلم كيف تبني الثقة، وكيف تسأل وتستمع، وكيف تتعامل مع المقاومة دون جدال.</span><span class="en">A new client does not ask about your certificates first. They ask themselves: am I comfortable with this person? In this lesson you learn how to build trust, how to ask and listen, and how to handle resistance without arguing.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">أول خمس دقائق</span><span class="en">The first five minutes</span></h3></div>
+<p style="margin:14px 0"><span class="ar">العلاقة الجيدة (Rapport) تقوم على <b>الثقة المتبادلة</b>. الناس مختلفون، فليس كل شخص يرتاح مع التواصل البصري المباشر أو مع اللمس أثناء التصحيح.</span><span class="en">A good relationship (rapport) rests on <b>mutual trust</b>. People differ, and not everyone is comfortable with direct eye contact or with touch during correction.</span></p>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/ps-p6/welcome.jpg" alt="" loading="lazy"><figcaption><span class="ar">ترحيب هادئ ووضعية مفتوحة</span><span class="en">A calm welcome and an open posture</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d g">✓</span><div><b><span class="ar">رحّب</span><span class="en">Welcome</span></b><small><span class="ar">نادِه باسمه، واترك هاتفك</span><span class="en">Use their name, and put your phone away</span></small></div></li><li><span class="d b">✓</span><div><b><span class="ar">انتبه لجسدك</span><span class="en">Watch your body language</span></b><small><span class="ar">كن على مستواه، بوضعية مفتوحة وصوت هادئ</span><span class="en">Stay at their level, with an open posture and a calm voice</span></small></div></li><li><span class="d o">?</span><div><b><span class="ar">استأذن قبل اللمس</span><span class="en">Ask before you touch</span></b><small><span class="ar">«هل يناسبك أن أصحح وضع كتفك بيدي؟»</span><span class="en">“Is it okay if I correct your shoulder position with my hand?”</span></small></div></li></ul>
+    </div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">اسأل ثم استمع</span><span class="en">Ask, then listen</span></h3></div>
+<p style="margin:14px 0"><span class="ar">السؤال المغلق تكفيه كلمة واحدة. أما <b>السؤال المفتوح</b> (Open-ended question) فيفتح باب القصة.</span><span class="en">One word is enough to answer a closed question. An <b>open-ended question</b> opens the door to the story.</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">سؤال مغلق</span><span class="en">Closed question</span></th><th><span class="ar">سؤال مفتوح</span><span class="en">Open question</span></th></tr></thead><tbody><tr><th><span class="ar">«هل تمرنت هذا الأسبوع؟»</span><span class="en">“Did you exercise this week?”</span></th><td><span class="ar">«كيف كان أسبوعك مع التمرين؟»</span><span class="en">“How was your week with exercise?”</span></td></tr><tr><th><span class="ar">«هل تنام جيدًا؟»</span><span class="en">“Do you sleep well?”</span></th><td><span class="ar">«كيف يكون نومك عادةً؟»</span><span class="en">“What is your sleep usually like?”</span></td></tr></tbody></table></div>
+<ul class="sn-list"><li><span class="d g">1</span><div><b><span class="ar">استمع</span><span class="en">Listen</span></b><small><span class="ar">دون مقاطعة</span><span class="en">Without interrupting</span></small></div></li><li><span class="d b">2</span><div><b><span class="ar">أعد المعنى</span><span class="en">Say the meaning back</span></b><small><span class="ar">«إذن كنت مرهقًا، لأنك نمت قليلًا جدًا»</span><span class="en">“So you were exhausted, because you slept very little”</span></small></div></li><li><span class="d o">3</span><div><b><span class="ar">لخّص</span><span class="en">Summarize</span></b><small><span class="ar">«اتفقنا على جلستين، وعلى النوم قبل الحادية عشرة»</span><span class="en">“We agreed on two sessions, and on going to sleep before eleven”</span></small></div></li></ul>
+<p style="margin:14px 0"><span class="ar"><b>تقييم بسيط قبل البرنامج:</b> اسأل عن دوافع المتدرب ومعتقداته وعاداته الحالية. الهدف أن تفهم نقطة البداية، وليس أن تشخص حالة نفسية.</span><span class="en"><b>A simple check before the program:</b> ask about the client’s motives, beliefs, and current habits. The aim is to understand the starting point, not to diagnose a mental health condition.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">خرافة أنماط التعلم</span><span class="en">The learning styles myth</span></h3></div>
+<p style="margin:14px 0"><span class="ar">للناس تفضيلات فعلًا، لكن مراجعة علمية معروفة <b>لم تجد دليلًا كافيًا</b> على أن التعليم حسب النمط (بصري، أو سمعي، أو حركي) يحسن التعلم. الأفضل أن تستخدم كل الطرق مع الجميع.</span><span class="en">People do have preferences, but a well-known scientific review <b>did not find enough evidence</b> that teaching to a style (visual, auditory, or kinesthetic) improves learning. It is better to use all the methods with everyone.</span></p>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/pp-p6/demo.jpg" alt="" loading="lazy"><figcaption><span class="ar">اعرض، ثم اشرح، ثم دعه يجرب</span><span class="en">Show, tell, then let them try</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d b">1</span><div><b><span class="ar">اعرض</span><span class="en">Show</span></b><small><span class="ar">نفّذ الحركة أمامه</span><span class="en">Do the movement in front of them</span></small></div></li><li><span class="d o">2</span><div><b><span class="ar">اشرح</span><span class="en">Tell</span></b><small><span class="ar">جملة قصيرة واحدة</span><span class="en">One short sentence</span></small></div></li><li><span class="d g">3</span><div><b><span class="ar">دعه يجرب</span><span class="en">Try</span></b><small><span class="ar">ثم أعطه تصحيحًا واحدًا فقط</span><span class="en">Then give one correction only</span></small></div></li></ul>
+    </div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">مسطرة الاستعداد</span><span class="en">The readiness ruler</span></h3></div>
+<p style="margin:14px 0"><span class="ar">اطرح ثلاثة أسئلة من صفر إلى عشرة عن <b>الأهمية والثقة والاستعداد</b>. الأهمية هنا تعني أهمية التغيير بالنسبة إلى المتدرب نفسه.</span><span class="en">Ask three questions from zero to ten about <b>importance, confidence, and readiness</b>. Importance here means how important the change is to the client.</span></p>
+<svg class="sn-svg" viewBox="0 0 640 230" role="img" style="color:var(--ink)"><path d="M50 104H590" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><g stroke="currentColor" stroke-width="4"><path d="M50 90V118M104 90V118M158 90V118M212 90V118M266 90V118M320 90V118M374 90V118M428 90V118M482 90V118M536 90V118M590 90V118"/></g><circle cx="374" cy="104" r="17" fill="#ff9f1c" stroke="currentColor" stroke-width="3"/><path d="M350 70H68M84 58L66 70L84 82" fill="none" stroke="#1f9d5b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text class="ar" x="50" y="148" text-anchor="middle" style="font-size:19px;font-weight:800;fill:currentColor">0</text><text class="en" x="50" y="148" text-anchor="middle" style="font-size:19px;font-weight:800;fill:currentColor">0</text><text class="fr" x="50" y="148" text-anchor="middle" style="font-size:19px;font-weight:800;fill:currentColor">0</text><text class="es" x="50" y="148" text-anchor="middle" style="font-size:19px;font-weight:800;fill:currentColor">0</text><text class="de" x="50" y="148" text-anchor="middle" style="font-size:19px;font-weight:800;fill:currentColor">0</text><text class="ar" x="374" y="148" text-anchor="middle" style="font-size:21px;font-weight:800;fill:currentColor">6</text><text class="en" x="374" y="148" text-anchor="middle" style="font-size:21px;font-weight:800;fill:currentColor">6</text><text class="fr" x="374" y="148" text-anchor="middle" style="font-size:21px;font-weight:800;fill:currentColor">6</text><text class="es" x="374" y="148" text-anchor="middle" style="font-size:21px;font-weight:800;fill:currentColor">6</text><text class="de" x="374" y="148" text-anchor="middle" style="font-size:21px;font-weight:800;fill:currentColor">6</text><text class="ar" x="428" y="148" text-anchor="middle" style="font-size:19px;font-weight:800;fill:currentColor">7</text><text class="en" x="428" y="148" text-anchor="middle" style="font-size:19px;font-weight:800;fill:currentColor">7</text><text class="fr" x="428" y="148" text-anchor="middle" style="font-size:19px;font-weight:800;fill:currentColor">7</text><text class="es" x="428" y="148" text-anchor="middle" style="font-size:19px;font-weight:800;fill:currentColor">7</text><text class="de" x="428" y="148" text-anchor="middle" style="font-size:19px;font-weight:800;fill:currentColor">7</text><text class="ar" x="590" y="148" text-anchor="middle" style="font-size:19px;font-weight:800;fill:currentColor">10</text><text class="en" x="590" y="148" text-anchor="middle" style="font-size:19px;font-weight:800;fill:currentColor">10</text><text class="fr" x="590" y="148" text-anchor="middle" style="font-size:19px;font-weight:800;fill:currentColor">10</text><text class="es" x="590" y="148" text-anchor="middle" style="font-size:19px;font-weight:800;fill:currentColor">10</text><text class="de" x="590" y="148" text-anchor="middle" style="font-size:19px;font-weight:800;fill:currentColor">10</text><text class="ar" x="210" y="44" text-anchor="middle" style="font-size:18px;font-weight:800;fill:#1f9d5b">«لماذا ستة، وليس صفرًا؟»</text><text class="en" x="210" y="44" text-anchor="middle" style="font-size:18px;font-weight:800;fill:#1f9d5b">“Why six, and not zero?”</text><text class="fr" x="210" y="44" text-anchor="middle" style="font-size:18px;font-weight:800;fill:#1f9d5b">« Pourquoi six, et pas zéro ? »</text><text class="es" x="210" y="44" text-anchor="middle" style="font-size:18px;font-weight:800;fill:#1f9d5b">«¿Por qué seis y no cero?»</text><text class="de" x="210" y="44" text-anchor="middle" style="font-size:18px;font-weight:800;fill:#1f9d5b">„Warum sechs und nicht null?“</text><text class="ar" x="320" y="206" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">ثم: «ما الذي يجعلها سبعة؟»</text><text class="en" x="320" y="206" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Then: “What would make it a seven?”</text><text class="fr" x="320" y="206" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Puis : « Qu’est-ce qui en ferait un sept ? »</text><text class="es" x="320" y="206" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Después: «¿Qué haría que fuera un siete?»</text><text class="de" x="320" y="206" text-anchor="middle" style="font-size:18px;font-weight:800;fill:currentColor">Dann: „Was würde daraus eine Sieben machen?“</text></svg>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">5</span><h3><span class="ar">عندما يقاوم المتدرب</span><span class="en">When a client resists</span></h3></div>
+<p style="margin:14px 0"><span class="ar">«جربت كل شيء، ولا شيء ينجح». المقاومة إشارة إلى أن <b>الحوار يحتاج إلى تغيير</b>، فلا تشد الحبل. هذه من مبادئ المقابلة التحفيزية (Motivational Interviewing).</span><span class="en">“I have tried everything, and nothing works.” Resistance is a sign that <b>the conversation needs to change</b>, so do not pull the rope. These are principles from motivational interviewing.</span></p>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/ps-p6/side.jpg" alt="" loading="lazy"><figcaption><span class="ar">اترك الحبل، وقف بجانبه</span><span class="en">Let go of the rope, and stand next to them</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d g">1</span><div><b><span class="ar">افهم</span><span class="en">Understand</span></b><small><span class="ar">«يبدو أنك تعبت من المحاولة»</span><span class="en">“It sounds like you are tired of trying”</span></small></div></li><li><span class="d o">2</span><div><b><span class="ar">ابحثا معًا</span><span class="en">Look together</span></b><small><span class="ar">«ما الذي نجح، ولو قليلًا؟»</span><span class="en">“What worked, even a little?”</span></small></div></li><li><span class="d b">3</span><div><b><span class="ar">أعطه الاختيار</span><span class="en">Give the choice</span></b><small><span class="ar">«هل نبدأ بالمشي أم بتمارين القوة؟»</span><span class="en">“Shall we start with walking, or with strength?”</span></small></div></li></ul>
+    </div>
+<p style="margin:14px 0"><span class="ar">أثر هذا الأسلوب على النشاط البدني <b>صغير لكنه موجود</b>، وفق مراجعة لأشخاص لديهم أمراض مزمنة. ويحتاج إلى تدريب وممارسة.</span><span class="en">Its effect on physical activity is <b>small, but it is there</b>, according to a review of people with chronic health conditions. It takes training and practice.</span></p>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>نصيحة للمدرب:</b> سجّل بموافقة المتدرب أول خمس دقائق من لقاء تدريبي. احسب كم دقيقة تكلمت أنت، وكم سؤالًا مفتوحًا سألت. ثم حاول أن تتكلم أقل في المرة التالية.</span><span class="en"><b>Coach tip:</b> with the client’s consent, record the first five minutes of a practice meeting. Count how many minutes you talked, and how many open questions you asked. Then try to talk less next time.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><path d="M100 16V92" stroke="none"/><circle cx="100" cy="74" r="50" fill="none" stroke="currentColor" stroke-width="6"/><path d="M100 74V24A50 50 0 0 1 147.6 89.5Z" fill="#ff9f1c"/><path d="M100 74L147.6 89.5A50 50 0 1 1 100 24Z" fill="#1f9d5b" fill-opacity=".85"/><text class="ar" x="124" y="60" text-anchor="middle" style="font-size:13px;font-weight:800;fill:#0a1a7a">أنت</text><text class="en" x="124" y="60" text-anchor="middle" style="font-size:13px;font-weight:800;fill:#0a1a7a">You</text><text class="fr" x="124" y="60" text-anchor="middle" style="font-size:13px;font-weight:800;fill:#0a1a7a">Vous</text><text class="es" x="124" y="60" text-anchor="middle" style="font-size:13px;font-weight:800;fill:#0a1a7a">Tú</text><text class="de" x="124" y="60" text-anchor="middle" style="font-size:13px;font-weight:800;fill:#0a1a7a">Du</text><text class="ar" x="82" y="92" text-anchor="middle" style="font-size:14px;font-weight:800;fill:#fff">المتدرب</text><text class="en" x="82" y="92" text-anchor="middle" style="font-size:14px;font-weight:800;fill:#fff">Client</text><text class="fr" x="82" y="92" text-anchor="middle" style="font-size:14px;font-weight:800;fill:#fff">Client</text><text class="es" x="82" y="92" text-anchor="middle" style="font-size:14px;font-weight:800;fill:#fff">Cliente</text><text class="de" x="82" y="92" text-anchor="middle" style="font-size:14px;font-weight:800;fill:#fff">Kunde</text><text class="ar" x="100" y="157" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">تكلم أقل، واسمع أكثر</text><text class="en" x="100" y="157" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Talk less, listen more</text><text class="fr" x="100" y="157" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Parlez moins, écoutez plus</text><text class="es" x="100" y="157" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Habla menos, escucha más</text><text class="de" x="100" y="157" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Weniger reden, mehr zuhören</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>العلاقة الجيدة تقوم على الثقة المتبادلة، والاستئذان قبل اللمس جزء منها.</li><li>اسأل سؤالًا مفتوحًا، واستمع، وأعد المعنى، ثم لخّص.</li><li>لا يوجد دليل كافٍ على التعليم حسب أنماط التعلم. اعرض واشرح ودعه يجرب، مع الجميع.</li><li>اسأل: «لماذا ستة، وليس صفرًا؟»، ولا تشد الحبل عندما يقاوم المتدرب.</li></ul>
+      <ul class="en"><li>A good relationship rests on mutual trust, and asking before you touch is part of it.</li><li>Ask an open question, listen, say the meaning back, and then summarize.</li><li>There is not enough evidence for teaching to learning styles. Show, tell, and let them try, with everyone.</li><li>Ask: “Why six, and not zero?” And do not pull the rope when a client resists.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">تدرب مع زميل لمدة عشر دقائق. اسأله ثلاثة أسئلة مفتوحة عن عاداته، وأعد المعنى بكلماتك مرتين، ثم لخّص في النهاية. بعد ذلك استخدم مسطرة الاستعداد مع هدف صغير، واكتب ما قاله عندما سألته: «لماذا ليس صفرًا؟».</span><span class="en">Practice with a colleague for ten minutes. Ask three open questions about their habits, say the meaning back in your own words twice, and summarize at the end. Then use the readiness ruler with a small goal, and write down what they said when you asked: “Why not zero?”</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Pashler H, et al. Learning styles: concepts and evidence. Psychol Sci Public Interest. 2008;9(3):105-19. <a href="https://doi.org/10.1111/j.1539-6053.2009.01038.x">doi.org/10.1111/j.1539-6053.2009.01038.x</a></li>
+      <li>Center for Evidence-Based Practices, Case Western Reserve University. Readiness Ruler. <a href="https://case.edu/socialwork/centerforebp/resources/readiness-ruler">case.edu/socialwork/centerforebp/resources/readiness-ruler</a></li>
+      <li>O'Halloran PD, et al. Motivational interviewing to increase physical activity in people with chronic health conditions. Clin Rehabil. 2014;28(12):1159-71. <a href="https://doi.org/10.1177/0269215514536210">doi.org/10.1177/0269215514536210</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="ps-p5.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="ps-p7.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي ←</span><span class="en">Next lesson →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-ps-p6.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c};paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-shift}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+const Z='ps-p6/',WEL=Z+'welcome',ROP=Z+'rope',SID=Z+'side',RES='ps-p4/resist',TAL='hf-p1/5talk',LIS='ps-p1/6listen',DEM='pp-p6/demo',ASK='pp-p6/ask';
+/* speech bubble: tail at the bottom left (l) or bottom right (r); t = lines of text */
+const BUB=(x,y,w,h,c,d,side,t,s=6)=>F(d,`<path d="M${x+4} ${y}H${x+w-4}a4 4 0 0 1 4 4V${y+h-4}a4 4 0 0 1 -4 4${side=='r'?`H${x+w-8}l1 7l-9 -7`:''}H${side=='l'?`${x+17}l-9 7l1 -7H${x+4}`:x+4}a4 4 0 0 1 -4 -4V${y+4}a4 4 0 0 1 4 -4Z" style="fill:${c};fill-opacity:.22;stroke:${c};stroke-width:.9;stroke-linejoin:round"/>`+t.map((l,i)=>TX(l,x+w/2,y+h/2+s*.35+(i-(t.length-1)/2)*s*1.35,s,'#fff','middle',800)).join(''));
+/* three learning-style labels; m: 0 = appear one by one, 1 = stay, 2 = crossed out */
+const LST=[['Visual',BL,6],['Auditory',YE,57],['Kinesthetic',CO,108]];
+const LS=(m,ds,y=30)=>LST.map(([t,c,x],i)=>F(m==0?ds[i]:-1,`<rect x="${x}" y="${y}" width="46" height="18" rx="4" style="fill:${c};fill-opacity:.28;stroke:${c};stroke-width:.9"/>`+TX(t,x+23,y+11.4,6.6,'#fff','middle',800))+(m==2?F(ds[i],`<path d="M${x+3} ${y+15}L${x+43} ${y+3}" style="stroke:#fff;stroke-width:1.8;stroke-linecap:round"/>`):'')).join('');
+/* ruler from 0 to 10; the marker goes from a to b at second d */
+const RUL=(a,b,d,y=50,c=YE)=>{const X=v=>16+v*12.8;return `<path d="M16 ${y}H144" style="stroke:#fff;stroke-width:1.6;stroke-linecap:round"/>`+Array.from({length:11},(_,i)=>`<path d="M${X(i)} ${y-3}V${y+3}" style="stroke:#fff;stroke-width:.9"/>`+TX(i,X(i),y+11,5.4,'#fff','middle',800)).join('')+`<circle cy="${y}" r="4.6" data-at="cx|0:${X(a)} ${d}:${X(a)} ${d+1}:${X(b)}" style="fill:${c};stroke:#0a1a7a;stroke-width:1"/>`};
+window.LESSON={
+id:'ps-p6',
+scenes:[
+ {dur:4.6,cap:L2("المتدرب الجديد يسأل نفسه: هل أنا مرتاح مع هذا الشخص؟","A new client asks themselves: am I comfortable with this person?"),art:l=>IM(WEL)+SV(LB('Am I',4,36,'#fff',1.9,9)+LB('comfortable',4,49,LI,2.3,10)+LB('with them?',4,61,'#fff',3.1,8))},
+ {dur:5.9,cap:L2("رحّب به باسمه. اترك هاتفك. وقف أو اجلس على مستواه.","Welcome them by name. Put your phone away. And stand or sit at their level."),art:l=>VD(WEL)+SV(TK(34,6.4,[1,'Use their name',.3],[1,'Phone away',1.7],[1,'Same level',3.7]))},
+ {dur:5.5,cap:L2("وقفة منفتحة، ونظرة طبيعية، وصوت هادئ وواضح.","An open posture, natural eye contact, and a calm, clear voice."),art:l=>VD(WEL)+SV(CS(32,['Open posture',GR,.3,5.4],['Natural eye contact',YE,1.6,5.4],['Calm, clear voice',BL,3.3,5.4]))},
+ {dur:3.1,cap:L2("وراعِ الاختلاف بين الناس.","And respect the differences between people."),art:l=>IM('ps-p1/13group')+SV(LB('Respect',4,42,LI,.4,11)+LB('differences',4,56,'#fff',1.1,9))},
+ {dur:5.5,cap:L2("ليس الجميع مرتاحًا للنظر المباشر، ولا للمس أثناء التصحيح.","Not everyone is comfortable with direct eye contact, or with touch during correction."),art:l=>IM(ASK)+SV(LB('Not for',4,28,'#fff',.3,8)+LB('everyone',4,39,CO,.6,9)+CS(52,['Direct eye contact',YE,1.9,5.2],['Touch',CO,3.4,5.2]))},
+ {dur:5.3,cap:L2("اسأل قبل أن تلمس: هل يناسبك أن أصحح وضع كتفك بيدي؟","Ask before you touch: is it okay if I correct your shoulder position with my hand?"),art:l=>VD(ASK)+SV(LB('Ask before',4,34,'#fff',.1,8)+LB('you touch',4,46,LI,.5,9.4)+LB('“Is it okay if…?”',4,64,GR,1.8,6.4))},
+ {dur:5.8,cap:L2("هل تمرنت هذا الأسبوع؟ الإجابة: لا. وانتهى الحوار.","Did you exercise this week? The answer: no. And the conversation is over."),art:l=>SV(BUB(8,14,86,24,CO,.1,'l',['“Did you exercise','this week?”'],6.4)+BUB(116,40,34,18,'#ffffff',2.4,'r',['“No.”'],7)+LB('The end',50,66,CO,4,8,'middle'))},
+ {dur:4.7,cap:L2("كيف كان أسبوعك مع التمرين؟ هنا تبدأ القصة.","How was your week with exercise? This is where the story begins."),art:l=>SV(BUB(8,10,86,24,GR,.1,'l',['“How was your week','with exercise?”'],6.4)+BUB(66,42,84,28,BL,2.1,'r',['“Well, on Monday I…','then my son was ill,','but on Thursday…”'],5.4))},
+ {dur:2.4,cap:L2("هذا سؤال مفتوح.","This is an open question."),art:l=>SV(BUB(8,10,86,24,GR,-1,'l',['“How was your week','with exercise?”'],6.4)+LB('An open question',80,62,LI,.3,10,'middle'))},
+ {dur:3.1,cap:L2("بعده استمع دون مقاطعة.","After it, listen without interrupting."),art:l=>VD(LIS)+SV(LB('Listen',4,42,LI,.6,13)+LB('don’t interrupt',4,55,'#fff',1.3,7.4))},
+ {dur:6.9,cap:L2("ثم أعد المعنى بكلماتك: إذن كنت مرهقًا لأن نومك كان قليلًا.","Then say the meaning back in your own words: so you were exhausted, because you slept very little."),art:l=>VD(LIS)+SV(LB('Say it back',4,32,LI,.4,9)+LB('“So you were',4,50,'#fff',2.9,6.8)+LB('exhausted…”',4,60,YE,3.4,7.6))},
+ {dur:6.5,cap:L2("وفي النهاية لخّص: اتفقنا على جلستين، والنوم قبل الحادية عشرة.","And at the end, summarize: we agreed on two sessions, and on going to sleep before eleven."),art:l=>IM('hf-p8/7form')+SV(LB('Summarize',4,30,LI,.8,10)+CS(44,['2 sessions',GR,2.7,5.4],['Sleep before 11',BL,4.2,5.4]))},
+ {dur:3.1,cap:L2("الآن يشعر المتدرب أنك فهمته.","Now the client feels that you understood them."),art:l=>IM(TAL)+SV(LB('“You',4,42,'#fff',1.2,9)+LB('understood me”',4,54,GR,1.6,7.4))},
+ {dur:6.4,cap:L2("ربما سمعت أن هذا متعلم بصري، وهذا سمعي، وهذا حركي.","You may have heard that this person is a visual learner, this one is auditory, and this one is kinesthetic."),art:l=>SV(MID('Learning styles?',18,8)+LS(0,[1.6,3.4,4.8]))},
+ {dur:2.5,cap:L2("الناس لهم تفضيلات فعلًا.","People do have preferences."),art:l=>SV(MID('Learning styles?',18,8)+LS(1)+LB('Preferences: yes',80,65,GR,.4,8,'middle'))},
+ {dur:6.5,cap:L2("لكن مراجعة علمية معروفة لم تجد دليلًا كافيًا على أن التدريس حسب النمط يحسن التعلم.","But a well-known scientific review did not find enough evidence that teaching to a style improves learning."),art:l=>SV(MID('Learning styles?',18,8)+LS(2,[2.2,2.5,2.8])+LB('Teaching to a style:',80,62,'#fff',3.4,6,'middle')+LB('not enough evidence',80,73,CO,2.4,7.6,'middle'))},
+ {dur:1.8,cap:L2("ماذا تفعل إذن؟","So what do you do?"),art:l=>IM(DEM)+SV(LB('So what',4,42,'#fff',.05,9)+LB('do you do?',4,55,LI,.4,10))},
+ {dur:3.1,cap:L2("استخدم الطرق كلها مع الجميع.","Use all the methods with everyone."),art:l=>IM(DEM)+SV(LB('All methods',4,42,LI,.5,9.4)+LB('for everyone',4,55,'#fff',1.5,8.4))},
+ {dur:5.4,cap:L2("اعرض الحركة، واشرحها بجملة قصيرة، ثم دعه يجرب.","Show the movement, explain it in one short sentence, then let them try."),art:l=>VD(DEM)+SV([['1','Show',BL,.1],['2','Tell',YE,1.4],['3','Try',GR,3.6]].map(([n,t,c,d],i)=>F(d,`<circle cx="10" cy="${30+i*18}" r="6" style="fill:${c}"/><text x="10" y="${32.6+i*18}" text-anchor="middle" style="font:800 7px Archivo,sans-serif;fill:#0a1a7a">${n}</text>`)+LB(t,21,33.6+i*18,'#fff',d+.1,10)).join(''))},
+ {dur:3.7,cap:L2("وبعدها أعطه ملاحظة واحدة فقط.","And after that, give them one correction only."),art:l=>VD(ASK)+SV(LB('Only one',4,42,LI,1.4,10)+LB('correction',4,55,'#fff',1.9,9.4))},
+ {dur:3.1,cap:L2("ثلاثة أسئلة من صفر إلى عشرة.","Three questions, from zero to ten."),art:l=>SV(MID('3 questions',26,11)+RUL(0,10,.8,52,LI))},
+ {dur:2.6,cap:L2("ما مدى أهمية هذا التغيير لك؟","How important is this change to you?"),art:l=>SV(LB('1  Importance',80,28,CO,.2,11,'middle')+RUL(0,9,.7,52,CO))},
+ {dur:2.7,cap:L2("ما مدى ثقتك أنك تستطيع؟","How confident are you that you can do it?"),art:l=>SV(LB('2  Confidence',80,28,YE,.2,11,'middle')+RUL(0,6,.7,52,YE))},
+ {dur:2.8,cap:L2("وما مدى استعدادك أن تبدأ الآن؟","And how ready are you to start now?"),art:l=>SV(LB('3  Readiness',80,28,GR,.2,11,'middle')+RUL(0,7,.7,52,GR))},
+ {dur:4.1,cap:L2("إذا قال ستة، فلا تسأل: لماذا ليس عشرة؟","If they say six, do not ask: why not ten?"),art:l=>SV(RUL(0,6,.1,30)+NO(38,63,1.4,1.4)+LB('“Why not 10?”',48,66.4,'#fff',2.3,11))},
+ {dur:3.2,cap:L2("اسأل: لماذا ستة وليس صفرًا؟","Ask: why six, and not zero?"),art:l=>SV(RUL(6,6,.1,30)+OK(30,63,.2,1.4)+LB('“Why 6, not 0?”',40,66.4,GR,.6,11))},
+ {dur:2.6,cap:L2("سيبدأ هو في ذكر أسبابه.","They will start to give their own reasons."),art:l=>VD(LIS)+SV(LB('Their own',4,42,'#fff',.8,9)+LB('reasons',4,56,GR,1.2,13))},
+ {dur:2.9,cap:L2("ثم اسأل: ما الذي يجعلها سبعة؟","Then ask: what would make it a seven?"),art:l=>SV(RUL(6,7,1.3,30)+LB('“What would make it a 7?”',80,66,LI,.6,9,'middle'))},
+ {dur:4.5,cap:L2("المتدرب يقول: جربت كل شيء ولا فائدة.","The client says: I have tried everything, and nothing works."),art:l=>IM(RES)+SV(LB('“I tried',4,36,'#fff',1.1,8.4)+LB('everything',4,48,CO,1.6,9.4)+LB('Nothing works”',4,61,'#fff',2.7,7.4))},
+ {dur:4.3,cap:L2("لا تشد الحبل. اتركه، وقف بجواره.","Do not pull the rope. Let it go, and stand next to them."),art:l=>VD(ROP)+SV(F(2,`<image href="${MD}${SID}.jpg" x="0" y="0" width="160" height="90"/>`)+LB('Don’t pull',4,30,CO,.1,9)+LB('Let it go',4,48,'#fff',1.4,8)+LB('Stand next',4,62,GR,2.3,8)+LB('to them',4,72,GR,2.7,8))},
+ {dur:4.6,cap:L2("ابدأ بالفهم: يبدو أنك تعبت من المحاولات.","Start with understanding: it sounds like you are tired of trying."),art:l=>IM(SID)+SV(LB('Understand',4,30,GR,.5,9)+LB('“It sounds like',4,47,'#fff',1.6,6.6)+LB('you are tired',4,57,'#fff',2.2,6.8)+LB('of trying”',4,67,'#fff',2.8,6.8))},
+ {dur:4.0,cap:L2("ثم ابحث معه: ما الذي نجح ولو قليلًا؟","Then look together: what worked, even a little?"),art:l=>IM(SID)+SV(LB('Look together',4,30,YE,.1,7.4)+LB('“What worked,',4,48,'#fff',1.4,7)+LB('even a little?”',4,59,YE,2.3,7.4))},
+ {dur:4.8,cap:L2("ثم أعطه الاختيار: هل نبدأ بالمشي أم بالقوة؟","Then give them the choice: shall we start with walking, or with strength?"),art:l=>SV(MID('Give the choice',13,6.8,BL)+PIC('g1','hf-p5/1walkers',18,15,'Walking',GR,2.3,54)+PIC('g2','hf-p1/2squat',88,20,'Strength',OR,3.2,54))},
+ {dur:3.2,cap:L2("هذه مبادئ من المقابلة التحفيزية.","These are principles from motivational interviewing."),art:l=>IM(TAL)+SV(LB('Motivational',4,42,LI,.9,9)+LB('interviewing',4,54,LI,1.4,9))},
+ {dur:6.6,cap:L2("أثرها على النشاط صغير لكنه موجود، وتحتاج إلى تدريب وممارسة.","Its effect on activity is small, but it is there. And it takes training and practice."),art:l=>SV(MID('Effect on activity',18,7.4)+[['Small',30],['Moderate',80],['Large',130]].map(([t,x],i)=>`<rect x="${x-23}" y="30" width="46" height="13" rx="3" style="fill:${i==0?GR:'#fff'};fill-opacity:${i==0?.35:.08};stroke:${i==0?GR:'rgba(255,255,255,.4)'};stroke-width:.8"/>`+TX(t,x,38.8,6,i==0?'#fff':'rgba(255,255,255,.55)','middle',800)).join('')+LB('It takes training',80,60,YE,3.8,7.4,'middle')+LB('and practice',80,71,YE,4.8,7.4,'middle'))},
+],
+quiz:[
+{q:L2("ما العنصر الأساسي في علاقة المدرب بالمتدرب؟","What is the key element in the coach–client relationship?"),o:[L2("السيطرة الكاملة","Full control"),L2("الثقة المتبادلة","Mutual trust"),L2("كثرة الكلام","Talking a lot"),L2("المنافسة","Competing")],a:1,w:L2("الثقة تجعل المتدرب يتكلم بصراحة عن أسبوعه وعوائقه.","Trust lets the client speak openly about their week and their barriers.")},
+{q:L2("لماذا نسأل عن الجانب النفسي قبل البرنامج؟","Why do we ask about the psychological side before a program?"),o:[L2("لتشخيص الاكتئاب","To diagnose depression"),L2("لاختيار لون الملابس","To choose the clothing color"),L2("لإلغاء الفحص البدني","To skip the physical assessment"),L2("لفهم الدوافع والمعتقدات والسلوكيات الحالية","To understand current motives, beliefs, and behaviors")],a:3,w:L2("المدرب يفهم نقطة البداية، أما التشخيص فهو عمل المختص.","The coach learns the starting point, and diagnosis is the work of a specialist.")},
+{q:L2("أي سؤال هو سؤال مفتوح؟","Which one is an open question?"),o:[L2("«كيف كان أسبوعك مع التمرين؟»","“How was your week with exercise?”"),L2("«هل تمرنت هذا الأسبوع؟»","“Did you exercise this week?”"),L2("«هل نمت جيدًا؟»","“Did you sleep well?”"),L2("«هل أنت جاهز؟»","“Are you ready?”")],a:0,w:L2("الأسئلة الأخرى تكفيها «نعم» أو «لا».","“Yes” or “no” is enough to answer the other questions.")},
+{q:L2("ماذا تفعل قبل أن تصحح وضع المتدرب بيدك؟","What do you do before correcting a client’s position with your hand?"),o:[L2("تصحح بسرعة دون كلام","Correct it quickly without a word"),L2("تطلب من شخص آخر أن يلمسه","Ask someone else to touch them"),L2("تستأذنه بوضوح","Ask for clear permission"),L2("تنتظر حتى ينتهي ثم تلومه","Wait until they finish, then blame them")],a:2,w:L2("ليس كل شخص يرتاح مع اللمس، ومن حقه أن يرفض.","Not everyone is comfortable with touch, and they have the right to say no.")},
+{q:L2("ماذا تقول الأدلة عن التعليم حسب أنماط التعلم؟","What does the evidence say about teaching to learning styles?"),o:[L2("يجب تصنيف كل متدرب","Every client must be classified"),L2("لا يوجد دليل كافٍ على أنه يحسن التعلم","There is not enough evidence that it improves learning"),L2("النمط السمعي هو الأفضل دائمًا","The auditory style is always best"),L2("الناس ليس لديهم أي تفضيلات","People have no preferences at all")],a:1,w:L2("للناس تفضيلات، لكن الأفضل أن تعرض وتشرح وتدع الجميع يجربون.","People have preferences, but it is better to show, tell, and let everyone try.")},
+{q:L2("قال المتدرب إن ثقته ستة من عشرة. ما السؤال التالي الأفضل؟","The client rates their confidence at six out of ten. What is the best next question?"),o:[L2("«لماذا ليست عشرة؟»","“Why not ten?”"),L2("«هل أنت متأكد أنك جاد؟»","“Are you sure you are serious?”"),L2("«لماذا أنت ضعيف؟»","“Why are you weak?”"),L2("«لماذا ستة، وليس صفرًا؟»","“Why six, and not zero?”")],a:3,w:L2("هذا السؤال يجعل المتدرب يذكر أسبابه ونقاط قوته.","This question leads the client to name their own reasons and strengths.")},
+{q:L2("«جربت كل شيء، ولا شيء ينجح». ما أول رد؟","“I have tried everything, and nothing works.” What is the first response?"),o:[L2("«يبدو أنك تعبت من المحاولة»","“It sounds like you are tired of trying”"),L2("«هذا غير صحيح»","“That is not true”"),L2("«أنت لم تجرب برنامجي»","“You have not tried my program”"),L2("«توقف عن الشكوى»","“Stop complaining”")],a:0,w:L2("نبدأ بالفهم، ثم نبحث عما نجح ولو قليلًا، ثم نعطيه الاختيار.","We start with understanding, then look for what worked even a little, and then offer a choice.")},
+{q:L2("ما الترتيب الصحيح لتعليم حركة جديدة؟","What is the right order for teaching a new movement?"),o:[L2("خمسة تصحيحات، ثم تجربة، ثم عرض","Five corrections, then try, then show"),L2("شرح طويل فقط","A long explanation only"),L2("عرض، ثم جملة قصيرة، ثم تجربة، ثم تصحيح واحد","Show, then one short sentence, then try, then one correction"),L2("تجربة دون أي توجيه","Trying with no guidance")],a:2,w:L2("التصحيح الواحد أسهل في التذكر أثناء الحركة.","One correction is easier to remember during the movement.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("سؤال مفتوح","Open question"),c:0},{t:L2("إعادة المعنى","Saying the meaning back"),c:1},{t:L2("التلخيص","Summarizing"),c:2},{t:L2("الموافقة قبل اللمس","Consent to touch"),c:3},{t:L2("مسطرة الاستعداد","Readiness ruler"),c:4}],right:[L2("«ما أصعب جزء في أسبوعك؟»","“What was the hardest part of your week?”"),L2("«إذن كنت مرهقًا»","“So you were exhausted”"),L2("«اتفقنا على جلستين»","“We agreed on two sessions”"),L2("«هل يناسبك أن أصحح وضعك بيدي؟»","“Is it okay if I correct you with my hand?”"),L2("«من صفر إلى عشرة، ما مدى استعدادك؟»","“From zero to ten, how ready are you?”")],order:[2, 4, 1, 0, 3],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("بناء الألفة","Rapport"),b:L2("علاقة فيها ثقة واحترام متبادل.","A relationship with mutual trust and respect.")},{f:L2("سؤال مفتوح","Open question"),b:L2("سؤال لا تكفيه «نعم» أو «لا».","A question that “yes” or “no” cannot answer.")},{f:L2("الاستماع النشط","Active listening"),b:L2("تستمع دون مقاطعة، ثم تعيد المعنى بكلماتك.","You listen without interrupting, then say the meaning back in your own words.")},{f:L2("اعرض، اشرح، جرّب","Show, tell, try"),b:L2("طريقة لتعليم الحركة تناسب الجميع.","A way to teach a movement that works for everyone.")},{f:L2("مسطرة الاستعداد","Readiness ruler"),b:L2("ثلاثة أسئلة من صفر إلى عشرة: الأهمية، والثقة، والاستعداد.","Three questions from zero to ten: importance, confidence, and readiness.")},{f:L2("المقابلة التحفيزية","Motivational interviewing"),b:L2("أسلوب حوار يساعد الشخص على إيجاد أسبابه للتغيير.","A way of talking that helps a person find their own reasons to change.")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>
