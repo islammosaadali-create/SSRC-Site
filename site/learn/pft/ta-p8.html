@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bones and Tendons | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · التكيفات التدريبية · الدرس 8</span><span class="en">Professional Fitness Trainer · Training Adaptations · Lesson 8</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">العظام والأوتار</span><span class="en">Bones and Tendons</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2.5 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2.5 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">العظام والأوتار</span><span class="en">Bones and Tendons</span></h2>
+    <p class="sn-lead"><span class="ar">العظم والوتر نسيجان حيان، ويحتاجان إلى إشارة قوية ووقت أطول من العضلات. في هذا الدرس تعرف ما الذي يفيدهما فعلًا، وكيف تعمل بأمان مع من لديه هشاشة عظام.</span><span class="en">Bone and tendon are living tissues, and they need a strong signal and more time than muscle. In this lesson you learn what really helps them, and how to work safely with someone who has osteoporosis.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">العظم يتجدد طوال الوقت</span><span class="en">Bone renews itself all the time</span></h3></div>
+<figure class="sn-fig"><img src="media/ta-p8/1bonecells.jpg" alt="" loading="lazy"><figcaption><span class="ar">خلية تهدم (بنفسجي)، وخلايا تبني (برتقالي)، وخلايا داخل العظم</span><span class="en">A cell that breaks bone down (purple), cells that build (orange), and cells inside the bone</span></figcaption></figure>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">الخلية</span><span class="en">Cell</span></th><th><span class="ar">عملها</span><span class="en">Its job</span></th></tr></thead><tbody><tr><th><span class="ar">هادمة العظم (Osteoclast)</span><span class="en">Osteoclast</span></th><td><span class="ar">تزيل العظم القديم</span><span class="en">Removes old bone</span></td></tr><tr><th><span class="ar">بانية العظم (Osteoblast)</span><span class="en">Osteoblast</span></th><td><span class="ar">تصنع عظمًا جديدًا</span><span class="en">Makes new bone</span></td></tr><tr><th><span class="ar">الخلية العظمية (Osteocyte)</span><span class="en">Osteocyte</span></th><td><span class="ar">تحافظ على النسيج من الداخل</span><span class="en">Maintains the tissue from inside</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar">الهدم والبناء معًا هما <b>إعادة التشكيل</b> (Bone remodeling). الحمل يزيد المعادن والكولاجين، وقلة الحمل تقللهما. لذلك قد يفقد رواد الفضاء 1 إلى 2% من كتلة العظم كل شهر.</span><span class="en">Breaking down and building together are called <b>bone remodeling</b>. Load adds minerals and collagen, and less load takes them away. This is why astronauts may lose 1 to 2% of their bone mass every month.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">ما الذي يفيد العظم؟</span><span class="en">What helps bone?</span></h3></div>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">النشاط</span><span class="en">Activity</span></th><th><span class="ar">أثره على العظم</span><span class="en">Effect on bone</span></th></tr></thead><tbody><tr><th><span class="ar">أوزان ثقيلة</span><span class="en">Heavy weights</span></th><td><span class="ar">إشارة قوية</span><span class="en">A strong signal</span></td></tr><tr><th><span class="ar">قفز أو هبوط (Impact)</span><span class="en">Jumping or landing (impact)</span></th><td><span class="ar">إشارة قوية</span><span class="en">A strong signal</span></td></tr><tr><th><span class="ar">المشي</span><span class="en">Walking</span></th><td><span class="ar">ممتاز للصحة، وأثره على العظم محدود</span><span class="en">Excellent for health, limited for bone</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar">في مراجعة لدراسات على سيدات بعد انقطاع الطمث، لم يغير المشي <b>كثافة المعادن في العظم</b> (BMD) في العمود الفقري، وكان له أثر صغير في عنق الفخذ.</span><span class="en">In a review of studies on women after menopause, walking did not change <b>bone mineral density</b> (BMD) in the spine, and it had a small effect at the neck of the femur.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">تجربة على سيدات كتلة العظم لديهن منخفضة</span><span class="en">A trial of women with low bone mass</span></h3></div>
+<figure class="sn-fig"><img src="media/ta-p8/4deadlift.jpg" alt="" loading="lazy"><figcaption><span class="ar">أوزان ثقيلة تحت إشراف قريب</span><span class="en">Heavy weights under close supervision</span></figcaption></figure>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">المجموعة</span><span class="en">Group</span></th><th><span class="ar">البرنامج لمدة 8 أشهر</span><span class="en">The 8-month program</span></th><th><span class="ar">كثافة العمود الفقري</span><span class="en">Spine density</span></th></tr></thead><tbody><tr><th><span class="ar">الأولى</span><span class="en">First</span></th><td><span class="ar">مرتان أسبوعيًا، 30 دقيقة، أوزان ثقيلة وارتطام</span><span class="en">Twice a week, 30 minutes, heavy weights and impact</span></td><td><span class="ar">‎+2.9%‎</span><span class="en">‎+2.9%‎</span></td></tr><tr><th><span class="ar">الثانية</span><span class="en">Second</span></th><td><span class="ar">تمارين خفيفة في البيت</span><span class="en">Light exercises at home</span></td><td><span class="ar">⁦‎−1.2%‎⁩</span><span class="en">‎−1.2%‎</span></td></tr></tbody></table></div>
+<div class="sn-cards"><div class="sn-card" style="--c:#ff7a59"><b><span class="ar">هذا ليس برنامجًا جاهزًا للتطبيق</span><span class="en">This is not a ready-made program</span></b><small><span class="ar">شملت التجربة 101 سيدة، بعد فحص، وتحت إشراف قريب، وسُجل حدث سلبي بسيط واحد. لا تطبقها وحدك مع متدربة لديها هشاشة.</span><span class="en">The trial included 101 women, after screening, under close supervision, with one mild adverse event. Do not use it on your own with a client who has osteoporosis.</span></small></div></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">متدربة لديها هشاشة عظام</span><span class="en">A client with osteoporosis</span></h3></div>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/ta-p8/5spines.jpg" alt="" loading="lazy"><figcaption><span class="ar">اليسار: عمود فقري مستقيم. اليمين: ثني تحت الحمل، تجنبه</span><span class="en">Left: a straight spine. Right: bending under load, avoid it</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d b">1</span><div><b><span class="ar">رأي الطبيب أولًا</span><span class="en">The doctor’s advice first</span></b><small><span class="ar">قبل أي برنامج جديد</span><span class="en">Before any new program</span></small></div></li><li><span class="d g">2</span><div><b><span class="ar">قوة وتوازن</span><span class="en">Strength and balance</span></b><small><span class="ar">لتقليل خطر السقوط</span><span class="en">To lower the risk of falling</span></small></div></li><li><span class="d o">3</span><div><b><span class="ar">دون ثني العمود الفقري تحت الحمل</span><span class="en">No bending of the spine under load</span></b><small><span class="ar">علمها الانحناء من الورك</span><span class="en">Teach her to bend from the hips</span></small></div></li><li><span class="d y">4</span><div><b><span class="ar">زيادة بطيئة</span><span class="en">Slow progress</span></b><small><span class="ar">ومراقبة الأداء في كل تمرين</span><span class="en">And watch her form in every exercise</span></small></div></li></ul>
+    </div>
+<p style="margin:14px 0"><span class="ar"><b>ألم ظهر مفاجئ؟</b> أوقف التمرين وحولها إلى الطبيب.</span><span class="en"><b>Sudden back pain?</b> Stop the exercise and refer her to the doctor.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">5</span><h3><span class="ar">الأوتار تحتاج إلى وقت</span><span class="en">Tendons need time</span></h3></div>
+<p style="margin:14px 0"><span class="ar"><b>الوتر</b> (Tendon) يربط العضلة بالعظم وينقل القوة. مع التدريب يصبح أكثر <b>صلابة</b> (Tendon stiffness)، فينقل القوة أفضل. مقدار الحمل أهم من نوع الانقباض، والبرامج من 12 أسبوعًا أو أكثر تبدو أفضل.</span><span class="en">A <b>tendon</b> connects muscle to bone and transfers force. With training it gains <b>stiffness</b>, so it transfers force better. How heavy the load is matters more than the type of contraction, and programs of 12 weeks or more seem better.</span></p>
+<p style="margin:14px 0"><span class="ar">قد تقوى العضلة قبل أن يلحق بها الوتر. هذا استنتاج من مدد الدراسات، لذلك نقول «قد».</span><span class="en">The muscle may get stronger before the tendon catches up. This is inferred from how long the studies lasted, so we say “may”.</span></p>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>نصيحة للمدرب:</b> أضف لمتدرب سليم قفزات خفيفة: مجموعتان من عشر قفزات على أرض ثابتة، مرتين في الأسبوع. ومن لديه ألم أو هشاشة أو خطر سقوط لا يبدأ بها قبل موافقة مختص.</span><span class="en"><b>Coach tip:</b> add light hops for a healthy client: two sets of ten hops on firm ground, twice a week. Anyone with pain, osteoporosis, or a risk of falling should not start them before a specialist agrees.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><path d="M16 118H184" stroke="currentColor" stroke-width="4" opacity=".5"/><path d="M26 112Q46 40 66 112M66 112Q86 40 106 112M106 112Q126 40 146 112" fill="none" stroke="#ff9f1c" stroke-width="6" stroke-linecap="round"/><text x="100" y="34" text-anchor="middle" font-size="24" font-weight="800" fill="#1f9d5b">‎2 ‎×‎ 10‎</text><text class="ar" x="100" y="146" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">مرتين في الأسبوع</text><text class="en" x="100" y="146" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Twice a week</text><text class="fr" x="100" y="146" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Deux fois par semaine</text><text class="es" x="100" y="146" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Dos veces por semana</text><text class="de" x="100" y="146" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Zweimal pro Woche</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>العظم نسيج حي: يزيد مع الحمل، ويقل عندما يقل الحمل.</li><li>أفضل إشارة للعظم: أوزان ثقيلة، وقفز أو هبوط. المشي وحده أثره محدود.</li><li>مع هشاشة العظام: رأي الطبيب، ثم قوة وتوازن، دون ثني العمود الفقري تحت الحمل.</li><li>الأوتار تحتاج إلى حمل كافٍ و12 أسبوعًا أو أكثر. زد الوزن بخطوات صغيرة.</li></ul>
+      <ul class="en"><li>Bone is living tissue: it gains with load and loses when load drops.</li><li>The best signal for bone: heavy weights, and jumping or landing. Walking alone has a limited effect.</li><li>With osteoporosis: the doctor’s advice, then strength and balance, with no bending of the spine under load.</li><li>Tendons need enough load and 12 weeks or more. Add weight in small steps.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">راجع برنامج متدرب سليم: هل فيه وزن ثقيل بما يكفي، وارتطام خفيف، مرتين في الأسبوع؟ اكتب إضافة واحدة صغيرة تفيد العظم. ثم اكتب نصًا قصيرًا لما ستقوله لمتدربة تخبرك أن لديها هشاشة عظام: من تسأل أولًا؟ وبماذا تبدأ؟ وماذا تتجنب؟ ومتى تتوقف؟</span><span class="en">Review a healthy client’s program: does it have a heavy enough weight and light impact twice a week? Write one small addition that helps bone. Then write a short script for a client who tells you she has osteoporosis: whom do you ask first? What do you start with? What do you avoid? And when do you stop?</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>OpenStax. Anatomy and Physiology 2e, Section 6.3: Bone Structure. <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure">openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure</a></li>
+      <li>OpenStax. Anatomy and Physiology 2e, Section 6.6: Exercise, Nutrition, Hormones, and Bone Tissue. <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/6-6-exercise-nutrition-hormones-and-bone-tissue">openstax.org/books/anatomy-and-physiology-2e/pages/6-6-exercise-nutrition-hormones-and-bone-tissue</a></li>
+      <li>Beck BR, et al. ESSA position statement on exercise prescription for the prevention and management of osteoporosis. J Sci Med Sport. 2017;20(5):438-45. <a href="https://doi.org/10.1016/j.jsams.2016.10.001">doi.org/10.1016/j.jsams.2016.10.001</a></li>
+      <li>Watson SL, et al. High-intensity resistance and impact training improves bone mineral density and physical function in postmenopausal women: the LIFTMOR randomized controlled trial. J Bone Miner Res. 2018;33(2):211-20. <a href="https://doi.org/10.1002/jbmr.3284">doi.org/10.1002/jbmr.3284</a></li>
+      <li>Martyn-St James M, Carroll S. Meta-analysis of walking for preservation of bone mineral density in postmenopausal women. Bone. 2008;43(3):521-31. <a href="https://doi.org/10.1016/j.bone.2008.05.012">doi.org/10.1016/j.bone.2008.05.012</a></li>
+      <li>Bohm S, et al. Human tendon adaptation in response to mechanical loading: a systematic review and meta-analysis. Sports Med Open. 2015;1:7. <a href="https://doi.org/10.1186/s40798-015-0009-9">doi.org/10.1186/s40798-015-0009-9</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="ta-p7.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="ta-p9.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي ←</span><span class="en">Next lesson →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-ta-p8.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c};paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-shift}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+const CEL='ta-p8/1bonecells',AST='ta-p8/2astro',HOP='ta-p8/3hop',DEA='ta-p8/4deadlift',SPN='ta-p8/5spines',ACH='ta-p8/6achilles',WLK='hf-p5/1walkers',FEM='m3-p5/4femur',SPI='m3-p9/1spine',DOC='ps-p1/3doctor',BAL='pp-p8/balance',SEN='hf-p5/4seniors',SQT='ta-p1/10squat',CAL='m3-p10/4calf',COA='ta-p1/11coach',LIF='ta-p7/1lifter',STP='ta-p10/3stepup',FAM='pp-p1/1coach',PLA='ta-p4/1plate';
+/* bone block: denser or thinner inside; n = number of holes, r = hole size */
+const HOL=[[58,34],[74,30],[92,35],[106,31],[64,46],[82,44],[100,47],[54,57],[72,58],[90,57],[106,58]];
+const BON=(r0,r1,c)=>`<rect x="44" y="24" width="72" height="42" rx="6" style="fill:#e8d9b4"/>`+HOL.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="${r0}" data-at="r|0:${r0} .8:${r0} 2.6:${r1}" style="fill:#0f2a9c"/>`).join('')+`<rect x="44" y="24" width="72" height="42" rx="6" style="fill:none;stroke:${c};stroke-width:2"/>`;
+/* the four safety steps; n = how many are shown, the last is new */
+const SF=['Ask her doctor','Strength and balance first','No loaded spine bending','Slow steps, good form'];
+const SAFE=(n)=>MID('Osteoporosis: be safe',13,7.4,LI)+SF.slice(0,n).map((t,i)=>{const y=20+i*14.2,c=[BL,GR,CO,YE][i],g=`<rect x="22" y="${y}" width="116" height="12" rx="3" style="fill:${c};fill-opacity:.18;stroke:${c};stroke-width:.7"/><circle cx="31" cy="${y+6}" r="4.2" style="fill:${c}"/>`+TX(String(i+1),31,y+8,5.4,'#fff','middle',800)+TX(t,40,y+8.2,6,'#fff','start',700);return i==n-1?F(.5,g):g}).join('');
+/* spine density change, percent, zero line in the middle */
+const DEN=(b)=>MID('Spine density, 8 months',13,7.2)+`<path d="M24 52H136" style="stroke:#fff;stroke-width:1"/>`+TX('0',19,54,5,'#fff','middle',700)+(b?`<rect x="42" y="23" width="28" height="29" rx="2" style="fill:${GR}"/>`+TX('+2.9%',56,40,7.6,'#fff','middle',800)+F(.4,`<rect x="92" y="52" width="28" height="12" rx="2" style="fill:${CO}"/>`)+LB('−1.2%',106,72.5,CO,.6,7,'middle')+TX('Light at home',106,48,5,'#fff','middle',700):F(1.8,`<rect x="42" y="23" width="28" height="29" rx="2" style="fill:${GR}"/>`)+F(2.4,TX('+2.9%',56,40,7.6,'#fff','middle',800)))+TX('Heavy and impact',56,60,5,'#fff','middle',700);
+window.LESSON={
+id:'ta-p8',
+scenes:[
+ {dur:4.3,cap:L2("العظم يبدو ثابتًا، لكنه يتجدد طوال الوقت.","Bone looks fixed, but it renews itself all the time."),art:l=>IM(FEM)+SV(LB('Bone is alive',80,13,LI,1.6,9,'middle')+LB('It renews itself all the time',80,75,'#fff',2.4,6,'middle'))},
+ {dur:3.0,cap:L2("خلايا تهدم العظم القديم.","Some cells break down old bone."),art:l=>IM(CEL)+SV(LB('Break down',4,26,CO,.4,8.4)+LB('old bone',4,37,CO,.7,8.4)+LN(46,34,79,34,CO,.6))},
+ {dur:2.8,cap:L2("وخلايا تبني عظمًا جديدًا.","And other cells build new bone."),art:l=>IM(CEL)+SV(LB('Build new bone',4,20,LI,.4,8)+LN(70,17,132,33,LI,.6))},
+ {dur:3.5,cap:L2("والخلايا العظمية في الداخل تحافظ على النسيج.","And the bone cells inside maintain the tissue."),art:l=>IM(CEL)+SV(LB('Maintain',4,56,YE,.5,8.4)+LB('the tissue',4,66,YE,.8,8.4)+LN(46,54,73,54,YE,.7))},
+ {dur:4.3,cap:L2("عندما يزيد الحمل، يضيف الجسم معادن وكولاجين.","When the load goes up, the body adds minerals and collagen."),art:l=>SV(MID('More load',15,8.4,LI)+BON(5.6,2.6,LI)+LB('+ minerals and collagen',80,76,LI,1.8,6.4,'middle'))},
+ {dur:3.7,cap:L2("وعندما يقل الحمل، يفقد العظم منهما.","And when the load goes down, bone loses both."),art:l=>SV(MID('Less load',15,8.4,CO)+BON(2.6,6.4,CO)+LB('− minerals and collagen',80,76,CO,1.6,6.4,'middle'))},
+ {dur:5.1,cap:L2("رواد الفضاء قد يفقدون من واحد إلى اثنين بالمئة من كتلة العظم كل شهر.","Astronauts may lose one to two percent of their bone mass every month."),art:l=>IM(AST)+SV(LB('−1 to 2%',4,42,CO,1,14)+LB('bone mass per month',4,56,'#fff',2.4,6.6))},
+ {dur:3.2,cap:L2("ليس كل نشاط يفيد العظم بنفس القدر.","Not every activity helps bone equally."),art:l=>SV(MID('Same help for bone?',13,7.6)+PIC('b1',HOP,8,24,'Hopping',OR,.4)+PIC('b2',LIF,57,25,'Heavy weights',CO,.8)+PIC('b3',WLK,106,16,'Walking',BL,1.2))},
+ {dur:4.2,cap:L2("أفضل إشارة: أوزان ثقيلة، وقفز أو هبوط.","The best signal: heavy weights, and jumping or landing."),art:l=>VD(HOP)+SV(LB('Best signal',4,28,LI,.2,8.6)+LB('Heavy weights',4,44,CO,1.2,7.4)+LB('Jump and land',4,56,OR,2.4,7.4))},
+ {dur:2.8,cap:L2("المشي ممتاز للصحة.","Walking is excellent for your health."),art:l=>VD(WLK)+SV(LB('Walking',4,40,LI,.1,11)+LB('great for health',4,53,'#fff',.8,7.2))},
+ {dur:2.8,cap:L2("لكن أثره على العظم محدود.","But its effect on bone is limited."),art:l=>VD(WLK)+SV(LB('Limited',4,42,YE,1,10)+LB('effect on bone',4,54,'#fff',1.4,7.2))},
+ {dur:5.9,cap:L2("في مراجعة لسيدات بعد انقطاع الطمث، لم يغير المشي كثافة عظم العمود الفقري.","In a review of women after menopause, walking did not change bone density in the spine."),art:l=>IM(SPI)+SV(LB('Spine',4,34,'#fff',2.6,9)+LB('No change',4,50,YE,3.6,11)+LB('women after menopause',4,62,'#fff',1,4.8))},
+ {dur:3.2,cap:L2("وكان له أثر صغير في عنق الفخذ.","And it had a small effect at the neck of the femur."),art:l=>IM(FEM)+SV(LB('Neck of the femur',46,18,'#fff',1.2,7.4)+LN(44,19,27.5,35,LI,1.4)+LB('Small effect',80,75,LI,.5,8,'middle'))},
+ {dur:3.3,cap:L2("إذن امشِ، وأضف مقاومة.","So walk, and add resistance training."),art:l=>SV(MID('Do both',14,8.6)+PIC('d1',WLK,10,8,'Walk',BL,.2,66,42,20)+LB('+',80,46,'#fff',.8,12,'middle')+PIC('d2',SQT,84,8,'Resistance',LI,1.1,66,42,20))},
+ {dur:4.5,cap:L2("تجربة شملت مئة وسيدة واحدة، وعندهن كتلة عظم منخفضة.","A trial included one hundred and one women with low bone mass."),art:l=>IM(DEA)+SV(LB('101 women',4,40,LI,1,10.4)+LB('low bone mass',4,53,'#fff',2.4,7.2))},
+ {dur:5.1,cap:L2("مجموعة تدربت مرتين في الأسبوع، ثلاثين دقيقة، بأوزان ثقيلة وارتطام.","One group trained twice a week, for thirty minutes, with heavy weights and impact."),art:l=>IM(DEA)+SV(LB('Group 1',4,13,GR,.1,7)+CS(24,['2 times a week',LI,1,6.2],['30 minutes',YE,2,6.2],['Heavy + impact',OR,3.2,6.2]))},
+ {dur:3.3,cap:L2("ومجموعة أدت تمارين خفيفة في البيت.","And another group did light exercises at home."),art:l=>IM(SEN)+SV(LB('Group 2',4,34,CO,.1,7)+LB('Light exercises',4,47,'#fff',1,7.4)+LB('at home',4,57,'#fff',1.8,7.4))},
+ {dur:5.6,cap:L2("بعد ثمانية أشهر، زادت كثافة العمود الفقري نحو ثلاثة بالمئة في الأولى.","After eight months, spine density rose by about three percent in the first group."),art:l=>SV(DEN(0))},
+ {dur:2.3,cap:L2("وانخفضت في الثانية.","And it fell in the second."),art:l=>SV(DEN(1))},
+ {dur:5.3,cap:L2("لكن انتبه: كان كل ذلك تحت إشراف قريب، وبعد فحص.","But note: all of this was under close supervision, and after screening."),art:l=>IM(DEA)+SV(LB('But note:',4,28,YE,.2,8.4)+LB('Supervised',4,45,'#fff',1.8,8)+LB('Screened first',4,57,'#fff',3,8))},
+ {dur:4.6,cap:L2("لا تطبقه وحدك مع متدربة لديها هشاشة.","Do not try it on your own with a client who has osteoporosis."),art:l=>SV(BOX(14,22,132,44,CO,.2,TX('Not on your own',80,41,11,CO,'middle',800)+TX('with a client who has osteoporosis',80,54,6,'#fff','middle',700)))},
+ {dur:3.4,cap:L2("متدربة أخبرتك أن لديها هشاشة عظام.","A client tells you she has osteoporosis."),art:l=>IM('hf-p4/1chair')+SV(LB('“I have',4,40,'#fff',.8,8.4)+LB('osteoporosis.”',4,52,YE,1.4,8.4))},
+ {dur:3.3,cap:L2("أولًا: اطلب رأي طبيبها.","First: ask for her doctor's advice."),art:l=>IM(DOC)+SV(LB('1',4,42,BL,.1,20)+LB('Ask her',20,35,'#fff',.8,8)+LB('doctor first',20,46,'#fff',1.1,8))},
+ {dur:5.1,cap:L2("ثانيًا: ابدأ بالقوة والتوازن، لتقليل خطر السقوط.","Second: begin with strength and balance, to lower the risk of falling."),art:l=>VD(BAL)+SV(LB('2',4,42,GR,.1,20)+LB('Strength',22,35,'#fff',1,8)+LB('and balance',22,46,'#fff',1.4,8)+LB('Lower fall risk',4,62,LI,2.8,6.8))},
+ {dur:3.9,cap:L2("ثالثًا: تجنب ثني العمود الفقري تحت الحمل.","Third: avoid bending the spine under load."),art:l=>IM(SPN)+SV(LB('3  Do not bend the spine under load',80,8.6,'#fff',.4,5.8,'middle')+OK(77,44,1,1.8)+NO(151,44,1.8,1.8))},
+ {dur:3.9,cap:L2("رابعًا: زد ببطء، وراقب الأداء.","Fourth: progress slowly, and watch her form."),art:l=>SV(SAFE(4))},
+ {dur:4.1,cap:L2("ألم ظهر مفاجئ؟ توقف وحولها إلى الطبيب.","Sudden back pain? Stop, and refer her to the doctor."),art:l=>IM(DOC)+SV(LB('Sudden back pain?',4,30,CO,.1,6.6)+LB('Stop',4,49,CO,1.4,14)+LB('Doctor',4,63,'#fff',2.4,9))},
+ {dur:4.2,cap:L2("التمرين مهم لها، لكن الجرعة تحتاج إلى فريق.","Exercise is important for her, but the dose needs a team."),art:l=>SV(MID('The dose needs a team',14,8)+['Client','Doctor','Coach'].map((t,i)=>BOX(8+i*50,32,44,26,[YE,BL,LI][i],.8+i*.6,TX(t,30+i*50,47.6,8,[YE,BL,LI][i],'middle',800))).join(''))},
+ {dur:4.4,cap:L2("الوتر يربط العضلة بالعظم، وينقل القوة.","A tendon connects muscle to bone, and it transfers force."),art:l=>IM(ACH)+SV(LB('Muscle',30,20,CO,1,7.4)+LN(60,17.6,103,17.6,CO,1)+LB('Tendon',30,49,LI,.2,9)+LN(65,46,99.5,46,LI,.2)+LB('Bone',30,76,YE,1.8,7.4)+LN(51,73.4,98,77,YE,1.8))},
+ {dur:4.6,cap:L2("وهو أيضًا يتكيف. يصبح أكثر صلابة، وينقل القوة أفضل.","It adapts too. It becomes stiffer, and transfers force better."),art:l=>IM(ACH)+SV(LB('Stiffer tendon',4,40,LI,1.2,8.6)+LB('Better force',4,55,'#fff',2.6,7.4)+LB('transfer',4,64.5,'#fff',2.8,7.4))},
+ {dur:3.7,cap:L2("العامل الأهم هو مقدار الحمل.","The most important factor is how heavy the load is."),art:l=>IM(LIF)+SV(LB('What matters most:',4,38,'#fff',.3,6)+LB('How heavy',4,54,LI,1.4,11))},
+ {dur:3.0,cap:L2("ونوع الانقباض أقل أهمية.","And the type of contraction matters less."),art:l=>SV(MID('What the tendon responds to',14,7)+LB('Heavy load',8,36,'#fff',.1,6.6)+BAR(66,30,86,8,.9,LI,.2,1)+LB('Contraction type',8,56,'#fff',.8,6)+BAR(66,50,86,8,.3,BL,1,1)+LB('Illustration, not measured data',80,75,'#fff',.6,4,'middle',600))},
+ {dur:4.3,cap:L2("والبرامج الأطول، من اثني عشر أسبوعًا أو أكثر، تبدو أفضل.","And longer programs, of twelve weeks or more, seem to work better."),art:l=>SV(LB('12+ weeks',80,34,LI,1.4,18,'middle')+Array.from({length:12},(_,i)=>F(.2+i*.14,`<rect x="${14+i*11.2}" y="46" width="9" height="12" rx="2" style="fill:${GR}"/>`)).join('')+LB('Longer seems better',80,72,'#fff',2.6,7,'middle'))},
+ {dur:4.0,cap:L2("العضلة قد تقوى قبل أن يلحق بها الوتر.","The muscle may get stronger before the tendon catches up."),art:l=>SV(MID('Muscle may get ahead',13,7.6)+AX(20,20,122,48)+CUR('M22 66C52 34 84 26 138 24',134,CO,.3,2.4,2.6)+CUR('M22 66C70 62 104 48 138 36',124,OR,.9,3.4,2.6)+LB('Muscle',56,29,CO,1.2,6.4)+LB('Tendon',96,59,OR,2.2,6.4)+TX('Illustration, not measured data',80,75.6,4,'#fff','middle',600))},
+ {dur:4.5,cap:L2("لذلك لا تقفز بالحمل، حتى لو شعر المتدرب أنه قوي.","So do not jump in load, even if your client feels strong."),art:l=>IM(PLA)+SV(LB('No big jumps',4,38,CO,.4,8.6)+LB('Small steps',4,53,LI,1.6,8.6))},
+],
+quiz:[
+{q:L2("ما وظيفة الخلايا الهادمة (Osteoclasts)؟","What do osteoclasts do?"),o:[L2("تبني عظمًا جديدًا","Build new bone"),L2("تزيل العظم القديم","Remove old bone"),L2("تنقل القوة من العضلة","Transfer force from the muscle"),L2("ترسل إشارات إلى الدماغ","Send signals to the brain")],a:1,w:L2("الخلايا البانية تصنع عظمًا جديدًا، والهادمة تزيل القديم.","Osteoblasts make new bone, and osteoclasts remove old bone.")},
+{q:L2("لماذا يفقد رواد الفضاء كتلة العظم؟","Why do astronauts lose bone mass?"),o:[L2("لأنهم يأكلون كثيرًا","Because they eat too much"),L2("لأنهم ينامون أكثر","Because they sleep more"),L2("لأن الحمل على العظم يقل كثيرًا","Because the load on bone drops a lot"),L2("لأن الفضاء بارد","Because space is cold")],a:2,w:L2("عندما يقل الحمل، يفقد العظم معادن وكولاجين.","When load drops, bone loses minerals and collagen.")},
+{q:L2("أي نشاط يعطي أقوى إشارة للعظم؟","Which activity gives bone the strongest signal?"),o:[L2("أوزان ثقيلة مع قفز أو هبوط","Heavy weights with jumping or landing"),L2("السباحة الهادئة","Easy swimming"),L2("الجلوس مع شد البطن","Sitting with a tight belly"),L2("المشي البطيء","Slow walking")],a:0,w:L2("العظم يستجيب أكثر للقوى العالية ولقوى الارتطام.","Bone responds more to high forces and to impact.")},
+{q:L2("تقول متدربة بعد انقطاع الطمث: المشي يكفي لعظامي. ما ردك؟","A client after menopause says: walking is enough for my bones. What do you reply?"),o:[L2("توقفي عن المشي","Stop walking"),L2("نعم، ولا تحتاجين إلى شيء آخر","Yes, you need nothing else"),L2("امشي أبطأ","Walk more slowly"),L2("استمري في المشي، ونضيف مقاومة","Keep walking, and we add resistance training")],a:3,w:L2("المشي ممتاز للصحة، لكن أثره على كثافة العظم محدود.","Walking is excellent for health, but its effect on bone density is limited.")},
+{q:L2("ما الشرط المهم في تجربة الأوزان الثقيلة على السيدات؟","What was an important condition in the heavy-weight trial of women?"),o:[L2("تدربن وحدهن في البيت","They trained alone at home"),L2("فحص مسبق وإشراف قريب","Screening first, and close supervision"),L2("تدربن كل يوم","They trained every day"),L2("لم يستخدمن أي وزن","They used no weight")],a:1,w:L2("لا تنقل هذا البرنامج وحدك إلى متدربة لديها هشاشة عظام.","Do not take this program to a client with osteoporosis on your own.")},
+{q:L2("متدربة لديها هشاشة عظام. أي تمرين تتجنبه؟","A client has osteoporosis. Which exercise do you avoid?"),o:[L2("الوقوف من الكرسي","Standing up from a chair"),L2("تمرين توازن مع دعم","A balance exercise with support"),L2("ثني الظهر مع حمل وزن","Bending the back while holding a weight"),L2("المشي","Walking")],a:2,w:L2("ثني العمود الفقري تحت الحمل يزيد الضغط على الفقرات الضعيفة.","Bending the spine under load puts more pressure on weak vertebrae.")},
+{q:L2("متدربة لديها هشاشة عظام شعرت بألم ظهر مفاجئ. ماذا تفعل؟","A client with osteoporosis feels sudden back pain. What do you do?"),o:[L2("أكمل بوزن أخف","Continue with a lighter weight"),L2("أدلك ظهرها","Massage her back"),L2("أطلب منها تمارين بطن","Give her abdominal exercises"),L2("أوقف التمرين وأحولها إلى الطبيب","Stop the exercise and refer her to the doctor")],a:3,w:L2("الألم المفاجئ يحتاج إلى تقييم طبي قبل العودة.","Sudden pain needs a medical check before she returns.")},
+{q:L2("متدرب يشعر أنه قوي بعد ثلاثة أسابيع ويريد قفزة كبيرة في الوزن. لماذا ترفض؟","After three weeks a client feels strong and wants a big jump in weight. Why do you say no?"),o:[L2("لأن أوتاره قد تحتاج إلى وقت أطول","Because his tendons may need more time"),L2("لأن الأوزان الثقيلة ممنوعة","Because heavy weights are forbidden"),L2("لأن العضلات لا تقوى أبدًا","Because muscles never get stronger"),L2("لأن الأوتار لا تتكيف","Because tendons do not adapt")],a:0,w:L2("الأوتار تتكيف، لكن البرامج من 12 أسبوعًا أو أكثر تبدو أفضل لها.","Tendons do adapt, but programs of 12 weeks or more seem better for them.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("الخلايا البانية","Osteoblasts"),c:0},{t:L2("الخلايا الهادمة","Osteoclasts"),c:1},{t:L2("تمارين الارتطام","Impact exercise"),c:2},{t:L2("الوتر","A tendon"),c:3},{t:L2("هشاشة العظام","Osteoporosis"),c:4}],right:[L2("تصنع عظمًا جديدًا","Make new bone"),L2("تزيل العظم القديم","Take away old bone"),L2("قفز وهبوط","Jumping and landing"),L2("يربط العضلة بالعظم","Connects muscle to bone"),L2("تحتاج إلى رأي الطبيب أولًا","Needs the doctor’s advice first")],order:[2, 4, 1, 0, 3],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("ما إعادة تشكيل العظم؟","What is bone remodeling?"),b:L2("هدم العظم القديم وبناء عظم جديد، طوال الوقت.","Breaking down old bone and building new bone, all the time.")},{f:L2("أفضل إشارة للعظم","The best signal for bone"),b:L2("أوزان ثقيلة، وقفز أو هبوط.","Heavy weights, and jumping or landing.")},{f:L2("هل المشي يكفي للعظم؟","Is walking enough for bone?"),b:L2("لا. هو ممتاز للصحة، لكن أضف مقاومة.","No. It is excellent for health, but add resistance training.")},{f:L2("أربع خطوات مع هشاشة العظام","Four steps with osteoporosis"),b:L2("رأي الطبيب، وقوة وتوازن، ودون ثني العمود تحت الحمل، وزيادة بطيئة.","Doctor’s advice, strength and balance, no loaded spine bending, slow progress.")},{f:L2("كيف يتكيف الوتر؟","How does a tendon adapt?"),b:L2("يصبح أكثر صلابة، فينقل القوة أفضل.","It becomes stiffer, so it transfers force better.")},{f:L2("كم يحتاج الوتر؟","How long does a tendon need?"),b:L2("البرامج من 12 أسبوعًا أو أكثر تبدو أفضل.","Programs of 12 weeks or more seem to work better.")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>

@@ -41,6 +41,8 @@ COURSE = {
         "Use the standard directional terms: superior, inferior, anterior, posterior, medial, lateral, proximal, distal, superficial and deep",
         "Give clear general nutrition advice inside a trainer's scope of practice, and refer clients who need a doctor or a dietitian",
         "Read food labels, food groups and supplement claims critically, and support safe weight loss or muscle gain",
+        "Set and progress the training dose for strength, muscle size, power and endurance, and explain when each adaptation appears",
+        "Monitor external and internal load with simple questions, and plan breaks, maintenance and a safe return",
     ],
     "modules": [
         {"title": "Professional practice", "lessons": [
@@ -111,6 +113,18 @@ COURSE = {
             L("nu-l8", page="pft/nu-p8.html", minutes=10, title="Fluids and food around training"),
             L("nu-l9", page="pft/nu-p9.html", minutes=10, title="Supplements, caffeine and tobacco"),
             L("nu-l10", page="pft/nu-p10.html", minutes=10, title="Managing weight safely"),
+        ]},
+        {"title": "Training adaptations", "lessons": [
+            L("ta-l1", page="pft/ta-p1.html", minutes=10, title="How the body adapts"),
+            L("ta-l2", page="pft/ta-p2.html", minutes=10, title="Fitness, fatigue and recovery"),
+            L("ta-l3", page="pft/ta-p3.html", minutes=10, title="Specificity and individuality"),
+            L("ta-l4", page="pft/ta-p4.html", minutes=10, title="Progressive overload and consistency"),
+            L("ta-l5", page="pft/ta-p5.html", minutes=10, title="External and internal load"),
+            L("ta-l6", page="pft/ta-p6.html", minutes=10, title="Nerve and muscle adaptations"),
+            L("ta-l7", page="pft/ta-p7.html", minutes=10, title="Training dose by goal"),
+            L("ta-l8", page="pft/ta-p8.html", minutes=10, title="Bones and tendons"),
+            L("ta-l9", page="pft/ta-p9.html", minutes=10, title="Aerobic training adaptations"),
+            L("ta-l10", page="pft/ta-p10.html", minutes=10, title="Stopping, maintaining and monitoring"),
         ]},
     ],
 }
