@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Healthy Eating Patterns | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · التغذية · الدرس 7</span><span class="en">Professional Fitness Trainer · Nutrition · Lesson 7</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">أنماط الأكل الصحي</span><span class="en">Healthy Eating Patterns</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2.5 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2.5 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">أنماط الأكل الصحي</span><span class="en">Healthy Eating Patterns</span></h2>
+    <p class="sn-lead"><span class="ar">ليس كل متدرب يحب الأرقام. في هذا الدرس تستخدم الطبق أداة سهلة، وتقرأ الملصق الغذائي، وتقارن بين الأنظمة الشائعة بهدوء.</span><span class="en">Not every client likes numbers. In this lesson you use the plate as an easy tool, read a food label, and compare popular diets calmly.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">طبق بدل الحساب</span><span class="en">A plate instead of math</span></h3></div>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/nu-p7/1plate.jpg" alt="" loading="lazy"><figcaption><span class="ar">نموذج الطبق (Plate method) حسب الدليل الغذائي الكندي</span><span class="en">The plate method in Canada’s Food Guide</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d g">1</span><div><b><span class="ar">نصف الطبق</span><span class="en">Half of the plate</span></b><small><span class="ar">خضار وفاكهة</span><span class="en">Vegetables and fruit</span></small></div></li><li><span class="d o">2</span><div><b><span class="ar">ربع الطبق</span><span class="en">A quarter of the plate</span></b><small><span class="ar">بروتين</span><span class="en">Protein</span></small></div></li><li><span class="d b">3</span><div><b><span class="ar">الربع الأخير</span><span class="en">The last quarter</span></b><small><span class="ar">حبوب كاملة، والماء هو المشروب الأول</span><span class="en">Whole grains, and water is the first drink</span></small></div></li></ul>
+    </div>
+<p style="margin:14px 0"><span class="ar">في اليوم الذي يتدرب فيه المتدرب أكثر، كبّر ربع الحبوب. هذا تطبيق عملي لحاجته إلى كربوهيدرات أكثر، وليس جملة من الدليل الكندي.</span><span class="en">On a day with more training, make the grain quarter bigger. This is a practical use of the higher carbohydrate need, not a line from the Canadian guide.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">لماذا تتغير الأدلة؟</span><span class="en">Why do guidelines change?</span></h3></div>
+<p style="margin:14px 0"><span class="ar">في الولايات المتحدة كان هناك هرم (MyPyramid) في 2005، ثم طبق (MyPlate) في 2011، ثم هرم مقلوب في يناير 2026 فيه بروتين أكثر وحبوب أقل. وما زال النقاش العلمي حوله مستمرًا، خصوصًا عن الدهون المشبعة.</span><span class="en">In the United States there was a pyramid (MyPyramid) in 2005, then a plate (MyPlate) in 2011, and then an upside-down pyramid in January 2026 with more protein and fewer grains. The scientific debate about it goes on, especially about saturated fat.</span></p>
+<div class="sn-cards"><div class="sn-card" style="--c:#3ddc84"><b><span class="ar">ما بقي ثابتًا</span><span class="en">What stayed the same</span></b><small><span class="ar">خضار وفاكهة كل يوم، وسكر مضاف أقل، ودهون مشبعة محدودة</span><span class="en">Vegetables and fruit every day, less added sugar, and limited saturated fat</span></small></div><div class="sn-card" style="--c:#4da3ff"><b><span class="ar">القاعدة</span><span class="en">The rule</span></b><small><span class="ar">استخدم الدليل الرسمي في بلد المتدرب</span><span class="en">Use the official guide of the client’s country</span></small></div></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">الطعام فائق المعالجة</span><span class="en">Ultra-processed food</span></h3></div>
+<figure class="sn-fig"><img src="media/nu-p7/2upf.jpg" alt="" loading="lazy"><figcaption><span class="ar">وجبة من طعام فائق المعالجة (Ultra-processed food)</span><span class="en">A meal of ultra-processed food</span></figcaption></figure>
+<p style="margin:14px 0"><span class="ar">عاش 20 شخصًا في مركز بحثي 4 أسابيع. كانت الوجبات المعروضة متساوية في السعرات والسكر والألياف، وأكلوا كما يريدون. مع الطعام فائق المعالجة أكلوا نحو <b>500 سعرة أكثر في اليوم</b>. الدراسة صغيرة وقصيرة، لكن رسالتها عملية: اطبخ أكثر عندما تستطيع.</span><span class="en">Twenty people lived in a research center for 4 weeks. The meals offered were matched for calories, sugar, and fiber, and they ate as much as they liked. With ultra-processed food they ate about <b>500 more calories a day</b>. The study is small and short, but its message is practical: cook more when you can.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">اقرأ الملصق في ثلاث خطوات</span><span class="en">Read the label in three steps</span></h3></div>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/nu-p7/4label.jpg" alt="" loading="lazy"><figcaption><span class="ar">قارن منتجين من النوع نفسه</span><span class="en">Compare two products of the same type</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d g">1</span><div><b><span class="ar">حجم الحصة (Serving size)</span><span class="en">Serving size</span></b><small><span class="ar">هل ستأكل هذه الكمية فعلًا؟</span><span class="en">Will you really eat this amount?</span></small></div></li><li><span class="d b">2</span><div><b><span class="ar">النسبة من القيمة اليومية (% Daily Value)</span><span class="en">Percent daily value</span></b><small><span class="ar">في كندا: 5% أو أقل قليل، و15% أو أكثر كثير. وفي بلاد أخرى قد يكون الحد 20%</span><span class="en">In Canada, 5% or less is a little and 15% or more is a lot. In other countries the upper mark may be 20%</span></small></div></li><li><span class="d o">3</span><div><b><span class="ar">المكونات (Ingredients)</span><span class="en">Ingredients</span></b><small><span class="ar">مرتبة من الأكثر إلى الأقل في معظم البلاد</span><span class="en">Listed from the most to the least in most countries</span></small></div></li></ul>
+    </div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">5</span><h3><span class="ar">أي نظام أفضل؟</span><span class="en">Which diet is best?</span></h3></div>
+<p style="margin:14px 0"><span class="ar">في تجربة على 609 أشخاص لمدة سنة، خسرت المجموعة قليلة الدهون نحو 5 كيلوغرامات، وقليلة الكربوهيدرات 6. والفرق لم يكن واضحًا إحصائيًا، لكن الناس اختلفوا كثيرًا داخل كل مجموعة.</span><span class="en">In a one-year trial of 609 people, the low-fat group lost about 5 kilograms and the low-carbohydrate group lost 6. The difference was not statistically clear, but people differed a lot inside each group.</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">النظام</span><span class="en">Diet</span></th><th><span class="ar">الفكرة</span><span class="en">The idea</span></th><th><span class="ar">انتبه إلى</span><span class="en">Watch for</span></th></tr></thead><tbody><tr><th><span class="ar">كيتوني (Ketogenic)</span><span class="en">Ketogenic</span></th><td><span class="ar">كربوهيدرات قليلة جدًا ودهون عالية</span><span class="en">Very few carbohydrates and high fat</span></td><td><span class="ar">الألياف، والأداء العالي الشدة، ومرضى السكري مع طبيبهم</span><span class="en">Fiber, high-intensity performance, and people with diabetes with their doctor</span></td></tr><tr><th><span class="ar">متوسط الكربوهيدرات</span><span class="en">Moderate carbohydrate</span></th><td><span class="ar">توازن بين العناصر</span><span class="en">A balance between nutrients</span></td><td><span class="ar">حجم الحصص</span><span class="en">Serving sizes</span></td></tr><tr><th><span class="ar">قليل الدهون جدًا</span><span class="en">Very low-fat</span></th><td><span class="ar">خضار وحبوب، ودهون قليلة</span><span class="en">Vegetables and grains, with little fat</span></td><td><span class="ar">البروتين والأحماض الأساسية</span><span class="en">Protein and essential fatty acids</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar">النظام الأفضل هو نظام صحي تستطيع أن <b>تعيش به</b> (Adherence): فيه طعام كامل، ويناسب ثقافتك وميزانيتك، وتستطيع أن تستمر عليه سنة.</span><span class="en">The best diet is a healthy one that you can <b>live with</b> (adherence): it has whole food, fits your culture and budget, and you can continue with it for a year.</span></p>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>نصيحة للمدرب:</b> التقط مع المتدرب صورة لوجبة واحدة يختارها. اسألا: ما الذي نضيفه إليها؟ ابدأ بالإضافة قبل الحذف.</span><span class="en"><b>Coach tip:</b> with the client, take a photo of one meal they choose. Ask together: what can we add to it? Start by adding before you take away.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><rect x="42" y="34" width="116" height="72" rx="10" fill="none" stroke="currentColor" stroke-width="4"/><path d="M80 34l8-12h24l8 12" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="100" cy="70" r="24" fill="none" stroke="currentColor" stroke-width="4"/><path d="M100 59v22M89 70h22" stroke="#1f9d5b" stroke-width="6"/><text class="ar" x="100" y="134" text-anchor="middle" style="font-size:15px;font-weight:700;fill:currentColor">أضف أولًا</text><text class="en" x="100" y="134" text-anchor="middle" style="font-size:15px;font-weight:700;fill:currentColor">Add first</text><text class="fr" x="100" y="134" text-anchor="middle" style="font-size:15px;font-weight:700;fill:currentColor">Ajoutez d’abord</text><text class="es" x="100" y="134" text-anchor="middle" style="font-size:15px;font-weight:700;fill:currentColor">Primero añade</text><text class="de" x="100" y="134" text-anchor="middle" style="font-size:15px;font-weight:700;fill:currentColor">Zuerst ergänzen</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>نصف الطبق خضار وفاكهة، وربعه بروتين، وربعه حبوب كاملة.</li><li>الأدلة تتغير، لكن الأساس ثابت: خضار وفاكهة أكثر، وسكر مضاف أقل.</li><li>اقرأ الملصق في ثلاث خطوات: الحصة، والنسبة اليومية، والمكونات.</li><li>النظام الأفضل هو نظام صحي تستطيع أن تستمر عليه.</li></ul>
+      <ul class="en"><li>Half the plate is vegetables and fruit, a quarter is protein, and a quarter is whole grains.</li><li>Guidelines change, but the base stays: more vegetables and fruit, and less added sugar.</li><li>Read a label in three steps: the serving, the daily value, and the ingredients.</li><li>The best diet is a healthy one that you can continue.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">صوّر وجبة واحدة من يومك، وقارنها بنموذج الطبق. ما الربع الناقص؟ وما الشيء الواحد الذي يمكنك إضافته؟ بعد ذلك اختر منتجين من النوع نفسه، مثل نوعين من الزبادي أو الخبز، وطبق خطوات الملصق الثلاث. اكتب في جملة واحدة أيهما تختار ولماذا.</span><span class="en">Take a photo of one meal in your day and compare it with the plate method. Which quarter is missing? What one thing can you add? Then choose two products of the same type, such as two kinds of yogurt or bread, and use the three label steps. Write in one sentence which one you would choose and why.</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Government of Canada. Canada's Food Guide: food guide snapshot. <a href="https://food-guide.canada.ca/en/food-guide-snapshot/">food-guide.canada.ca/en/food-guide-snapshot/</a></li>
+      <li>University of Arizona, College of Agriculture, Life and Environmental Sciences. New food pyramid explained (Dietary Guidelines for Americans 2025-2030). <a href="https://cales.arizona.edu/news/new-food-pyramid-explained">cales.arizona.edu/news/new-food-pyramid-explained</a></li>
+      <li>World Health Organization. Healthy diet: fact sheet. 26 January 2026. <a href="https://www.who.int/news-room/fact-sheets/detail/healthy-diet">www.who.int/news-room/fact-sheets/detail/healthy-diet</a></li>
+      <li>Hall KD, et al. Ultra-processed diets cause excess calorie intake and weight gain: an inpatient randomized controlled trial. Cell Metab. 2019;30(1):67-77. <a href="https://doi.org/10.1016/j.cmet.2019.05.008">doi.org/10.1016/j.cmet.2019.05.008</a></li>
+      <li>Health Canada. Nutrition labelling: nutrition facts table. <a href="https://www.canada.ca/en/health-canada/services/food-nutrition/nutrition-labelling/nutrition-facts-tables.html">www.canada.ca/en/health-canada/services/food-nutrition/nutrition-labelling/nutrition-facts-tables.html</a></li>
+      <li>Gardner CD, et al. Effect of low-fat vs low-carbohydrate diet on 12-month weight loss (DIETFITS). JAMA. 2018;319(7):667-79. <a href="https://doi.org/10.1001/jama.2018.0245">doi.org/10.1001/jama.2018.0245</a></li>
+      <li>Burke LM, et al. Crisis of confidence averted: impairment of exercise economy and performance in elite race walkers by ketogenic low carbohydrate, high fat diet is reproducible. PLoS One. 2020;15(6):e0234027. <a href="https://doi.org/10.1371/journal.pone.0234027">doi.org/10.1371/journal.pone.0234027</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="nu-p6.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="../index.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ كل دروس الكورس</span><span class="en">← All course lessons</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-nu-p7.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c};paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-shift}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+const Z='nu-p7/',PLA=Z+'1plate',UPF=Z+'2upf',WHO=Z+'3whole',LAB=Z+'4label',KET=Z+'5keto',LOW=Z+'6lowfat',WAT='nu-p8/1water',CYC='nu-p3/5cyclist',COO='nu-p1/10cook',FRU='nu-p1/6fruit',COK='nu-p5/7cookies',SAT='nu-p5/2sat',TAL='nu-p1/7talk',DIA='nu-p1/9diary',RAI='nu-p6/1rainbow',IFT='nu-p8/7iftar';
+/* plate chart: g = share of the grain quarter in degrees */
+const SL=(a,b,c,d,r=27,cx=112,cy=45)=>{const p=t=>[cx+r*Math.sin(t*Math.PI/180),cy-r*Math.cos(t*Math.PI/180)].map(v=>v.toFixed(2)).join(' ');return F(d,`<path d="M${cx} ${cy}L${p(a)}A${r} ${r} 0 ${b-a>180?1:0} 1 ${p(b)}Z" style="fill:${c};fill-opacity:.92;stroke:#0a1a7a;stroke-width:1.2"/>`)};
+const RIM=`<circle cx="112" cy="45" r="32" style="fill:rgba(255,255,255,.14);stroke:#fff;stroke-width:1.4"/>`;
+/* pyramids: base down or up, three bands */
+const PY=(up,x,d,c)=>F(d,[0,1,2].map(i=>{const h=13,y=26+i*(h+1),w0=up?(2-i+1)*15:(i)*15,w1=up?(2-i)*15:(i+1)*15;return `<path d="M${x-w0} ${y}H${x+w0}L${x+w1} ${y+h}H${x-w1}Z" style="fill:${c[i]};fill-opacity:.9"/>`}).join(''));
+const LBX=(on)=>`<rect x="92" y="8" width="58" height="68" rx="3" style="fill:#fff"/><g style="fill:#0a1a7a;font-family:Archivo,sans-serif;font-weight:800"><text x="96" y="17" style="font-size:5.6px">Nutrition Facts</text><text x="96" y="25" style="font-size:4px">Per 1 cup (250 mL)</text><path d="M96 28H146" style="stroke:#0a1a7a;stroke-width:1"/><text x="96" y="34.5" style="font-size:3.6px">Fibre 5 g</text><text x="146" y="34.5" text-anchor="end" style="font-size:3.6px">18%</text><text x="96" y="41" style="font-size:3.6px">Sugars 4 g</text><text x="146" y="41" text-anchor="end" style="font-size:3.6px">4%</text><text x="96" y="47.5" style="font-size:3.6px">Sodium 95 mg</text><text x="146" y="47.5" text-anchor="end" style="font-size:3.6px">4%</text><path d="M96 51H146" style="stroke:#0a1a7a;stroke-width:1"/><text x="96" y="57.5" style="font-size:3.6px">Ingredients:</text><text x="96" y="63.5" style="font-size:3.6px">whole oats, milk,</text><text x="96" y="69.5" style="font-size:3.6px">dates, salt</text></g>`+on;
+const RG=(x,y,w,h,c,d)=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="2" style="fill:none;stroke:${c};stroke-width:1.8"/>`);
+window.LESSON={
+id:'nu-p7',
+scenes:[
+ {dur:2.6,cap:L2("ليس كل متدرب يحب الأرقام.","Not every client likes numbers."),art:l=>VD(TAL)+SV(ST(40,['Not everyone','#fff',.2,8],['likes numbers',YE,.8,8.6]))},
+ {dur:2.5,cap:L2("الطبق أداة أسهل.","The plate is an easier tool."),art:l=>IM(PLA)+SV(ST(42,['The plate',LI,.1,11],['is easier','#fff',.8,9]))},
+ {dur:2.8,cap:L2("نصفه خضار وفاكهة.","Half of it is vegetables and fruit."),art:l=>SV(RIM+SL(180,360,GR,.2)+LB('Half',8,38,GR,.2,14)+LB('vegetables and fruit',8,51,'#fff',.9,6.4)+LB('½',98,49,'#fff',.4,12,'middle'))},
+ {dur:2.1,cap:L2("وربعه بروتين.","A quarter is protein."),art:l=>SV(RIM+SL(180,360,GR,0)+SL(0,90,CO,.2)+LB('A quarter',8,38,CO,.1,12)+LB('protein',8,51,'#fff',.7,8)+LB('¼',122,38,'#fff',.4,9,'middle'))},
+ {dur:2.5,cap:L2("وربعه حبوب كاملة.","And a quarter is whole grains."),art:l=>SV(RIM+SL(180,360,GR,0)+SL(0,90,CO,0)+SL(90,180,OR,.3)+LB('A quarter',8,38,OR,.2,12)+LB('whole grains',8,51,'#fff',.9,8)+LB('¼',122,59,'#fff',.5,9,'middle'))},
+ {dur:2.4,cap:L2("والماء هو المشروب الأول.","And water is the first drink."),art:l=>VD(WAT)+SV(LB('Water',4,42,BL,.2,14)+LB('first drink',4,55,'#fff',1,8))},
+ {dur:3.0,cap:L2("هذا هو الدليل الكندي الحالي.","This is the current Canadian food guide."),art:l=>SV(RIM+SL(180,360,GR,0)+SL(0,90,CO,0)+SL(90,180,OR,0)+LB("Canada’s",8,38,'#fff',.8,9)+LB('Food Guide',8,50,LI,1.2,9))},
+ {dur:4.1,cap:L2("وفي اليوم الذي يتدرب فيه أكثر، كبّر ربع الحبوب.","And on a day with more training, make the grain quarter bigger."),art:l=>SV(RIM+SL(210,360,GR,.2)+SL(0,75,CO,.2)+SL(75,210,OR,1.6)+LB('Training more?',8,36,'#fff',.4,7)+LB('Bigger grain',8,50,OR,1.8,8.4)+LB('quarter',8,60,OR,2.1,8.4))},
+ {dur:5.5,cap:L2("في 2005 كان هناك هرم. وفي 2011 أصبح طبقًا.","In two thousand and five there was a pyramid. In twenty eleven it became a plate."),art:l=>SV(MID('US food guides',13,6.6)+F(.6,[OR,GR,CO,YE,BL].map((c,i)=>`<path d="M46 26L${22+i*9.8} 68H${30.6+i*9.8}Z" style="fill:${c};fill-opacity:.92"/>`).join(''))+LB('2005',46,76,'#fff',.6,7,'middle')+SL(180,360,GR,3.4,21,114,46)+SL(0,90,CO,3.5,21,114,46)+SL(90,180,OR,3.6,21,114,46)+LB('2011',114,76,'#fff',3.4,7,'middle'))},
+ {dur:6.8,cap:L2("وفي يناير 2026، أصدرت الولايات المتحدة هرمًا جديدًا مقلوبًا.","And in January twenty twenty-six, the United States released a new pyramid, turned upside down."),art:l=>SV(MID('January 2026',14,7)+PY(1,80,1.8,[CO,GR,OR])+LB('Upside down',80,74.5,YE,4,7,'middle'))},
+ {dur:4.9,cap:L2("فيه بروتين أكثر، وتركيز على الطعام الكامل، وحبوب أقل.","It has more protein, a focus on whole food, and fewer grains."),art:l=>SV(PY(1,112,0,[CO,GR,OR])+HD('The 2026 guide',7,18)+CS(31,['More protein',CO,.8],['Whole food',GR,2.2],['Fewer grains',OR,3.4]))},
+ {dur:4.8,cap:L2("وهناك نقاش علمي حوله، خصوصًا عن الدهون المشبعة.","There is a scientific debate about it, especially about saturated fat."),art:l=>IM(SAT)+SV(LB('Debate',4,38,YE,.6,12)+LB('especially',4,51,'#fff',2,6.4)+LB('saturated fat',4,61,CO,2.8,7.6))},
+ {dur:2.2,cap:L2("لكن انظر إلى ما بقي ثابتًا:","But look at what stayed the same."),art:l=>SV(LB('What stayed',80,40,'#fff',.4,11,'middle')+LB('the same?',80,56,LI,1,13,'middle'))},
+ {dur:6.0,cap:L2("خضار وفاكهة كل يوم، وسكر مضاف أقل، ودهون مشبعة محدودة.","Vegetables and fruit every day, less added sugar, and limited saturated fat."),art:l=>SV(MID('What stayed the same',12,6.6)+PIC('k1',RAI,6,26,'Every day',GR,.3)+PIC('k2',COK,57,22,'Less sugar',CO,2.2)+PIC('k3',SAT,108,26,'Limited',OR,3.8))},
+ {dur:3.1,cap:L2("استخدم الدليل الرسمي في بلد المتدرب.","Use the official guide of your client's country."),art:l=>VD(TAL)+SV(ST(38,['Use the',LI,.2,8],['official guide',LI,.6,8.4],['of their country','#fff',1.6,6.8]))},
+ {dur:3.8,cap:L2("عشرون شخصًا عاشوا في مركز بحثي أربعة أسابيع.","Twenty people lived in a research center for four weeks."),art:l=>SV(LB('20',50,44,LI,.2,24,'middle')+LB('people',50,58,'#fff',.6,8,'middle')+LB('4',112,44,YE,2,24,'middle')+LB('weeks',112,58,'#fff',2.4,8,'middle')+LB('in a research center',80,73,'#cfd6ff',1.2,5.8,'middle'))},
+ {dur:5.2,cap:L2("أسبوعان على طعام فائق المعالجة، وأسبوعان على طعام قليل المعالجة.","Two weeks on ultra-processed food, and two weeks on minimally processed food."),art:l=>SV(PIC('u1',UPF,8,2,'Ultra-processed',CO,.3,68,46,14)+PIC('u2',WHO,84,2,'Minimally processed',GR,2.6,68,46,14))},
+ {dur:4.6,cap:L2("الوجبات المعروضة كانت متساوية في السعرات والسكر والألياف.","The meals offered were matched for calories, sugar, and fiber."),art:l=>SV(MID('Meals offered: matched',16,7)+BOX(12,32,42,24,YE,1.2,TX('Calories',33,46.6,6.6,YE,'middle',800))+BOX(59,32,42,24,CO,1.9,TX('Sugar',80,46.6,6.6,CO,'middle',800))+BOX(106,32,42,24,GR,2.5,TX('Fiber',127,46.6,6.6,GR,'middle',800))+OK(33,66,1.5,1)+OK(80,66,2.2,1)+OK(127,66,2.8,1))},
+ {dur:3.2,cap:L2("وكان مسموحًا لهم أن يأكلوا كما يريدون.","And they were allowed to eat as much as they liked."),art:l=>SV(PIC('w1',UPF,8,2,'',CO,0,68,46,14)+PIC('w2',WHO,84,2,'',GR,0,68,46,14)+LB('As much as they liked',80,72,'#fff',1,7.4,'middle'))},
+ {dur:5.3,cap:L2("مع الطعام فائق المعالجة، أكلوا نحو خمسمئة سعرة أكثر في اليوم.","With ultra-processed food, they ate about five hundred more calories a day."),art:l=>SV(PIC('x1',UPF,8,2,'Ultra-processed',CO,0,68,46,14)+LB('≈ +500',118,44,CO,2.4,16,'middle')+LB('calories a day',118,56,'#fff',3.2,6.8,'middle'))},
+ {dur:3.8,cap:L2("الدراسة صغيرة، لكن رسالتها عملية.","The study is small, but its message is practical."),art:l=>SV(BOX(12,30,62,28,'#9db4ff',.3,TX('Small study',43,46.6,7.4,'#cfd6ff','middle',800))+BOX(86,30,62,28,LI,1.5,TX('Useful message',117,46.6,6.8,LI,'middle',800)))},
+ {dur:4.1,cap:L2("اطبخ أكثر عندما تستطيع، ولا تطلب الكمال.","Cook more when you can, and do not demand perfection."),art:l=>VD(COO)+SV(LB('Cook more',4,36,LI,.2,9.6)+LB('when you can',4,46,'#fff',.9,6.8)+LB('No perfection',4,62,YE,2.2,7.4))},
+ {dur:2.3,cap:L2("ثلاث خطوات تكفي.","Three steps are enough."),art:l=>VD(LAB)+SV(LB('Read the label',4,32,'#fff',.2,7.2)+LB('3',4,56,LI,.3,22)+LB('steps',22,56,LI,.6,10))},
+ {dur:4.4,cap:L2("أولًا: حجم الحصة. هل ستأكل هذه الكمية فعلًا؟","First, the serving size. Will you really eat this amount?"),art:l=>SV(LBX(RG(94,20.5,54,6.5,CO,.8))+LB('1',8,34,LI,.2,16)+LB('Serving size',8,48,'#fff',.6,8.4)+LB('Will you eat this?',8,60,YE,2.2,6.2))},
+ {dur:8.8,cap:L2("ثانيًا: النسبة اليومية. في كندا، خمسة بالمئة أو أقل تعني قليلًا، وخمسة عشر أو أكثر تعني كثيرًا.","Second, the percent daily value. In Canada, five percent or less is a little, and fifteen percent or more is a lot."),art:l=>SV(LBX(RG(134,30,14,19,CO,.8))+LB('2',8,26,LI,.2,16)+LB('% Daily value',8,39,'#fff',.8,8)+LB('5% or less: a little',8,54,BL,4,6.4)+LB('15% or more: a lot',8,64,OR,6.6,6.4)+LB('In Canada',8,73,'#cfd6ff',3,4.8))},
+ {dur:3.7,cap:L2("اختر الكثير من الألياف، والقليل من الصوديوم والسكر.","Choose more fiber, and less sodium and sugar."),art:l=>SV(LBX(RG(94,30,54,6,GR,.4)+RG(94,36.8,54,12.4,CO,1.6))+LB('More',8,30,GR,.3,9)+LB('fiber',8,40,'#fff',.6,7.6)+LB('Less',8,56,CO,1.5,9)+LB('sodium, sugar',8,66,'#fff',1.8,7.6))},
+ {dur:4.6,cap:L2("ثالثًا: المكونات، مرتبة من الأكثر إلى الأقل.","Third, the ingredients, listed from the most to the least."),art:l=>SV(LBX(RG(94,52.5,54,20,CO,.8))+LB('3',8,34,LI,.2,16)+LB('Ingredients',8,48,'#fff',.7,8.4)+LB('most to least',8,60,YE,2.2,7))},
+ {dur:3.4,cap:L2("والآن قارن منتجين من النوع نفسه.","And now compare two products of the same type."),art:l=>VD(LAB)+SV(ST(38,['Compare',LI,.4,10],['two products','#fff',1,7.4],['of the same type','#fff',1.8,6.6]))},
+ {dur:4.8,cap:L2("كيتو، أو قليل الدهون، أو صيام متقطع. أيها أفضل؟","Keto, low-fat, or intermittent fasting. Which one is best?"),art:l=>SV(MID('Which one is best?',12,6.8)+PIC('d1',KET,6,24,'Keto',YE,.2)+PIC('d2',LOW,57,18,'Low-fat',GR,1)+PIC('d3',IFT,108,28,'Fasting',BL,1.8))},
+ {dur:6.5,cap:L2("في تجربة على 609 أشخاص لمدة سنة، خسرت مجموعة قليلة الدهون نحو خمسة كيلوغرامات.","In a one-year trial with six hundred and nine people, the low-fat group lost about five kilograms."),art:l=>SV(MID('609 people, 1 year',14,7)+LB('Average weight lost',80,26,'#cfd6ff',1,5,'middle')+BOX(30,37,34,25,GR,4,TX('≈ 5 kg',47,52.5,8,GR,'middle',800))+LB('Low-fat',47,71,GR,3.4,6.4,'middle'))},
+ {dur:5.9,cap:L2("وخسرت مجموعة قليلة الكربوهيدرات ستة. والفرق لم يكن واضحًا إحصائيًا.","The low-carbohydrate group lost six. And the difference was not statistically clear."),art:l=>SV(MID('609 people, 1 year',14,7)+LB('No clear difference',80,26,LI,3.4,6,'middle')+BOX(30,37,34,25,GR,0,TX('≈ 5 kg',47,52.5,8,GR,'middle',800))+LB('Low-fat',47,71,GR,0,6.4,'middle')+BOX(96,32,34,30,YE,1.2,TX('≈ 6 kg',113,50,8,YE,'middle',800))+LB('Low-carb',113,71,YE,.4,6.4,'middle'))},
+ {dur:3.6,cap:L2("لكن داخل كل مجموعة، اختلف الناس كثيرًا.","But inside each group, people differed a lot."),art:l=>SV(MID('People differed a lot',14,7)+[[47,GR],[113,YE]].map(([x,c],j)=>[-12,4,-5,13,-15,8,0,-9,11,-2,15,-13].map((dx,i)=>F(.3+i*.12,`<circle cx="${x+dx}" cy="${26+[4,30,12,8,22,20,1,33,26,17,2,10][i]}" r="2.6" style="fill:${c}"/>`)).join('')).join('')+LB('Low-fat',47,73,GR,0,6.4,'middle')+LB('Low-carb',113,73,YE,0,6.4,'middle'))},
+ {dur:5.8,cap:L2("إذن اسأل: هل فيه طعام كامل؟ وهل يناسب ثقافتك وميزانيتك؟","So ask: does it contain whole food? And does it fit your culture and your budget?"),art:l=>VD(TAL)+SV(HD('Ask',11,20)+TK(36,7.4,['ok','Whole food?',1],['ok','Your culture?',3.6],['ok','Your budget?',4.6]))},
+ {dur:2.7,cap:L2("وهل تستطيع أن تستمر عليه سنة؟","And can you continue with it for a year?"),art:l=>IM(DIA)+SV(ST(36,['Can you',"#fff",.2,8],['continue',LI,.6,9.4],['for a year?',YE,1.4,9.4]))},
+ {dur:3.8,cap:L2("النظام الأفضل هو نظام صحي تستطيع أن تعيش به.","The best diet is a healthy one that you can live with."),art:l=>VD(COO)+SV(ST(34,['The best diet','#fff',.1,7.6],['healthy',GR,1.4,11],['and livable',LI,2.2,9]))},
+],
+quiz:[
+{q:L2("ماذا يملأ نصف الطبق في الدليل الكندي؟","What fills half of the plate in Canada’s Food Guide?"),o:[L2("الحبوب الكاملة","Whole grains"),L2("الخضار والفاكهة","Fruit and vegetables"),L2("البروتين","Protein foods"),L2("الحليب","Milk")],a:1,w:L2("والباقي ربع بروتين وربع حبوب كاملة.","The rest is a quarter protein and a quarter whole grains.")},
+{q:L2("متدربة لديها اليوم تمرين طويل. ما التعديل العملي على الطبق؟","A client has a long training session today. What is a practical change to the plate?"),o:[L2("حذف الخضار","Remove the vegetables"),L2("حذف البروتين","Remove the protein"),L2("منع الماء","Stop water"),L2("تكبير ربع الحبوب","Make the grain quarter bigger")],a:3,w:L2("لأن التمرين الأطول يحتاج إلى كربوهيدرات أكثر.","Because longer training needs more carbohydrates.")},
+{q:L2("ما الذي بقي ثابتًا رغم تغير الأدلة؟","What stayed the same while the guidelines changed?"),o:[L2("خضار وفاكهة كل يوم وسكر مضاف أقل","Vegetables and fruit every day and less added sugar"),L2("شكل الهرم نفسه","The same pyramid shape"),L2("كمية الحبوب نفسها","The same amount of grains"),L2("منع كل الدهون","Banning all fat")],a:0,w:L2("ومعهما دهون مشبعة محدودة.","Limited saturated fat stayed too.")},
+{q:L2("ماذا حدث مع الطعام فائق المعالجة في دراسة العشرين شخصًا؟","What happened with ultra-processed food in the study of twenty people?"),o:[L2("أكلوا 500 سعرة أقل","They ate 500 fewer calories"),L2("لم يتغير شيء","Nothing changed"),L2("أكلوا نحو 500 سعرة أكثر في اليوم","They ate about 500 more calories a day"),L2("توقفوا عن الأكل","They stopped eating")],a:2,w:L2("مع أن الوجبات المعروضة كانت متساوية في السعرات والسكر والألياف.","Even though the meals offered were matched for calories, sugar, and fiber.")},
+{q:L2("على ملصق كندي، الصوديوم 22% من القيمة اليومية. ماذا يعني ذلك؟","On a Canadian label, sodium is 22% of the daily value. What does this mean?"),o:[L2("قليل","A little"),L2("كثير","A lot"),L2("لا صوديوم فيه","It has no sodium"),L2("22 غرامًا من الملح","22 grams of salt")],a:1,w:L2("في كندا، 15% أو أكثر تعني كثيرًا.","In Canada, 15% or more means a lot.")},
+{q:L2("أول مكوّن على الملصق هو السكر. ماذا نستنتج؟","The first ingredient on a label is sugar. What do we understand?"),o:[L2("السكر أقل المكونات","Sugar is the smallest ingredient"),L2("المنتج بلا سكر","The product has no sugar"),L2("الترتيب عشوائي","The order is random"),L2("السكر أكثر المكونات وزنًا","Sugar is the largest ingredient by weight")],a:3,w:L2("المكونات مرتبة من الأكثر إلى الأقل.","Ingredients are listed from the most to the least.")},
+{q:L2("ماذا أظهرت التجربة على 609 أشخاص لمدة سنة؟","What did the one-year trial with 609 people show?"),o:[L2("لا فرق واضح بين النظامين، والناس مختلفون كثيرًا","No clear difference between the two diets, and people varied a lot"),L2("قليل الدهون أفضل للجميع","Low-fat is better for everyone"),L2("قليل الكربوهيدرات أفضل للجميع","Low-carb is better for everyone"),L2("لم يخسر أحد وزنًا","Nobody lost weight")],a:0,w:L2("نحو 5 كيلوغرامات مقابل 6، والفرق لم يكن واضحًا إحصائيًا.","About 5 kilograms and 6, and the difference was not statistically clear.")},
+{q:L2("متدرب متحمس لنظام رآه على الإنترنت. ما أهم سؤال؟","A client is excited about a diet they saw online. What is the most important question?"),o:[L2("كم شخصًا شارك الفيديو؟","How many people shared the video?"),L2("هل اسمه مشهور؟","Is its name famous?"),L2("هل هو صحي، وهل تستطيع أن تستمر عليه سنة؟","Is it healthy, and can you continue with it for a year?"),L2("هل يمنع كل ما تحب؟","Does it ban everything you like?")],a:2,w:L2("الاستمرار على نظام صحي أهم من اسمه.","Continuing with a healthy diet matters more than its name.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("نموذج الطبق","The plate method"),c:0},{t:L2("حجم الحصة","Serving size"),c:1},{t:L2("5% أو أقل","5% or less"),c:2},{t:L2("15% أو أكثر","15% or more"),c:3},{t:L2("الالتزام","Adherence"),c:4}],right:[L2("نصف، ثم ربع، ثم ربع","A half, a quarter, and a quarter"),L2("الكمية التي تخصها أرقام الملصق","The amount that the label numbers describe"),L2("قليل على الملصق الكندي","A little on a Canadian label"),L2("كثير على الملصق الكندي","A lot on a Canadian label"),L2("القدرة على الاستمرار على النظام","Being able to continue with a diet")],order:[3, 0, 4, 2, 1],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("أجزاء الطبق","The parts of the plate"),b:L2("نصف خضار وفاكهة، وربع بروتين، وربع حبوب كاملة.","Half vegetables and fruit, a quarter protein, and a quarter whole grains.")},{f:L2("خطوات قراءة الملصق","The steps of reading a label"),b:L2("حجم الحصة، ثم النسبة اليومية، ثم المكونات.","The serving size, then the percent daily value, then the ingredients.")},{f:L2("قاعدة 5 و15 في كندا","The 5 and 15 rule in Canada"),b:L2("5% أو أقل قليل، و15% أو أكثر كثير.","5% or less is a little, and 15% or more is a lot.")},{f:L2("الطعام فائق المعالجة في دراسة العشرين شخصًا","Ultra-processed food in the twenty-person study"),b:L2("نحو 500 سعرة أكثر في اليوم.","About 500 more calories a day.")},{f:L2("أي دليل غذائي تستخدم؟","Which food guide do you use?"),b:L2("الدليل الرسمي في بلد المتدرب.","The official guide of the client’s country.")},{f:L2("ما النظام الأفضل؟","What is the best diet?"),b:L2("نظام صحي تستطيع أن تعيش به.","A healthy one that you can live with.")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>

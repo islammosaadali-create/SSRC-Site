@@ -39,6 +39,8 @@ COURSE = {
         "Name every basic joint movement, from flexion and extension to scapular, forearm, ankle and foot movements",
         "Tell an acute training response from a chronic adaptation, and screen clients before they start",
         "Use the standard directional terms: superior, inferior, anterior, posterior, medial, lateral, proximal, distal, superficial and deep",
+        "Give clear general nutrition advice inside a trainer's scope of practice, and refer clients who need a doctor or a dietitian",
+        "Read food labels, food groups and supplement claims critically, and support safe weight loss or muscle gain",
     ],
     "modules": [
         {"title": "Professional practice", "lessons": [
@@ -97,6 +99,18 @@ COURSE = {
             L("ep-l10", page="pft/ep-p10.html", minutes=9, title="Training principles and adaptations"),
             L("ep-l11", page="pft/ep-p11.html", minutes=9, title="Recovery, overtraining and heat"),
             L("ep-l12", page="pft/ep-p12.html", minutes=10, title="Age, sex and putting it all together"),
+        ]},
+        {"title": "Nutrition", "lessons": [
+            L("nu-l1", page="pft/nu-p1.html", minutes=10, title="Nutrition and the trainer's role"),
+            L("nu-l2", page="pft/nu-p2.html", minutes=10, title="Energy balance"),
+            L("nu-l3", page="pft/nu-p3.html", minutes=10, title="Carbohydrates"),
+            L("nu-l4", page="pft/nu-p4.html", minutes=10, title="Protein"),
+            L("nu-l5", page="pft/nu-p5.html", minutes=10, title="Fats"),
+            L("nu-l6", page="pft/nu-p6.html", minutes=10, title="Vitamins and minerals"),
+            L("nu-l7", page="pft/nu-p7.html", minutes=10, title="Healthy eating patterns"),
+            L("nu-l8", page="pft/nu-p8.html", minutes=10, title="Fluids and food around training"),
+            L("nu-l9", page="pft/nu-p9.html", minutes=10, title="Supplements, caffeine and tobacco"),
+            L("nu-l10", page="pft/nu-p10.html", minutes=10, title="Managing weight safely"),
         ]},
     ],
 }

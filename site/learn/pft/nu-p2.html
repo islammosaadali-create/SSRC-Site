@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Energy Balance | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · التغذية · الدرس 2</span><span class="en">Professional Fitness Trainer · Nutrition · Lesson 2</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">توازن الطاقة</span><span class="en">Energy Balance</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2.5 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2.5 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">توازن الطاقة</span><span class="en">Energy Balance</span></h2>
+    <p class="sn-lead"><span class="ar">من أين تأتي احتياجات الطاقة (Energy needs)؟ في هذا الدرس تقدّر نقطة بداية للمتدرب، وتعرف حدود الساعة الذكية، وتقرأ تغير الوزن بهدوء.</span><span class="en">Where do energy needs come from? In this lesson you estimate a starting point for a client, learn the limits of a smartwatch, and read weight changes calmly.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">أين تذهب الطاقة؟</span><span class="en">Where does the energy go?</span></h3></div>
+<ul class="sn-list"><li><span class="d b">1</span><div><b><span class="ar">معدل الأيض أثناء الراحة (RMR)</span><span class="en">Resting metabolic rate (RMR)</span></b><small><span class="ar">غالبًا 65 إلى 75% عند شخص قليل الحركة، وتقل النسبة كلما زاد النشاط</span><span class="en">Often 65 to 75% in a person who moves very little. The share is smaller in more active people</span></small></div></li><li><span class="d o">2</span><div><b><span class="ar">هضم الطعام (Thermic effect of food)</span><span class="en">Digesting food (thermic effect of food)</span></b><small><span class="ar">نحو 7 إلى 10%</span><span class="en">About 7 to 10%</span></small></div></li><li><span class="d g">3</span><div><b><span class="ar">الحركة (Physical activity)</span><span class="en">Movement (physical activity)</span></b><small><span class="ar">التمرين، والمشي، والسلالم، وأعمال البيت. وهو الجزء الأكثر تغيرًا</span><span class="en">Exercise, walking, stairs, and housework. It is the part that differs most</span></small></div></li></ul>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">هل يبطؤ الحرق بعد الثلاثين؟</span><span class="en">Does metabolism slow after thirty?</span></h3></div>
+<p style="margin:14px 0"><span class="ar">قاست دراسة كبيرة الطاقة اليومية من عمر أيام إلى 95 سنة. بعد حساب الكتلة الخالية من الدهون (Fat-free mass)، بقي الصرف <b>ثابتًا تقريبًا من 20 إلى 60</b>، ثم بدأ ينخفض.</span><span class="en">A large study measured daily energy use from the first days of life to age 95. After accounting for fat-free mass, energy use stayed <b>almost steady from 20 to 60</b>, and then began to fall.</span></p>
+<figure class="sn-fig"><img src="media/nu-p2/3ages.jpg" alt="" loading="lazy"><figcaption><span class="ar">الذي يتغير غالبًا هو العضلات والحركة</span><span class="en">What usually changes is muscle and movement</span></figcaption></figure>
+<p style="margin:14px 0"><span class="ar">لكن الصرف الكلي لشخص واحد قد يقل مع السنوات إذا فقد عضلات أو قلت حركته. وهذان شيئان يساعد فيهما التمرين.</span><span class="en">But one person’s total can still fall over the years if they lose muscle or move less. Exercise can help with both.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">احسب نقطة البداية</span><span class="en">Estimate a starting point</span></h3></div>
+<p style="margin:14px 0"><span class="ar">نستخدم معادلة ميفلين (Mifflin-St Jeor)، لأنها كانت الأدق بين المعادلات الشائعة عند البالغين.</span><span class="en">We use the Mifflin-St Jeor equation, because it was the most accurate of the common equations in adults.</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">الخطوة</span><span class="en">Step</span></th><th><span class="ar">الحساب</span><span class="en">Calculation</span></th></tr></thead><tbody><tr><th><span class="ar">الرجال</span><span class="en">Men</span></th><td><span class="ar">10 × الوزن (كغ) + 6.25 × الطول (سم) − 5 × العمر + 5</span><span class="en">10 × weight (kg) + 6.25 × height (cm) − 5 × age + 5</span></td></tr><tr><th><span class="ar">النساء</span><span class="en">Women</span></th><td><span class="ar">10 × الوزن (كغ) + 6.25 × الطول (سم) − 5 × العمر − 161</span><span class="en">10 × weight (kg) + 6.25 × height (cm) − 5 × age − 161</span></td></tr><tr><th><span class="ar">المثال: رجل 30 سنة، 80 كغ، 180 سم</span><span class="en">Example: man, 30 years, 80 kg, 180 cm</span></th><td><span class="ar">⁦800 + 1125 − 150 + 5 = 1780⁩</span><span class="en">800 + 1125 − 150 + 5 = 1780</span></td></tr><tr><th><span class="ar">مع النشاط: 3 تمارين أسبوعيًا وعمل مكتبي</span><span class="en">With activity: 3 sessions a week and a desk job</span></th><td><span class="ar">1780 × 1.5 = 2670 سعرة</span><span class="en">1780 × 1.5 = 2670 calories</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar">هذا <b>تقدير</b>، وقد يخطئ بمئات السعرات. ابدأ به، ثم راقب، ثم عدّل.</span><span class="en">This is an <b>estimate</b>, and it may be wrong by hundreds of calories. Start with it, watch, then adjust.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">الساعة الذكية ليست حكمًا</span><span class="en">Your watch is not the judge</span></h3></div>
+<figure class="sn-fig"><img src="media/nu-p2/5watch.jpg" alt="" loading="lazy"><figcaption><span class="ar">مفيدة للخطوات والنبض، وضعيفة في السعرات</span><span class="en">Useful for steps and heart rate, weak for calories</span></figcaption></figure>
+<p style="margin:14px 0"><span class="ar">في مراجعة لـ 65 دراسة، كان خطأ السعرات <b>أكثر من 30%</b> في كل العلامات التي قيست. لذلك استخدم الساعة لتشجيع الحركة، وليس لحساب الطعام.</span><span class="en">In a review of 65 studies, the calorie error was <b>more than 30%</b> in every brand tested. So use the watch to encourage movement, not to calculate food.</span></p>
+<p style="margin:14px 0"><span class="ar">القياس الأدق اسمه القياس غير المباشر (Indirect calorimetry)، ويتم في المختبر من الأكسجين وثاني أكسيد الكربون.</span><span class="en">The most accurate measurement is called indirect calorimetry. It is done in a lab, from oxygen and carbon dioxide.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">5</span><h3><span class="ar">توازن موجب وسالب</span><span class="en">Positive and negative balance</span></h3></div>
+<div class="sn-cards"><div class="sn-card" style="--c:#ffd23f"><b><span class="ar">توازن موجب</span><span class="en">Positive balance</span></b><small><span class="ar">يدخل أكثر مما يخرج لفترة طويلة، فيزيد الوزن</span><span class="en">More comes in than goes out for a long time, so weight goes up</span></small></div><div class="sn-card" style="--c:#4da3ff"><b><span class="ar">توازن سالب</span><span class="en">Negative balance</span></b><small><span class="ar">يدخل أقل مما يخرج، فينقص الوزن</span><span class="en">Less comes in than goes out, so weight goes down</span></small></div></div>
+<p style="margin:14px 0"><span class="ar">الجسم ليس آلة حاسبة: عندما ينقص الوزن، ينخفض ما يصرفه أيضًا. والوزن اليومي يتأثر بالماء والملح والوجبات، لذلك انظر إلى <b>متوسط أسابيع</b>.</span><span class="en">The body is not a calculator: when weight goes down, the energy it uses goes down too. Daily weight is affected by water, salt, and meals, so look at the <b>average over weeks</b>.</span></p>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>نصيحة للمدرب:</b> احسب نطاقًا وليس رقمًا: ناتج المعادلة، ناقص وزائد 10%. وبعد ثلاثة أسابيع قارن النطاق بما حدث فعلًا.</span><span class="en"><b>Coach tip:</b> work out a range, not a number: the equation’s result, minus and plus 10%. After three weeks, compare the range with what really happened.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><path d="M20 70H180" stroke="currentColor" stroke-width="3" opacity=".35"/><rect x="50" y="56" width="100" height="28" rx="8" fill="#1f9d5b" opacity=".3"/><circle cx="100" cy="70" r="8" fill="#1f9d5b"/><text class="ar" x="100" y="44" text-anchor="middle" style="font-size:20px;font-weight:800;fill:#1f9d5b">2670</text><text class="en" x="100" y="44" text-anchor="middle" style="font-size:20px;font-weight:800;fill:#1f9d5b">2670</text><text class="fr" x="100" y="44" text-anchor="middle" style="font-size:20px;font-weight:800;fill:#1f9d5b">2670</text><text class="es" x="100" y="44" text-anchor="middle" style="font-size:20px;font-weight:800;fill:#1f9d5b">2670</text><text class="de" x="100" y="44" text-anchor="middle" style="font-size:20px;font-weight:800;fill:#1f9d5b">2670</text><text class="ar" x="50" y="104" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">⁦−10%⁩</text><text class="en" x="50" y="104" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">−10%</text><text class="fr" x="50" y="104" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">−10%</text><text class="es" x="50" y="104" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">−10%</text><text class="de" x="50" y="104" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">−10%</text><text class="ar" x="150" y="104" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">+10%</text><text class="en" x="150" y="104" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">+10%</text><text class="fr" x="150" y="104" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">+10%</text><text class="es" x="150" y="104" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">+10%</text><text class="de" x="150" y="104" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">+10%</text><text class="ar" x="100" y="145" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">نطاق وليس رقمًا</text><text class="en" x="100" y="145" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">A range, not a number</text><text class="fr" x="100" y="145" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Une fourchette, pas un chiffre</text><text class="es" x="100" y="145" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Un rango, no un número</text><text class="de" x="100" y="145" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Ein Bereich, keine Zahl</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>أكبر جزء من طاقة اليوم هو الراحة، والجزء الأكثر تغيرًا هو الحركة.</li><li>بعد حساب الكتلة الخالية من الدهون، يبقى الصرف ثابتًا تقريبًا من 20 إلى 60.</li><li>ناتج المعادلة وسعرات الساعة تقديرات، وليست حقائق.</li><li>احكم على الوزن من متوسط أسابيع، وليس من صباح واحد.</li></ul>
+      <ul class="en"><li>Rest is the largest part of daily energy, and movement is the part that differs most.</li><li>After accounting for fat-free mass, energy use stays almost steady from 20 to 60.</li><li>The result of an equation and the calories on a watch are estimates, not facts.</li><li>Judge weight by the average over weeks, not by one morning.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">احسب معدل الأيض أثناء الراحة لشخص تعرفه بمعادلة ميفلين، ثم اضربه في معامل نشاط مناسب (1.5 لعمل مكتبي مع ثلاث تمارين أسبوعيًا). اكتب الناتج كنطاق ناقص وزائد 10%. وأخيرًا اشرح له في جملتين لماذا هذا الرقم بداية وليس حقيقة.</span><span class="en">Work out the resting metabolic rate of someone you know with the Mifflin equation, then multiply it by a suitable activity factor (1.5 for a desk job with three sessions a week). Write the result as a range, minus and plus 10%. Finally, explain to them in two sentences why this number is a start and not a fact.</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Pontzer H, et al. Daily energy expenditure through the human life course. Science. 2021;373(6556):808-12. <a href="https://doi.org/10.1126/science.abe5017">doi.org/10.1126/science.abe5017</a></li>
+      <li>Mifflin MD, et al. A new predictive equation for resting energy expenditure in healthy individuals. Am J Clin Nutr. 1990;51(2):241-7. <a href="https://doi.org/10.1093/ajcn/51.2.241">doi.org/10.1093/ajcn/51.2.241</a></li>
+      <li>Frankenfield D, et al. Comparison of predictive equations for resting metabolic rate in healthy nonobese and obese adults. J Am Diet Assoc. 2005;105(5):775-89. <a href="https://doi.org/10.1016/j.jada.2005.02.005">doi.org/10.1016/j.jada.2005.02.005</a></li>
+      <li>Germini F, et al. Accuracy and acceptability of wrist-wearable activity-tracking devices: systematic review. J Med Internet Res. 2022;24(1):e30791. <a href="https://doi.org/10.2196/30791">doi.org/10.2196/30791</a></li>
+      <li>Hall KD, et al. Quantification of the effect of energy imbalance on bodyweight. Lancet. 2011;378(9793):826-37. <a href="https://doi.org/10.1016/S0140-6736(11)60812-X">doi.org/10.1016/S0140-6736(11)60812-X</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="nu-p1.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="nu-p3.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي ←</span><span class="en">Next lesson →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-nu-p2.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c};paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-shift}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+const Z='nu-p2/',SLE=Z+'1sleep',DIG=Z+'2digest',AGE=Z+'3ages',MET=Z+'4metab',WAT=Z+'5watch',DES=Z+'6desk',SWE=Z+'7sweep',PLA='nu-p1/1plate',SCL='ps-p1/5scale',SQT='nu-p10/2squat',WLK='hf-p1/9walk',DRK='nu-p8/1water';
+/* one day of energy as a bar in three parts: resting 70, digestion 8.5, movement 21.5 */
+const DAY=(y,a,b,c)=>BOX(16,y,89,18,BL,a)+BOX(106,y,11,18,OR,b)+BOX(118,y,27,18,GR,c);
+/* balance beam: food on one side, activity on the other */
+const BEAM=(k,a,b)=>`<g transform="translate(80 34) rotate(${k})"><path d="M-46 0H46" style="stroke:#fff;stroke-width:2"/><circle cx="-46" cy="0" r="9" style="fill:${OR};fill-opacity:.9"/><circle cx="46" cy="0" r="9" style="fill:${GR};fill-opacity:.9"/></g><path d="M80 34L72 52H88Z" style="fill:#fff;fill-opacity:.85"/>`+LB(a,30,62,OR,.3,6.4,'middle')+LB(b,130,62,GR,.6,6.4,'middle');
+window.LESSON={
+id:'nu-p2',
+scenes:[
+ {dur:3.6,cap:L2("جسمك يستهلك الطاقة حتى وأنت نائم.","Your body uses energy even while you sleep."),art:l=>IM(SLE)+SV(ST(38,['Energy use','#fff',.4,8.4],['even in sleep',LI,1.4,8.4]))},
+ {dur:3.5,cap:L2("أكبر جزء هو معدل الأيض أثناء الراحة.","The largest part is your resting metabolic rate."),art:l=>IM(SLE)+SV(ST(32,['Resting',BL,1.1,10],['metabolic rate',BL,1.4,8])+LB('RMR',4,62,'#fff',2,12))},
+ {dur:5.5,cap:L2("ويمثل غالبًا من خمسة وستين إلى خمسة وسبعين بالمئة عند شخص قليل الحركة.","It is often sixty-five to seventy-five percent in a person who moves very little."),art:l=>SV(MID('One day of energy',14,6.6)+DAY(30,.3,9,9)+LB('65–75%',60,42,'#fff',1.2,9,'middle')+LB('Resting (RMR)',60,58,BL,.6,6,'middle')+LB('A person who moves very little',80,73,'#fff',3.4,5,'middle'))},
+ {dur:4.5,cap:L2("ثم هضم الطعام، من سبعة إلى عشرة بالمئة تقريبًا.","Then comes digesting food, at about seven to ten percent."),art:l=>IM(DIG)+SV(ST(34,['Digesting',OR,.7,8.6],['food',OR,1,8.6])+LB('7–10%',4,64,'#fff',2,12))},
+ {dur:5.6,cap:L2("والباقي حركة: التمرين، والمشي، والسلالم، وأعمال البيت.","The rest is movement: exercise, walking, stairs, and housework."),art:l=>VD(SWE)+SV(HD('Movement',9,20,GR)+CS(35,['Exercise',GR,1.6],['Walking and stairs',GR,2.4],['Housework',GR,3.7]))},
+ {dur:3.3,cap:L2("هذا الجزء هو الأكثر تغيرًا بين الناس.","This is the part that differs most between people."),art:l=>SV(MID('One day of energy',14,6.6)+DAY(30,0,0,.2)+LB('Resting',60,42,BL,.1,6,'middle')+GL(131.5,39,18,14,YE,1)+LB('Movement',131,60,GR,.4,6.4,'middle')+LB('differs most between people',80,73,YE,1.4,6,'middle'))},
+ {dur:4.3,cap:L2("كثيرون يقولون: حرقي توقف بعد الثلاثين.","Many people say: my metabolism stopped after thirty."),art:l=>IM(AGE)+SV(LB('“My metabolism',4,36,'#fff',.8,7)+LB('stopped',4,48,CO,1.4,9)+LB('after 30”',4,59,'#fff',2,7))},
+ {dur:6.3,cap:L2("دراسة كبيرة قاست الطاقة اليومية من عمر أيام إلى خمس وتسعين سنة.","A large study measured daily energy use from the first days of life to the age of ninety-five."),art:l=>IM(AGE)+SV(LB('Large study',4,34,LI,.3,8)+LB('Daily energy use',4,46,'#fff',1.4,6.4)+LB('8 days to 95 years',4,58,YE,3,6.4))},
+ {dur:6.4,cap:L2("بعد حساب الكتلة الخالية من الدهون، بقي الصرف ثابتًا تقريبًا من العشرين إلى الستين.","After accounting for fat-free mass, energy use stayed almost steady from twenty to sixty."),art:l=>SV(MID('Energy use, adjusted for fat-free mass',14,5.8)+AX(24,24,116,44)+CUR('M42 38H102',60,LI,2.2,5,2.4)+LB('20',42,74,'#fff',2.2,5,'middle')+LB('60',102,74,'#fff',4.6,5,'middle')+LB('Almost steady',72,33,LI,3.4,6,'middle'))},
+ {dur:2.3,cap:L2("ثم بدأ ينخفض.","Then it began to fall."),art:l=>SV(MID('Energy use, adjusted for fat-free mass',14,5.8)+AX(24,24,116,44)+`<path d="M42 38H102" style="stroke:${LI};stroke-width:2.4;fill:none"/>`+CUR('M102 38Q120 40 138 52',40,CO,.4,1.8,2.4)+LB('20',42,74,'#fff',0,5,'middle')+LB('60',102,74,'#fff',0,5,'middle')+LB('Slow drop',124,34,CO,1,6,'middle'))},
+ {dur:2.5,cap:L2("إذن ما الذي يتغير غالبًا؟","So what usually changes?"),art:l=>IM(DES)+SV(ST(40,['What usually','#fff',.2,8.4],['changes?',LI,.7,11]))},
+ {dur:2.9,cap:L2("عضلات أقل، وحركة أقل.","Less muscle, and less movement."),art:l=>IM(DES)+SV(ST(38,['Less muscle',CO,.2,8.6],['Less movement',OR,1.2,8.6]))},
+ {dur:2.9,cap:L2("وهذان شيئان يستطيع التمرين أن يساعد فيهما.","And exercise can help with both of them."),art:l=>IM(SQT)+SV(TK(38,7,[1,'Muscle',.8],[1,'Movement',1.4])+LB('Exercise helps',4,68,LI,.3,7.4))},
+ {dur:2.4,cap:L2("نحتاج إلى رقم نبدأ منه.","We need a number to start from."),art:l=>SV(LB('?',80,50,LI,.2,36,'middle')+LB('A number to start from',80,68,'#fff',.6,7.4,'middle'))},
+ {dur:4.3,cap:L2("معادلة ميفلين كانت الأدق بين المعادلات الشائعة.","The Mifflin equation was the most accurate of the common equations."),art:l=>SV(MID('Mifflin-St Jeor equation',15,7)+BOX(8,24,144,18,BL,.8,TX('Men:  10 × kg  +  6.25 × cm  −  5 × age  +  5',80,35.5,5.6,'#fff','middle',700))+BOX(8,47,144,18,CO,1.4,TX('Women:  10 × kg  +  6.25 × cm  −  5 × age  −  161',80,58.5,5.6,'#fff','middle',700)))},
+ {dur:7.4,cap:L2("مثال: رجل عمره 30 سنة، ووزنه 80 كيلوغرامًا، وطوله 180 سنتيمترًا.","For example: a man who is thirty years old, weighs eighty kilograms, and is one hundred and eighty centimeters tall."),art:l=>IM(DES)+SV(HD('Example',7.4,18)+CS(33,['30 years',YE,1.4],['80 kg',BL,3],['180 cm',GR,4.6]))},
+ {dur:5.4,cap:L2("ناتج الراحة: 1780 سعرة تقريبًا.","His resting result is about seventeen hundred and eighty calories."),art:l=>SV(MID('800 + 1125 − 150 + 5',22,7.4,'#fff')+LB('≈ 1780',80,50,LI,1.6,20,'middle')+LB('calories at rest',80,65,'#fff',2.2,7,'middle'))},
+ {dur:6.2,cap:L2("يتمرن ثلاث مرات في الأسبوع ويعمل على مكتب، فنضرب في 1.5.","He trains three times a week and works at a desk, so we multiply by one point five."),art:l=>IM(DES)+SV(ST(30,['3 sessions a week','#fff',.4,6.2],['Desk job','#fff',1.8,6.2])+LB('× 1.5',4,62,LI,3.2,16))},
+ {dur:4.8,cap:L2("الناتج نحو 2670 سعرة في اليوم.","The result is about two thousand six hundred and seventy calories a day."),art:l=>SV(MID('1780 × 1.5',22,8,'#fff')+LB('≈ 2670',80,50,LI,.8,20,'middle')+LB('calories a day',80,65,'#fff',2.4,7,'middle'))},
+ {dur:4.5,cap:L2("لكنه تقدير، وقد يخطئ بمئات السعرات.","But this is an estimate, and it may be wrong by hundreds of calories."),art:l=>SV(MID('An estimate, not a fact',15,7)+`<path d="M24 44H136" style="stroke:#fff;stroke-opacity:.4;stroke-width:2"/>`+BOX(48,36,64,16,YE,1.6)+F(.3,`<circle cx="80" cy="44" r="3.4" style="fill:${LI}"/>`)+LB('2670',80,32,LI,.3,6,'middle')+LB('May be wrong by hundreds',80,66,YE,2,6.6,'middle'))},
+ {dur:4.2,cap:L2("لذلك نبدأ به، ثم نعدل حسب ما يحدث.","So we start with it, and then we adjust according to what happens."),art:l=>SV(BOX(8,30,40,26,LI,.4,TX('Start',28,45,8,LI,'middle',800))+BOX(60,30,40,26,YE,1.6,TX('Watch',80,45,8,YE,'middle',800))+BOX(112,30,40,26,GR,2.4,TX('Adjust',132,45,8,GR,'middle',800))+FLOW('M48 43H60',LI,1.2,2,1,1.6)+FLOW('M100 43H112',YE,1.2,2,1,2.4))},
+ {dur:5.0,cap:L2("الساعة تقول: حرقت خمسمئة سعرة. هل نصدقها؟","The watch says: you burned five hundred calories. Do we believe it?"),art:l=>IM(WAT)+SV(LB('500 calories',4,38,OR,1.2,8)+LB('Do we believe it?',4,54,LI,3,6.4))},
+ {dur:7.4,cap:L2("في مراجعة لخمس وستين دراسة، كان خطأ السعرات أكثر من ثلاثين بالمئة في كل العلامات التي قيست.","In a review of sixty-five studies, the calorie error was more than thirty percent in every brand that was tested."),art:l=>IM(WAT)+SV(LB('65 studies',4,28,'#fff',.6,6.8)+LB('> 30%',4,50,CO,3,15)+LB('calorie error',4,62,CO,3.4,7)+LB('every brand tested',4,72,'#fff',4.6,5.4))},
+ {dur:2.5,cap:L2("الخطوات والنبض كانا أفضل.","Steps and heart rate were better."),art:l=>IM(WAT)+SV(TK(36,6.6,[1,'Steps',.3],[1,'Heart rate',1.1],[0,'Calories',1.9]))},
+ {dur:3.0,cap:L2("إذن استخدم الساعة لتشجيع الحركة.","So use the watch to encourage movement."),art:l=>IM(WLK)+SV(OK(8,38,.5,1)+LB('Use it for',15,41,'#fff',.5,7.4)+LB('movement',4,58,GR,1.4,11))},
+ {dur:5.4,cap:L2("ولا تستخدمها لتقول: حرقت خمسمئة، فآكل خمسمئة.","And do not use it to say: I burned five hundred, so I will eat five hundred."),art:l=>SV(BOX(12,24,60,32,OR,1.2,TX('Burned',42,36,6.4,'#fff','middle',700)+TX('500',42,49,11,OR,'middle',800))+BOX(88,24,60,32,CO,2.6,TX('Eat',118,36,6.4,'#fff','middle',700)+TX('500',118,49,11,CO,'middle',800))+NO(80,40,3.2,1.6)+LB('Not an equation',80,70,YE,3.4,6.6,'middle'))},
+ {dur:5.4,cap:L2("القياس الأدق يكون في المختبر، من الأكسجين وثاني أكسيد الكربون.","The most accurate measurement is done in a lab, from oxygen and carbon dioxide."),art:l=>VD(MET)+SV(LB('In the lab',4,30,LI,1.2,8)+CS(44,['Oxygen',BL,2.6],['Carbon dioxide',OR,3.4]))},
+ {dur:5.4,cap:L2("إذا دخلت طاقة تساوي ما يخرج، يبقى الوزن ثابتًا تقريبًا.","If the energy coming in equals the energy going out, weight stays about the same."),art:l=>SV(BEAM(0,'Energy in','Energy out')+LB('Weight stays about the same',80,74,'#fff',3,5.4,'middle'))},
+ {dur:3.7,cap:L2("إذا دخل أكثر لفترة طويلة، يزيد الوزن.","If more comes in for a long time, weight goes up."),art:l=>SV(BEAM(-12,'More in','Energy out')+LB('Positive balance',80,14,YE,.4,6.6,'middle')+LB('Weight goes up',80,74,'#fff',2,5.6,'middle'))},
+ {dur:3.0,cap:L2("وإذا دخل أقل، ينقص.","And if less comes in, weight goes down."),art:l=>SV(BEAM(12,'Less in','Energy out')+LB('Negative balance',80,14,YE,.3,6.6,'middle')+LB('Weight goes down',80,74,'#fff',1.4,5.6,'middle'))},
+ {dur:2.8,cap:L2("لكن الجسم ليس آلة حاسبة.","But the body is not a calculator."),art:l=>IM('nu-p1/3body')+SV(LB('Not a',4,40,'#fff',.4,9)+LB('calculator',4,54,CO,.9,10))},
+ {dur:4.6,cap:L2("عندما ينقص الوزن، ينخفض ما يصرفه الجسم أيضًا.","When weight goes down, the energy the body uses also goes down."),art:l=>SV(MID('Both go down',14,6.6)+AX(24,24,116,40)+CUR('M30 32Q70 40 136 52',116,YE,.4,2.4,2.2)+CUR('M30 42Q70 50 136 58',116,OR,1.8,3.8,2.2)+LB('Weight',134,45,YE,1.6,5.4,'end')+LB('Energy used',72,60,OR,3,5.4,'middle'))},
+ {dur:4.2,cap:L2("والوزن اليومي يتأثر بالماء والملح والوجبات.","And daily weight is affected by water, salt, and meals."),art:l=>IM(SCL)+SV(HD('Daily weight moves with',5.6,20)+CS(34,['Water',BL,1.6],['Salt',YE,2.2],['Meals',OR,2.9]))},
+ {dur:5.0,cap:L2("لذلك انظر إلى متوسط أسابيع، وليس إلى رقم صباح واحد.","So look at the average over weeks, and not at the number on one morning."),art:l=>SV(MID('Weeks, not one morning',14,7)+AX(24,24,116,44)+CUR('M28 32L36 40L44 31L52 42L60 35L68 45L76 38L84 48L92 41L100 52L108 45L116 54L124 48L134 56',190,'#9db4ff',.2,2,1)+CUR('M28 34L134 53',110,LI,1.6,3.4,2.6)+LB('Average',112,40,LI,2.4,6,'middle'))},
+],
+quiz:[
+{q:L2("ما أكبر جزء من الطاقة اليومية عند شخص قليل الحركة؟","What is the largest part of daily energy in a person who moves very little?"),o:[L2("التمرين في الصالة","Exercise in the gym"),L2("معدل الأيض أثناء الراحة","The resting metabolic rate"),L2("هضم الطعام","Digesting food"),L2("صعود السلالم","Climbing stairs")],a:1,w:L2("يمثل غالبًا 65 إلى 75% عند شخص قليل الحركة.","It is often 65 to 75% in a person who moves very little.")},
+{q:L2("متدربة عمرها 42 سنة تقول: حرقي توقف بعد الثلاثين. ما الرد الأدق؟","A 42-year-old client says: my metabolism stopped after thirty. What is the most accurate reply?"),o:[L2("نعم، يتوقف عند الثلاثين تمامًا","Yes, it stops exactly at thirty"),L2("العمر يرفع الحرق كل سنة","Age raises metabolism every year"),L2("الحل هو مكمل يرفع الحرق","The solution is a metabolism supplement"),L2("يبقى ثابتًا تقريبًا حتى الستين، والذي يتغير غالبًا هو العضلات والحركة","It stays almost steady until sixty, and what usually changes is muscle and movement")],a:3,w:L2("هذا بعد حساب الكتلة الخالية من الدهون. والتمرين يساعد في العضلات والحركة معًا.","This is after accounting for fat-free mass. Exercise helps with both muscle and movement.")},
+{q:L2("ناتج معادلة ميفلين 1600 سعرة، ومعامل النشاط 1.5. ما التقدير اليومي؟","The Mifflin result is 1600 calories, and the activity factor is 1.5. What is the daily estimate?"),o:[L2("1750 سعرة","1750 calories"),L2("2000 سعرة","2000 calories"),L2("2400 سعرة","2400 calories"),L2("3200 سعرة","3200 calories")],a:2,w:L2("1600 × 1.5 = 2400. وهو تقدير نعدله لاحقًا.","1600 × 1.5 = 2400. It is an estimate that we adjust later.")},
+{q:L2("ماذا أظهرت مراجعة 65 دراسة عن الساعات الذكية؟","What did the review of 65 studies show about smartwatches?"),o:[L2("خطأ السعرات أكثر من 30% في كل العلامات","A calorie error of more than 30% in every brand"),L2("السعرات أدق من الخطوات","Calories were more accurate than steps"),L2("كل القياسات بلا خطأ","All measurements were free of error"),L2("علامة واحدة فقط كانت مخطئة","Only one brand was wrong")],a:0,w:L2("الخطوات والنبض كانا أفضل من السعرات.","Steps and heart rate were better than calories.")},
+{q:L2("ما أفضل استخدام للساعة مع المتدرب؟","What is the best use of a watch with a client?"),o:[L2("تحديد حجم العشاء","Deciding the size of dinner"),L2("تشجيعه على الحركة","Encouraging them to move"),L2("تعويض الكيك بسعرات محسوبة","Making up for cake with counted calories"),L2("قياس معدل الأيض بدقة","Measuring metabolic rate precisely")],a:1,w:L2("الخطوات والنبض أقرب إلى الواقع من رقم السعرات.","Steps and heart rate are closer to reality than the calorie number.")},
+{q:L2("أي قياس للطاقة هو الأدق؟","Which measurement of energy is the most accurate?"),o:[L2("عداد جهاز المشي","The treadmill display"),L2("تطبيق الهاتف","A phone app"),L2("ساعة اليد","A wristwatch"),L2("القياس في المختبر من الأكسجين وثاني أكسيد الكربون","A lab measurement from oxygen and carbon dioxide")],a:3,w:L2("اسمه القياس غير المباشر (Indirect calorimetry).","It is called indirect calorimetry.")},
+{q:L2("ماذا يحدث لصرف الجسم عندما ينقص الوزن؟","What happens to the body’s energy use when weight goes down?"),o:[L2("ينخفض أيضًا","It also goes down"),L2("يتضاعف","It doubles"),L2("يتوقف","It stops"),L2("لا علاقة له بالوزن","It has nothing to do with weight")],a:0,w:L2("لذلك يبطؤ نزول الوزن مع الوقت، وهذا طبيعي.","This is why weight loss slows down over time, and that is normal.")},
+{q:L2("زاد وزن المتدرب كيلوغرامًا بعد عشاء مالح. ماذا تقول؟","A client gained one kilogram after a salty dinner. What do you say?"),o:[L2("اكتسبت كيلوغرامًا من الدهون","You gained a kilogram of fat"),L2("لا تأكل اليوم","Do not eat today"),L2("الوزن اليومي يتأثر بالماء والملح، فلننظر إلى متوسط الأسابيع","Daily weight is affected by water and salt, so let’s look at the average over weeks"),L2("ضاعف التمرين غدًا","Double your training tomorrow")],a:2,w:L2("رقم صباح واحد لا يصف الاتجاه.","One morning’s number does not describe the trend.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("معدل الأيض أثناء الراحة","Resting metabolic rate"),c:0},{t:L2("التأثير الحراري للطعام","Thermic effect of food"),c:1},{t:L2("معامل النشاط","Activity factor"),c:2},{t:L2("توازن موجب","Positive balance"),c:3},{t:L2("متوسط الأسابيع","The average over weeks"),c:4}],right:[L2("الطاقة التي يستهلكها الجسم دون حركة","The energy the body uses without moving"),L2("طاقة هضم الطعام، نحو 7 إلى 10%","The energy of digestion, about 7 to 10%"),L2("رقم نضرب فيه ناتج الراحة","The number we multiply the resting result by"),L2("يدخل من الطاقة أكثر مما يخرج","More energy comes in than goes out"),L2("أفضل طريقة لقراءة تغير الوزن","The best way to read weight changes")],order:[2, 4, 1, 0, 3],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("أجزاء الطاقة اليومية الثلاثة","The three parts of daily energy"),b:L2("الراحة، وهضم الطعام، والحركة.","Rest, digesting food, and movement.")},{f:L2("هل يتوقف الحرق بعد الثلاثين؟","Does metabolism stop after thirty?"),b:L2("لا. بعد حساب الكتلة الخالية من الدهون يبقى ثابتًا تقريبًا من 20 إلى 60.","No. After accounting for fat-free mass, it stays almost steady from 20 to 60.")},{f:L2("معادلة ميفلين للرجال","The Mifflin equation for men"),b:L2("10 × الوزن + 6.25 × الطول − 5 × العمر + 5.","10 × weight + 6.25 × height − 5 × age + 5.")},{f:L2("سعرات الساعة الذكية","Smartwatch calories"),b:L2("خطؤها أكثر من 30% في كل العلامات التي قيست.","The error was more than 30% in every brand tested.")},{f:L2("التوازن السالب","Negative balance"),b:L2("يدخل من الطاقة أقل مما يخرج، فينقص الوزن.","Less energy comes in than goes out, so weight goes down.")},{f:L2("لماذا لا نثق في رقم صباح واحد؟","Why not trust one morning’s number?"),b:L2("لأن الوزن اليومي يتأثر بالماء والملح والوجبات.","Because daily weight is affected by water, salt, and meals.")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>

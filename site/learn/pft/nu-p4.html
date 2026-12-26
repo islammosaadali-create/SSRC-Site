@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Protein | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · التغذية · الدرس 4</span><span class="en">Professional Fitness Trainer · Nutrition · Lesson 4</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">البروتين</span><span class="en">Protein</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2.5 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2.5 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">البروتين</span><span class="en">Protein</span></h2>
+    <p class="sn-lead"><span class="ar">البروتين (Protein) مادة بناء، والتمرين هو الإشارة. في هذا الدرس تعرف الكمية المناسبة، وكيف توزعها على اليوم، ومتى يجب أن يسأل المتدرب طبيبه أولًا.</span><span class="en">Protein is a building material, and training is the signal. In this lesson you learn the right amount, how to spread it through the day, and when a client must ask their doctor first.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">ماذا يفعل البروتين؟</span><span class="en">What does protein do?</span></h3></div>
+<p style="margin:14px 0"><span class="ar">البروتين سلسلة من الأحماض الأمينية (Amino acids). يبني منه الجسم العضلات، والإنزيمات، والأجسام المضادة، وبعض الهرمونات مثل الإنسولين. وهناك <b>تسعة أحماض أمينية أساسية</b> (Essential amino acids) لا بد أن تأتي من الطعام.</span><span class="en">Protein is a chain of amino acids. The body uses it to build muscles, enzymes, antibodies, and some hormones such as insulin. <b>Nine essential amino acids</b> must come from food.</span></p>
+<figure class="sn-fig"><img src="media/nu-p4/2muscle.jpg" alt="" loading="lazy"><figcaption><span class="ar">العضلة تُهدم وتُبنى كل يوم (Protein turnover)</span><span class="en">Muscle is broken down and rebuilt every day (protein turnover)</span></figcaption></figure>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">كم تحتاج؟</span><span class="en">How much do you need?</span></h3></div>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">الحالة</span><span class="en">Situation</span></th><th><span class="ar">غرام لكل كغ يوميًا</span><span class="en">Grams per kg a day</span></th><th><span class="ar">لشخص وزنه 75 كغ</span><span class="en">For a 75 kg person</span></th></tr></thead><tbody><tr><th><span class="ar">الحد المرجعي للبالغ</span><span class="en">Reference for adults</span></th><td><span class="ar">0.8</span><span class="en">0.8</span></td><td><span class="ar">60 غ</span><span class="en">60 g</span></td></tr><tr><th><span class="ar">من يتدرب بانتظام</span><span class="en">People who train regularly</span></th><td><span class="ar">1.4 إلى 2.0</span><span class="en">1.4 to 2.0</span></td><td><span class="ar">105 إلى 150 غ</span><span class="en">105 to 150 g</span></td></tr><tr><th><span class="ar">متوسط توقف الزيادة في العضلات</span><span class="en">Average point where muscle gains level off</span></th><td><span class="ar">نحو 1.6</span><span class="en">About 1.6</span></td><td><span class="ar">120 غ</span><span class="en">120 g</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar">أكثر من ذلك لا يعني عضلات أكثر. وفي فترة خفض السعرات، قد يفيد الحد الأعلى في حماية العضلات. الإرشادات الأمريكية الصادرة في يناير 2026 توصي بـ 1.2 إلى 1.6 لعموم الناس، وما زالت محل نقاش.</span><span class="en">More than that does not mean more muscle. When cutting calories, the higher end may help to protect muscle. The US guidelines of January 2026 suggest 1.2 to 1.6 for the general public, and this is still debated.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">وزّعه على اليوم</span><span class="en">Spread it through the day</span></h3></div>
+<p style="margin:14px 0"><span class="ar">من <b>20 إلى 40 غرامًا</b> في الوجبة، كل 3 إلى 4 ساعات تقريبًا. لكن المجموع اليومي أهم من التوقيت الدقيق.</span><span class="en"><b>20 to 40 grams</b> in a meal, about every 3 to 4 hours. But the daily total matters more than exact timing.</span></p>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/nu-p4/4tuna.jpg" alt="" loading="lazy"><figcaption><span class="ar">علبة تونة، أو قطعة دجاج بحجم الكف</span><span class="en">A can of tuna, or a palm-sized piece of chicken</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d b">1</span><div><b><span class="ar">الفطور</span><span class="en">Breakfast</span></b><small><span class="ar">بيضتان مع زبادي، وتصل إلى نحو 20 غرامًا حسب حجم الزبادي ونوعه</span><span class="en">Two eggs with yogurt, which reaches about 20 grams depending on the size and kind of yogurt</span></small></div></li><li><span class="d g">2</span><div><b><span class="ar">الغداء</span><span class="en">Lunch</span></b><small><span class="ar">قطعة دجاج بحجم الكف مع عدس</span><span class="en">A palm-sized piece of chicken with lentils</span></small></div></li><li><span class="d o">3</span><div><b><span class="ar">العشاء</span><span class="en">Dinner</span></b><small><span class="ar">علبة تونة أو سمك مع خضار</span><span class="en">A can of tuna, or fish, with vegetables</span></small></div></li></ul>
+    </div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">البروتين النباتي</span><span class="en">Plant protein</span></h3></div>
+<p style="margin:14px 0"><span class="ar">نعم، يمكن للنباتي أن يبني عضلات. في مراجعة لـ 18 دراسة، لم يؤثر مصدر البروتين في القوة، وكان للبروتين الحيواني أفضلية <b>صغيرة</b> في الكتلة العضلية عند الأصغر سنًا.</span><span class="en">Yes, someone who eats only plants can build muscle. In a review of 18 studies, the source of protein did not affect strength, and animal protein had a <b>small</b> advantage for muscle mass in younger adults.</span></p>
+<figure class="sn-fig"><img src="media/nu-p4/6plant.jpg" alt="" loading="lazy"><figcaption><span class="ar">بقوليات، وصويا، وحبوب، ومكسرات</span><span class="en">Legumes, soy, grains, and nuts</span></figcaption></figure>
+<p style="margin:14px 0"><span class="ar">لا يلزم جمع المصادر في الوجبة نفسها. يكفي التنوع خلال اليوم. ومن يتبع نظامًا نباتيًا كاملًا (Vegan diet) يحتاج إلى مصدر ثابت لفيتامين ب 12 (Vitamin B12).</span><span class="en">You do not need to combine sources in the same meal. Variety through the day is enough. A person on a fully vegan diet needs a reliable source of vitamin B12.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">5</span><h3><span class="ar">هل يضر الكلى؟</span><span class="en">Does it harm the kidneys?</span></h3></div>
+<p style="margin:14px 0"><span class="ar">في تحليل لـ 28 دراسة على <b>بالغين أصحاء</b>، لم يتغير عمل الكلى (Kidney function) بشكل ضار مع البروتين الأعلى. كثير من هذه الدراسات قصير المدة، فلا تكفي وحدها لوصف الأثر على مدى سنوات.</span><span class="en">In an analysis of 28 studies on <b>healthy adults</b>, kidney function did not change in a harmful way with higher protein. Many of these studies were short, so on their own they do not describe the effect over years.</span></p>
+<div class="sn-cards"><div class="sn-card" style="--c:#ff7a59"><b><span class="ar">مرض في الكلى؟</span><span class="en">Kidney disease?</span></b><small><span class="ar">الطبيب أولًا، قبل أي تغيير في كمية البروتين</span><span class="en">The doctor first, before any change in the amount of protein</span></small></div><div class="sn-card" style="--c:#3ddc84"><b><span class="ar">سؤالك الأول</span><span class="en">Your first question</span></b><small><span class="ar">هل لديك مشكلة في الكلى؟</span><span class="en">Do you have a kidney problem?</span></small></div></div>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>نصيحة للمدرب:</b> اطلب من المتدرب أن يسمي مصدر البروتين في كل وجبة من وجبات الأمس. ابدأ بالوجبة التي ليس فيها مصدر، وأضف واحدًا يحبه.</span><span class="en"><b>Coach tip:</b> ask the client to name the protein source in each of yesterday’s meals. Start with the meal that has none, and add one they like.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><g fill="none" stroke="currentColor" stroke-width="4"><circle cx="38" cy="62" r="24"/><circle cx="100" cy="62" r="24" stroke-dasharray="7 6"/><circle cx="162" cy="62" r="24"/></g><path d="M28 62l8 8 14-16M152 62l8 8 14-16" fill="none" stroke="#1f9d5b" stroke-width="6"/><text class="ar" x="100" y="73" text-anchor="middle" style="font-size:32px;font-weight:800;fill:#e8603c">+</text><text class="en" x="100" y="73" text-anchor="middle" style="font-size:32px;font-weight:800;fill:#e8603c">+</text><text class="fr" x="100" y="73" text-anchor="middle" style="font-size:32px;font-weight:800;fill:#e8603c">+</text><text class="es" x="100" y="73" text-anchor="middle" style="font-size:32px;font-weight:800;fill:#e8603c">+</text><text class="de" x="100" y="73" text-anchor="middle" style="font-size:32px;font-weight:800;fill:#e8603c">+</text><text class="ar" x="100" y="120" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">أضف مصدر بروتين هنا</text><text class="en" x="100" y="120" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Add a protein source here</text><text class="fr" x="100" y="120" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Ajoutez une source de protéines ici</text><text class="es" x="100" y="120" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Añade una fuente de proteína aquí</text><text class="de" x="100" y="120" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Hier eine Eiweißquelle ergänzen</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>التمرين يرسل إشارة البناء، والبروتين يقدم المواد.</li><li>من 1.4 إلى 2 غرام لكل كيلوغرام يكفي معظم من يتدربون.</li><li>وزّع 20 إلى 40 غرامًا على كل وجبة، والمجموع اليومي أهم من التوقيت.</li><li>من لديه مرض في الكلى يسأل طبيبه قبل أن يغير البروتين.</li></ul>
+      <ul class="en"><li>Training sends the signal to build, and protein provides the materials.</li><li>1.4 to 2 grams per kilogram is enough for most people who train.</li><li>Spread 20 to 40 grams over each meal, and remember that the daily total matters more than timing.</li><li>Anyone with kidney disease asks their doctor before changing protein.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">احسب مدى البروتين اليومي لنفسك أو لشخص سليم تعرفه: الوزن × 1.4 ثم الوزن × 2. بعد ذلك اكتب وجبات الأمس، وضع مصدر بروتين واحدًا بجانب كل وجبة. وأخيرًا اقترح وجبة فطور فيها نحو 20 غرامًا من البروتين، من طعام متوفر في بلدك.</span><span class="en">Work out the daily protein range for yourself or a healthy person you know: weight × 1.4, then weight × 2. Then write down yesterday’s meals and put one protein source next to each. Finally, suggest a breakfast with about 20 grams of protein, from food that is easy to find in your country.</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Jager R, et al. ISSN position stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20. <a href="https://doi.org/10.1186/s12970-017-0177-8">doi.org/10.1186/s12970-017-0177-8</a></li>
+      <li>Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains. Br J Sports Med. 2018;52(6):376-84. <a href="https://doi.org/10.1136/bjsports-2017-097608">doi.org/10.1136/bjsports-2017-097608</a></li>
+      <li>Lim MT, et al. Animal protein versus plant protein in supporting lean mass and muscle strength. Nutrients. 2021;13(2):661. <a href="https://doi.org/10.3390/nu13020661">doi.org/10.3390/nu13020661</a></li>
+      <li>Raj S, et al. Vegetarian dietary patterns for adults: a position paper of the Academy of Nutrition and Dietetics. J Acad Nutr Diet. 2025;125(6):831-46. <a href="https://doi.org/10.1016/j.jand.2025.02.002">doi.org/10.1016/j.jand.2025.02.002</a></li>
+      <li>Tufts Health & Nutrition Letter. Is it necessary for vegetarians to eat certain foods together to get appropriate protein? <a href="https://www.nutritionletter.tufts.edu/?p=1946">www.nutritionletter.tufts.edu/?p=1946</a></li>
+      <li>Devries MC, et al. Changes in kidney function do not differ between healthy adults consuming higher- compared with lower- or normal-protein diets. J Nutr. 2018;148(11):1760-75. <a href="https://doi.org/10.1093/jn/nxy197">doi.org/10.1093/jn/nxy197</a></li>
+      <li>University of Arizona, College of Agriculture, Life and Environmental Sciences. New food pyramid explained (Dietary Guidelines for Americans 2025-2030). <a href="https://cales.arizona.edu/news/new-food-pyramid-explained">cales.arizona.edu/news/new-food-pyramid-explained</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="nu-p3.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="nu-p5.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي ←</span><span class="en">Next lesson →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-nu-p4.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c};paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-shift}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+const Z='nu-p4/',CHA=Z+'1chain',MUS=Z+'2muscle',ROW=Z+'3row',TUN=Z+'4tuna',EGG=Z+'5eggs',PLT=Z+'6plant',KID=Z+'7kidneys',DRY='nu-p1/14kidney',DOC='nu-p6/9blood',DIN='nu-p7/1plate',EMP='nu-p10/1empty',TAL='nu-p1/7talk',PRS='nu-p10/3press',THR='nu-p8/10three';
+/* scale of grams per kilogram from 0 to 2.4 */
+const GX=v=>24+v*112/2.4;
+const SC=(y=50)=>`<path d="M24 ${y}H136" style="stroke:#fff;stroke-opacity:.4;stroke-width:2"/>`+[0,.8,1.6,2.4].map(v=>TX(String(v),GX(v),y+9,4.6,'#cfd6ff','middle',700)).join('')+TX('g/kg a day',136,y+17,4.4,'#cfd6ff','end',700);
+const RG=(a,b,c,d,y=50)=>F(d,`<rect x="${GX(a)}" y="${y-5}" width="${GX(b)-GX(a)}" height="10" rx="5" style="fill:${c};fill-opacity:.85"/>`);
+const PT=(v,c,d,y=50)=>F(d,`<circle cx="${GX(v)}" cy="${y}" r="4.4" style="fill:${c};stroke:#fff;stroke-width:.8"/>`);
+window.LESSON={
+id:'nu-p4',
+scenes:[
+ {dur:3.2,cap:L2("البروتين سلسلة من الأحماض الأمينية.","Protein is a chain of amino acids."),art:l=>IM(CHA)+SV(LB('Protein',4,38,CO,.1,13)+LB('a chain of',4,50,'#fff',.8,7)+LB('amino acids',4,60,LI,1.3,8.4))},
+ {dur:5.9,cap:L2("الجسم يبني منها العضلات، والإنزيمات، والأجسام المضادة، وبعض الهرمونات.","The body uses it to build muscles, enzymes, antibodies, and some hormones."),art:l=>IM(CHA)+SV(HD('It builds',8,18)+CS(31,['Muscles',CO,1.2],['Enzymes',YE,2],['Antibodies',BL,2.8],['Some hormones',GR,3.8]))},
+ {dur:7.1,cap:L2("وهناك تسعة أحماض لا يصنعها جسم البالغ بما يكفي، فيأخذها من الطعام.","And there are nine amino acids that the adult body cannot make in sufficient amounts, so it gets them from food."),art:l=>SV(MID('Essential amino acids',15,7)+Array.from({length:9},(_,i)=>F(.3+i*.14,`<circle cx="${32+i*12}" cy="36" r="5" style="fill:${[CO,YE,BL,GR,OR][i%5]};stroke:#fff;stroke-width:.6"/>`)).join('')+LB('9',80,60,LI,1.4,14,'middle')+LB('must come from food',80,72,'#fff',4.6,6.4,'middle'))},
+ {dur:4.0,cap:L2("وعضلاتك تُهدم وتُبنى كل يوم.","Your muscles are broken down and rebuilt every day."),art:l=>IM(MUS)+SV(LB('Broken down',4,36,CO,.8,8)+LB('and rebuilt',4,48,GR,1.6,8)+LB('every day',4,62,'#fff',2.4,8))},
+ {dur:3.4,cap:L2("تمرين المقاومة يرسل إشارة البناء.","Resistance training sends the signal to build."),art:l=>VD(ROW)+SV(LB('Training',4,38,'#fff',.2,9)+LB('the signal',4,52,LI,1.5,9.4))},
+ {dur:2.9,cap:L2("والبروتين يقدم المواد.","And protein provides the materials."),art:l=>IM(TUN)+SV(LB('Protein',4,38,'#fff',.2,9)+LB('the materials',4,52,CO,.9,8.6))},
+ {dur:5.2,cap:L2("الحد المرجعي للبالغ هو 0.8 غرام لكل كيلوغرام.","The reference amount for an adult is zero point eight grams for each kilogram."),art:l=>SV(MID('Protein, reference for adults',15,6.8)+SC()+PT(.8,BL,1.8)+LB('0.8',GX(.8),41,BL,2,11,'middle'))},
+ {dur:5.1,cap:L2("لمن يتدرب، المدى من 1.4 إلى 2 غرام يكفي معظم الناس.","For people who train, one point four to two grams is enough for most of them."),art:l=>SV(MID('People who train',15,6.8)+SC()+PT(.8,BL,0)+RG(1.4,2,GR,1.4)+LB('1.4–2.0',GX(1.7),41,GR,1.6,10,'middle')+LB('Enough for most',GX(1.7),30,'#fff',3.2,4.8,'middle'))},
+ {dur:6.5,cap:L2("في تحليل لتسع وأربعين دراسة، توقفت الزيادة في العضلات عند نحو 1.6 غرام.","In an analysis of forty-nine studies, muscle gains leveled off at about one point six grams."),art:l=>SV(MID('49 studies: muscle gain',14,6.6)+AX(24,24,116,40)+CUR('M28 60C52 40 76 33 96 32',80,CO,1.4,3.6,2.6)+CUR('M96 32H136',42,YE,3.8,4.8,2.6)+LN(96,34,96,64,YE,3.6)+LB('≈ 1.6 g/kg',96,72.5,YE,3.8,5.6,'middle')+LB('Levels off',116,27,YE,4.2,5.6,'middle'))},
+ {dur:7.2,cap:L2("إذن شخص وزنه 75 كيلوغرامًا يحتاج إلى 105 حتى 150 غرامًا في اليوم.","So a person who weighs seventy-five kilograms needs about one hundred and five to one hundred and fifty grams a day."),art:l=>SV(MID('75 kg',22,9,'#fff')+LB('105–150 g',80,48,LI,2.6,19,'middle')+LB('of protein a day',80,62,'#fff',5,7,'middle')+LB('75 × 1.4 to 75 × 2.0',80,73,'#cfd6ff',3.4,4.8,'middle'))},
+ {dur:2.9,cap:L2("أكثر من ذلك لا يعني عضلات أكثر.","More than that does not mean more muscle."),art:l=>SV(MID('49 studies: muscle gain',14,6.6)+AX(24,24,116,40)+`<path d="M28 60C52 40 76 33 96 32H136" style="stroke:${CO};stroke-width:2.6;fill:none"/>`+LB('More protein',112,45,'#fff',.4,5.6,'middle')+LB('≠ more muscle',112,54,YE,1.1,5.6,'middle'))},
+ {dur:4.6,cap:L2("وفي فترة خفض السعرات، قد يفيد الحد الأعلى في حماية العضلات.","And when you are cutting calories, the higher end may help to protect muscle."),art:l=>SV(MID('When cutting calories',15,6.8)+SC()+RG(1.4,2,GR,0)+GL(GX(1.9),50,9,9,YE,1.8)+LB('Higher end',GX(1.9),36,YE,2,6.4,'middle')+LB('may help protect muscle',80,26,'#fff',2.8,5.4,'middle'))},
+ {dur:4.4,cap:L2("الكثيرون يأكلون بروتينًا قليلًا في الفطور، وكثيرًا في العشاء.","Many people eat a little protein at breakfast, and a lot at dinner."),art:l=>SV(MID('Protein through the day',14,6.6)+BOX(22,54,30,8,CO,.9)+BOX(65,44,30,18,CO,1.6)+BOX(108,24,30,38,CO,2.6)+LB('Breakfast',37,71,'#fff',.9,5.4,'middle')+LB('Lunch',80,71,'#fff',1.6,5.4,'middle')+LB('Dinner',123,71,'#fff',2.6,5.4,'middle'))},
+ {dur:1.7,cap:L2("حاول أن توزعه.","Try to spread it out."),art:l=>SV(MID('Spread it out',14,7)+BOX(22,38,30,24,GR,.2)+BOX(65,38,30,24,GR,.4)+BOX(108,38,30,24,GR,.6)+LB('Breakfast',37,71,'#fff',0,5.4,'middle')+LB('Lunch',80,71,'#fff',0,5.4,'middle')+LB('Dinner',123,71,'#fff',0,5.4,'middle'))},
+ {dur:4.5,cap:L2("من عشرين إلى أربعين غرامًا في الوجبة، كل ثلاث إلى أربع ساعات تقريبًا.","Twenty to forty grams in a meal, about every three to four hours."),art:l=>SV(LB('20–40 g',80,38,CO,.3,20,'middle')+LB('in a meal',80,51,'#fff',1.3,7,'middle')+LB('about every 3 to 4 hours',80,67,YE,2.4,6.6,'middle'))},
+ {dur:3.1,cap:L2("كيف يبدو ذلك في الطبق؟","What does that look like on a plate?"),art:l=>IM(DIN)+SV(ST(40,['What does it','#fff',.2,7.6],['look like',LI,.6,9],['on a plate?',LI,1,9]))},
+ {dur:4.2,cap:L2("علبة تونة، أو قطعة دجاج بحجم الكف.","A can of tuna, or a palm-sized piece of chicken."),art:l=>IM(TUN)+SV(LB('A can of tuna',4,34,'#fff',.2,7)+LB('or',4,45,LI,1.2,6)+LB('palm-sized',4,56,'#fff',1.6,7)+LB('chicken',4,65,'#fff',2,7))},
+ {dur:2.5,cap:L2("أو بيضتان مع زبادي.","Or two eggs with yogurt."),art:l=>IM(EGG)+SV(ST(42,['Two eggs','#fff',.2,9.4],['with yogurt',LI,.9,9.4]))},
+ {dur:3.7,cap:L2("المجموع اليومي أهم من التوقيت الدقيق.","The daily total matters more than exact timing."),art:l=>SV(BOX(12,24,66,38,LI,.3,TX('Daily total',45,46,9,LI,'middle',800))+LB('>',86,49,'#fff',1.2,14,'middle')+BOX(96,32,52,22,'#9db4ff',1.6,TX('Exact timing',122,45,6,'#cfd6ff','middle',700)))},
+ {dur:4.5,cap:L2("هل يمكن للنباتي أن يبني عضلات؟ نعم.","Can someone who eats only plants build muscle? Yes."),art:l=>IM(PRS)+SV(LB('Only plants:',4,32,'#fff',.4,7.6)+LB('build muscle?',4,43,'#fff',1.6,7.6)+OK(9,57,2.9,1.4)+LB('Yes',18,62,GR,2.9,13))},
+ {dur:5.5,cap:L2("في مراجعة لثماني عشرة دراسة، لم يؤثر مصدر البروتين في القوة.","In a review of eighteen studies, the source of protein did not affect strength."),art:l=>SV(MID('18 studies: strength',14,6.8)+BOX(16,28,54,28,CO,1,TX('Animal',43,44.5,8,CO,'middle',800))+LB('=',80,47,LI,3,13,'middle')+BOX(90,28,54,28,GR,1.6,TX('Plant',117,44.5,8,GR,'middle',800))+LB('No effect on strength',80,71,'#fff',3.4,6.4,'middle'))},
+ {dur:4.9,cap:L2("وكان للبروتين الحيواني أفضلية صغيرة في الكتلة العضلية عند الأصغر سنًا.","Animal protein had a small advantage for muscle mass in younger adults."),art:l=>SV(MID('Muscle mass, younger adults',14,6.4)+BOX(34,28,32,34,CO,.6)+BOX(94,33,32,29,GR,1.2)+LB('Animal',50,71,CO,.6,6,'middle')+LB('Plant',110,71,GR,1.2,6,'middle')+LB('Small advantage',50,24,YE,1.8,5,'middle'))},
+ {dur:5.2,cap:L2("نوّع المصادر: بقوليات، وحبوب، وصويا، ومكسرات.","Vary your sources: legumes, grains, soy, and nuts."),art:l=>IM(PLT)+SV(HD('Vary your sources',6.6,20)+CS(33,['Legumes',GR,1.2],['Grains',OR,1.9],['Soy',YE,2.5],['Nuts',CO,3.1]))},
+ {dur:3.3,cap:L2("ولا يلزم أن تجمعها في الوجبة نفسها.","And you do not need to combine them in the same meal."),art:l=>IM(PLT)+SV(ST(42,['Not needed in','#fff',.6,7.4],['the same meal',YE,1.6,8.4]))},
+ {dur:2.8,cap:L2("يكفي التنوع خلال اليوم.","Variety through the day is enough."),art:l=>IM(PLT)+SV(ST(40,['Variety',GR,.1,12],['through the day','#fff',.8,7.2]))},
+ {dur:5.8,cap:L2("والنباتي الكامل يحتاج إلى مصدر ثابت لفيتامين ب 12.","And a person on a fully vegan diet needs a reliable source of vitamin B twelve."),art:l=>IM(PLT)+SV(LB('Fully vegan diet',4,32,'#fff',.6,6.4)+LB('Vitamin B12',4,48,LI,3.2,9.6)+LB('a reliable source',4,60,'#fff',2.2,6))},
+ {dur:4.6,cap:L2("سؤال يتكرر: هل البروتين العالي يضر الكلى؟","A common question: does a high-protein diet harm the kidneys?"),art:l=>IM(KID)+SV(ST(36,['High protein','#fff',1.4,8],['and the','#fff',2.2,6.4],['kidneys?',GR,2.8,12]))},
+ {dur:6.8,cap:L2("في تحليل لثمان وعشرين دراسة على بالغين أصحاء، لم يتغير عمل الكلى بشكل ضار.","In an analysis of twenty-eight studies on healthy adults, kidney function did not change in a harmful way."),art:l=>IM(KID)+SV(LB('28 studies',4,28,LI,.8,8.4)+LB('Healthy adults',4,41,'#fff',2,6.8)+LB('No harmful change',4,55,GR,4.4,6)+LB('in kidney function',4,63,'#fff',4.8,5.6))},
+ {dur:2.5,cap:L2("هذا عن الأصحاء.","This is about healthy people."),art:l=>IM(KID)+SV(ST(42,['Healthy',GR,.4,12],['people only','#fff',1,8]))},
+ {dur:5.3,cap:L2("من لديه مرض في الكلى يحتاج إلى طبيبه قبل أن يغير كمية البروتين.","Anyone with kidney disease needs their doctor before changing how much protein they eat."),art:l=>IM(DOC)+SV(LB('Kidney disease?',4,36,CO,.4,7.6)+LB('Doctor first',4,52,LI,2,10))},
+ {dur:3.7,cap:L2("لذلك سؤالك الأول ليس: كم وزنك؟","So your first question is not: how much do you weigh?"),art:l=>VD(TAL)+SV(LB('First question',4,30,'#fff',.4,6.6)+NO(8,46,1.8,1)+LB('How much do',15,45,'#cfd6ff',1.8,6.6)+LB('you weigh?',15,54,'#cfd6ff',2.1,6.6))},
+ {dur:3.0,cap:L2("بل: هل لديك مشكلة في الكلى؟","It is: do you have a kidney problem?"),art:l=>VD(TAL)+SV(LB('First question',4,30,'#fff',0,6.6)+OK(8,45,.4,1)+LB('Do you have a',15,46,LI,.8,6.6)+LB('kidney problem?',15,55,LI,1.1,6.6))},
+],
+quiz:[
+{q:L2("ما البروتين؟","What is protein?"),o:[L2("سلسلة من السكريات","A chain of sugars"),L2("نوع من الألياف","A type of fiber"),L2("سلسلة من الأحماض الأمينية","A chain of amino acids"),L2("نوع من الفيتامينات","A type of vitamin")],a:2,w:L2("يبني الجسم منها العضلات والإنزيمات والأجسام المضادة.","The body uses them to build muscles, enzymes, and antibodies.")},
+{q:L2("متدرب سليم وزنه 80 كغ يتدرب بانتظام. ما المدى المناسب يوميًا؟","A healthy 80 kg client trains regularly. What daily range suits them?"),o:[L2("112 إلى 160 غرامًا","112 to 160 grams"),L2("20 إلى 40 غرامًا","20 to 40 grams"),L2("250 إلى 300 غرام","250 to 300 grams"),L2("400 غرام","400 grams")],a:0,w:L2("80 × 1.4 = 112، و80 × 2 = 160.","80 × 1.4 = 112, and 80 × 2 = 160.")},
+{q:L2("في تحليل 49 دراسة، عند أي كمية توقفت الزيادة في العضلات تقريبًا؟","In the analysis of 49 studies, at about what amount did muscle gains level off?"),o:[L2("0.5 غ/كغ","0.5 g/kg"),L2("3.5 غ/كغ","3.5 g/kg"),L2("5 غ/كغ","5 g/kg"),L2("1.6 غ/كغ","1.6 g/kg")],a:3,w:L2("هذا متوسط. وبعض الأشخاص قد يستفيدون من كمية أعلى قليلًا.","This is an average. Some people may benefit from a little more.")},
+{q:L2("متدربة تأكل كل بروتينها تقريبًا في العشاء. ما الاقتراح الأفضل؟","A client eats almost all of her protein at dinner. What is the best suggestion?"),o:[L2("أن تأكل العشاء مرتين","Eat dinner twice"),L2("أن توزعه على وجبات اليوم","Spread it over the day’s meals"),L2("أن تشربه قبل النوم فقط","Drink it only before bed"),L2("أن تمنع البروتين في العشاء","Ban protein at dinner")],a:1,w:L2("من 20 إلى 40 غرامًا في الوجبة، كل 3 إلى 4 ساعات تقريبًا.","20 to 40 grams in a meal, about every 3 to 4 hours.")},
+{q:L2("ما الأهم لبناء العضلات؟","Which matters more for building muscle?"),o:[L2("شرب البروتين خلال خمس دقائق من التمرين","Drinking protein within five minutes of training"),L2("لون مسحوق البروتين","The color of the protein powder"),L2("المجموع اليومي من البروتين","The daily total of protein"),L2("الأكل مرة واحدة في اليوم","Eating once a day")],a:2,w:L2("التوزيع يساعد، لكن المجموع اليومي أهم من التوقيت الدقيق.","Spreading it helps, but the daily total matters more than exact timing.")},
+{q:L2("متدرب نباتي يسأل: هل يجب أن آكل الأرز مع العدس في الوجبة نفسها؟","A client who eats only plants asks: must I eat rice with lentils in the same meal?"),o:[L2("لا، يكفي التنوع خلال اليوم","No, variety through the day is enough"),L2("نعم، وإلا ضاع البروتين","Yes, or the protein is wasted"),L2("نعم، وفي الفطور فقط","Yes, and only at breakfast"),L2("البروتين النباتي لا يبني عضلات","Plant protein does not build muscle")],a:0,w:L2("نوّع بين البقوليات والحبوب والصويا والمكسرات على مدار اليوم.","Vary legumes, grains, soy, and nuts through the day.")},
+{q:L2("ما الذي يحتاج إليه من يتبع نظامًا نباتيًا كاملًا؟","What does a person on a fully vegan diet need?"),o:[L2("حقن بروتين","Protein injections"),L2("أن يتوقف عن تمرين المقاومة","To stop resistance training"),L2("أن يأكل مرة واحدة يوميًا","To eat once a day"),L2("مصدر ثابت لفيتامين ب 12","A reliable source of vitamin B12")],a:3,w:L2("فيتامين ب 12 يوجد طبيعيًا في الأطعمة الحيوانية، لذلك يحتاج إلى أغذية مدعمة أو مكمل.","Vitamin B12 is found naturally in animal foods, so they need fortified foods or a supplement.")},
+{q:L2("متدرب لديه مرض كلى مزمن يريد رفع البروتين. ماذا تفعل؟","A client with chronic kidney disease wants to raise protein. What do you do?"),o:[L2("تعطيه مدى 1.4 إلى 2","Give him the 1.4 to 2 range"),L2("تنصحه بسؤال طبيبه قبل أي تغيير","Advise him to ask his doctor before any change"),L2("تقول إن الدراسات أثبتت أنه آمن للجميع","Say that studies proved it is safe for everyone"),L2("تطلب منه شرب ماء أكثر فقط","Only ask him to drink more water")],a:1,w:L2("نتائج الأصحاء لا تنطبق على من لديه مرض في الكلى.","Results from healthy people do not apply to someone with kidney disease.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("الأحماض الأمينية الأساسية","Essential amino acids"),c:0},{t:L2("0.8 غرام لكل كيلوغرام","0.8 grams per kilogram"),c:1},{t:L2("1.4 إلى 2 غرام لكل كيلوغرام","1.4 to 2 grams per kilogram"),c:2},{t:L2("20 إلى 40 غرامًا","20 to 40 grams"),c:3},{t:L2("فيتامين ب 12","Vitamin B12"),c:4}],right:[L2("تسعة أحماض نأخذها من الطعام","Nine that we get from food"),L2("الحد المرجعي للبالغ","The reference amount for an adult"),L2("المدى الكافي لمعظم من يتدربون","Enough for most people who train"),L2("حصة الوجبة الواحدة","The serving in one meal"),L2("يحتاج النباتي الكامل إلى مصدر ثابت له","A fully vegan diet needs a reliable source of it")],order:[2, 4, 1, 0, 3],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("كم حمضًا أمينيًا أساسيًا؟","How many essential amino acids are there?"),b:L2("تسعة، ونأخذها من الطعام.","Nine, and we get them from food.")},{f:L2("الإشارة والمواد","The signal and the materials"),b:L2("تمرين المقاومة يرسل الإشارة، والبروتين يقدم المواد.","Resistance training sends the signal, and protein provides the materials.")},{f:L2("مدى البروتين لمن يتدرب","The protein range for people who train"),b:L2("من 1.4 إلى 2 غرام لكل كيلوغرام في اليوم.","1.4 to 2 grams per kilogram a day.")},{f:L2("مثال على 20 غرامًا تقريبًا","An example of about 20 grams"),b:L2("بيضتان مع زبادي، حسب حجم الزبادي.","Two eggs with yogurt, depending on the size of the yogurt.")},{f:L2("هل يجب الجمع في الوجبة نفسها؟","Must plant sources be combined in one meal?"),b:L2("لا، يكفي التنوع خلال اليوم.","No. Variety through the day is enough.")},{f:L2("السؤال الأول قبل رفع البروتين","The first question before raising protein"),b:L2("هل لديك مشكلة في الكلى؟","Do you have a kidney problem?")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>
