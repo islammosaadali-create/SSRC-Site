@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stages of Change | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · الجوانب النفسية والاجتماعية للصحة واللياقة · الدرس 4</span><span class="en">Professional Fitness Trainer · Psychosocial Aspects of Health and Fitness · Lesson 4</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">مراحل التغيير</span><span class="en">Stages of Change</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2.5 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2.5 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">مراحل التغيير</span><span class="en">Stages of Change</span></h2>
+    <p class="sn-lead"><span class="ar">شخصان لا يتمرنان، لكن كلًا منهما يحتاج إلى حوار مختلف. في هذا الدرس تتعرف على مراحل التغيير (Stages of Change)، وماذا تفعل في كل مرحلة، ومتى لا تعتمد على النموذج.</span><span class="en">Two people do not exercise, but each one needs a different conversation. In this lesson you learn the stages of change, what to do in each stage, and when not to rely on the model.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">أين يقف المتدرب الآن؟</span><span class="en">Where is the client now?</span></h3></div>
+<p style="margin:14px 0"><span class="ar">نموذج مراحل التغيير (Transtheoretical Model) يصف استعداد الشخص في خمس مراحل. الطريق <b>ليس خطًا مستقيمًا</b>، والرجوع خطوة أمر شائع ويمكن أن نتعلم منه.</span><span class="en">The transtheoretical model describes a person’s readiness in five stages. The journey is <b>not a straight line</b>. Going back a step is common, and we can learn from it.</span></p>
+<figure class="sn-fig"><img src="media/ps-p4/road.jpg" alt="" loading="lazy"><figcaption><span class="ar">خمس محطات على طريق واحد فيه صعود ورجوع</span><span class="en">Five stops on one road that goes up and sometimes back</span></figcaption></figure>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">المرحلة</span><span class="en">Stage</span></th><th><span class="ar">معناها</span><span class="en">Meaning</span></th><th><span class="ar">ماذا تفعل؟</span><span class="en">What to do</span></th></tr></thead><tbody><tr><th><span class="ar">ما قبل التفكير (Precontemplation)</span><span class="en">Precontemplation</span></th><td><span class="ar">لا ينوي البدء خلال 6 أشهر</span><span class="en">Does not intend to start within 6 months</span></td><td><span class="ar">استمع، وقدّم معلومة إذا سمح لك</span><span class="en">Listen, and give information if they allow it</span></td></tr><tr><th><span class="ar">التفكير (Contemplation)</span><span class="en">Contemplation</span></th><td><span class="ar">ينوي خلال 6 أشهر، لكنه متردد</span><span class="en">Intends to within 6 months, but is hesitant</span></td><td><span class="ar">ناقش المكاسب والعوائق</span><span class="en">Discuss the gains and the barriers</span></td></tr><tr><th><span class="ar">الاستعداد (Preparation)</span><span class="en">Preparation</span></th><td><span class="ar">ينوي خلال 30 يومًا، وبدأ خطوات أولى</span><span class="en">Intends to within 30 days, and has taken first steps</span></td><td><span class="ar">ضعا خطة صغيرة وواضحة</span><span class="en">Make a small, clear plan together</span></td></tr><tr><th><span class="ar">الفعل (Action)</span><span class="en">Action</span></th><td><span class="ar">يتمرن منذ أقل من 6 أشهر</span><span class="en">Has been exercising for less than 6 months</span></td><td><span class="ar">تابع، وحل المشكلات مبكرًا</span><span class="en">Follow up, and solve problems early</span></td></tr><tr><th><span class="ar">المحافظة (Maintenance)</span><span class="en">Maintenance</span></th><td><span class="ar">يتمرن منذ أكثر من 6 أشهر</span><span class="en">Has been exercising for more than 6 months</span></td><td><span class="ar">جدّد البرنامج، وخطط للانقطاع</span><span class="en">Renew the program, and plan for lapses</span></td></tr></tbody></table></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">قبل البداية: حوار وليس برنامجًا</span><span class="en">Before the start: a conversation, not a program</span></h3></div>
+<p style="margin:14px 0"><span class="ar">في المرحلتين الأوليين يكون العمل على <b>العوامل الداخلية</b>، مثل الاقتناع والدافعية الذاتية. لا تجادل، ودع المتدرب يقول أسبابه بنفسه.</span><span class="en">In the first two stages, the work is on <b>internal factors</b>, such as beliefs and self-motivation. Do not argue. Let the client give their own reasons.</span></p>
+<ul class="sn-list"><li><span class="d o">1</span><div><b><span class="ar">لا يفكر في التغيير</span><span class="en">Not thinking about change</span></b><small><span class="ar">«هل تسمح لي أن أشاركك معلومة؟»</span><span class="en">“May I share some information with you?”</span></small></div></li><li><span class="d b">2</span><div><b><span class="ar">متردد</span><span class="en">Hesitant</span></b><small><span class="ar">«ما الجيد في وضعك الآن؟ وما الذي تتمنى أن يتغير؟»</span><span class="en">“What is good about how things are now? And what do you wish would change?”</span></small></div></li></ul>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">من الاستعداد إلى الفعل</span><span class="en">From preparation to action</span></h3></div>
+<p style="margin:14px 0"><span class="ar">هنا تفيد الخطة. حددا اليوم والوقت والمكان، وابدآ <b>بأقل مما يستطيع</b> حتى ينجح في أول أسبوعين.</span><span class="en">This is where a plan helps. Choose the day, the time, and the place, and start with <b>less than they can do</b>, so that the first two weeks succeed.</span></p>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/ps-p4/bagdoor.jpg" alt="" loading="lazy"><figcaption><span class="ar">الحقيبة جاهزة بجوار الباب</span><span class="en">The bag is ready by the door</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d g">✓</span><div><b><span class="ar">سجّل</span><span class="en">Record</span></b><small><span class="ar">اكتب الجلسات، وراجعاها معًا كل أسبوع</span><span class="en">Write down the sessions, and review them together every week</span></small></div></li><li><span class="d b">✓</span><div><b><span class="ar">تواصل</span><span class="en">Contact</span></b><small><span class="ar">إذا فاتته جلسة، تواصل معه بسرعة وبلطف</span><span class="en">If they miss a session, contact them quickly and kindly</span></small></div></li><li><span class="d o">?</span><div><b><span class="ar">اسأل</span><span class="en">Ask</span></b><small><span class="ar">«ما الذي يجعل الأسبوع القادم أسهل؟»</span><span class="en">“What would make next week easier?”</span></small></div></li></ul>
+    </div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">المحافظة والانقطاع</span><span class="en">Maintenance and lapses</span></h3></div>
+<p style="margin:14px 0"><span class="ar">السفر والمرض وضغط العمل أمور متوقعة. جهّز خطة من الآن، وفرّق بين <b>انقطاع مؤقت</b> (Lapse) و<b>انتكاس</b> (Relapse).</span><span class="en">Travel, illness, and work pressure are to be expected. Prepare a plan now, and separate a <b>lapse</b> from a <b>relapse</b>.</span></p>
+<svg class="sn-svg" viewBox="0 0 640 250" role="img" style="color:var(--ink)"><g fill="none" stroke="currentColor" stroke-opacity=".3" stroke-width="2"><rect x="40" y="52" width="62" height="50" rx="8"/><rect x="111" y="52" width="62" height="50" rx="8"/><rect x="182" y="52" width="62" height="50" rx="8"/><rect x="253" y="52" width="62" height="50" rx="8"/><rect x="324" y="52" width="62" height="50" rx="8"/><rect x="395" y="52" width="62" height="50" rx="8"/><rect x="466" y="52" width="62" height="50" rx="8"/><rect x="537" y="52" width="62" height="50" rx="8"/><rect x="40" y="176" width="62" height="50" rx="8"/><rect x="111" y="176" width="62" height="50" rx="8"/><rect x="182" y="176" width="62" height="50" rx="8"/><rect x="253" y="176" width="62" height="50" rx="8"/><rect x="324" y="176" width="62" height="50" rx="8"/><rect x="395" y="176" width="62" height="50" rx="8"/><rect x="466" y="176" width="62" height="50" rx="8"/><rect x="537" y="176" width="62" height="50" rx="8"/></g><g fill="none" stroke="#1f9d5b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M58 78L68 88L86 66M129 78L139 88L157 66M200 78L210 88L228 66M413 78L423 88L441 66M484 78L494 88L512 66M555 78L565 88L583 66M58 202L68 212L86 190M129 202L139 212L157 190M200 202L210 212L228 190"/></g><g stroke="#e8590c" stroke-width="7" stroke-linecap="round"><path d="M272 77H296M343 77H367M272 201H296M343 201H367M414 201H438M485 201H509M556 201H580"/></g><text class="ar" x="320" y="34" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">انقطاع مؤقت: فاتتك بضع جلسات ثم عدت</text><text class="en" x="320" y="34" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">Lapse: a few missed sessions, then back</text><text class="fr" x="320" y="34" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">Écart : quelques séances manquées, puis retour</text><text class="es" x="320" y="34" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">Desliz: unas sesiones perdidas y vuelta</text><text class="de" x="320" y="34" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">Ausrutscher: ein paar verpasste Einheiten, dann zurück</text><text class="ar" x="320" y="158" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">انتكاس: عودة إلى النمط القديم</text><text class="en" x="320" y="158" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">Relapse: back to the old pattern</text><text class="fr" x="320" y="158" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">Rechute : retour aux anciennes habitudes</text><text class="es" x="320" y="158" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">Recaída: vuelta al patrón de antes</text><text class="de" x="320" y="158" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">Rückfall: zurück zum alten Muster</text></svg>
+<p style="margin:14px 0"><span class="ar">توجد أيضًا مرحلة نهائية اسمها الإنهاء (Termination)، لا يشعر فيها الشخص بأي إغراء للعودة. القليل يصل إليها، وكثيرًا ما تُحذف من النموذج.</span><span class="en">There is also a final stage called termination, in which the person feels no temptation to go back. Few people reach it, and it is often left out of the model.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">5</span><h3><span class="ar">استخدم النموذج بحكمة</span><span class="en">Use the model wisely</span></h3></div>
+<p style="margin:14px 0"><span class="ar">في مراجعة لثلاث وثلاثين تجربة، زادت البرامج المبنية على النموذج النشاط البدني. لكن <b>لم يتضح أن مطابقة البرنامج للمرحلة</b> هي سبب الفرق. أفاد أكثر استخدام أدوات مثل الكفاءة الذاتية.</span><span class="en">In a review of thirty-three trials, programs based on the model increased physical activity. But <b>matching the program to the stage</b> was not clearly the reason. Using tools such as self-efficacy helped more.</span></p>
+<ul class="sn-list"><li><span class="d g">✓</span><div><b><span class="ar">استخدمه</span><span class="en">Use it</span></b><small><span class="ar">لتختار طريقة كلامك مع المتدرب</span><span class="en">To choose how you talk with the client</span></small></div></li><li><span class="d o">✕</span><div><b><span class="ar">لا تستخدمه</span><span class="en">Do not use it</span></b><small><span class="ar">لتصنيف الناس، أو لتأخير من يريد أن يبدأ اليوم</span><span class="en">To label people, or to delay someone who wants to start today</span></small></div></li></ul>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>نصيحة للمدرب:</b> سؤال واحد يحدد المرحلة: «هل تتمرن الآن بانتظام؟ وإذا كانت الإجابة لا، فهل تنوي البدء خلال شهر، أو ستة أشهر، أو ليس الآن؟».</span><span class="en"><b>Coach tip:</b> one question shows the stage: “Do you exercise regularly now? If not, do you plan to start within a month, within six months, or not right now?”</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><path d="M24 116C60 116 60 82 96 82S140 46 176 46" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="7" stroke-linecap="round"/><circle cx="24" cy="116" r="13" fill="#e8590c"/><circle cx="70" cy="98" r="13" fill="#ff9f1c"/><circle cx="104" cy="81" r="13" fill="#ffd23f"/><circle cx="140" cy="58" r="13" fill="#8bc34a"/><circle cx="176" cy="46" r="13" fill="#1f9d5b"/><text class="ar" x="100" y="24" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">أين أنت الآن؟</text><text class="en" x="100" y="24" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">Where are you now?</text><text class="fr" x="100" y="24" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">Où en êtes-vous ?</text><text class="es" x="100" y="24" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">¿Dónde estás ahora?</text><text class="de" x="100" y="24" text-anchor="middle" style="font-size:17px;font-weight:800;fill:currentColor">Wo stehst du gerade?</text><text class="ar" x="100" y="157" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">سؤال واحد يكفي للبداية</text><text class="en" x="100" y="157" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">One question is enough to start</text><text class="fr" x="100" y="157" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Une question suffit pour commencer</text><text class="es" x="100" y="157" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Una pregunta basta para empezar</text><text class="de" x="100" y="157" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Eine Frage genügt für den Anfang</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>المراحل الخمس هي: ما قبل التفكير، والتفكير، والاستعداد، والفعل، والمحافظة.</li><li>في المراحل الأولى نحتاج إلى حوار، وعند الاستعداد نحتاج إلى خطة صغيرة.</li><li>الانقطاع المؤقت ليس انتكاسًا، والخطة المسبقة تساعد على العودة.</li><li>النموذج أداة لاختيار طريقة الحوار، وليس قانونًا لتصنيف الناس.</li></ul>
+      <ul class="en"><li>The five stages are precontemplation, contemplation, preparation, action, and maintenance.</li><li>The first stages need a conversation, and preparation needs a small plan.</li><li>A lapse is not a relapse, and a plan made in advance helps the client come back.</li><li>The model is a tool for choosing how to talk, not a law for labeling people.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">فكر في ثلاثة أشخاص تعرفهم. حدد المرحلة الأقرب لكل واحد، واكتب أول سؤال ستسأله له. ثم اختر واحدًا منهم واكتب معه خطة قصيرة لأسبوع فيه سفر أو ضغط عمل.</span><span class="en">Think of three people you know. Decide which stage is closest for each one, and write the first question you would ask. Then choose one of them, and write a short plan together for a week with travel or work pressure.</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Prochaska JO, Velicer WF. The transtheoretical model of health behavior change. Am J Health Promot. 1997;12(1):38-48. <a href="https://doi.org/10.4278/0890-1171-12.1.38">doi.org/10.4278/0890-1171-12.1.38</a></li>
+      <li>BMC Public Health. 2018, article 5805. Table 1: Stages of Change, description. <a href="https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-018-5805-y/tables/1">bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-018-5805-y/tables/1</a></li>
+      <li>StatPearls. Stages of Change Theory. NCBI Bookshelf NBK556005. <a href="https://www.ncbi.nlm.nih.gov/books/NBK556005/">www.ncbi.nlm.nih.gov/books/NBK556005/</a></li>
+      <li>Romain AJ, et al. Matched or nonmatched interventions based on the transtheoretical model to promote physical activity. J Sport Health Sci. 2018;7(1):50-7. <a href="https://doi.org/10.1016/j.jshs.2016.10.007">doi.org/10.1016/j.jshs.2016.10.007</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="ps-p3.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="../index.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ كل دروس الكورس</span><span class="en">← All course lessons</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-ps-p4.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c};paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-shift}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+const Z='ps-p4/',SHO=Z+'shoes',ROA=Z+'road',BAG=Z+'bagdoor',TRA=Z+'travel',MAP=Z+'map',RES=Z+'resist',SOF='hf-p3/8sofa',TAL='hf-p1/5talk',LIS='ps-p1/6listen',CAL='pp-p8/call';
+/* five stages, one colour each: small track at the top left with the active stage filled in and named */
+const SC5=[CO,OR,YE,'#a9e04a',GR],SN=['Precontemplation','Contemplation','Preparation','Action','Maintenance'];
+const STG=(i,y=16)=>`<path d="M7 ${y}H47" style="stroke:rgba(255,255,255,.35);stroke-width:1"/>`+SC5.map((c,k)=>`<circle cx="${7+k*10}" cy="${y}" r="${k==i?3.2:1.8}" style="fill:${k==i?c:'#0a1a7a'};stroke:${c};stroke-width:.8"/>`).join('')+LB(SN[i],4,y+11,SC5[i],.1,SN[i].length>13?6:7);
+/* weeks on a calendar: s = one character for each week, x = done, o = missed */
+const WKS=(y,s,c,d,step=.2)=>[...s].map((k,i)=>{const x=10+i*17.6,t=d+i*step;return `<rect x="${x}" y="${y}" width="14.6" height="13" rx="2" style="fill:rgba(255,255,255,.08);stroke:rgba(255,255,255,.4);stroke-width:.5"/>`+(k=='x'?OK(x+7.2,y+6.6,t,.95,GR):F(t,`<path d="M${x+4.6} ${y+6.5}H${x+10}" style="stroke:${c};stroke-width:1.4"/>`))}).join('');
+window.LESSON={
+id:'ps-p4',
+scenes:[
+ {dur:7.2,cap:L2("اثنان لا يتمرنان. الأول لا يفكر في الأمر، والثاني اشترى الحذاء أمس.","Two people do not exercise. The first is not thinking about it, and the second bought new shoes yesterday."),art:l=>SV(MID('Two people, no exercise',13,6.6)+PIC('a1',SOF,18,20,'Not thinking about it',CO,2.2,54)+PIC('a2',SHO,88,20,'New shoes',YE,4.6,54))},
+ {dur:2.8,cap:L2("هل تقول لهما الكلام نفسه؟","Would you say the same thing to both of them?"),art:l=>SV(PIC('a1',SOF,18,20,'Not thinking about it',CO,-1,54)+PIC('a2',SHO,88,20,'New shoes',YE,-1,54)+MID('The same words?',13,7.4))},
+ {dur:4.3,cap:L2("نموذج مراحل التغيير يصف أين يقف الشخص الآن.","The stages of change model describes where a person is now."),art:l=>IM(ROA)+SV(LB('Stages of',4,40,LI,.2,10)+LB('Change',4,53,LI,.6,13)+LB('Where are they now?',4,66,'#fff',2,5.8))},
+ {dur:7.1,cap:L2("ما قبل التفكير، ثم التفكير، ثم الاستعداد، ثم الفعل، ثم المحافظة.","Precontemplation, then contemplation, then preparation, then action, then maintenance."),art:l=>IM(ROA)+SV([[72,99,71.5,.1],[60,125,61,1.6],[47,101,48.5,2.9],[34,114,33,4.3],[22,110,22,5.3]].map(([y,x,py,d],i)=>LB(SN[i],4,y,SC5[i],d,6)+F(d+.2,`<path d="M${[63,54,45,29,48][i]} ${y-2}L${x-3} ${py}" style="stroke:${SC5[i]};stroke-width:.6;fill:none"/><circle cx="${x-2}" cy="${py}" r="1.1" style="fill:#fff;stroke:${SC5[i]};stroke-width:.6"/>`)).join(''))},
+ {dur:2.8,cap:L2("والرحلة ليست خطًا مستقيمًا.","And the journey is not a straight line."),art:l=>IM(ROA)+SV(LB('Not a',4,42,'#fff',.6,10)+LB('straight line',4,55,OR,1,9.4))},
+ {dur:3.6,cap:L2("الرجوع خطوة أمر شائع، ويمكن أن نتعلم منه.","Going back a step is common, and we can learn from it."),art:l=>IM(ROA)+SV(LB('Going back',4,40,OR,.1,10)+LB('is common',4,51,'#fff',.9,8)+LB('We can learn',4,66,GR,2.1,7.4))},
+ {dur:4.1,cap:L2("في المراحل الأولى، البرنامج المكتوب لا يفيد كثيرًا.","In the first stages, a written program does not help much."),art:l=>IM('pp-p2/notes')+SV(LB('First stages',4,34,CO,.3,8)+LB('A written',4,50,'#fff',1.4,7.4)+LB('program?',4,60,'#fff',1.8,7.4)+LB('Not much help',4,72,CO,2.6,6))},
+ {dur:2.5,cap:L2("الشخص يحتاج إلى حوار.","The person needs a conversation."),art:l=>IM(TAL)+SV(LB('Conversation',4,50,GR,.8,8.6))},
+ {dur:5.2,cap:L2("إذا كان لا يفكر في التغيير، فاسأله: هل تسمح أن أشاركك معلومة؟","If they are not thinking about change, ask: may I share some information with you?"),art:l=>IM(TAL)+SV(STG(0)+LB('“May I share',4,46,'#fff',2.3,7)+LB('some',4,56,'#fff',3,7)+LB('information?”',4,67,CO,3.3,7.4))},
+ {dur:3.6,cap:L2("وإذا كان مترددًا، فاسأله عن الجانبين.","And if they are hesitant, ask about both sides."),art:l=>VD(LIS)+SV(STG(1)+LB('Ask about',4,46,'#fff',1.4,8)+LB('both sides',4,59,OR,2,10))},
+ {dur:4.7,cap:L2("ما الجيد في وضعك الآن؟ وما الذي تتمنى أن يتغير؟","What is good about how things are now? And what do you wish would change?"),art:l=>SV(MID('Both sides',18,7.4,OR)+BOX(8,28,68,42,BL,.2,TX('Now',42,42,8,BL,'middle',800)+TX('What is good?',42,56,6,'#fff','middle',700))+BOX(84,28,68,42,GR,2.2,TX('Change',118,42,8,GR,'middle',800)+TX('What do you wish for?',118,56,5.4,'#fff','middle',700)))},
+ {dur:5.0,cap:L2("لا تجادل. كلما ضغطت، دافع هو عن وضعه.","Do not argue. The more you push, the more they defend where they are."),art:l=>IM(RES)+SV(LB('Don’t argue',4,34,CO,.1,9)+LB('You push',4,52,'#fff',1.8,7.4)+LB('they defend',4,64,OR,2.9,8))},
+ {dur:2.4,cap:L2("دعه يقول أسبابه بنفسه.","Let them give their own reasons."),art:l=>VD(LIS)+SV(LB('Their own',4,42,'#fff',.6,9)+LB('reasons',4,56,GR,1,13))},
+ {dur:3.9,cap:L2("الآن هو مستعد. هنا تفيد الخطة.","Now they are ready. This is where a plan helps."),art:l=>IM(BAG)+SV(STG(2)+LB('Now a plan',4,48,'#fff',2,8)+LB('helps',4,63,YE,2.6,13))},
+ {dur:4.0,cap:L2("حددا اليوم والساعة والمكان.","Decide together on the day, the time, and the place."),art:l=>IM(BAG)+SV(STG(2)+CS(41,['Day',YE,1.1,5.6],['Time',YE,1.8,5.6],['Place',YE,2.4,5.6]))},
+ {dur:5.5,cap:L2("وابدآ بأقل مما يستطيع، حتى ينجح في أول أسبوعين.","And start with less than they can do, so that they succeed in the first two weeks."),art:l=>SV(MID('Start with less',18,7.4,YE)+TX('Can do',10,38,5.6,'#fff','start',700)+BAR(48,31,100,10,1,BL,.9,.8)+TX('Start here',10,56,5.6,'#fff','start',700)+BAR(48,49,100,10,.5,YE,1.9,.8)+LB('First 2 weeks: success',80,74,GR,3.4,6,'middle'))},
+ {dur:2.3,cap:L2("ثم يبدأ الفعل.","Then action begins."),art:l=>VD('hf-p1/2squat')+SV(STG(3)+LB('It begins',4,52,'#fff',.8,10))},
+ {dur:4.1,cap:L2("سجّل الجلسات، وراجعها معه كل أسبوع.","Record the sessions, and review them together every week."),art:l=>VD('pp-p2/notes')+SV(STG(3)+LB('Record',4,48,'#fff',.2,10)+LB('Review',4,61,'#a9e04a',1.6,10)+LB('every week',4,71,'#fff',2.5,6.4))},
+ {dur:4.2,cap:L2("وإذا غاب، تواصل معه بسرعة وبلطف.","And if they miss a session, contact them quickly and kindly."),art:l=>IM(CAL)+SV(STG(3)+LB('Missed one?',4,44,'#fff',.5,7.4)+LB('Quickly',4,58,'#a9e04a',2,9)+LB('and kindly',4,69,GR,2.7,8))},
+ {dur:4.6,cap:L2("سؤال واحد يكفي: ما الذي يجعل الأسبوع القادم أسهل؟","One question is enough: what would make next week easier?"),art:l=>IM(CAL)+SV(LB('One question',4,30,LI,.1,7.4)+LB('“What would',4,46,'#fff',1.7,7)+LB('make next week',4,56,'#fff',2.2,6.6)+LB('easier?”',4,69,GR,3.2,10))},
+ {dur:3.7,cap:L2("بعد ستة أشهر، يدخل مرحلة المحافظة.","After six months, they enter the maintenance stage."),art:l=>VD('hf-p8/9walk')+SV(STG(4)+LB('After',4,46,'#fff',.2,8)+LB('6 months',4,60,GR,.6,11))},
+ {dur:3.9,cap:L2("لكن السفر والمرض وضغط العمل ستأتي.","But travel, illness, and work pressure will come."),art:l=>SV(MID('They will come',13,6.6,OR)+PIC('t1',TRA,6,30,'Travel',YE,.3)+PIC('t2','hf-p2/2night',57,28,'Illness',CO,1)+PIC('t3','hf-p8/6desk',108,28,'Work pressure',OR,1.8))},
+ {dur:3.7,cap:L2("فرّق بين الانقطاع والانتكاس.","Know the difference between a lapse and a relapse."),art:l=>SV(MID('Know the difference',22,7)+LB('Lapse',42,52,YE,1.5,13,'middle')+LB('Relapse',118,52,CO,2.4,13,'middle'))},
+ {dur:6.3,cap:L2("الانقطاع: جلسات قليلة فاتتك. والانتكاس: عدت إلى نمطك القديم.","A lapse: you missed a few sessions. A relapse: you went back to your old pattern."),art:l=>SV(LB('Lapse',10,18,YE,.1,7.4)+LB('a few sessions',42,18,'#fff',1.1,5.4)+WKS(23,'xxxooxxx',YE,.4,.18)+LB('Relapse',10,53,CO,2.9,7.4)+LB('the old pattern',50,53,'#fff',4.2,5.4)+WKS(58,'xxxooooo',CO,3.2,.18))},
+ {dur:5.0,cap:L2("جهّزا خطة من الآن: إذا سافرت، سأمشي عشرين دقيقة.","Prepare a plan now: if I travel, I will walk for twenty minutes."),art:l=>IM(TRA)+SV(LB('If',4,32,YE,1.8,9)+LB('I travel',16,32,'#fff',2,8)+LB('then',4,50,GR,2.7,9)+LB('I walk',4,62,'#fff',3,8)+LB('20 min',30,62,GR,3.5,9))},
+ {dur:9.1,cap:L2("وهناك مرحلة أخيرة اسمها الإنهاء، لا إغراء فيها بالرجوع، لكن قليلين يصلون إليها، وكثيرًا ما تُترك خارج النموذج.","There is also a final stage called termination, with no temptation to go back. But few people reach it, and it is often left out of the model."),art:l=>SV(MID('Termination',20,8.4)+`<path d="M20 42H112" style="stroke:rgba(255,255,255,.4);stroke-width:1.2"/>`+SC5.map((c,k)=>`<circle cx="${20+k*23}" cy="42" r="5" style="fill:${c}"/>`).join('')+F(1.2,`<path d="M118 42H132" style="stroke:rgba(255,255,255,.4);stroke-width:1.2;stroke-dasharray:2 2"/><circle cx="139" cy="42" r="6" style="fill:none;stroke:#fff;stroke-width:1;stroke-dasharray:2 1.6"/>`)+LB('Few people reach it',42,66,'#fff',5,5.6,'middle')+LB('Often left out',122,66,OR,7,5.6,'middle'))},
+ {dur:3.5,cap:L2("النموذج مشهور، لكنه ليس قانونًا.","The model is famous, but it is not a law."),art:l=>IM(MAP)+SV(LB('Famous model',4,42,LI,.4,8)+LB('Not a law',4,57,CO,1.9,10))},
+ {dur:5.8,cap:L2("في مراجعة لثلاث وثلاثين تجربة، زادت برامجه النشاط البدني.","In a review of thirty-three trials, programs based on it increased physical activity."),art:l=>VD('hf-p5/1walkers')+SV(LB('33 trials',4,34,LI,.8,12)+LB('Physical',4,50,'#fff',3.6,7.4)+LB('activity',4,60,'#fff',3.9,7.4)+LB('went up',4,73,GR,3.2,9))},
+ {dur:5.0,cap:L2("لكن مطابقة البرنامج للمرحلة لم تكن سبب الفرق بوضوح.","But matching the program to the stage was not clearly the reason for the difference."),art:l=>SV(MID('What made the difference?',18,7)+BOX(22,30,116,36,OR,.2,TX('Matching the stage',80,46,8,OR,'middle',800))+LB('not clearly',80,59,'#fff',2,7,'middle'))},
+ {dur:4.0,cap:L2("ما ساعد أكثر هو استخدام أدوات مثل الكفاءة الذاتية.","What helped more was using tools such as self-efficacy."),art:l=>VD('ps-p3/steps')+SV(LB('Tools helped',4,34,'#fff',.3,7.6)+LB('more',4,46,'#fff',.6,7.6)+LB('Self-efficacy',4,62,GR,2.1,8.6))},
+ {dur:3.5,cap:L2("لذلك استخدمه لتختار أسلوب الحوار.","So use it to choose how you talk with the client."),art:l=>IM(TAL)+SV(LB('Use it for',4,38,'#fff',.3,8)+LB('how you',4,51,GR,1.4,9.4)+LB('talk',4,65,GR,1.8,13))},
+ {dur:5.4,cap:L2("ولا تستخدمه لتصنيف الناس، أو لتأجيل من يريد أن يبدأ اليوم.","And do not use it to label people, or to delay someone who wants to start today."),art:l=>IM(SHO)+SV(TK(36,7,[0,'Label people',.9],[0,'Delay a start',2.4])+LB('“I want to',4,64,'#fff',3.4,6.4)+LB('start today”',4,74,GR,3.9,7))},
+],
+quiz:[
+{q:L2("في أي مرحلة يفكر الشخص بجدية في التغيير، لكنه لم يبدأ خطوات؟","In which stage does a person think seriously about change without taking steps yet?"),o:[L2("المحافظة (Maintenance)","Maintenance"),L2("الفعل (Action)","Action"),L2("التفكير (Contemplation)","Contemplation"),L2("ما قبل التفكير (Precontemplation)","Precontemplation")],a:2,w:L2("في هذه المرحلة ناقش المكاسب والعوائق، ولا تبدأ ببرنامج مكتوب.","In this stage, discuss gains and barriers, and do not begin with a written program.")},
+{q:L2("في أي مرحلة يبدأ الشخص بالتمرين فعليًا؟","In which stage does the person actually start exercising?"),o:[L2("الفعل (Action)","Action"),L2("التفكير (Contemplation)","Contemplation"),L2("ما قبل التفكير (Precontemplation)","Precontemplation"),L2("الإنهاء (Termination)","Termination")],a:0,w:L2("تستمر مرحلة الفعل حتى ستة أشهر، ثم تبدأ المحافظة.","The action stage lasts up to six months, and then maintenance begins.")},
+{q:L2("على ماذا نركز في المراحل الأولى من التغيير؟","What do we focus on in the first stages of change?"),o:[L2("زيادة الأوزان كل أسبوع","Adding weight every week"),L2("المنافسة مع الآخرين","Competing with others"),L2("قياس نسبة الدهون فقط","Measuring body fat only"),L2("العوامل الداخلية مثل الدافعية الذاتية","Internal factors such as self-motivation")],a:3,w:L2("الشخص في هذه المراحل يحتاج إلى حوار يساعده على إيجاد أسبابه.","In these stages, the person needs a conversation that helps them find their own reasons.")},
+{q:L2("متدرب ينوي البدء خلال أسبوعين واشترى حذاء. ما الأنسب؟","A client plans to start within two weeks and has bought shoes. What fits best?"),o:[L2("إقناعه بأهمية الرياضة لساعة","Persuading him for an hour that sport matters"),L2("وضع خطة صغيرة فيها اليوم والوقت والمكان","Making a small plan with a day, a time, and a place"),L2("تأجيله ستة أشهر","Delaying him for six months"),L2("إعطاؤه برنامجًا شاقًا كل يوم","Giving him a hard daily program")],a:1,w:L2("هو في مرحلة الاستعداد، وهنا تفيد الخطة الواضحة.","He is in the preparation stage, where a clear plan helps.")},
+{q:L2("ما الفرق بين الانقطاع المؤقت والانتكاس؟","What is the difference between a lapse and a relapse?"),o:[L2("لا يوجد فرق","There is no difference"),L2("الانقطاع أخطر من الانتكاس","A lapse is more serious than a relapse"),L2("الانقطاع بضع جلسات فائتة، والانتكاس عودة إلى النمط القديم","A lapse is a few missed sessions, and a relapse is a return to the old pattern"),L2("الانتكاس يحدث للمبتدئين فقط","Only beginners relapse")],a:2,w:L2("فهم الفرق يساعد المتدرب على العودة بسرعة دون لوم.","Knowing the difference helps the client come back quickly, without blame.")},
+{q:L2("فاتت المتدرب جلسة. ما أفضل رد؟","The client missed a session. What is the best response?"),o:[L2("انتظار شهر قبل السؤال","Waiting a month before asking"),L2("لومه أمام المجموعة","Blaming them in front of the group"),L2("مضاعفة التمرين التالي","Doubling the next workout"),L2("تواصل سريع ولطيف مع سؤال عن الأسبوع القادم","Quick, kind contact with a question about next week")],a:3,w:L2("«ما الذي يجعل الأسبوع القادم أسهل؟» سؤال يفتح باب الحل.","“What would make next week easier?” is a question that opens the way to a solution.")},
+{q:L2("ماذا وجدت مراجعة الثلاث والثلاثين تجربة؟","What did the review of thirty-three trials find?"),o:[L2("البرامج زادت النشاط، لكن مطابقة المرحلة لم تكن السبب الواضح","Programs increased activity, but matching the stage was not clearly the reason"),L2("النموذج يضر المتدربين","The model harms clients"),L2("البرامج لم تغير شيئًا","The programs changed nothing"),L2("المطابقة هي السبب الوحيد للنجاح","Matching is the only reason for success")],a:0,w:L2("أفاد أكثر استخدام أدوات مثل الكفاءة الذاتية.","Using tools such as self-efficacy helped more.")},
+{q:L2("شخص في مرحلة «ما قبل التفكير» يريد فجأة أن يبدأ اليوم. ماذا تفعل؟","Someone you placed in precontemplation suddenly wants to start today. What do you do?"),o:[L2("تطلب منه أن يكمل كل مرحلة أولًا","Ask them to finish every stage first"),L2("تساعده على البدء بخطوة مناسبة","Help them start with a suitable step"),L2("ترفض لأنه غير مستعد","Refuse because they are not ready"),L2("تعطيه كتابًا عن النموذج","Give them a book about the model")],a:1,w:L2("النموذج أداة للحوار، ولا نستخدمه لتأخير من يريد أن يبدأ.","The model is a tool for conversation, and we do not use it to delay someone who wants to start.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("ما قبل التفكير","Precontemplation"),c:0},{t:L2("التفكير","Contemplation"),c:1},{t:L2("الاستعداد","Preparation"),c:2},{t:L2("الفعل","Action"),c:3},{t:L2("المحافظة","Maintenance"),c:4}],right:[L2("«لا أفكر في الرياضة»","“I am not thinking about exercise”"),L2("«أريد، لكنني متردد»","“I want to, but I am not sure”"),L2("«اشتريت حذاء، وسأبدأ الأسبوع القادم»","“I bought shoes, and I start next week”"),L2("«أتمرن منذ شهرين»","“I have been exercising for two months”"),L2("«أتمرن منذ سنة»","“I have been exercising for a year”")],order:[2, 4, 1, 0, 3],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("ما قبل التفكير","Precontemplation"),b:L2("لا ينوي البدء خلال ستة أشهر. استمع أولًا.","No plan to start within six months. Listen first.")},{f:L2("التفكير","Contemplation"),b:L2("ينوي خلال ستة أشهر، لكنه متردد.","Plans to start within six months, but hesitates.")},{f:L2("الاستعداد","Preparation"),b:L2("ينوي خلال ثلاثين يومًا، وبدأ خطوات أولى.","Plans to start within thirty days, and has taken first steps.")},{f:L2("الفعل","Action"),b:L2("يتمرن منذ أقل من ستة أشهر.","Exercising for less than six months.")},{f:L2("المحافظة","Maintenance"),b:L2("يتمرن منذ أكثر من ستة أشهر، ويحتاج إلى خطة للانقطاع.","Exercising for more than six months, and needs a plan for lapses.")},{f:L2("الانقطاع المؤقت","Lapse"),b:L2("بضع جلسات فائتة، ثم عودة إلى الخطة.","A few missed sessions, then back to the plan.")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>
