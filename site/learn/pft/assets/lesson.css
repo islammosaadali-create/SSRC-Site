@@ -226,3 +226,5 @@ th{background:var(--alt);font-weight:600}
 .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
 .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}
 @media(prefers-reduced-motion:reduce){.on .kb{animation:none}}
+
+ol.src a{overflow-wrap:anywhere}

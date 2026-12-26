@@ -27,6 +27,8 @@ COURSE = {
     # TEMPORARY open preview: True links every lesson from the course page. Keep in step with OPEN_PREVIEW in wrangler.toml.
     "open_preview": True,
     "outcomes": [
+        "Work within a trainer's scope of practice, refer when needed, and prepare the safety and paperwork before the first session",
+        "Choose a business model, set prices, manage your client numbers and market your service honestly",
         "Use anatomy and kinesiology to understand, select and coach exercises",
         "Describe body positions precisely with the anatomical position as the reference",
         "Analyse any exercise by its plane of motion and axis of rotation",
@@ -35,6 +37,16 @@ COURSE = {
         "Use the standard directional terms: superior, inferior, anterior, posterior, medial, lateral, proximal, distal, superficial and deep",
     ],
     "modules": [
+        {"title": "Professional practice", "lessons": [
+            L("pp-l1", page="pft/pp-p1.html", minutes=10, title="The personal training profession"),
+            L("pp-l2", page="pft/pp-p2.html", minutes=10, title="Scope of practice and referral"),
+            L("pp-l3", page="pft/pp-p3.html", minutes=10, title="Before the first session: safety and paperwork"),
+            L("pp-l4", page="pft/pp-p4.html", minutes=10, title="Clients and training settings"),
+            L("pp-l5", page="pft/pp-p5.html", minutes=10, title="Business models"),
+            L("pp-l6", page="pft/pp-p6.html", minutes=10, title="Quality and ethics"),
+            L("pp-l7", page="pft/pp-p7.html", minutes=10, title="Managing clients and pricing"),
+            L("pp-l8", page="pft/pp-p8.html", minutes=10, title="Marketing and building your business"),
+        ]},
         {"title": "Anatomy and kinesiology", "lessons": [
             L("pft-l1", page="pft/m3-p1.html", minutes=7, title="Introduction to anatomy and kinesiology"),
             L("pft-l2", page="pft/m3-p2.html", minutes=8, title="Anatomical position and directional terms"),
