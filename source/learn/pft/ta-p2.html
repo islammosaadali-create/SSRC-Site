@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fitness, Fatigue and Recovery | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · التكيفات التدريبية · الدرس 2</span><span class="en">Professional Fitness Trainer · Training Adaptations · Lesson 2</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">اللياقة والتعب والتعافي</span><span class="en">Fitness, Fatigue and Recovery</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2.5 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2.5 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">اللياقة والتعب والتعافي</span><span class="en">Fitness, Fatigue and Recovery</span></h2>
+    <p class="sn-lead"><span class="ar">قد يصبح المتدرب أكثر لياقة، ومع ذلك يرفع أقل في يوم معين. في هذا الدرس تعرف السبب، وكيف تقرأ الاتجاه العام، وما الذي يساعد فعلًا على التعافي.</span><span class="en">A client can become fitter and still lift less on a given day. In this lesson you learn why, how to read the overall trend, and what really helps recovery.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">نموذج اللياقة والتعب</span><span class="en">The fitness-fatigue model</span></h3></div>
+<p style="margin:14px 0"><span class="ar">كل جلسة تترك أثرين: <b>لياقة</b> (Fitness) تزيد ببطء وتبقى مدة أطول، و<b>تعبًا</b> (Fatigue) يظهر بسرعة ويختفي أسرع. وما تراه اليوم هو الفرق بينهما.</span><span class="en">Every session leaves two effects: <b>fitness</b>, which rises slowly and lasts longer, and <b>fatigue</b>, which appears quickly and fades faster. What you see today is the difference between them.</span></p>
+<svg class="sn-svg" viewBox="0 0 700 270" role="img" style="color:var(--ink)"><path d="M60 30V220H670" style="fill:none;stroke:currentColor;stroke-width:2;opacity:.5"/><path d="M60 218C160 218 190 120 330 105C460 98 570 115 660 132" style="fill:none;stroke:#1f9d5b;stroke-width:6"/><path d="M60 218C85 110 105 45 145 45C230 45 290 195 500 214L660 217" style="fill:none;stroke:#e08a00;stroke-width:6"/><text class="ar" x="520" y="88" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#1f9d5b">اللياقة</text><text class="en" x="520" y="88" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#1f9d5b">Fitness</text><text class="fr" x="520" y="88" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#1f9d5b">Forme</text><text class="es" x="520" y="88" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#1f9d5b">Forma</text><text class="de" x="520" y="88" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#1f9d5b">Fitness</text><text class="ar" x="255" y="62" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#e08a00">التعب</text><text class="en" x="255" y="62" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#e08a00">Fatigue</text><text class="fr" x="255" y="62" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#e08a00">Fatigue</text><text class="es" x="255" y="62" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#e08a00">Fatiga</text><text class="de" x="255" y="62" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#e08a00">Ermüdung</text><text class="ar" x="365" y="248" text-anchor="middle" style="font-size:14px;font-weight:600;fill:currentColor">الوقت ← شكل مبسط، وليس بيانات مقيسة</text><text class="en" x="365" y="248" text-anchor="middle" style="font-size:14px;font-weight:600;fill:currentColor">Time → a simplified picture, not measured data</text><text class="fr" x="365" y="248" text-anchor="middle" style="font-size:14px;font-weight:600;fill:currentColor">Temps → une image simplifiée, pas des données mesurées</text><text class="es" x="365" y="248" text-anchor="middle" style="font-size:14px;font-weight:600;fill:currentColor">Tiempo → una imagen simplificada, no datos medidos</text><text class="de" x="365" y="248" text-anchor="middle" style="font-size:14px;font-weight:600;fill:currentColor">Zeit → ein vereinfachtes Bild, keine Messdaten</text></svg>
+<p style="margin:14px 0"><span class="ar"><b>انتبه:</b> النموذج يساعدك على التفكير، لكنه لا يحسب لك يوم الأداء الأفضل، لأن أرقامه تختلف كثيرًا بين الأشخاص.</span><span class="en"><b>Note:</b> the model helps you think, but it does not calculate your best performance day, because its numbers differ a lot between people.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">لا تحكم من جلسة واحدة</span><span class="en">Never judge one session</span></h3></div>
+<p style="margin:14px 0"><span class="ar">انظر إلى <b>الاتجاه العام</b> (Trend) خلال ثلاثة أو أربعة أسابيع، ثم قرر.</span><span class="en">Look at the <b>trend</b> over three or four weeks, then decide.</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">الموقف</span><span class="en">What you see</span></th><th><span class="ar">ماذا تفعل؟</span><span class="en">What to do</span></th></tr></thead><tbody><tr><th><span class="ar">انخفاض بعد أسبوع شاق</span><span class="en">A drop after a hard week</span></th><td><span class="ar">تدريب أخف عدة أيام، ثم راقب</span><span class="en">Easier training for a few days, then watch</span></td></tr><tr><th><span class="ar">تحسن واضح</span><span class="en">A clear improvement</span></th><td><span class="ar">زيادة صغيرة في الحمل</span><span class="en">A small increase in load</span></td></tr><tr><th><span class="ar">ثبات لعدة أسابيع</span><span class="en">No change for several weeks</span></th><td><span class="ar">راجع الحمل والنوم والطعام</span><span class="en">Check the load, sleep, and food</span></td></tr><tr><th><span class="ar">انخفاض مستمر مع تعب</span><span class="en">A constant drop with fatigue</span></th><td><span class="ar">خفف الحمل، واطلب رأي طبيب إذا استمر</span><span class="en">Reduce the load, and ask for a doctor’s advice if it lasts</span></td></tr></tbody></table></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">أسبوع التفريغ</span><span class="en">The deload week</span></h3></div>
+<p style="margin:14px 0"><span class="ar"><b>أسبوع التفريغ</b> (Deload week) أسبوع أخف داخل البرنامج: التمارين نفسها، بمجموعات أقل وجهد أقل. ومن يتدرب مرتين أسبوعيًا بحمل معتدل قد لا يحتاجه.</span><span class="en">A <b>deload week</b> is an easier week inside the program: the same exercises, with fewer sets and less effort. Someone who trains twice a week with a moderate load may not need it.</span></p>
+<div class="sn-cards"><div class="sn-card" style="--c:#4da3ff"><b><span class="ar">ما يفعله الرياضيون</span><span class="en">What athletes do</span></b><small><span class="ar">في استبيان، كان المعتاد أسبوعًا أخف كل خمسة إلى ستة أسابيع تقريبًا</span><span class="en">In a survey, one easier week about every five to six weeks was usual</span></small></div><div class="sn-card" style="--c:#ff7a59"><b><span class="ar">التوقف التام أسبوعًا</span><span class="en">A full week off</span></b><small><span class="ar">في تجربة من تسعة أسابيع، كان نمو العضلات متشابهًا، لكن القوة زادت أقل</span><span class="en">In a nine-week trial, muscle growth was similar, but strength improved less</span></small></div></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">النوم أولًا</span><span class="en">Sleep comes first</span></h3></div>
+<figure class="sn-fig"><img src="media/ta-p2/3bed.jpg" alt="" loading="lazy"><figcaption><span class="ar">غرفة مظلمة وهادئة، والهاتف خارجها</span><span class="en">A dark, quiet room, with the phone outside</span></figcaption></figure>
+<p style="margin:14px 0"><span class="ar">معظم البالغين يحتاجون إلى سبع ساعات أو أكثر، لكن الحاجة تختلف. وفي دراسة صغيرة على 13 شخصًا، خفضت ليلة كاملة بلا نوم <b>بناء بروتين العضلات</b> (Muscle protein synthesis) بنحو 18%. هذا الرقم لا ينطبق على ليلة قصيرة واحدة.</span><span class="en">Most adults need seven hours or more, but the need differs. In a small study of 13 people, a whole night without sleep lowered <b>muscle protein synthesis</b> by about 18%. This number does not apply to one short night.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">5</span><h3><span class="ar">وسائل إضافية</span><span class="en">Extra tools</span></h3></div>
+<ul class="sn-list"><li><span class="d g">1</span><div><b><span class="ar">التدليك (Massage)</span><span class="en">Massage</span></b><small><span class="ar">الأفضل في تخفيف الألم والتعب في مراجعة لتسع وتسعين دراسة</span><span class="en">The best at easing soreness and fatigue in a review of ninety-nine studies</span></small></div></li><li><span class="d b">2</span><div><b><span class="ar">الاستشفاء النشط (Active recovery)</span><span class="en">Active recovery</span></b><small><span class="ar">حركة خفيفة، مثل المشي</span><span class="en">Light movement, such as walking</span></small></div></li><li><span class="d o">3</span><div><b><span class="ar">الغمر بالماء البارد (Cold water immersion)</span><span class="en">Cold water immersion</span></b><small><span class="ar">قد يخفف الألم، لكن استخدامه بعد كل جلسة مقاومة قلل زيادة القوة والعضلات في تجربة من اثني عشر أسبوعًا</span><span class="en">It may ease soreness, but using it after every resistance session reduced strength and muscle gains in a twelve-week trial</span></small></div></li></ul>
+<p style="margin:14px 0"><span class="ar">دراسة أخرى على تسعة رجال فحصت العضلة نفسها، ولم تجد فرقًا في الالتهاب بين الماء البارد والحركة الخفيفة.</span><span class="en">Another study on nine men examined the muscle itself and found no difference in inflammation between cold water and light movement.</span></p>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>نصيحة للمدرب:</b> ابدأ كل جلسة بسؤالين: كيف نمت؟ وما تعبك من عشرة؟ إذا كانت الإجابتان سيئتين، احذف مجموعة من كل تمرين اليوم، ولا تلغِ الجلسة.</span><span class="en"><b>Coach tip:</b> start every session with two questions: how did you sleep? And how tired are you, out of ten? If both answers are bad, remove one set from each exercise today, and do not cancel the session.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><rect x="14" y="22" width="172" height="50" rx="10" fill="#4da3ff" opacity=".22"/><rect x="14" y="88" width="172" height="50" rx="10" fill="#e08a00" opacity=".22"/><text class="ar" x="100" y="53" text-anchor="middle" style="font-size:15px;font-weight:700;fill:currentColor">كيف نمت؟</text><text class="en" x="100" y="53" text-anchor="middle" style="font-size:15px;font-weight:700;fill:currentColor">How did you sleep?</text><text class="fr" x="100" y="53" text-anchor="middle" style="font-size:15px;font-weight:700;fill:currentColor">Bien dormi ?</text><text class="es" x="100" y="53" text-anchor="middle" style="font-size:15px;font-weight:700;fill:currentColor">¿Dormiste bien?</text><text class="de" x="100" y="53" text-anchor="middle" style="font-size:15px;font-weight:700;fill:currentColor">Gut geschlafen?</text><text class="ar" x="100" y="119" text-anchor="middle" style="font-size:15px;font-weight:700;fill:currentColor">تعبك من 10؟</text><text class="en" x="100" y="119" text-anchor="middle" style="font-size:15px;font-weight:700;fill:currentColor">Tiredness out of 10?</text><text class="fr" x="100" y="119" text-anchor="middle" style="font-size:15px;font-weight:700;fill:currentColor">Fatigue sur 10 ?</text><text class="es" x="100" y="119" text-anchor="middle" style="font-size:15px;font-weight:700;fill:currentColor">¿Cansancio de 10?</text><text class="de" x="100" y="119" text-anchor="middle" style="font-size:15px;font-weight:700;fill:currentColor">Müdigkeit von 10?</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>الأداء اليوم هو الفرق بين اللياقة والتعب. قد تتحسن اللياقة ويخفيها التعب.</li><li>لا تحكم من جلسة واحدة. انظر إلى ثلاثة أو أربعة أسابيع.</li><li>التفريغ يعني تدريبًا أخف عند الحاجة، وليس توقفًا تامًا.</li><li>النوم والحمل المناسب أولًا، ثم التدليك والمشي والماء البارد كإضافات.</li></ul>
+      <ul class="en"><li>Today’s performance is the difference between fitness and fatigue. Fitness may improve while fatigue hides it.</li><li>Do not judge one session. Look at three or four weeks.</li><li>A deload means easier training when it is needed, not a complete stop.</li><li>Sleep and the right load come first. Massage, walking, and cold water are extras.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">لمدة ثلاثة أسابيع، سجل قبل كل جلسة ساعات نومك وتعبك من عشرة، وسجل بعدها وزن وتكرارات تمرين واحد ثابت. ارسم النقاط على ورقة. ثم أجب: هل يصعد الاتجاه العام؟ وهل جاءت أضعف جلسة بعد نوم قليل أو أسبوع شاق؟</span><span class="en">For three weeks, write down your hours of sleep and your tiredness out of ten before each session, and the weight and repetitions of one fixed exercise after it. Draw the points on paper. Then answer: is the trend going up? And did your weakest session come after little sleep or a hard week?</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Vermeire K, et al. The fitness-fatigue model: what's in the numbers? Int J Sports Physiol Perform. 2022;17(5):810-3. <a href="https://doi.org/10.1123/ijspp.2021-0494">doi.org/10.1123/ijspp.2021-0494</a></li>
+      <li>Rogerson D, et al. Deloading practices in strength and physique sports: a cross-sectional survey. Sports Med Open. 2024;10:26. <a href="https://doi.org/10.1186/s40798-024-00691-y">doi.org/10.1186/s40798-024-00691-y</a></li>
+      <li>Coleman M, et al. Gaining more from doing less? The effects of a one-week deload period during supervised resistance training on muscular adaptations. PeerJ. 2024;12:e16777. <a href="https://doi.org/10.7717/peerj.16777">doi.org/10.7717/peerj.16777</a></li>
+      <li>Walsh NP, et al. Sleep and the athlete: narrative review and 2021 expert consensus recommendations. Br J Sports Med. 2021. <a href="https://doi.org/10.1136/bjsports-2020-102025">doi.org/10.1136/bjsports-2020-102025</a></li>
+      <li>Lamon S, et al. The effect of acute sleep deprivation on skeletal muscle protein synthesis and the hormonal environment. Physiol Rep. 2021;9:e14660. <a href="https://doi.org/10.14814/phy2.14660">doi.org/10.14814/phy2.14660</a></li>
+      <li>Dupuy O, et al. An evidence-based approach for choosing post-exercise recovery techniques. Front Physiol. 2018;9:403. <a href="https://doi.org/10.3389/fphys.2018.00403">doi.org/10.3389/fphys.2018.00403</a></li>
+      <li>Roberts LA, et al. Post-exercise cold water immersion attenuates long-term adaptations in muscle to strength training. J Physiol. 2015;593(18):4285-301. <a href="https://doi.org/10.1113/JP270570">doi.org/10.1113/JP270570</a></li>
+      <li>Peake JM, et al. The effects of cold water immersion and active recovery on inflammation and cell stress responses in human skeletal muscle after resistance exercise. J Physiol. 2017;595(3):695-711. <a href="https://doi.org/10.1113/JP272881">doi.org/10.1113/JP272881</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="ta-p1.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="ta-p3.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي ←</span><span class="en">Next lesson →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-ta-p2.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c};paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-shift}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+const MAS='ta-p2/1massage',LIG='ta-p2/2light',BED='ta-p2/3bed',EXH='ta-p1/9exhausted',COA='ta-p1/11coach',SQT='ta-p1/10squat',SOR='ta-p1/7sore',PLA='ta-p4/1plate',EIG='ta-p3/3eight',FIB='ta-p1/6healed',WAL='ep-p1/5walk',ICE='ep-p11/2ice';
+const FT='M16 66C36 66 44 44 72 41C100 39 125 43 146 47',FG='M16 66C22 40 26 24 34 24C52 24 66 60 112 65L146 66';
+const LAB2=()=>TX('Size of the effect',18,18,4.2,'#fff','start',700)+TX('Time',148,76.5,4.2,'#fff','end',700);
+/* fitness column with the fatigue block that hides its top; k = block stays or fades */
+const HID=(k)=>`<rect x="88" y="16" width="34" height="56" rx="2" style="fill:${GR}"/>`+(k?`<g data-at="opacity|0:1 .8:1 2:0"><rect x="86" y="16" width="38" height="28" rx="2" style="fill:${OR}"/></g>`:F(2.6,`<rect x="86" y="16" width="38" height="28" rx="2" style="fill:${OR}"/>`+TX('Fatigue',105,32,6.4,'#fff','middle',800)));
+/* one column per week */
+const WK=(H,x0,dx,w,y,c)=>H.map((h,i)=>`<rect x="${x0+i*dx}" width="${w}" rx="1.6" y="${y-h}" height="${h}" style="fill:${c(i)}"/>`).join('');
+window.LESSON={
+id:'ta-p2',
+scenes:[
+ {dur:3.8,cap:L2("بعد كل تمرين يبقى أثران.","After every workout, two effects stay behind."),art:l=>IM(SQT)+SV(LB('Every workout',4,30,'#fff',.2,8)+LB('Two effects',4,46,LI,1.5,10)+CH('Fitness',4,60,GR,2.1,5.6)+CH('Fatigue',4,72,OR,2.5,5.6))},
+ {dur:5.2,cap:L2("الأول لياقة، تزيد ببطء وتبقى مدة أطول.","The first is fitness. It rises slowly and lasts longer."),art:l=>SV(MID('1. Fitness',12,7.4,GR)+AX(16,20,132,52)+LAB2()+CUR(FT,150,GR,.8,3.6,2.2)+LB('Slow, lasts longer',84,33,GR,2.6,6.4))},
+ {dur:5.1,cap:L2("والثاني تعب، يظهر بسرعة ويختفي أسرع.","The second is fatigue. It appears quickly and fades faster."),art:l=>SV(MID('2. Fatigue',12,7.4,OR)+AX(16,20,132,52)+LAB2()+`<path d="${FT}" style="fill:none;stroke:${GR};stroke-width:2.2"/>`+CUR(FG,170,OR,.6,3.8,2.2)+LB('Fast, fades sooner',44,25,OR,2.4,6.4)+TX('Fitness',146,39.5,5,GR,'end',800))},
+ {dur:3.6,cap:L2("والأداء اليوم هو الفرق بينهما.","Your performance today is the difference between them."),art:l=>SV(BOX(8,30,42,24,LI,.2,TX('Performance',29,44,5.8,LI,'middle',800))+LB('=',56,46,'#fff',.9,10,'middle')+BOX(63,30,38,24,GR,1.2,TX('Fitness',82,44,6.4,GR,'middle',800))+LB('−',107,46,'#fff',1.7,10,'middle')+BOX(114,30,38,24,OR,1.9,TX('Fatigue',133,44,6.4,OR,'middle',800)))},
+ {dur:5.7,cap:L2("لذلك قد تكون لياقتك أعلى، وأداؤك أقل، لأن التعب يغطيها.","So your fitness may be higher while your performance is lower, because fatigue is hiding it."),art:l=>SV(HID(0)+LB('Fitness is higher',4,34,GR,.6,7.4)+LB('Performance is lower',4,48,'#fff',2,6.4)+LB('Fatigue hides it',4,62,OR,3.6,7.4)+LB('What you see',127,60,'#fff',3,4.6))},
+ {dur:3.6,cap:L2("عندما يزول التعب، يظهر التحسن.","When the fatigue clears, the improvement shows."),art:l=>SV(HID(1)+LB('Fatigue clears',4,40,OR,.3,8)+LB('Improvement',4,56,GR,1.6,10))},
+ {dur:4.2,cap:L2("متدربك رفع أقل من الأسبوع الماضي. هل فشل البرنامج؟","Your client lifted less than last week. Did the program fail?"),art:l=>IM(EXH)+SV(LB('Less than',4,32,'#fff',.4,8)+LB('last week',4,43,'#fff',.6,8)+LB('Program failed?',4,60,CO,2,7.4))},
+ {dur:1.8,cap:L2("ليس بالضرورة.","Not necessarily."),art:l=>IM(COA)+SV(LB('Not',4,42,YE,.1,12)+LB('necessarily',4,56,YE,.3,10))},
+ {dur:3.3,cap:L2("ربما نام قليلًا، أو كان أسبوعه شاقًا.","Maybe they slept too little, or had a hard week."),art:l=>IM(BED)+SV(LB('Maybe',4,32,'#fff',.1,8)+CH('Little sleep',4,48,BL,.8,6)+CH('Hard week',4,64,OR,2,6))},
+ {dur:3.6,cap:L2("انظر إلى ثلاثة أو أربعة أسابيع، وليس إلى يوم واحد.","Look at three or four weeks, not at one day."),art:l=>SV(MID('Look at the trend',13,7.6)+AX(16,20,132,50)+[60,56,59,50,53,64,46,42,45,36,38,30].map((y,i)=>F(.2+i*.09,`<circle cx="${24+i*10.6}" cy="${y}" r="1.7" style="fill:${i==5?CO:'#fff'}"/>`)).join('')+CUR('M20 63L146 31',132,LI,1,2,1.8)+RING(77,64,CO,2,4)+LB('One day',85,68,CO,2.1,5.4)+LB('3–4 weeks',112,26,LI,.9,6))},
+ {dur:5.1,cap:L2("انخفض الأداء بعد أسبوع شاق؟ خفف ثم راقب.","Did performance drop after a hard week? Do less, then watch."),art:l=>IM(LIG)+SV(LB('Performance drops',4,30,CO,.3,6.6)+LB('Do less',4,48,GR,2.5,10)+LB('Then watch',4,62,'#fff',3.3,8))},
+ {dur:2.7,cap:L2("تحسن الأداء؟ زد قليلًا.","Did it improve? Add a little."),art:l=>IM(PLA)+SV(LB('Improved?',4,38,'#fff',.1,8)+LB('Add a little',4,54,GR,1.1,9))},
+ {dur:5.2,cap:L2("ثبت لأسابيع؟ راجع الحمل، والنوم، والطعام.","Has it been flat for weeks? Check the load, the sleep, and the food."),art:l=>SV(MID('Flat for weeks?',13,7.6)+AX(10,22,70,48)+CUR('M12 52L24 50L36 53L48 50L60 52L76 51',66,YE,.3,1.8,2)+LB('Check:',92,30,'#fff',1.9,7)+CH('Load',92,44,OR,2.4,6.4)+CH('Sleep',92,57,BL,3,6.4)+CH('Food',92,70,GR,3.7,6.4))},
+ {dur:3.8,cap:L2("التفريغ أسبوع أخف داخل البرنامج.","A deload is an easier week inside the program."),art:l=>SV(MID('Deload week',14,8)+WK([26,31,36,41,46,24],24,19,14,72,i=>i==5?GR:BL)+LB('Easier',126,44,GR,1.4,5.4,'middle'))},
+ {dur:4.1,cap:L2("التمارين نفسها، لكن بمجموعات أقل وجهد أقل.","The same exercises, but with fewer sets and less effort."),art:l=>IM(SQT)+SV(TK(36,7,[1,'Same exercises',.2],[1,'Fewer sets',1.6],[1,'Less effort',2.4]))},
+ {dur:6.5,cap:L2("في استبيان لرياضيي القوة وكمال الأجسام، كان المعتاد نحو أسبوع كل خمسة إلى ستة أسابيع.","In a survey of strength and physique athletes, about one week in every five to six weeks was usual."),art:l=>SV(MID('Survey: strength and physique athletes',16,6)+[1,2,3,4,5,6].map(i=>BOX(8+(i-1)*24.6,30,21,22,i==6?GR:BL,.6+i*.35,TX(i==6?'Easy':'Week '+i,18.5+(i-1)*24.6,43,i==6?6.4:4.6,i==6?GR:'#fff','middle',800))).join('')+LB('About every 5–6 weeks',80,67,GR,3.4,7.6,'middle'))},
+ {dur:2.3,cap:L2("لكن هل هو ضروري للجميع؟","But does everyone need it?"),art:l=>IM(EIG)+SV(MID('Does everyone need it?',14,8))},
+ {dur:5.1,cap:L2("في تجربة استمرت تسعة أسابيع، توقف المشاركون أسبوعًا كاملًا في المنتصف.","In a nine week trial, participants stopped for one full week in the middle."),art:l=>SV(MID('A nine-week trial',16,7.6)+Array.from({length:9},(_,i)=>BOX(8+i*16.2,30,13.6,24,i==4?CO:BL,.3+i*.2,TX(i==4?'Stop':i+1,14.8+i*16.2,45,i==4?4.8:7.6,i==4?CO:'#fff','middle',800))).join('')+LB('One full week off',80,69,CO,2.9,7,'middle'))},
+ {dur:4.2,cap:L2("نمو العضلات كان متشابهًا، لكن القوة زادت أقل.","Muscle growth was similar, but strength improved less."),art:l=>SV(MID('One week off in the middle',14,6.6)+[['Muscle growth',30,.7,.7,.2],['Strength',52,.75,.5,1.8]].map(([t,y,a,b,d])=>LB(t,6,y+5,'#fff',d,6.4)+LB('No break',62,y+2,BL,d+.2,4.4)+BAR(88,y-1.6,62,4.4,a,BL,d+.2,1)+LB('Week off',62,y+10,OR,d+.4,4.4)+BAR(88,y+6.4,62,4.4,b,OR,d+.4,1)).join('')+LB('Illustration, not measured data',80,75,'#fff',.6,4,'middle',600))},
+ {dur:5.2,cap:L2("إذن خفف عند الحاجة، ولا تتوقف تمامًا دون سبب.","So ease off when you need to, and do not stop completely without a reason."),art:l=>IM(COA)+SV(OK(8,37,.5,.95)+LB('Ease off if needed',15,40,GR,.5,6)+NO(8,57,2.4,.95)+LB('Stop for no reason',15,60,'#fff',2.4,6))},
+ {dur:4.4,cap:L2("أهم وسيلة للتعافي مجانية: النوم.","The most important recovery tool is free: sleep."),art:l=>IM(BED)+SV(LB('Most important',4,32,'#fff',.3,7.4)+LB('Sleep',4,52,LI,2.8,16)+CH('Free',4,68,GR,2,6))},
+ {dur:3.1,cap:L2("معظم البالغين يحتاجون إلى سبع ساعات أو أكثر.","Most adults need seven hours or more."),art:l=>IM(BED)+SV(LB('7+',4,46,LI,.9,24)+LB('hours for most adults',4,60,'#fff',1.4,6))},
+ {dur:3.2,cap:L2("لكن الحاجة تختلف من شخص إلى آخر.","But the need differs from one person to another."),art:l=>IM(EIG)+SV(MID('The need differs',14,8))},
+ {dur:6.8,cap:L2("في دراسة صغيرة، ليلة واحدة بلا نوم خفضت بناء البروتين في العضلة بنحو ثمانية عشر بالمئة.","In a small study, one night without sleep lowered muscle protein building by about eighteen percent."),art:l=>IM(FIB)+SV(LB('One night, no sleep',4,30,'#fff',1.2,6.2)+LB('−18%',4,50,CO,4.6,18)+LB('muscle protein building',4,62,'#fff',3.2,5.2)+LB('Small study: 13 people',4,72,YE,.4,4.4))},
+ {dur:4.5,cap:L2("هذا رقم ليلة كاملة بلا نوم، وليس ليلة قصيرة.","That number is for a whole night without sleep, not for a short night."),art:l=>SV([['Whole night','without sleep',10,CO,.5,1],['Short','night',86,'#fff',2.6,0]].map(([a,b,x,c,d,k])=>BOX(x,22,64,46,c,d,TX(a,x+32,37,7.4,c,'middle',800)+TX(b,x+32,47,7.4,c,'middle',800)+(k?OK:NO)(x+32,58,d+.3,1.3))).join(''))},
+ {dur:4.4,cap:L2("قبل أن تغير البرنامج، اسأل: كيف نمت هذا الأسبوع؟","Before you change the program, ask: how did you sleep this week?"),art:l=>IM(COA)+SV(LB('First, ask:',4,32,'#fff',1.4,7)+LB('How did you',4,48,LI,2.2,8.4)+LB('sleep?',4,60,LI,2.6,8.4))},
+ {dur:2.7,cap:L2("وسائل أخرى قد تخفف الألم.","Other tools may ease soreness."),art:l=>IM(SOR)+SV(LB('Other tools',4,40,LI,.1,9)+LB('may ease soreness',4,54,'#fff',1,6))},
+ {dur:4.2,cap:L2("التدليك كان الأفضل في مراجعة لتسع وتسعين دراسة.","Massage came out best in a review of ninety nine studies."),art:l=>VD(MAS)+SV(LB('Massage',4,38,LI,.1,11)+LB('came out best',4,52,'#fff',.7,6.4)+LB('Review of 99 studies',4,64,YE,1.8,5.4))},
+ {dur:3.5,cap:L2("والحركة الخفيفة، مثل المشي، تساعد أيضًا.","And light movement, such as walking, helps too."),art:l=>VD(WAL)+SV(LB('Light',4,38,GR,.2,10)+LB('movement',4,50,GR,.4,10))},
+ {dur:2.7,cap:L2("الماء البارد قد يخفف الألم.","Cold water may ease soreness."),art:l=>IM(ICE)+SV(LB('Cold water',4,38,BL,.1,9)+LB('may ease soreness',4,54,'#fff',.9,6))},
+ {dur:6.4,cap:L2("لكن استخدامه بعد كل جلسة مقاومة قلل زيادة القوة والعضلات في تجربة من اثني عشر أسبوعًا.","But using it after every resistance session reduced strength and muscle gains in a twelve week trial."),art:l=>IM(ICE)+SV(LB('After every session',4,28,'#fff',.4,6.4)+CH('Less strength gain',4,44,CO,2.5,5.4)+CH('Less muscle gain',4,58,OR,3.4,5.4)+LB('12-week trial',4,72,YE,4.6,5.4))},
+ {dur:3.5,cap:L2("فلا تجعله عادة إذا كان هدفك العضلات.","So do not make it a habit if your goal is muscle."),art:l=>IM(ICE)+SV(LB('Goal: muscle?',4,36,'#fff',1.4,7.4)+NO(8,51,.6,.95)+LB('Not a habit',15,54,CO,.6,8.4))},
+ {dur:5.7,cap:L2("وهذه الوسائل إضافة. لا تعوض النوم ولا الحمل المناسب.","And these tools are extras. They do not replace sleep or the right training load."),art:l=>SV(MID('First things first',14,7.6)+BOX(10,48,68,20,BL,2.6,TX('Sleep',44,61,8.4,BL,'middle',800))+BOX(82,48,68,20,GR,3.6,TX('Right load',116,61,8.4,GR,'middle',800))+BOX(38,24,84,18,OR,.4,TX('Extras: massage, walking, cold water',80,35,4.4,'#fff','middle',800)))},
+],
+quiz:[
+{q:L2("ما الفرق بين أثر اللياقة وأثر التعب بعد التمرين؟","How do the fitness effect and the fatigue effect differ after a workout?"),o:[L2("الاثنان يظهران ويختفيان معًا","Both appear and fade together"),L2("اللياقة تختفي خلال ساعة","Fitness is gone within an hour"),L2("اللياقة تزيد ببطء وتبقى أطول، والتعب يظهر بسرعة ويختفي أسرع","Fitness rises slowly and lasts longer, while fatigue comes quickly and fades faster"),L2("التعب يبقى دائمًا","Fatigue stays forever")],a:2,w:L2("لهذا قد يظهر التحسن بعد أيام من الراحة النسبية.","This is why the improvement may show only after some easier days.")},
+{q:L2("في نموذج اللياقة والتعب، ماذا يساوي الأداء اليوم؟","In the fitness-fatigue model, what does today’s performance equal?"),o:[L2("اللياقة ناقص التعب","Fitness minus fatigue"),L2("التعب ناقص النوم","Fatigue minus sleep"),L2("الوزن ضرب التكرارات","Weight times repetitions"),L2("النبض ضرب الدقائق","Heart rate times minutes")],a:0,w:L2("عندما يقل التعب، يظهر ما كسبته من لياقة.","When fatigue goes down, the fitness you gained shows.")},
+{q:L2("متدرب رفع أقل اليوم بعد أسبوع عمل شاق، وأداؤه يتحسن منذ شهر. ماذا تفعل؟","A client lifts less today after a hard work week, but has been improving for a month. What do you do?"),o:[L2("أغير البرنامج كله","Change the whole program"),L2("أزيد الوزن فورًا","Add weight right away"),L2("أوقف التدريب شهرًا","Stop training for a month"),L2("أخفف عدة أيام، ثم أراقب","Go easier for a few days, then watch")],a:3,w:L2("جلسة واحدة ضعيفة لا تعني فشل البرنامج. المهم هو الاتجاه العام.","One weak session does not mean the program failed. The trend is what matters.")},
+{q:L2("كيف يبدو أسبوع التفريغ؟","What does a deload week look like?"),o:[L2("تمارين جديدة كلها","All new exercises"),L2("التمارين نفسها بمجموعات أقل وجهد أقل","The same exercises with fewer sets and less effort"),L2("أوزان أثقل من المعتاد","Heavier weights than usual"),L2("لا نوم ولا طعام","No sleep and no food")],a:1,w:L2("الهدف أن يقل التعب مع الحفاظ على الحركة والمهارة.","The goal is to lower fatigue while keeping the movement and the skill.")},
+{q:L2("في تجربة التسعة أسابيع، ماذا حدث لمن توقفوا أسبوعًا كاملًا في المنتصف؟","In the nine-week trial, what happened to those who stopped for a full week in the middle?"),o:[L2("خسروا كل عضلاتهم","They lost all their muscle"),L2("زادت قوتهم أكثر من الجميع","They gained the most strength"),L2("نمو عضلي متشابه، وقوة زادت أقل","Similar muscle growth, but less strength gain"),L2("لم يتغير أي شيء عند الجميع","Nobody changed at all")],a:2,w:L2("لذلك خفف عند الحاجة، ولا تتوقف تمامًا دون سبب.","So go easier when needed, and do not stop completely without a reason.")},
+{q:L2("ما أول سؤال قبل أن تغير برنامج متدرب متعب؟","What is the first question before you change a tired client’s program?"),o:[L2("كيف نمت هذا الأسبوع؟","How did you sleep this week?"),L2("كم ثمن حذائك؟","How much did your shoes cost?"),L2("هل استخدمت الماء البارد؟","Did you use cold water?"),L2("هل تألمت عضلاتك أمس؟","Were your muscles sore yesterday?")],a:0,w:L2("النوم هو أهم وسيلة للتعافي، وهو مجاني.","Sleep is the most important recovery tool, and it is free.")},
+{q:L2("متدرب هدفه زيادة العضلات، ويستخدم الماء البارد بعد كل جلسة مقاومة. بماذا تنصحه؟","A client wants more muscle and uses cold water after every resistance session. What do you advise?"),o:[L2("أن يضاعف مدة الماء البارد","Double the time in cold water"),L2("أن يترك النوم ويكتفي بالماء البارد","Skip sleep and rely on cold water"),L2("أن يستخدمه قبل النوم وبعده","Use it before and after sleep"),L2("ألا يجعله عادة بعد كل جلسة","Not to make it a habit after every session")],a:3,w:L2("في تجربة من اثني عشر أسبوعًا، قلل الماء البارد بعد كل جلسة زيادة القوة والعضلات.","In a twelve-week trial, cold water after every session reduced strength and muscle gains.")},
+{q:L2("ما الذي وجدته دراسة الليلة الكاملة بلا نوم؟","What did the study of a whole night without sleep find?"),o:[L2("ضاع 18% من حجم العضلات","18% of muscle size was lost"),L2("انخفض بناء بروتين العضلات بنحو 18%","Muscle protein building fell by about 18%"),L2("زادت القوة بنحو 18%","Strength rose by about 18%"),L2("لم يتغير شيء","Nothing changed")],a:1,w:L2("الدراسة صغيرة، ورقمها يخص ليلة كاملة بلا نوم، وليس ليلة قصيرة.","The study was small, and its number is for a whole night without sleep, not a short night.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("اللياقة","Fitness"),c:0},{t:L2("التعب","Fatigue"),c:1},{t:L2("الاتجاه العام","The trend"),c:2},{t:L2("أسبوع التفريغ","The deload week"),c:3},{t:L2("الاستشفاء النشط","Active recovery"),c:4}],right:[L2("أثر يزيد ببطء ويبقى مدة أطول","An effect that rises slowly and lasts longer"),L2("أثر يظهر بسرعة ويختفي أسرع","An effect that appears quickly and fades faster"),L2("ما يحدث خلال ثلاثة أو أربعة أسابيع","What happens over three or four weeks"),L2("التمارين نفسها بمجموعات وجهد أقل","The same exercises with fewer sets and effort"),L2("حركة خفيفة مثل المشي","Light movement such as walking")],order:[2, 4, 1, 0, 3],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("معادلة الأداء","The performance equation"),b:L2("الأداء = اللياقة − التعب.","Performance = fitness − fatigue.")},{f:L2("لماذا قد ينخفض الأداء مع تحسن اللياقة؟","Why can performance drop while fitness improves?"),b:L2("لأن التعب يغطي اللياقة. عندما يزول، يظهر التحسن.","Because fatigue hides fitness. When it clears, the improvement shows.")},{f:L2("كم أسبوعًا تنظر قبل أن تحكم؟","How many weeks do you look at before judging?"),b:L2("ثلاثة أو أربعة أسابيع. هذه قاعدة عملية.","Three or four weeks. This is a practical rule.")},{f:L2("هل التفريغ ضروري للجميع؟","Is a deload necessary for everyone?"),b:L2("لا. استخدمه عند الحاجة، ولا تتوقف تمامًا دون سبب.","No. Use it when needed, and do not stop completely without a reason.")},{f:L2("أهم وسيلة للتعافي","The most important recovery tool"),b:L2("النوم. معظم البالغين يحتاجون إلى سبع ساعات أو أكثر.","Sleep. Most adults need seven hours or more.")},{f:L2("الماء البارد وهدف العضلات","Cold water and a muscle goal"),b:L2("قد يخفف الألم، لكن لا تجعله عادة بعد كل جلسة مقاومة.","It may ease soreness, but do not make it a habit after every resistance session.")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>

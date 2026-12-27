@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>External and Internal Load | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · التكيفات التدريبية · الدرس 5</span><span class="en">Professional Fitness Trainer · Training Adaptations · Lesson 5</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">الحمل الخارجي والداخلي</span><span class="en">External and Internal Load</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">الحمل الخارجي والداخلي</span><span class="en">External and Internal Load</span></h2>
+    <p class="sn-lead"><span class="ar">نفس الجري بنفس السرعة قد يكون نزهة لشخص وتحديًا كبيرًا لآخر. في هذا الدرس تتعلم كيف تقيس ما فعله المتدرب، وما كلّفه ذلك، وماذا تفعل عندما يفترق الرقمان.</span><span class="en">The same run at the same speed can be a stroll for one person and a big challenge for another. In this lesson you learn how to measure what a client did, what it cost them, and what to do when the two numbers separate.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">حملان مختلفان</span><span class="en">Two different loads</span></h3></div>
+<figure class="sn-fig"><img src="media/ta-p5/1pair.jpg" alt="" loading="lazy"><figcaption><span class="ar">نفس السرعة، وتكلفة مختلفة على الجسم</span><span class="en">The same speed, a different cost to the body</span></figcaption></figure>
+<div class="sn-cards"><div class="sn-card" style="--c:#4da3ff"><b><span class="ar">الحمل الخارجي (External load)</span><span class="en">External load</span></b><small><span class="ar">العمل الذي أداه المتدرب: وزن، ومسافة، وسرعة</span><span class="en">The work the client did: weight, distance, speed</span></small></div><div class="sn-card" style="--c:#ff7a59"><b><span class="ar">الحمل الداخلي (Internal load)</span><span class="en">Internal load</span></b><small><span class="ar">استجابة الجسم لهذا العمل: نبض، وجهد من عشرة</span><span class="en">The body’s response to that work: heart rate, effort out of ten</span></small></div></div>
+<p style="margin:14px 0"><span class="ar">الحمل الداخلي هو الذي يحرك التكيف، لذلك لا يكفي أن تكتب الأوزان وحدها.</span><span class="en">Internal load is what drives adaptation, so writing down the weights alone is not enough.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">قياس الحمل الخارجي</span><span class="en">Measuring external load</span></h3></div>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">المتغير</span><span class="en">Variable</span></th><th><span class="ar">في المقاومة</span><span class="en">In resistance training</span></th><th><span class="ar">في التحمل</span><span class="en">In endurance</span></th></tr></thead><tbody><tr><th><span class="ar">الشدة (Intensity)</span><span class="en">Exercise intensity</span></th><td><span class="ar">الوزن أو نسبته من أقصى تكرار (1RM)</span><span class="en">Weight, or its percentage of 1RM</span></td><td><span class="ar">السرعة أو القدرة</span><span class="en">Speed or power</span></td></tr><tr><th><span class="ar">الحجم (Volume)</span><span class="en">Volume</span></th><td><span class="ar">المجموعات × التكرارات</span><span class="en">Sets × repetitions</span></td><td><span class="ar">المسافة أو المدة</span><span class="en">Distance or duration</span></td></tr><tr><th><span class="ar">الكثافة (Density)</span><span class="en">Density</span></th><td><span class="ar">الراحة بين المجموعات</span><span class="en">Rest between sets</span></td><td><span class="ar">الراحة بين الفترات</span><span class="en">Rest between intervals</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar">الراحة الأقصر تعني كثافة أعلى. و<b>حجم الحمل</b> (Volume load) = المجموعات × التكرارات × الوزن. مثال: 3 × 10 × 50 كغ = 1500 كغ. قارن هذا الرقم في نفس التمرين فقط.</span><span class="en">Shorter rest means higher density. <b>Volume load</b> = sets × repetitions × weight. For example: 3 × 10 × 50 kg = 1,500 kg. Compare this number only within the same exercise.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">كم بقي عندك؟</span><span class="en">How many were left?</span></h3></div>
+<p style="margin:14px 0"><span class="ar"><b>التكرارات المتبقية</b> (Repetitions in reserve, RIR) هي عدد التكرارات الجيدة التي كنت تستطيع أداءها قبل أن تتوقف. وهي أسهل طريق إلى <b>مقياس الإحساس بالمجهود</b> (RPE).</span><span class="en"><b>Repetitions in reserve</b> (RIR) are the good repetitions you could still have done when you stopped. They are the easiest way into the <b>rating of perceived exertion</b> (RPE).</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">الجهد من 10</span><span class="en">Effort out of 10</span></th><th><span class="ar">التكرارات المتبقية</span><span class="en">Repetitions left</span></th></tr></thead><tbody><tr><th><span class="ar">10</span><span class="en">10</span></th><td><span class="ar">0</span><span class="en">0</span></td></tr><tr><th><span class="ar">9</span><span class="en">9</span></th><td><span class="ar">1</span><span class="en">1</span></td></tr><tr><th><span class="ar">8</span><span class="en">8</span></th><td><span class="ar">2</span><span class="en">2</span></td></tr><tr><th><span class="ar">7</span><span class="en">7</span></th><td><span class="ar">3</span><span class="en">3</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar">الدرجة لا ترتبط بنسبة ثابتة من أقصى وزن. حتى وزن متوسط يصبح 10 من 10 إذا وصلت به إلى الفشل.</span><span class="en">The score is not tied to a fixed percentage of your maximum. Even a moderate weight becomes 10 out of 10 if you take it to failure.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">رقم واحد للجلسة</span><span class="en">One number for the session</span></h3></div>
+<ul class="sn-list"><li><span class="d y">1</span><div><b><span class="ar">اسأل بعد نحو نصف ساعة</span><span class="en">Ask about half an hour later</span></b><small><span class="ar">كم كانت الجلسة صعبة من عشرة؟</span><span class="en">How hard was the session, out of ten?</span></small></div></li><li><span class="d b">2</span><div><b><span class="ar">اضرب في الدقائق</span><span class="en">Multiply by the minutes</span></b><small><span class="ar">6 من 10 × 50 دقيقة = 300 وحدة</span><span class="en">6 out of 10 × 50 minutes = 300 units</span></small></div></li><li><span class="d g">3</span><div><b><span class="ar">اجمع أرقام الأسبوع</span><span class="en">Add up the week</span></b><small><span class="ar">وراقب القفزة المفاجئة</span><span class="en">And watch for a sudden jump</span></small></div></li></ul>
+<p style="margin:14px 0"><span class="ar">هذه طريقة <b>جهد الجلسة</b> (Session RPE)، ووحدتها اختيارية (AU). الرقم يقارن المتدرب بنفسه، ولا يقارن بين شخصين.</span><span class="en">This is the <b>session RPE</b> method, and its unit is arbitrary (AU). The number compares a client with themselves, not two people with each other.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">5</span><h3><span class="ar">عندما يفترق الرقمان</span><span class="en">When the two disagree</span></h3></div>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">العمل</span><span class="en">Work</span></th><th><span class="ar">الجهد</span><span class="en">Effort</span></th><th><span class="ar">ماذا يعني غالبًا؟</span><span class="en">What it usually means</span></th></tr></thead><tbody><tr><th><span class="ar">ثابت</span><span class="en">The same</span></th><td><span class="ar">أقل</span><span class="en">Lower</span></td><td><span class="ar">تكيف، ويمكن الزيادة</span><span class="en">Adaptation, and you can add more</span></td></tr><tr><th><span class="ar">ثابت</span><span class="en">The same</span></th><td><span class="ar">أعلى</span><span class="en">Higher</span></td><td><span class="ar">تعب أو ضغط أو حر</span><span class="en">Fatigue, stress, or heat</span></td></tr><tr><th><span class="ar">أعلى</span><span class="en">Higher</span></th><td><span class="ar">ثابت</span><span class="en">The same</span></td><td><span class="ar">تحسن</span><span class="en">Improvement</span></td></tr><tr><th><span class="ar">أقل</span><span class="en">Lower</span></th><td><span class="ar">أعلى</span><span class="en">Higher</span></td><td><span class="ar">خفف وراجع البرنامج</span><span class="en">Go easier and review the program</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar">إذا استمر الجهد المرتفع أسبوعين أو أكثر، راجع البرنامج كله. هذه المدة قاعدة عملية، وليست رقمًا من دراسة.</span><span class="en">If the higher effort lasts two weeks or more, review the whole program. This period is a practical rule, not a number from a study.</span></p>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>نصيحة للمدرب:</b> اختر تمرينًا ثابتًا في الإحماء، مثل خمس دقائق دراجة بنفس المقاومة. سجل الجهد من عشرة كل أسبوع. نزول الرقم علامة تكيف سهلة يفهمها المتدرب.</span><span class="en"><b>Coach tip:</b> choose one fixed exercise in the warm-up, such as five minutes on the bike with the same resistance. Write down the effort out of ten every week. When the number goes down, it is a sign of adaptation your client can easily understand.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><path d="M24 20V128H182" fill="none" stroke="currentColor" stroke-width="3" opacity=".5"/><path d="M36 44L68 58L100 66L132 84L166 96" fill="none" stroke="#1f9d5b" stroke-width="6"/><path d="M36 112H166" stroke="#4da3ff" stroke-width="6"/><text class="ar" x="120" y="46" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#1f9d5b">الجهد</text><text class="en" x="120" y="46" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#1f9d5b">Effort</text><text class="fr" x="120" y="46" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#1f9d5b">Effort</text><text class="es" x="120" y="46" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#1f9d5b">Esfuerzo</text><text class="de" x="120" y="46" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#1f9d5b">Anstrengung</text><text class="ar" x="100" y="150" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">نفس العمل كل أسبوع</text><text class="en" x="100" y="150" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Same work every week</text><text class="fr" x="100" y="150" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Même travail</text><text class="es" x="100" y="150" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">El mismo trabajo</text><text class="de" x="100" y="150" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Gleiche Arbeit</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>الحمل الخارجي هو ما فعلته، والحمل الداخلي هو ما كلّف جسمك. قس الاثنين.</li><li>الجهد من عشرة = 10 ناقص التكرارات المتبقية. تكراران متبقيان يعنيان 8.</li><li>رقم الجلسة = الجهد من عشرة × الدقائق. راقب القفزات المفاجئة من أسبوع لآخر.</li><li>نفس العمل بجهد أقل يعني تكيفًا. ونفس العمل بجهد أعلى يعني أن تسأل عن السبب.</li></ul>
+      <ul class="en"><li>External load is what you did, and internal load is what it cost your body. Measure both.</li><li>Effort out of ten = 10 minus the repetitions left. Two left means 8.</li><li>Session number = effort out of ten × minutes. Watch for sudden jumps from week to week.</li><li>The same work with less effort means adaptation. The same work with more effort means you ask why.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">في جلستك القادمة سجل ثلاثة أشياء: حجم الحمل في تمرين واحد (المجموعات × التكرارات × الوزن)، والتكرارات المتبقية بعد آخر مجموعة، ورقم الجلسة (الجهد من عشرة × الدقائق). كرر نفس الجلسة الأسبوع التالي، ثم قارن الأرقام: هل تغير الجهد مع نفس العمل؟ ولماذا؟</span><span class="en">In your next session, write down three things: the volume load in one exercise (sets × repetitions × weight), the repetitions left after the last set, and the session number (effort out of ten × minutes). Repeat the same session the next week, then compare the numbers: did the effort change with the same work? And why?</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Impellizzeri FM, et al. Internal and external training load: 15 years on. Int J Sports Physiol Perform. 2019;14(2):270-3. <a href="https://doi.org/10.1123/ijspp.2018-0935">doi.org/10.1123/ijspp.2018-0935</a></li>
+      <li>Foster C, et al. A new approach to monitoring exercise training. J Strength Cond Res. 2001;15(1):109-15. <a href="https://pubmed.ncbi.nlm.nih.gov/11708692/">pubmed.ncbi.nlm.nih.gov/11708692/</a></li>
+      <li>Zourdos MC, et al. Novel resistance training-specific RPE scale measuring repetitions in reserve. J Strength Cond Res. 2016;30(1):267-75. <a href="https://doi.org/10.1519/JSC.0000000000001049">doi.org/10.1519/JSC.0000000000001049</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="ta-p4.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="ta-p6.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي ←</span><span class="en">Next lesson →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-ta-p5.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c};paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-shift}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+const PAR='ta-p5/1pair',BBL='ta-p5/2barbell',WAT='ta-p5/3watch',CUL='ta-p6/4curls',LIG='ta-p2/2light',COA='ta-p1/11coach',EXH='ta-p1/9exhausted',RUN='ta-p4/2runner',SQT='ta-p1/10squat',GRP='pp-p1/9group',BEG='hf-p8/5beginner';
+/* three rows: intensity, volume, density; n = rows shown, the last one is new */
+const RW=[['Intensity','How much weight? How fast?',OR],['Volume','Sets and repetitions? How far?',BL],['Density','How much rest between efforts?',GR]];
+const R3=(n,d=.2)=>MID('External load',14,7.4)+RW.slice(0,n).map(([a,b,c],i)=>{const h=`<rect x="10" y="${22+i*17.5}" width="140" height="15" rx="3" style="fill:${c};fill-opacity:.18;stroke:${c};stroke-width:.7"/>`+TX(a,16,31.8+i*17.5,6.8,c,'start',800),q=TX(b,144,31.6+i*17.5,5.4,'#fff','end',700);return i==n-1?F(d,h)+F(d+1,q):h+q}).join('');
+/* ten repetitions the person could do: done = filled, left = hollow */
+const SC=(left,e)=>MID('Repetitions left in the tank',14,7)+Array.from({length:10},(_,i)=>i<10-left?F(.1+i*.05,`<circle cx="${14.5+i*14.6}" cy="34" r="5.6" style="fill:${OR}"/>`):F(.8,`<circle cx="${14.5+i*14.6}" cy="34" r="5.6" style="fill:none;stroke:#fff;stroke-width:1;stroke-dasharray:2 1.6"/>`)).join('')+LB(left+' left',10,62,'#fff',.4,9)+LB('Effort '+e+'/10',150,64,YE,1.1,14,'end');
+/* work and effort over the weeks */
+const DUO=(e,c,t)=>AX(16,20,132,52)+`<path d="M18 46H142" style="stroke:${BL};stroke-width:2.4"/>`+TX('Same work',20,41.5,5.4,BL,'start',800)+CUR(e,132,c,.8,2.8,2.4)+t;
+const EQU=(...r)=>{let x=0;return r.map(([t,u,w,c,d])=>{const h=u?BOX(x+8,30,w,30,c,d,TX(t,x+8+w/2,46,11,c,'middle',800)+TX(u,x+8+w/2,55,4.6,'#fff','middle',700)):LB(t,x+8+w/2,49,'#fff',d,9,'middle');x+=w;return h}).join('')};
+window.LESSON={
+id:'ta-p5',
+scenes:[
+ {dur:3.9,cap:L2("اثنان جريا خمسة كيلومترات في ثلاثين دقيقة.","Two people ran five kilometers in thirty minutes."),art:l=>IM(PAR)+SV(LB('5 km',4,40,LI,1,15)+LB('30 minutes',4,56,'#fff',1.9,9))},
+ {dur:4.3,cap:L2("الأول كان يتكلم بسهولة. والثانية وصلت مرهقة.","He could talk easily. She arrived exhausted."),art:l=>IM(PAR)+SV(LB('He talks easily',4,12,GR,.4,7)+LN(62,9.4,117,9.4,GR,.4)+LB('She is',4,46,CO,2,7)+LB('exhausted',4,56,CO,2.3,8)+LN(48,50,88,32,CO,2.3))},
+ {dur:4.2,cap:L2("العمل نفسه: هذا هو الحمل الخارجي.","The work was the same: this is the external load."),art:l=>IM(PAR)+SV(LB('Same work',4,34,'#fff',.4,7.6)+LB('External',4,51,BL,2.2,11)+LB('load',4,63,BL,2.4,11))},
+ {dur:4.9,cap:L2("لكن تكلفة العمل على الجسم مختلفة: هذا هو الحمل الداخلي.","But the cost to the body was different: this is the internal load."),art:l=>SV(MID('Internal load',15,8.4,CO)+LB('His body',8,38,'#fff',.6,6.4)+BAR(48,32.4,100,7,.4,GR,.8,1.2)+LB('Her body',8,56,'#fff',1.2,6.4)+BAR(48,50.4,100,7,.92,CO,1.4,1.4)+LB('Same run, different cost',80,72,'#fff',2.4,5.6,'middle'))},
+ {dur:3.5,cap:L2("والحمل الداخلي هو الذي يحرك التكيف.","And the internal load is what drives adaptation."),art:l=>SV(BOX(8,30,62,30,CO,.3,TX('Internal load',39,48,8,CO,'middle',800))+F(1.2,ARW(72,45,88,45,'#fff',1.6))+BOX(91,30,62,30,LI,1.6,TX('Adaptation',122,48,9.4,LI,'middle',800)))},
+ {dur:2.2,cap:L2("لذلك نقيس الاثنين.","So we measure both."),art:l=>SV(MID('Measure both',15,8)+BOX(8,28,68,34,BL,.3,TX('External',42,43,9,BL,'middle',800)+TX('what you did',42,54,5.6,'#fff','middle',700))+BOX(84,28,68,34,CO,.8,TX('Internal',118,43,9,CO,'middle',800)+TX('what it cost you',118,54,5.6,'#fff','middle',700)))},
+ {dur:2.8,cap:L2("الحمل الخارجي أرقام سهلة.","External load is easy numbers."),art:l=>IM(BBL)+SV(LB('External load',4,30,BL,.1,9)+LB('Easy numbers',4,44,'#fff',1.2,7.4))},
+ {dur:4.0,cap:L2("الشدة: كم الوزن؟ أو كم السرعة؟","Intensity: how much weight? Or how fast?"),art:l=>SV(R3(1))},
+ {dur:4.8,cap:L2("الحجم: كم مجموعة وتكرارًا؟ أو كم مسافة؟","Volume: how many sets and repetitions? Or how far?"),art:l=>SV(R3(2))},
+ {dur:3.8,cap:L2("والكثافة: كم راحة بين الجهود؟","And density: how much rest between efforts?"),art:l=>SV(R3(3))},
+ {dur:5.4,cap:L2("مثال: ثلاث مجموعات، في عشرة تكرارات، بخمسين كيلوغرامًا.","For example: three sets, of ten repetitions, with fifty kilograms."),art:l=>SV(MID('Volume load',16,7.6)+EQU(['3','sets',36,BL,1],['×',0,18,0,1.6],['10','repetitions',36,BL,2],['×',0,18,0,3],['50 kg','weight',36,OR,3.4]))},
+ {dur:3.4,cap:L2("الناتج ألف وخمسمئة كيلوغرام.","The result is fifteen hundred kilograms."),art:l=>SV(LB('3 × 10 × 50 kg =',80,34,'#fff',.1,8,'middle')+LB('1,500 kg',80,58,LI,.8,20,'middle'))},
+ {dur:6.1,cap:L2("قارن هذا الرقم في نفس التمرين فقط، وليس بين تمرينين مختلفين.","Compare this number within the same exercise only, not between two different exercises."),art:l=>SV(MID('Compare fairly',14,7.6)+BOX(8,24,68,42,GR,.4,TX('Squat',42,36,7.4,'#fff','middle',800)+TX('and squat',42,46,7.4,'#fff','middle',800)+OK(42,57,1.2,1.4))+BOX(84,24,68,42,CO,3,TX('Squat',118,36,7.4,'#fff','middle',800)+TX('and curl',118,46,7.4,'#fff','middle',800)+NO(118,57,3.8,1.3)))},
+ {dur:4.5,cap:L2("بعد المجموعة، اسأل: كم تكرارًا كان باقيًا عندك؟","After a set, ask: how many repetitions did you have left?"),art:l=>VD(CUL)+SV(LB('How many',4,34,'#fff',1.4,8.4)+LB('were left?',4,46,LI,2.4,10))},
+ {dur:3.2,cap:L2("لا شيء؟ الجهد عشرة من عشرة.","None? The effort is ten out of ten."),art:l=>SV(SC(0,10))},
+ {dur:2.6,cap:L2("تكرار واحد؟ تسعة.","One repetition? Nine."),art:l=>SV(SC(1,9))},
+ {dur:2.6,cap:L2("تكراران؟ ثمانية.","Two repetitions? Eight."),art:l=>SV(SC(2,8))},
+ {dur:3.5,cap:L2("هذه طريقة سهلة لضبط الوزن كل يوم.","This is an easy way to adjust the weight every day."),art:l=>IM(LIG)+SV(LB('Adjust',4,38,LI,.8,11)+LB('the weight',4,50,'#fff',1.4,8)+LB('every day',4,61,'#fff',2,8))},
+ {dur:3.5,cap:L2("المبتدئ قد لا يقدر العدد بدقة في البداية.","A beginner may not judge the number well at first."),art:l=>IM(BEG)+SV(LB('Beginner',4,36,'#fff',.1,9.6)+LB('Hard to judge',4,51,YE,1,7.4)+LB('at first',4,61,YE,1.8,7.4))},
+ {dur:3.4,cap:L2("لذلك علمه المقياس بوزن خفيف أولًا.","So teach them the scale with a light weight first."),art:l=>IM(BEG)+SV(LB('Teach the scale',4,38,LI,.2,7.4)+LB('Light weight first',4,53,GR,1.4,6.4))},
+ {dur:3.5,cap:L2("هناك طريقة تجمع كل شيء في رقم.","There is a way to put everything into one number."),art:l=>IM(WAT)+SV(LB('The whole session',4,38,'#fff',.2,6.6)+LB('One number',4,53,LI,1.6,9.4))},
+ {dur:5.2,cap:L2("بعد الجلسة بنحو نصف ساعة، اسأل: كم كانت صعبة من عشرة؟","About half an hour after the session, ask: how hard was it, out of ten?"),art:l=>IM(WAT)+SV(LB('30 min after',4,32,'#fff',.4,8)+LB('How hard,',4,49,YE,2.8,9)+LB('out of 10?',4,61,YE,3.4,9))},
+ {dur:3.0,cap:L2("ثم اضرب في عدد الدقائق.","Then multiply by the number of minutes."),art:l=>SV(EQU(['Effort','out of 10',58,YE,.1],['×',0,28,0,.6],['Minutes','of training',58,BL,1.3]))},
+ {dur:5.3,cap:L2("مثال: ستة من عشرة، في خمسين دقيقة، تساوي ثلاثمئة.","For example: six out of ten, for fifty minutes, equals three hundred."),art:l=>SV(EQU(['6','effort',36,YE,.6],['×',0,14,0,1.6],['50','minutes',36,BL,2],['=',0,14,0,3.4],['300','session load',44,LI,3.8]))},
+ {dur:2.2,cap:L2("اجمع أرقام الأسبوع.","Add up the numbers of the week."),art:l=>SV(MID('Add up the week',15,7.6)+['300','240','360'].map((t,i)=>BOX(8+i*34,30,28,26,BL,.1+i*.35,TX(t,22+i*34,46,8,'#fff','middle',800))).join('')+LB('=',114,47,'#fff',1.1,9,'middle')+BOX(120,30,34,26,LI,1.3,TX('900',137,46.6,11,LI,'middle',800)))},
+ {dur:2.4,cap:L2("وراقب إن قفز الرقم فجأة.","And watch for a sudden jump."),art:l=>SV(MID('Week by week',14,7.6)+AX(20,20,120,52)+[24,26,25,28,48].map((h,i)=>F(.1+i*.22,`<rect x="${29+i*22}" y="${71.4-h}" width="15" height="${h}" rx="2" style="fill:${i==4?CO:BL}"/>`)).join('')+LB('Sudden jump',112,32,CO,1.2,6.6,'end'))},
+ {dur:4.9,cap:L2("هذا الرقم يناسب المقاومة، والتحمل، وحصص المجموعات.","This number works for resistance training, endurance, and group classes."),art:l=>SV(MID('Works for all of them',13,7.4)+PIC('p1',SQT,8,26,'Resistance',OR,1.2)+PIC('p2',RUN,57,28,'Endurance',BL,2)+PIC('p3',GRP,106,24,'Group class',GR,2.8))},
+ {dur:4.2,cap:L2("أهم معلومة تظهر عندما يفترق الرقمان.","The most useful information appears when the two numbers separate."),art:l=>SV(MID('When the two disagree',13,7.4)+AX(16,20,132,52)+CUR('M18 46H74',58,BL,.2,1.4,2.4)+CUR('M18 50H74',58,CO,.2,1.4,2.4)+CUR('M74 46H142',70,BL,1.8,3.2,2.4)+CUR('M74 50C94 50 108 66 142 67',74,CO,1.8,3.2,2.4)+LB('Work',142,41,BL,2.2,6,'end')+LB('Effort',112,69,CO,2.4,6,'end'))},
+ {dur:5.7,cap:L2("نفس العمل، وجهد أقل؟ هذا تكيف. يمكنك أن تزيد.","The same work, with less effort? This is adaptation. You can add more."),art:l=>SV(MID('Adaptation',14,8.4,GR)+DUO('M18 48C60 48 90 66 142 67',GR,LB('Less effort',142,61,GR,1.8,6,'end')+LB('You can add more',80,31,'#fff',3.6,7,'middle')))},
+ {dur:4.1,cap:L2("نفس العمل، وجهد أعلى؟ اسأل عن السبب.","The same work, with more effort? Ask about the reason."),art:l=>SV(MID('Ask why',14,8.4,CO)+DUO('M18 48C60 48 90 26 142 24',CO,LB('More effort',104,28,CO,1.6,6,'end')))},
+ {dur:4.7,cap:L2("ربما تعب، أو نوم قليل، أو ضغط نفسي، أو جو حار.","Maybe fatigue, or poor sleep, or stress, or hot weather."),art:l=>IM(EXH)+SV(CS(22,['Fatigue',OR,.5,6],['Poor sleep',BL,1.4,6],['Stress',YE,2.6,6],['Hot weather',CO,3.4,6]))},
+ {dur:2.7,cap:L2("خفف اليوم، وراقب.","Go easier today, and watch."),art:l=>IM(LIG)+SV(LB('Today: easier',4,40,GR,.1,8)+LB('Then watch',4,55,'#fff',1.4,8))},
+ {dur:4.4,cap:L2("إذا استمر ذلك أسبوعين أو أكثر، راجع البرنامج كله.","If it lasts two weeks or more, review the whole program."),art:l=>IM(COA)+SV(LB('2+ weeks?',4,38,YE,.7,10)+LB('Review the',4,54,'#fff',2.2,7.6)+LB('whole program',4,64,'#fff',2.6,7.6))},
+],
+quiz:[
+{q:L2("اثنان رفعا نفس الوزن بنفس التكرارات، والأول تعب أكثر. ما الذي اختلف؟","Two people lifted the same weight for the same repetitions, and one got more tired. What was different?"),o:[L2("الحمل الخارجي","The external load"),L2("الحمل الداخلي","The internal load"),L2("عدد المجموعات","The number of sets"),L2("اسم التمرين","The name of the exercise")],a:1,w:L2("العمل واحد، لكن تكلفته على الجسم مختلفة.","The work was the same, but its cost to the body was not.")},
+{q:L2("أي مثال يقيس الحمل الخارجي؟","Which example measures external load?"),o:[L2("النبض أثناء الجري","Heart rate during a run"),L2("الجهد من عشرة","Effort from one to ten"),L2("الشعور بالتعب","The feeling of tiredness"),L2("المسافة بالكيلومترات","The distance in kilometers")],a:3,w:L2("المسافة والوزن والسرعة أرقام للعمل نفسه.","Distance, weight, and speed are numbers of the work itself.")},
+{q:L2("ما حجم الحمل في 4 مجموعات من 10 تكرارات بـ 20 كغ؟","What is the volume load of 4 sets of 10 repetitions with 20 kg?"),o:[L2("800 كغ","800 kg"),L2("200 كغ","200 kg"),L2("34 كغ","34 kg"),L2("400 كغ","400 kg")],a:0,w:L2("⁦4 × 10 × 20 = 800.⁩","4 × 10 × 20 = 800.")},
+{q:L2("أنهيت مجموعة وكنت تستطيع أداء تكرارين إضافيين. كم الجهد؟","You finish a set and could have done two more repetitions. What is the effort?"),o:[L2("10 من 10","10 out of 10"),L2("5 من 10","5 out of 10"),L2("8 من 10","8 out of 10"),L2("2 من 10","2 out of 10")],a:2,w:L2("عشرة ناقص تكرارين متبقيين تساوي ثمانية.","Ten minus two repetitions left equals eight.")},
+{q:L2("جلسة مدتها 40 دقيقة، وصعوبتها 5 من 10. كم رقم الجلسة؟","A session lasts 40 minutes and feels like 5 out of 10. What is the session number?"),o:[L2("45","45"),L2("80","80"),L2("400","400"),L2("200","200")],a:3,w:L2("⁦5 × 40 = 200.⁩","5 × 40 = 200.")},
+{q:L2("لماذا لا نقارن حجم الحمل في القرفصاء بحجمه في تمرين الذراع؟","Why do we not compare the volume load of a squat with that of a biceps curl?"),o:[L2("لأن العضلات والأوزان مختلفة تمامًا في التمرينين","Because the muscles and weights are completely different"),L2("لأن القرفصاء لا يحسب لها رقم","Because a squat has no number"),L2("لأن الذراع لا يحتاج إلى تدريب","Because arms need no training"),L2("لأن الأرقام ممنوعة في الصالة","Because numbers are not allowed in the gym")],a:0,w:L2("الرقم مفيد عندما تقارن نفس التمرين من أسبوع إلى آخر.","The number is useful when you compare the same exercise from week to week.")},
+{q:L2("متدربة تركب الدراجة بنفس المقاومة كل أسبوع، ونزل الجهد من 7 إلى 5. ماذا يعني ذلك؟","A client rides the bike with the same resistance every week, and the effort drops from 7 to 5. What does it mean?"),o:[L2("فقدت لياقتها","She lost fitness"),L2("تكيف، ويمكنك أن تزيد قليلًا","Adaptation, and you can add a little"),L2("يجب أن تتوقف شهرًا","She must stop for a month"),L2("الدراجة لا تفيدها","The bike does not help her")],a:1,w:L2("نفس العمل بجهد أقل علامة تكيف.","The same work with less effort is a sign of adaptation.")},
+{q:L2("متدرب يشعر اليوم أن الوزن المعتاد أصعب بكثير. ما أفضل تصرف؟","Today the usual weight feels much harder to a client. What is the best action?"),o:[L2("أضيف وزنًا حتى يعتاد","Add weight until he gets used to it"),L2("أتجاهل كلامه","Ignore what he says"),L2("أسأل عن السبب، وأخفف اليوم، ثم أراقب","Ask about the reason, go easier today, then watch"),L2("ألغي البرنامج كله","Cancel the whole program")],a:2,w:L2("السبب قد يكون نومًا قليلًا أو ضغطًا أو حرًا، وليس ضعفًا في البرنامج.","The reason may be poor sleep, stress, or heat, not a weak program.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("الحمل الخارجي","External load"),c:0},{t:L2("الحمل الداخلي","Internal load"),c:1},{t:L2("الكثافة","Density"),c:2},{t:L2("التكرارات المتبقية","Repetitions in reserve"),c:3},{t:L2("رقم الجلسة","The session number"),c:4}],right:[L2("العمل الذي أداه المتدرب","The work the client did"),L2("تكلفة العمل على الجسم","The cost of the work to the body"),L2("تزيد كلما قصرت الراحة","It goes up when rest gets shorter"),L2("ما كنت تستطيع أداءه بعد التوقف","What you could still have done when you stopped"),L2("الجهد من عشرة × الدقائق","Effort out of ten × minutes")],order:[3, 0, 4, 2, 1],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("الحمل الخارجي أم الداخلي؟","External or internal load?"),b:L2("الخارجي ما فعلته. الداخلي ما كلّف جسمك.","External is what you did. Internal is what it cost your body.")},{f:L2("حجم الحمل","Volume load"),b:L2("المجموعات × التكرارات × الوزن.","Sets × repetitions × weight.")},{f:L2("بقي تكرار واحد. كم الجهد؟","One repetition left. What is the effort?"),b:L2("تسعة من عشرة.","Nine out of ten.")},{f:L2("كيف تحسب رقم الجلسة؟","How do you calculate the session number?"),b:L2("اسأل بعد نحو نصف ساعة عن الصعوبة من عشرة، ثم اضرب في الدقائق.","Ask about the difficulty out of ten about half an hour later, then multiply by the minutes.")},{f:L2("نفس العمل وجهد أقل","The same work, less effort"),b:L2("تكيف. يمكنك أن تزيد.","Adaptation. You can add more.")},{f:L2("نفس العمل وجهد أعلى","The same work, more effort"),b:L2("اسأل عن السبب، وخفف اليوم، وراقب.","Ask about the reason, go easier today, and watch.")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>

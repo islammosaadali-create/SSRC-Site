@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Specificity and Individuality | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · التكيفات التدريبية · الدرس 3</span><span class="en">Professional Fitness Trainer · Training Adaptations · Lesson 3</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">الخصوصية والفروق الفردية</span><span class="en">Specificity and Individuality</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">الخصوصية والفروق الفردية</span><span class="en">Specificity and Individuality</span></h2>
+    <p class="sn-lead"><span class="ar">متدربان على نفس البرنامج قد يصلان إلى نتيجتين مختلفتين، ومتدرب واحد قد يتحسن في شيء ولا يتحسن في آخر. في هذا الدرس تعرف لماذا، وكيف تحول الهدف إلى تمرين مناسب.</span><span class="en">Two clients on the same program can get two different results, and one client can improve in one thing but not in another. In this lesson you learn why, and how to turn a goal into the right exercise.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">مبدأ الخصوصية</span><span class="en">The principle of specificity</span></h3></div>
+<p style="margin:14px 0"><span class="ar"><b>الخصوصية</b> (Specificity) تعني أن الجسم يتكيف مع ما تطلبه منه بالتحديد. تجدها أحيانًا باسم SAID، أي التكيف المحدد مع المتطلبات المفروضة.</span><span class="en"><b>Specificity</b> means that the body adapts to exactly what you ask of it. You may also see it called the SAID principle: specific adaptation to imposed demands.</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">الهدف</span><span class="en">Goal</span></th><th><span class="ar">التدريب المناسب</span><span class="en">Training that fits</span></th></tr></thead><tbody><tr><th><span class="ar">سباحة أفضل</span><span class="en">Better swimming</span></th><td><span class="ar">السباحة نفسها، مع مقاومة مساعدة</span><span class="en">Swimming itself, with resistance training as support</span></td></tr><tr><th><span class="ar">قرفصاء أقوى</span><span class="en">A stronger squat</span></th><td><span class="ar">القرفصاء بوزن ثقيل</span><span class="en">Squats with a heavy weight</span></td></tr><tr><th><span class="ar">لياقة عامة</span><span class="en">General fitness</span></th><td><span class="ar">تدريب متنوع</span><span class="en">Varied training</span></td></tr></tbody></table></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">حوّل الهدف إلى تمرين</span><span class="en">Turn the goal into an exercise</span></h3></div>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/ta-p3/4boxsquat.jpg" alt="" loading="lazy"><figcaption><span class="ar">القرفصاء على صندوق تدرب حركة النهوض من الكرسي</span><span class="en">A squat to a box trains the movement of getting up from a chair</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d b">1</span><div><b><span class="ar">اسأل عن الحياة</span><span class="en">Ask about life</span></b><small><span class="ar">ماذا تريد أن تفعل بسهولة؟</span><span class="en">What do you want to do with ease?</span></small></div></li><li><span class="d y">2</span><div><b><span class="ar">حدد الحركة</span><span class="en">Find the movement</span></b><small><span class="ar">مثل ثني الركبة والورك، ثم الوقوف</span><span class="en">Such as bending the knees and hips, then standing up</span></small></div></li><li><span class="d g">3</span><div><b><span class="ar">اختر تمرينًا وزده</span><span class="en">Choose an exercise and progress it</span></b><small><span class="ar">صندوق عالٍ، ثم أقل ارتفاعًا، ثم وزن</span><span class="en">A high box, then a lower one, then weight</span></small></div></li></ul>
+    </div>
+<p style="margin:14px 0"><span class="ar">انتقال الفائدة من التمرين إلى الحياة اسمه <b>نقل أثر التدريب</b> (Transfer of training). لا يحتاج إلى تقليد كل تفصيلة، بل إلى نفس العضلات ومدى حركة قريب وحمل يزيد.</span><span class="en">When the benefit moves from the exercise into life, it is called <b>transfer of training</b>. It does not need a copy of every detail. It needs the same muscles, a similar range of motion, and a load that grows.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">هل يفسد الكارديو عضلاتك؟</span><span class="en">Does cardio waste your muscle?</span></h3></div>
+<p style="margin:14px 0"><span class="ar">الجمع بين المقاومة والتحمل اسمه <b>التدريب المتزامن</b> (Concurrent training). في مراجعة لثلاث وأربعين دراسة، كانت زيادة العضلات والقوة القصوى متشابهة تقريبًا، بينما زادت القوة الانفجارية أقل، خصوصًا عندما كان الاثنان في نفس الجلسة.</span><span class="en">Combining resistance and endurance training is called <b>concurrent training</b>. In a review of forty-three studies, muscle growth and maximal strength were about the same, while explosive strength improved less, especially when both were in the same session.</span></p>
+<div class="sn-cards"><div class="sn-card" style="--c:#3ddc84"><b><span class="ar">متدرب عادي</span><span class="en">Everyday client</span></b><small><span class="ar">اجمع بينهما دون قلق</span><span class="en">Combine both without worry</span></small></div><div class="sn-card" style="--c:#ff9f1c"><b><span class="ar">رياضي يحتاج إلى القفز والسرعة</span><span class="en">Athlete who needs jumping and speed</span></b><small><span class="ar">افصل بينهما ثلاث ساعات على الأقل</span><span class="en">Separate them by at least three hours</span></small></div></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">نفس البرنامج ونتائج مختلفة</span><span class="en">Same program, different results</span></h3></div>
+<p style="margin:14px 0"><span class="ar">تدرب 585 شخصًا على نفس البرنامج اثني عشر أسبوعًا. تراوح التغير في حجم العضلة ذات الرأسين بين <b>‎−2%‎ و‎+59%‎</b>. جزء من السبب وراثي: في دراسة عن التحمل، قُدر الدور العائلي بنحو 47% كحد أقصى. وجزء منه نوم وطعام وضغوط وخبرة سابقة.</span><span class="en">585 people trained on the same program for twelve weeks. The change in biceps size ranged from <b>−2% to +59%</b>. Part of the reason is genetic: in an endurance study, the family share was estimated at up to about 47%. Part of it is sleep, food, stress, and past training.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">5</span><h3><span class="ar">من لا يستجيب؟</span><span class="en">What about non-responders?</span></h3></div>
+<p style="margin:14px 0"><span class="ar">في دراسة عن التحمل، لم يتحسن بعض المشاركين بعد ستة أسابيع. أضاف الباحثون جلستين في الأسبوع، فتحسن الجميع. وعند كبار السن، تحسن كل شخص مع تمارين المقاومة في مقياس واحد على الأقل.</span><span class="en">In an endurance study, some participants did not improve after six weeks. The researchers added two sessions a week, and everyone improved. Among older adults, every person improved with resistance training in at least one measure.</span></p>
+<p style="margin:14px 0"><span class="ar"><b>قبل أن تزيد الجرعة:</b> راجع النوم والطعام والالتزام أولًا. زيادة التدريب ليست دائمًا الحل الأول.</span><span class="en"><b>Before you raise the dose:</b> check sleep, food, and attendance first. More training is not always the first solution.</span></p>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>نصيحة للمدرب:</b> اكتب هدف المتدرب بفعل واضح، مثل: أحمل حفيدي. ثم اختر تمرينين يخدمان هذا الفعل مباشرة، وقس أحدهما كل أربعة أسابيع.</span><span class="en"><b>Coach tip:</b> write your client’s goal as a clear action, such as: I carry my grandchild. Then choose two exercises that serve this action directly, and measure one of them every four weeks.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><rect x="50" y="14" width="100" height="36" rx="9" fill="#e08a00" opacity=".3"/><rect x="8" y="98" width="86" height="36" rx="9" fill="#1f9d5b" opacity=".3"/><rect x="106" y="98" width="86" height="36" rx="9" fill="#1f9d5b" opacity=".3"/><path d="M80 52L54 94M120 52L146 94" stroke="currentColor" stroke-width="3" opacity=".5"/><text class="ar" x="100" y="37" text-anchor="middle" style="font-size:15px;font-weight:700;fill:currentColor">الهدف</text><text class="en" x="100" y="37" text-anchor="middle" style="font-size:15px;font-weight:700;fill:currentColor">Goal</text><text class="fr" x="100" y="37" text-anchor="middle" style="font-size:15px;font-weight:700;fill:currentColor">Objectif</text><text class="es" x="100" y="37" text-anchor="middle" style="font-size:15px;font-weight:700;fill:currentColor">Objetivo</text><text class="de" x="100" y="37" text-anchor="middle" style="font-size:15px;font-weight:700;fill:currentColor">Ziel</text><text class="ar" x="51" y="121" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">تمرين 1</text><text class="en" x="51" y="121" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Exercise 1</text><text class="fr" x="51" y="121" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Exercice 1</text><text class="es" x="51" y="121" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Ejercicio 1</text><text class="de" x="51" y="121" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Übung 1</text><text class="ar" x="149" y="121" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">تمرين 2</text><text class="en" x="149" y="121" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Exercise 2</text><text class="fr" x="149" y="121" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Exercice 2</text><text class="es" x="149" y="121" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Ejercicio 2</text><text class="de" x="149" y="121" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Übung 2</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>الجسم يتكيف مع ما تتدرب عليه بالتحديد. ابدأ من الهدف ثم اختر التمرين.</li><li>الكارديو لا يفسد العضلات عند المتدرب العادي. من يحتاج إلى القوة الانفجارية يفصل بين النوعين.</li><li>نفس البرنامج يعطي نتائج مختلفة. قارن المتدرب بنفسه، وليس بغيره.</li><li>من لم يتحسن قد يحتاج إلى جرعة مختلفة، وليس إلى الاستسلام.</li></ul>
+      <ul class="en"><li>The body adapts to exactly what you train. Start from the goal, then choose the exercise.</li><li>Cardio does not waste muscle in an everyday client. Those who need explosive strength should separate the two.</li><li>The same program gives different results. Compare clients with themselves, not with others.</li><li>Someone who has not improved may need a different dose, not to give up.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">اسأل شخصًا تعرفه: ما الشيء الذي تريد أن تفعله بسهولة أكبر في يومك؟ اكتب الهدف في جملة واحدة تبدأ بفعل. حدد المفاصل التي تتحرك والعضلات التي تعمل، ثم اقترح تمرينين وطريقة لزيادة كل واحد منهما على ثلاث خطوات.</span><span class="en">Ask someone you know: what would you like to do more easily in your day? Write the goal in one sentence that starts with a verb. Name the joints that move and the muscles that work, then suggest two exercises and a way to progress each one in three steps.</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Schumann M, et al. Compatibility of concurrent aerobic and strength training for skeletal muscle size and function: an updated systematic review and meta-analysis. Sports Med. 2022;52(3):601-12. <a href="https://doi.org/10.1007/s40279-021-01587-7">doi.org/10.1007/s40279-021-01587-7</a></li>
+      <li>Hubal MJ, et al. Variability in muscle size and strength gain after unilateral resistance training. Med Sci Sports Exerc. 2005;37(6):964-72. <a href="https://pubmed.ncbi.nlm.nih.gov/15947721/">pubmed.ncbi.nlm.nih.gov/15947721/</a></li>
+      <li>Bouchard C, et al. Familial aggregation of VO2max response to exercise training: results from the HERITAGE Family Study. J Appl Physiol. 1999;87(3):1003-8. <a href="https://doi.org/10.1152/jappl.1999.87.3.1003">doi.org/10.1152/jappl.1999.87.3.1003</a></li>
+      <li>Montero D, Lundby C. Refuting the myth of non-response to exercise training: 'non-responders' do respond to higher dose of training. J Physiol. 2017;595(11):3377-87. <a href="https://doi.org/10.1113/JP273480">doi.org/10.1113/JP273480</a></li>
+      <li>Churchward-Venne TA, et al. There are no nonresponders to resistance-type exercise training in older men and women. J Am Med Dir Assoc. 2015;16(5):400-11. <a href="https://doi.org/10.1016/j.jamda.2015.01.071">doi.org/10.1016/j.jamda.2015.01.071</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="ta-p2.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="ta-p4.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي ←</span><span class="en">Next lesson →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-ta-p3.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c};paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-shift}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+const CHA='ta-p3/1chair',CHO='ta-p3/2choose',EIG='ta-p3/3eight',BXS='ta-p3/4boxsquat',SWI='hf-p1/8swim',LIF='ta-p7/1lifter',RUN='ta-p4/2runner',HSQ='ep-p9/6squat',MED='hf-p7/9medball',JMP='hf-p7/8jump',SEN='hf-p5/4seniors',COA='ta-p1/11coach',EXH='ta-p1/9exhausted',TIR='ta-p1/1tired',EAS='ta-p1/2easy';
+/* one thin column per person; f(i) = colour */
+const PPL=[1,2,3,8,12,16,19,22,25,28,31,34,38,42,47,53,59];
+const COL=(f,d=.2)=>AX(14,18,134,54)+PPL.map((v,i)=>F(d+i*.05,`<rect x="${19+i*7.5}" y="${71.4-v*.82}" width="5" height="${v*.82}" rx="1" style="fill:${f(i)}"/>`)).join('');
+/* two stacked comparisons: [title, y, share A, share B, delay] */
+const CMP=(a,b,...r)=>r.map(([t,y,p,q,d])=>LB(t,6,y+5,'#fff',d,5.6)+LB(a,64,y+2,BL,d+.2,4.4)+BAR(98,y-1.6,54,4.4,p,BL,d+.2,1)+LB(b,64,y+10,OR,d+.4,4.4)+BAR(98,y+6.4,54,4.4,q,OR,d+.4,1)).join('')+LB('Illustration, not measured data',80,75,'#fff',.6,4,'middle',600);
+window.LESSON={
+id:'ta-p3',
+scenes:[
+ {dur:3.5,cap:L2("الجسم يتكيف مع ما تطلبه منه بالتحديد.","The body adapts to exactly what you ask of it."),art:l=>SV(MID('You get what you train for',12,7)+PIC('p1',SWI,8,28,'Swimming',BL,.2)+PIC('p2',LIF,57,24,'Strength',OR,.7)+PIC('p3',RUN,106,28,'Running',GR,1.2))},
+ {dur:3.0,cap:L2("تريد أن تسبح أفضل؟ يجب أن تسبح.","Want to swim better? You have to swim."),art:l=>IM(SWI)+SV(LB('Swim better?',4,30,'#fff',.2,8)+LB('Swim',4,47,BL,1.5,14))},
+ {dur:4.1,cap:L2("تريد قرفصاء أقوى؟ تدرب على القرفصاء بوزن ثقيل.","Want a stronger squat? Train the squat with a heavy weight."),art:l=>IM(HSQ)+SV(LB('Stronger squat?',4,30,'#fff',.2,7.4)+LB('Squat',4,47,OR,1.9,12)+LB('with heavy weight',4,58,OR,2.6,6))},
+ {dur:3.1,cap:L2("هذا هو مبدأ الخصوصية.","This is the principle of specificity."),art:l=>SV(LB('Specificity',80,46,LI,1,17,'middle')+LB('The body adapts to the exact demand',80,62,'#fff',1.5,6,'middle'))},
+ {dur:3.5,cap:L2("التدريب المتنوع مفيد للياقة العامة.","Varied training is good for general fitness."),art:l=>IM(MED)+SV(LB('Varied training',4,36,LI,.1,8)+OK(8,52,1.3,.95)+LB('General fitness',15,55,GR,1.3,6.8))},
+ {dur:3.8,cap:L2("لكنه لا يعوض تدريب المهارة نفسها.","But it does not replace practicing the skill itself."),art:l=>IM(SWI)+SV(LB('Practice',4,38,LI,1,9)+LB('the skill itself',4,50,LI,1.3,7.4))},
+ {dur:5.1,cap:L2("الخصوصية تبدأ بسؤال: ماذا تريد أن تفعل في حياتك؟","Specificity starts with a question: what do you want to do in your life?"),art:l=>IM(COA)+SV(LB('What do you',4,32,'#fff',2,7.6)+LB('want to do',4,44,LI,2.4,8.6)+LB('in your life?',4,56,'#fff',2.9,7.6))},
+ {dur:3.2,cap:L2("سيدة تريد أن تنهض من الكرسي بسهولة.","A woman wants to get up from a chair easily."),art:l=>VD(CHA)+SV(LB('Her goal',4,34,'#fff',.1,7)+LB('Get up easily',4,50,LI,1.3,9.6))},
+ {dur:4.7,cap:L2("الحركة المطلوبة هي ثني الركبة والورك ثم الوقوف.","The movement she needs is bending the knees and hips, and then standing up."),art:l=>IM(CHA)+SV(LB('Hips',30,32,YE,2.4,8)+LN(50,30,111,51,YE,2.4)+LB('Knees',30,52,BL,1.7,8)+LN(56,50,95,63,BL,1.7)+LB('Then stand up',4,70,LI,3.2,7))},
+ {dur:3.6,cap:L2("إذن التمرين المناسب هو القرفصاء على صندوق.","So the right exercise is a squat to a box."),art:l=>IM(BXS)+SV(LB('The right',4,34,'#fff',.3,7.4)+LB('exercise',4,44,'#fff',.5,7.4)+LB('Squat to a box',4,60,LI,1.4,8.4))},
+ {dur:4.4,cap:L2("تبدأ بصندوق عالٍ، ثم تخفضه، ثم تضيف وزنًا.","She starts with a high box, then lowers it, then adds weight."),art:l=>SV(MID('Step by step',14,7.6)+[['1. High box',28,34,BL,.4],['2. Lower box',80,22,YE,1.7],['3. Add weight',132,22,GR,2.7]].map(([t,x,h,c,d],i)=>F(d,`<rect x="${x-14}" y="${62-h}" width="28" height="${h}" rx="2" style="fill:${c};fill-opacity:.3;stroke:${c};stroke-width:1"/>`+(i==2?`<path d="M${x-9} 32H${x+9}M${x-9} 27V37M${x-12} 29V35M${x+9} 27V37M${x+12} 29V35" style="stroke:#fff;stroke-width:2.4"/>`:''))+LB(t,x,73,c,d,6,'middle')).join('')+F(1.6,ARW(46,48,62,48,'#fff'))+F(2.6,ARW(98,48,114,48,'#fff')))},
+ {dur:4.0,cap:L2("لا يجب أن يقلد التمرين الحياة في كل تفصيلة.","The exercise does not have to copy life in every detail."),art:l=>SV(PIC('q1',CHA,14,25,'Life',BL,.1,58,48,12)+PIC('q2',BXS,88,25,'Gym',GR,.7,58,48,12)+LB('≈',80,40,YE,1.4,13,'middle'))},
+ {dur:5.9,cap:L2("يكفي أن يدرب نفس العضلات، في مدى حركة قريب، بحمل يزيد.","It is enough to train the same muscles, in a similar range of motion, with a load that grows."),art:l=>IM(BXS)+SV(TK(34,6.6,[1,'Same muscles',.9],[1,'Similar range',2.3],[1,'A growing load',3.9]))},
+ {dur:3.8,cap:L2("سؤال يتكرر: هل الكارديو يضيع العضلات؟","A common question: does cardio waste your muscle?"),art:l=>IM(CHO)+SV(LB('Does cardio',4,38,'#fff',1.2,8)+LB('waste muscle?',4,50,CO,1.8,8))},
+ {dur:6.4,cap:L2("مراجعة لثلاث وأربعين دراسة قارنت القوة وحدها بالقوة مع التحمل.","A review of forty three studies compared strength training alone with strength plus endurance training."),art:l=>SV(MID('43 studies compared',16,7.6)+BOX(8,28,62,34,BL,2.4,TX('Strength',39,47,8.4,BL,'middle',800)+TX('alone',39,56,5.6,'#fff','middle',700))+LB('vs',80,48,'#fff',3.6,8,'middle')+BOX(90,28,62,34,OR,4.1,TX('Strength',121,44,8.4,OR,'middle',800)+TX('+ endurance',121,55,7,OR,'middle',800)))},
+ {dur:3.6,cap:L2("زيادة العضلات والقوة القصوى كانت متشابهة تقريبًا.","Muscle growth and maximal strength were about the same."),art:l=>SV(MID('About the same',14,7.6,GR)+CMP('Strength','+ Endurance',['Muscle growth',30,.7,.69,.2],['Maximal strength',52,.76,.74,1.3]))},
+ {dur:4.9,cap:L2("لكن القوة الانفجارية زادت أقل، خصوصًا في نفس الجلسة.","But explosive strength improved less, especially in the same session."),art:l=>VD(JMP)+SV(LB('Explosive strength',4,30,CO,.2,6.8)+LB('improved less',4,42,CO,1.4,6.8)+LB('mostly in the',4,58,'#fff',3,5.8)+LB('same session',4,67,'#fff',3.3,5.8))},
+ {dur:3.8,cap:L2("متدرب عادي؟ اجمع بينهما دون قلق.","An everyday client? Combine them without worry."),art:l=>IM(CHO)+SV(LB('Everyday client',4,34,'#fff',.1,7)+OK(8,50,1.7,.95)+LB('Combine both',15,53,GR,1.7,7.4))},
+ {dur:5.7,cap:L2("رياضي يحتاج إلى القفز والسرعة؟ افصل بينهما ثلاث ساعات على الأقل.","An athlete who needs to jump and sprint? Separate them by at least three hours."),art:l=>SV(MID('Athlete who jumps and sprints',15,6.8)+BOX(8,30,44,30,OR,.8,TX('Strength',30,48,7.6,OR,'middle',800))+BOX(108,30,44,30,BL,1.2,TX('Endurance',130,48,7,BL,'middle',800))+F(3,ARW(80,45,106,45,LI)+ARW(80,45,54,45,LI))+LB('3+ hours',80,39,LI,3.3,7,'middle'))},
+ {dur:5.3,cap:L2("تدرب 585 شخصًا على نفس البرنامج مدة اثني عشر أسبوعًا.","Five hundred eighty five people trained on the same program for twelve weeks."),art:l=>IM(EIG)+SV(MID('585 people, same program, 12 weeks',14,7))},
+ {dur:3.5,cap:L2("بعضهم لم يزد حجم عضلته تقريبًا.","In some, muscle size hardly grew at all."),art:l=>SV(MID('Change in muscle size',12,6.8)+COL(i=>i<3?CO:'rgba(255,255,255,.3)')+LB('Almost no growth',18,50,CO,1.4,5.6)+TX('Each column is one person (illustration)',148,77,3.8,'#fff','end',600))},
+ {dur:3.8,cap:L2("وبعضهم زاد أكثر من خمسين بالمئة.","And in others, it grew by more than fifty percent."),art:l=>SV(MID('Change in muscle size',12,6.8)+COL(i=>i<3?CO:i>14?GR:'rgba(255,255,255,.3)',0)+LB('More than 50%',122,30,GR,1.4,6.6,'end')+TX('Each column is one person (illustration)',148,77,3.8,'#fff','end',600))},
+ {dur:3.6,cap:L2("وفي التحمل أيضًا، اختلفت النتائج كثيرًا.","In endurance too, the results were very different."),art:l=>VD(RUN)+SV(LB('Endurance too',4,34,BL,.2,8.4)+LB('Very different',4,50,'#fff',1.6,7.4)+LB('results',4,60,'#fff',1.8,7.4))},
+ {dur:2.4,cap:L2("السبب جزء منه وراثي.","Part of the reason is genetic."),art:l=>SV(MID('Why?',16,9)+BOX(8,28,68,42,YE,.7,TX('Genetics',42,52,10,YE,'middle',800))+`<rect x="84" y="28" width="68" height="42" rx="3" style="fill:rgba(255,255,255,.08);stroke:rgba(255,255,255,.4);stroke-width:.7"/>`)},
+ {dur:4.7,cap:L2("وجزء منه نوم، وطعام، وضغوط، وخبرة سابقة.","And part of it is sleep, food, stress, and past training."),art:l=>SV(MID('Why?',16,9)+`<rect x="8" y="28" width="68" height="42" rx="3" style="fill:${YE};fill-opacity:.16;stroke:${YE};stroke-width:.7"/>`+TX('Genetics',42,52,10,YE,'middle',800)+BOX(84,28,68,42,BL,.1,'')+['Sleep','Food','Stress','Past training'].map((t,i)=>LB(t,118,38+i*9.4,'#fff',.7+i*.75,6.6,'middle')).join(''))},
+ {dur:5.3,cap:L2("لذلك لا تقارن متدربًا بآخر. قارنه بنفسه.","So do not compare one client with another. Compare them with themselves."),art:l=>SV(MID('Compare with themselves',12,7)+PIC('r1',TIR,14,15,'Before',OR,1.8,58,46,18)+PIC('r2',EAS,88,15,'After',GR,2.6,58,46,18))},
+ {dur:2.8,cap:L2("ماذا عن شخص لا يتحسن؟","What about a person who does not improve?"),art:l=>IM(EXH)+SV(LB('No',4,38,CO,.6,12)+LB('improvement?',4,52,CO,.8,8.6))},
+ {dur:5.0,cap:L2("في دراسة عن التحمل، لم يتحسن بعض المشاركين بعد ستة أسابيع.","In an endurance study, some participants did not improve after six weeks."),art:l=>SV(MID('Endurance study',14,7.6)+AX(20,22,120,48)+CUR('M22 56L40 55L58 57L76 55L94 57',74,CO,.8,3,2.2)+LB('No improvement',58,49,CO,2,6,'middle')+TX('6 weeks',94,75.6,4.4,'#fff','middle',700))},
+ {dur:3.1,cap:L2("فأضاف الباحثون جلستين في الأسبوع.","So the researchers added two sessions a week."),art:l=>SV(MID('Sessions per week',16,7.6)+Array.from({length:7},(_,i)=>{const n=i<5,on=i<3;return on||n?(on?`<rect x="${10+i*20.4}" y="32" width="17" height="24" rx="3" style="fill:${BL};fill-opacity:.35;stroke:${BL};stroke-width:.8"/>`+OK(18.5+i*20.4,44,0,1.3,'#fff'):F(1.2+(i-3)*.5,`<rect x="${10+i*20.4}" y="32" width="17" height="24" rx="3" style="fill:${GR};fill-opacity:.4;stroke:${GR};stroke-width:.8"/>`+TX('+1',18.5+i*20.4,47,8,GR,'middle',800))):`<rect x="${10+i*20.4}" y="32" width="17" height="24" rx="3" style="fill:rgba(255,255,255,.1)"/>`}).join('')+LB('+2 sessions a week',80,70,GR,1.8,7.6,'middle'))},
+ {dur:2.7,cap:L2("بعدها تحسن الجميع.","After that, everyone improved."),art:l=>IM(EIG)+SV([20,38,55,72,89,107,123,140].map((x,i)=>OK(x,18,.5+i*.12,1)).join('')+LB('Everyone improved',80,11,LI,.4,7,'middle'))},
+ {dur:4.8,cap:L2("وعند كبار السن، تحسن كل شخص في مقياس واحد على الأقل.","And among older adults, every person improved in at least one measure."),art:l=>VD(SEN)+SV(LB('Older adults',4,34,'#fff',.2,7.6)+LB('1+ measure',4,50,GR,2.6,9)+LB('improved in everyone',4,61,'#fff',1.6,5.2))},
+ {dur:3.4,cap:L2("إذن لا تقل: جسمك لا يستجيب.","So do not say: your body does not respond."),art:l=>IM(COA)+SV(NO(8,31,.4,.95)+LB('“Your body',15,34,CO,.9,7.2)+LB('does not respond”',4,46,CO,1.4,6.8))},
+ {dur:3.6,cap:L2("قل: لم نجد الجرعة المناسبة بعد.","Say: we have not found the right dose yet."),art:l=>IM(COA)+SV(OK(8,31,.1,.95)+LB('“Not the',15,34,GR,.8,7.4)+LB('right dose yet”',4,46,GR,1.3,7.4))},
+],
+quiz:[
+{q:L2("متدرب يريد قرفصاء أقوى. ما التدريب الأنسب؟","A client wants a stronger squat. Which training fits best?"),o:[L2("السباحة فقط","Swimming only"),L2("القرفصاء بوزن ثقيل","Squats with a heavy load"),L2("تمارين الإطالة فقط","Stretching only"),L2("المشي السريع","Brisk walking")],a:1,w:L2("الجسم يتكيف مع ما تتدرب عليه بالتحديد.","The body adapts to exactly what you train.")},
+{q:L2("ما أول خطوة لتحويل هدف متدربة إلى تمرين؟","What is the first step in turning a client’s goal into an exercise?"),o:[L2("أختار أصعب تمرين أعرفه","Choose the hardest exercise I know"),L2("أنقل برنامج صديقتها","Copy her friend’s program"),L2("أبدأ بأثقل وزن","Start with the heaviest weight"),L2("أسألها ماذا تريد أن تفعل في حياتها","Ask what she wants to do in her life")],a:3,w:L2("من الهدف نحدد الحركة، ومن الحركة نختار التمرين.","The goal tells us the movement, and the movement tells us the exercise.")},
+{q:L2("ما الذي يكفي حتى ينتقل أثر التمرين إلى الحياة؟","What is enough for training to transfer to life?"),o:[L2("نفس العضلات، ومدى حركة قريب، وحمل يزيد","The same muscles, a similar range, and a load that grows"),L2("نفس الملابس ونفس المكان","The same clothes and the same place"),L2("تقليد كل تفصيلة في الحركة","Copying every detail of the movement"),L2("تمرين مختلف كل يوم","A different exercise every day")],a:0,w:L2("لا يحتاج التمرين إلى تقليد الحياة في كل تفصيلة.","The exercise does not need to copy life in every detail.")},
+{q:L2("ماذا وجدت المراجعة التي قارنت المقاومة وحدها بالمقاومة مع التحمل؟","What did the review comparing strength alone with strength plus endurance find?"),o:[L2("ضاعت العضلات مع التحمل","Muscle was lost with endurance"),L2("توقفت زيادة القوة القصوى","Maximal strength stopped improving"),L2("العضلات والقوة القصوى متشابهة، والانفجارية زادت أقل","Muscle and maximal strength were similar, and explosive strength improved less"),L2("زادت القوة الانفجارية أكثر","Explosive strength improved more")],a:2,w:L2("لذلك يجمع المتدرب العادي بين النوعين دون قلق.","So an everyday client can combine both without worry.")},
+{q:L2("لاعبة كرة سلة تحتاج إلى القفز والسرعة، وتريد تدريب التحمل أيضًا. ماذا تقترح؟","A basketball player needs jumping and speed and also wants endurance training. What do you suggest?"),o:[L2("تترك تدريب التحمل تمامًا","Drop endurance training completely"),L2("تفصل بينهما ثلاث ساعات على الأقل","Separate the two by at least three hours"),L2("تجري طويلًا قبل القفز مباشرة","Do a long run right before jumping"),L2("تجمعهما دائمًا دون راحة","Always do both with no rest")],a:1,w:L2("القوة الانفجارية هي التي تتأثر أكثر، خصوصًا في نفس الجلسة.","Explosive strength is affected the most, especially in the same session.")},
+{q:L2("ماذا حدث عندما تدرب 585 شخصًا على نفس البرنامج؟","What happened when 585 people trained on the same program?"),o:[L2("اختلفت النتائج كثيرًا بين الأشخاص","Results differed a lot between people"),L2("تحسن الجميع بنفس المقدار","Everyone improved by the same amount"),L2("لم يتحسن أحد","Nobody improved"),L2("تحسن الرجال فقط","Only the men improved")],a:0,w:L2("بعضهم لم يزد حجم عضلته تقريبًا، وبعضهم زاد أكثر من خمسين بالمئة.","Some hardly grew at all, and others grew by more than fifty percent.")},
+{q:L2("بعض المشاركين لم يتحسنوا بعد ستة أسابيع. ماذا فعل الباحثون؟","Some participants did not improve after six weeks. What did the researchers do?"),o:[L2("أوقفوا تدريبهم","They stopped their training"),L2("خفضوا الجلسات إلى النصف","They cut the sessions in half"),L2("أعطوهم دواء","They gave them medication"),L2("أضافوا جلستين في الأسبوع، فتحسن الجميع","They added two sessions a week, and everyone improved")],a:3,w:L2("الجرعة لم تكن كافية لهم في البداية.","The dose was not enough for them at first.")},
+{q:L2("متدرب لم يتحسن بعد شهر. ما أفضل جملة تقولها له؟","A client has not improved after a month. What is the best thing to say?"),o:[L2("جسمك لا يستجيب للتدريب","Your body does not respond to training"),L2("صديقك أفضل منك","Your friend is better than you"),L2("لم نجد الجرعة المناسبة بعد، فلنراجع النوم والطعام والبرنامج","We have not found the right dose yet, so let us check sleep, food, and the program"),L2("التمرين لا يناسبك","Exercise is not for you")],a:2,w:L2("زيادة الجرعة قد تساعد، لكن راجع الأساسيات أولًا.","A higher dose may help, but check the basics first.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("الخصوصية","Specificity"),c:0},{t:L2("نقل أثر التدريب","Transfer of training"),c:1},{t:L2("التدريب المتزامن","Concurrent training"),c:2},{t:L2("القوة الانفجارية","Explosive strength"),c:3},{t:L2("الفروق الفردية","Individuality"),c:4}],right:[L2("الجسم يتكيف مع ما تطلبه منه بالتحديد","The body adapts to exactly what you ask of it"),L2("فائدة التمرين تظهر في حياة المتدرب","The benefit of the exercise shows in the client’s life"),L2("الجمع بين المقاومة والتحمل","Combining resistance and endurance training"),L2("إنتاج القوة بسرعة، مثل القفز","Producing force quickly, as in a jump"),L2("نفس البرنامج يعطي نتائج مختلفة","The same program gives different results")],order:[3, 0, 4, 2, 1],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("ما مبدأ الخصوصية؟","What is the principle of specificity?"),b:L2("الجسم يتكيف مع ما تتدرب عليه بالتحديد.","The body adapts to exactly what you train.")},{f:L2("هدف: النهوض من الكرسي","Goal: getting up from a chair"),b:L2("القرفصاء على صندوق: عالٍ، ثم أقل، ثم مع وزن.","A squat to a box: high, then lower, then with weight.")},{f:L2("هل يفسد الكارديو العضلات؟","Does cardio waste muscle?"),b:L2("لا عند المتدرب العادي. القوة الانفجارية هي التي قد تزيد أقل.","Not in an everyday client. Explosive strength is what may improve less.")},{f:L2("متى نفصل بين المقاومة والتحمل؟","When do we separate strength and endurance?"),b:L2("عندما يحتاج الرياضي إلى القفز والسرعة: ثلاث ساعات على الأقل.","When an athlete needs jumping and speed: at least three hours.")},{f:L2("لماذا تختلف النتائج؟","Why do results differ?"),b:L2("الوراثة، والنوم، والطعام، والضغوط، والخبرة السابقة.","Genetics, sleep, food, stress, and past training.")},{f:L2("متدرب لا يتحسن","A client who does not improve"),b:L2("راجع النوم والطعام والالتزام، ثم عدل الجرعة.","Check sleep, food, and attendance, then adjust the dose.")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>
