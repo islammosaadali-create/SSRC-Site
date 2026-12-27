@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Right Dose | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · تدريب المرونة · الدرس 6</span><span class="en">Professional Fitness Trainer · Flexibility Training · Lesson 6</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">الجرعة المناسبة</span><span class="en">The Right Dose</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2.5 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2.5 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">الجرعة المناسبة</span><span class="en">The Right Dose</span></h2>
+    <p class="sn-lead"><span class="ar">كم ثانية؟ كم يومًا؟ وهل الشد الأقوى أسرع؟ في هذا الدرس تأخذ وصفة بسيطة تبدأ بها مع أي متدرب، وتعرف أين يقف التحسن، ولماذا مجموع الدقائق في الأسبوع أهم من طول المرة الواحدة.</span><span class="en">How many seconds? How many days? Is a harder pull faster? In this lesson you get a simple prescription to start with any client, you see where progress levels off, and you learn why total minutes a week matter more than the length of one hold.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">الوصفة بالحروف الستة</span><span class="en">The prescription in six letters</span></h3></div>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">الحرف</span><span class="en">Letter</span></th><th><span class="ar">السؤال</span><span class="en">Question</span></th><th><span class="ar">البداية</span><span class="en">To start</span></th></tr></thead><tbody><tr><th><span class="ar">F (Frequency)</span><span class="en">F (Frequency)</span></th><td><span class="ar">كم يومًا؟</span><span class="en">How many days?</span></td><td><span class="ar">يومان أو أكثر في الأسبوع</span><span class="en">2 or more days a week</span></td></tr><tr><th><span class="ar">I (Intensity)</span><span class="en">I (Intensity)</span></th><td><span class="ar">ما قوة الشد؟</span><span class="en">How strong is the pull?</span></td><td><span class="ar">شد خفيف مريح</span><span class="en">A mild, comfortable pull</span></td></tr><tr><th><span class="ar">T (Time)</span><span class="en">T (Time)</span></th><td><span class="ar">كم ثانية؟</span><span class="en">How many seconds?</span></td><td><span class="ar">60 ثانية لكل تمرين</span><span class="en">60 seconds per exercise</span></td></tr><tr><th><span class="ar">T (Type)</span><span class="en">T (Type)</span></th><td><span class="ar">أي نوع؟</span><span class="en">Which type?</span></td><td><span class="ar">ثابتة أو PNF لزيادة المدى</span><span class="en">Static or PNF to increase range</span></td></tr><tr><th><span class="ar">V (Volume)</span><span class="en">V (Volume)</span></th><td><span class="ar">كم المجموع؟</span><span class="en">What is the total?</span></td><td><span class="ar">دقائق العضلة في الأسبوع</span><span class="en">Minutes per muscle per week</span></td></tr><tr><th><span class="ar">P (Progression)</span><span class="en">P (Progression)</span></th><td><span class="ar">متى أزيد؟</span><span class="en">When do I add more?</span></td><td><span class="ar">خطوة كل عدة أسابيع</span><span class="en">One step every few weeks</span></td></tr></tbody></table></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">ستون ثانية، وثلاث طرق لتقسيمها</span><span class="en">Sixty seconds, three ways to divide them</span></h3></div>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">التقسيم</span><span class="en">Division</span></th><th><span class="ar">المجموع</span><span class="en">Total</span></th></tr></thead><tbody><tr><th><span class="ar">2 × 30 ثانية</span><span class="en">2 × 30 seconds</span></th><td><span class="ar">60 ثانية</span><span class="en">60 seconds</span></td></tr><tr><th><span class="ar">3 × 20 ثانية</span><span class="en">3 × 20 seconds</span></th><td><span class="ar">60 ثانية</span><span class="en">60 seconds</span></td></tr><tr><th><span class="ar">4 × 15 ثانية</span><span class="en">4 × 15 seconds</span></th><td><span class="ar">60 ثانية</span><span class="en">60 seconds</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar">الراحة بين المرات من 10 إلى 30 ثانية. وبعد سن 65 جرب 60 ثانية في المرة: في تجربة على كبار السن كان التقدم أسرع من 30 ثانية (Feland 2001). أما عند الأصغر سنًا فلم يظهر فرق بين 30 و60 (Bandy 1997).</span><span class="en">Rest 10 to 30 seconds between holds. After 65, try 60 seconds per hold: in a trial of older adults progress was faster than with 30 seconds (Feland 2001). In younger adults, 30 and 60 seconds did not differ (Bandy 1997).</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">إلى أين نصل؟</span><span class="en">Where is the ceiling?</span></h3></div>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">المرحلة</span><span class="en">Stage</span></th><th><span class="ar">الجرعة للعضلة</span><span class="en">Dose per muscle</span></th><th><span class="ar">المجموع في الأسبوع</span><span class="en">Weekly total</span></th></tr></thead><tbody><tr><th><span class="ar">بداية</span><span class="en">Start</span></th><td><span class="ar">2 × 30 ثانية، 3 أيام</span><span class="en">2 × 30 seconds, 3 days</span></td><td><span class="ar">3 دقائق</span><span class="en">3 minutes</span></td></tr><tr><th><span class="ar">تقدم</span><span class="en">Progress</span></th><td><span class="ar">3 × 30 ثانية، 4 أيام</span><span class="en">3 × 30 seconds, 4 days</span></td><td><span class="ar">6 دقائق</span><span class="en">6 minutes</span></td></tr><tr><th><span class="ar">الجرعة الكاملة</span><span class="en">Full dose</span></th><td><span class="ar">4 × 30 ثانية، 5 أيام</span><span class="en">4 × 30 seconds, 5 days</span></td><td><span class="ar">10 دقائق</span><span class="en">10 minutes</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar">الأرقام من تحليل جمع 189 دراسة: أفضل نتيجة قرب 10 دقائق للعضلة في الأسبوع، و4 دقائق في الجلسة الواحدة (Ingram 2025). والدراسات لا تتفق كلها: تحليل Konrad 2024 لم يجد أثرًا واضحًا للحجم أو لعدد المرات. المراحل الثلاث اقتراح عملي.</span><span class="en">The numbers come from an analysis of 189 studies: the best result was near 10 minutes per muscle per week, and 4 minutes in one session (Ingram 2025). Not all studies agree: Konrad 2024 found no clear effect of volume or frequency. The three stages are a practical suggestion.</span></p>
+<ol class="sn-q" style="grid-template-columns:1fr"><li><div><span class="ar">الشد المريح يعطي نفس المدى تقريبًا، وتستمر عليه أشهرًا.</span><span class="en">A comfortable stretch gives almost the same range, and you can keep it going for months.</span></div></li></ol>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">ثلاثة شروط قبل كل تمرين</span><span class="en">Three conditions before every exercise</span></h3></div>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/fx-p6/2round.jpg" alt="" loading="lazy"><span class="pin y" style="left:73%;top:35%">3</span><figcaption><span class="ar">الظهر المستدير يأخذ الإطالة بدل الفخذ</span><span class="en">A round back takes the stretch away from the thigh</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d o">1</span><div><b><span class="ar">الدفء</span><span class="en">Warmth</span></b><small><span class="ar">5 إلى 10 دقائق حركة خفيفة، أو بعد الجلسة</span><span class="en">5 to 10 minutes of light movement, or after the session</span></small></div></li><li><span class="d b">2</span><div><b><span class="ar">النفس</span><span class="en">Breath</span></b><small><span class="ar">بطيء ومنتظم. ازفر وأنت تدخل</span><span class="en">Slow and regular. Breathe out as you go in</span></small></div></li><li><span class="d y">3</span><div><b><span class="ar">الوضعية</span><span class="en">Position</span></b><small><span class="ar">مل من الورك، والصدر مرفوع</span><span class="en">Hinge from the hips, chest up</span></small></div></li></ul>
+    </div>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>نصيحة للمدرب:</b> اكتب للمتدرب رقمًا واحدًا على هاتفه: 10 دقائق في الأسبوع لعضلته الأصعب. اتركه يوزعها كما يحب: نصفها أمام التلفاز، ونصفها بعد التمرين.</span><span class="en"><b>Coach tip:</b> write one number on your client’s phone: 10 minutes a week for the stiffest muscle. Let them divide it as they like: half in front of the TV, half after training.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><rect x="8" y="14" width="184" height="36" rx="10" fill="#e0533a" opacity=".92"/><text class="ar" x="100" y="37" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">10 دقائق في الأسبوع</text><text class="en" x="100" y="37" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">10 minutes a week</text><text class="fr" x="100" y="37" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">10 min par semaine</text><text class="es" x="100" y="37" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">10 min a la semana</text><text class="de" x="100" y="37" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">10 min pro Woche</text><rect x="8" y="64" width="184" height="36" rx="10" fill="#2f6fe4" opacity=".92"/><text class="ar" x="100" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">نصفها أمام التلفاز</text><text class="en" x="100" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Half at the TV</text><text class="fr" x="100" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Moitié devant la télé</text><text class="es" x="100" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Mitad ante la tele</text><text class="de" x="100" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Hälfte vorm Fernseher</text><rect x="8" y="114" width="184" height="36" rx="10" fill="#1f9d5b" opacity=".92"/><text class="ar" x="100" y="137" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">نصفها بعد التمرين</text><text class="en" x="100" y="137" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Half after training</text><text class="fr" x="100" y="137" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Moitié après séance</text><text class="es" x="100" y="137" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Mitad tras entrenar</text><text class="de" x="100" y="137" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Hälfte nach Training</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>أهم رقم هو مجموع الدقائق للعضلة في الأسبوع.</li><li>ابدأ بيومين أو أكثر، و60 ثانية لكل تمرين.</li><li>التحسن يقف تقريبًا عند 10 دقائق للعضلة في الأسبوع.</li><li>الشد الأعنف لا يسرع النتيجة.</li></ul>
+      <ul class="en"><li>The key number is total minutes per muscle per week.</li><li>Start with 2 or more days, and 60 seconds per exercise.</li><li>Progress levels off at about 10 minutes per muscle per week.</li><li>A harsher stretch does not speed up the result.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">اختر أصعب عضلة عندك. اكتب خطة أسبوع: كم مرة، وكم ثانية، وأي أيام، ثم احسب المجموع بالدقائق. ابدأ بـ 3 دقائق في الأسبوع إذا كنت مبتدئًا. نفذها أسبوعًا بشد مريح، وقارن المدى بالصور. توقف عند أي ألم أو تنميل، ومن عنده إصابة يستشير المختص أولًا.</span><span class="en">Choose your stiffest muscle. Write a one-week plan: how many holds, how many seconds, which days, and add up the minutes. If you are a beginner, start with 3 minutes a week. Do it for a week with a comfortable pull and compare your range with photos. Stop with any pain or tingling. Anyone with an injury should ask a specialist first.</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Garber CE, et al. ACSM position stand. Quantity and quality of exercise for developing and maintaining cardiorespiratory, musculoskeletal, and neuromotor fitness in apparently healthy adults. Med Sci Sports Exerc. 2011;43(7):1334-59. <a href="https://doi.org/10.1249/MSS.0b013e318213fefb">doi.org/10.1249/MSS.0b013e318213fefb</a></li>
+      <li>Ingram LA, et al. Optimising the Dose of Static Stretching to Improve Flexibility: A Systematic Review, Meta-analysis and Multivariate Meta-regression. Sports Med. 2025;55(3):597-617. <a href="https://doi.org/10.1007/s40279-024-02143-9">doi.org/10.1007/s40279-024-02143-9</a></li>
+      <li>Konrad A, et al. Chronic effects of stretching on range of motion with consideration of potential moderating variables: A systematic review with meta-analysis. J Sport Health Sci. 2024;13(2):186-194. <a href="https://doi.org/10.1016/j.jshs.2023.06.002">doi.org/10.1016/j.jshs.2023.06.002</a></li>
+      <li>Warneke K, et al. Practical recommendations on stretching exercise: A Delphi consensus statement of international research experts. J Sport Health Sci. 2025;14:101067. <a href="https://doi.org/10.1016/j.jshs.2025.101067">doi.org/10.1016/j.jshs.2025.101067</a></li>
+      <li>Bandy WD, et al. The effect of time and frequency of static stretching on flexibility of the hamstring muscles. Phys Ther. 1997;77(10):1090-6. <a href="https://doi.org/10.1093/ptj/77.10.1090">doi.org/10.1093/ptj/77.10.1090</a></li>
+      <li>Feland JB, et al. The effect of duration of stretching of the hamstring muscle group for increasing range of motion in people aged 65 years or older. Phys Ther. 2001;81(5):1110-7. <a href="https://pubmed.ncbi.nlm.nih.gov/11319936/">pubmed.ncbi.nlm.nih.gov/11319936/</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="fx-p5.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="fx-p7.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي ←</span><span class="en">Next lesson →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-fx-p6.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c}${c==='#0a1a7a'?'':';paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px'}">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-Math.min(shift,h*16/9-w)}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+/* row of boxes: [big, small, colour, delay] */
+const BXS=(y,h,s1,s2,...r)=>{const n=r.length,w=(146-(n-1)*4)/n;return r.map(([a,b,c,d],i)=>BOX(7+i*(w+4),y,w,h,c,d,TX(a,7+i*(w+4)+w/2,y+h*(b?.46:.6),s1,c,'middle',800)+(b?TX(b,7+i*(w+4)+w/2,y+h*.8,s2,'#fff','middle',700):''))).join('')};
+/* numbered list at the left: [text, colour, delay] */
+const NL=(y,g,s,...r)=>r.map(([t,c,d],i)=>RING(9,y+i*g,c,d,s*.78)+LB(i+1,9,y+i*g+s*.36,c,d,s,'middle')+LB(t,17,y+i*g+s*.38,'#fff',d,s)).join('');
+/* small whole picture with a frame and a label under it */
+const TI=(file,x,y,t,c,d,w=46)=>{const h=w*9/16;return F(d,`<image href="${MD}${file}.jpg" x="${x}" y="${y}" width="${w}" height="${h}"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="1.5" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+6.6,5.6,c,'middle',800))};
+/* small person icon */
+const PP=(x,y,c,d,s=1)=>F(d,`<circle cx="${x}" cy="${y}" r="${2.6*s}" style="fill:${c}"/><path d="M${x-3.6*s} ${y+13*s}v${-6*s}a${3.6*s} ${3.6*s} 0 0 1 ${7.2*s} 0v${6*s}z" style="fill:${c}"/>`);
+/* round dial with a needle: a = needle angle from straight up */
+const DL=(x,y,t,c,d,a=-40,r=15)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:1"/><path d="M${x} ${y}L${(x+r*.7*Math.sin(a*Math.PI/180)).toFixed(1)} ${(y-r*.7*Math.cos(a*Math.PI/180)).toFixed(1)}" style="fill:none;stroke:${c};stroke-width:2.2;stroke-linecap:round"/><circle cx="${x}" cy="${y}" r="1.8" style="fill:#fff"/>`+TX(t,x,y+r+9,6.4,'#fff','middle',800));
+/* range on a scale: x positions, text above and under */
+const RG=(x1,x2,y,h,c,d,a,b='')=>F(d,`<rect x="${x1}" y="${y}" width="${x2-x1}" height="${h}" rx="2" style="fill:${c}"/>`+TX(a,(x1+x2)/2,y-3,6,c,'middle',800)+(b?TX(b,(x1+x2)/2,y+h+7.5,5.6,'#fff','middle',700):''));
+/* still picture without camera move, so that drawn lines stay on the body */
+const SI=f=>`<image href="${MD}${f}.jpg" x="0" y="0" width="160" height="90"/>`;
+const DL2=(a,b,c,e,d,k='#fff')=>F(d,`<path d="M${a} ${b}L${c} ${e}" style="fill:none;stroke:${k};stroke-width:.9;stroke-dasharray:3 2"/>`);
+/* week row: 7 squares, filled ones in colour */
+const WK=(x,y,on,c,d,w=11)=>Array.from({length:7},(_,i)=>F((d+i*.08).toFixed(2),`<rect x="${x+i*(w+2)}" y="${y}" width="${w}" height="${w}" rx="1.8" style="fill:${on.includes(i)?c:'rgba(255,255,255,.12)'}"/>`)).join('');
+const HIN='fx-p9/7hstand',PAIN='fx-p6/1pain',TOE='fx-p6/2round',HAM='fx-p1/8ham',BOTH='fx-p2/1both',WCH='ta-p5/3watch',COACH='pp-p3/photo',SEN='hf-p5/4seniors',GYM='fx-p1/5gym',BUT='fx-p9/9butter',STR='rt-p15/5strap';
+const ROW=(n,s,y,c,d,t)=>Array.from({length:n},(_,i)=>F((d+i*.35).toFixed(2),`<rect x="${80-(n*(120/n))/2+i*(120/n)+1.5}" y="${y}" width="${120/n-3}" height="15" rx="3" style="fill:${c}"/>`+TX(s,80-60+i*(120/n)+60/n,y+10.4,7.4,'#0a1a7a','middle',800))).join('')+(t?LB(t,80,y+27,'#fff',d+n*.35,7,'middle'):'');
+window.LESSON={
+id:'fx-p6',
+scenes:[
+ {dur:3.6,cap:L2("نستخدم نفس الحروف الستة التي تعرفها.","We use the same six letters that you already know."),art:l=>SV(MID('FITT-VP',17,9)+['F','I','T','T','V','P'].map((t,i)=>BOX(11+i*23.4,32,20,24,[LI,YE,OR,BL,GR,CO][i],.5+i*.3,TX(t,21+i*23.4,48.5,13,[LI,YE,OR,BL,GR,CO][i],'middle',800))).join(''))},
+ {dur:5.2,cap:L2("كم مرة؟ بأي شدة؟ كم ثانية؟ وأي نوع؟","How often? How hard? How many seconds? And which type?"),art:l=>SV(HD('FITT')+[['F','How often?',LI,.1],['I','How hard?',YE,1.3],['T','How many seconds?',OR,2.4],['T','Which type?',BL,4]].map(([a,b,c,d],i)=>LB(a,14,33+i*14,c,d,10,'middle')+LB(b,26,32.4+i*14,'#fff',d,7.4)).join(''))},
+ {dur:2.8,cap:L2("ثم الحجم، والتدرج.","Then volume, and progression."),art:l=>SV(HD('VP')+[['V','Volume',GR,.3],['P','Progression',CO,1.3]].map(([a,b,c,d],i)=>LB(a,18,42+i*20,c,d,14,'middle')+LB(b,34,41+i*20,'#fff',d,9.4)).join(''))},
+ {dur:4.1,cap:L2("في المرونة، هناك رقم أهم من الباقي.","In flexibility, one number matters more than the rest."),art:l=>IM(HAM)+SV(LB('One number',4,40,LI,1,9.6)+LB('matters most',4,53,'#fff',1.7,8.4))},
+ {dur:3.1,cap:L2("ليس عدد الثواني في المرة الواحدة.","It is not the number of seconds in one hold."),art:l=>IM(WCH)+SV(NO(9,36,.5,1)+LB('Seconds in',19,38,'#fff',.8,7.6)+LB('one hold',19,48.5,'#fff',1.4,7.6))},
+ {dur:3.3,cap:L2("بل مجموع الدقائق للعضلة في الأسبوع.","It is the total minutes for the muscle in a week."),art:l=>SV(LB('Total minutes',80,30,LI,.5,12,'middle')+WK(34,42,[0,1,2,3,4,5,6],LI,.9)+LB('one muscle, one week',80,68,'#fff',1.6,7.4,'middle'))},
+ {dur:4.0,cap:L2("تذكر هذه الجملة. سنبني عليها الدرس كله.","Remember this sentence. We will build the whole lesson on it."),art:l=>SV(BOX(14,26,132,38,LI,.2,TX('Total minutes for the muscle',80,43,8,LI,'middle',800)+TX('in a week',80,55,8,'#fff','middle',800)))},
+ {dur:2.9,cap:L2("ما أقل جرعة نبدأ بها؟","What is the smallest dose to start with?"),art:l=>IM(BUT)+SV(LB('Smallest dose',4,40,LI,.6,8.4)+LB('to start?',4,52,'#fff',1.4,8))},
+ {dur:4.9,cap:L2("الكلية الأمريكية للطب الرياضي تقترح يومين أو أكثر في الأسبوع.","The American College of Sports Medicine suggests two or more days a week."),art:l=>SV(HD('ACSM')+WK(34,32,[1,4],LI,1.8)+LB('2 or more days a week',80,62,'#fff',2.4,8,'middle'))},
+ {dur:3.0,cap:L2("ستين ثانية لكل تمرين.","Sixty seconds for each exercise."),art:l=>IM(WCH)+SV(LB('60',4,46,LI,.2,20)+LB('seconds each',4,59,'#fff',1,7.6))},
+ {dur:3.5,cap:L2("يمكن أن تقسمها: مرتين في ثلاثين ثانية.","You can divide them: two times thirty seconds."),art:l=>SV(HD('60 seconds in total')+ROW(2,'30 s',32,LI,1.6,'2 × 30 seconds'))},
+ {dur:2.4,cap:L2("أو أربع مرات في خمس عشرة.","Or four times fifteen."),art:l=>SV(HD('60 seconds in total')+ROW(4,'15 s',32,YE,.2,'4 × 15 seconds'))},
+ {dur:3.1,cap:L2("هذه بداية ممتازة للمبتدئ.","This is an excellent start for a beginner."),art:l=>IM(BUT)+SV(LB('Beginner',4,40,LI,1.4,9.6)+LB('Excellent start',4,53,'#fff',.4,7.8))},
+ {dur:2.5,cap:L2("وتكفي كثيرًا من الناس.","And it is enough for many people."),art:l=>IM(BUT)+SV(OK(9,43,.4,1.2)+LB('Enough for many',18,46,'#fff',.6,7))},
+ {dur:4.2,cap:L2("والآن السؤال الأهم: كم أكثر؟","And now the most important question: how much more?"),art:l=>IM(COACH)+SV(LB('How much',4,40,'#fff',1.8,9.4)+LB('more?',4,54,LI,2.2,12))},
+ {dur:4.4,cap:L2("تحليل حديث جمع مئة وتسعًا وثمانين دراسة.","A recent analysis pooled one hundred and eighty-nine studies."),art:l=>SV(LB('189',80,46,LI,1.2,26,'middle')+LB('studies pooled',80,62,'#fff',2.4,8.4,'middle'))},
+ {dur:4.4,cap:L2("أفضل نتيجة ظهرت عند عشر دقائق للعضلة في الأسبوع تقريبًا.","The best result appeared at about ten minutes for the muscle per week."),art:l=>SV(HD('Range gained')+LN(20,66,148,66,'#fff',0)+LN(20,66,20,26,'#fff',0)+CUR('M20 64C40 44 60 34 90 32',90,LI,.4,2.4,2.4)+DL2(90,32,90,66,2.6)+LB('10 minutes a week',90,74.5,YE,2.6,6.4,'middle'))},
+ {dur:2.9,cap:L2("بعدها لم تظهر فائدة إضافية.","After that, there was no extra benefit."),art:l=>SV(HD('Range gained')+LN(20,66,148,66,'#fff',0)+LN(20,66,20,26,'#fff',0)+`<path d="M20 64C40 44 60 34 90 32" style="fill:none;stroke:${LI};stroke-width:2.4"/>`+CUR('M90 32L146 32',57,OR,.2,1.2,2.4)+DL2(90,32,90,66,0)+LB('No extra benefit',118,26,OR,.9,6.4,'middle')+LB('10 minutes a week',90,74.5,YE,0,6.4,'middle'))},
+ {dur:4.0,cap:L2("وفي الجلسة الواحدة، السقف كان أربع دقائق.","And in a single session, the ceiling was four minutes."),art:l=>IM(WCH)+SV(LB('One session',4,32,'#fff',.4,7.6)+LB('4 min',4,50,YE,1.9,14)+LB('ceiling',4,62,YE,2.2,7.6))},
+ {dur:1.8,cap:L2("كيف تصل إلى العشر؟","How do you get to ten?"),art:l=>SV(LB('How to reach',80,36,'#fff',.1,9,'middle')+LB('10 minutes?',80,54,LI,.6,14,'middle'))},
+ {dur:5.3,cap:L2("أربع مرات في ثلاثين ثانية، خمسة أيام. المجموع عشر دقائق.","Four times thirty seconds, five days a week. The total is ten minutes."),art:l=>SV(LB('4 × 30 s',80,24,LI,.2,10,'middle')+WK(36,32,[0,1,2,3,4],LI,1.7)+LB('5 days',80,55,'#fff',2,7.4,'middle')+LB('= 10 minutes',80,72,YE,3.6,11,'middle'))},
+ {dur:2.1,cap:L2("كم ثانية نثبت؟","How many seconds do we hold?"),art:l=>IM(HIN)+SV(LB('How many',4,40,'#fff',.1,9)+LB('seconds?',4,53,LI,.6,10.4))},
+ {dur:3.2,cap:L2("ثلاثون ثانية رقم جيد للبالغين.","Thirty seconds is a good number for adults."),art:l=>IM(HIN)+SV(LB('30 s',4,46,LI,.2,18)+LB('Adults',4,59,'#fff',1.8,8))},
+ {dur:5.4,cap:L2("تجربة قديمة قارنت ثلاثين بستين ثانية، ولم تجد فرقًا.","An older trial compared thirty with sixty seconds, and found no difference."),art:l=>SV(HD('Range gained')+LB('30 s',10,42,'#fff',1.2,8)+BAR(38,35,106,10,.7,LI,1.2,1)+LB('60 s',10,60,'#fff',2,8)+BAR(38,53,106,10,.7,YE,2,1)+LB('No difference',100,17,'#fff',3.6,6.6))},
+ {dur:4.0,cap:L2("أما بعد الخامسة والستين، فالصورة مختلفة.","But after the age of sixty-five, the picture is different."),art:l=>IM(SEN)+SV(LB('After 65',4,40,YE,.6,10)+LB('A different picture',4,52,'#fff',2,6.2))},
+ {dur:5.7,cap:L2("تجربة على كبار السن وجدت أن الستين ثانية أعطت تقدمًا أسرع من الثلاثين.","A trial in older adults found that sixty seconds gave faster progress than thirty."),art:l=>SV(HD('Older adults: progress')+LB('30 s',10,42,'#fff',3.8,8)+BAR(38,35,106,10,.45,LI,3.8,1)+LB('60 s',10,60,'#fff',1.6,8)+BAR(38,53,106,10,.85,YE,1.6,1.6)+LB('Faster',146,74,YE,2.8,7,'end'))},
+ {dur:5.3,cap:L2("ولا تنس الراحة بين المرات. عشر إلى ثلاثين ثانية تكفي.","And do not forget to rest between holds. Ten to thirty seconds are enough."),art:l=>IM(BUT)+SV(LB('Rest',4,34,BL,.7,11)+LB('10–30',4,51,'#fff',2.6,13)+LB('seconds',4,62,'#fff',3.2,7.6))},
+ {dur:3.4,cap:L2("متدرب يقول: اضغط أكثر، أتحمل.","A client says: push harder, I can take it."),art:l=>IM(PAIN)+SV(LB('“Harder,',4,34,CO,.9,8.4)+LB('I can take it”',4,45,CO,1.6,6.6))},
+ {dur:2.8,cap:L2("هل الشد الأعنف أسرع؟","Is a more aggressive stretch faster?"),art:l=>IM(PAIN)+SV(LB('Aggressive',4,34,CO,.3,7.2)+LB('= faster?',4,46,'#fff',1.2,8))},
+ {dur:4.6,cap:L2("في التحليل الكبير، شدة الإطالة لم تغير النتيجة.","In the large analysis, stretch intensity did not change the result."),art:l=>SV(HD('Stretch intensity')+LB('Hard',10,42,'#fff',.8,7.6)+BAR(52,35,92,10,.7,CO,.8,1.2)+LB('Mild',10,60,'#fff',1.4,7.6)+BAR(52,53,92,10,.7,LI,1.4,1.2)+LB('Same result',146,17,'#fff',3,6.8,'end'))},
+ {dur:3.5,cap:L2("الشد المريح يعطي نفس المدى تقريبًا.","A comfortable stretch gives almost the same range."),art:l=>IM(HIN)+SV(LB('Comfortable',4,38,LI,.2,8.2)+LB('Almost the',4,52,'#fff',1.4,7.4)+LB('same range',4,62,'#fff',1.8,7.4))},
+ {dur:3.2,cap:L2("والمريح تستمر عليه أشهرًا.","And you can keep a comfortable one going for months."),art:l=>IM(HIN)+SV(LB('Keep going',4,38,'#fff',.6,8.4)+LB('for months',4,51,LI,1.8,9.4))},
+ {dur:2.4,cap:L2("من يكسب أكثر إذن؟","So who gains the most?"),art:l=>IM(COACH)+SV(LB('Who gains',4,40,'#fff',.2,9)+LB('the most?',4,53,LI,.7,10))},
+ {dur:5.4,cap:L2("من بدأ بمدى أقل. وهذا خبر جيد لأكثر متدربيك تيبسًا.","Those who start with less range. That is good news for your stiffest clients."),art:l=>SV(HD('Who gains the most?')+LB('Less range',10,36,LI,.6,7)+BAR(62,29,84,10,.85,LI,.8,1.3)+LB('More range',10,54,'#fff',1.2,7)+BAR(62,47,84,10,.4,'#8fa3c8',1.3,1)+LB('Good news for stiff clients',80,73,YE,3.2,7,'middle'))},
+ {dur:3.4,cap:L2("ثلاثة شروط قبل كل تمرين.","Three conditions before every exercise."),art:l=>SV(HD('Three conditions')+BXS(30,30,9,7,['Warmth','',OR,.2],['Breath','',BL,.7],['Position','',LI,1.2]))},
+ {dur:5.4,cap:L2("الدفء: من خمس إلى عشر دقائق حركة خفيفة، أو أطل بعد الجلسة.","Warmth: five to ten minutes of light movement, or stretch after the session."),art:l=>VD('cr-p1/5bike')+SV(LB('Warmth',4,32,OR,.1,10)+LB('5–10 minutes',4,46,'#fff',1.2,7.6)+LB('or after training',4,58,'#fff',3.6,6.6))},
+ {dur:7.2,cap:L2("التنفس: بطيء ومنتظم. ازفر وأنت تدخل في الوضعية، ولا تحبس نفسك.","Breathing: slow and regular. Breathe out as you go into the position, and do not hold your breath."),art:l=>VD('hf-p2/5mind')+SV(LB('Breath',4,26,BL,.1,10)+LB('Slow, regular',4,39,'#fff',1,7)+LB('Out as you go in',4,51,LI,2.8,6.4)+LB('Do not hold it',4,63,CO,5.4,6.4))},
+ {dur:3.5,cap:L2("والوضعية: حرك المفصل الصحيح.","And position: move the right joint."),art:l=>IM(HIN)+SV(LB('Position',4,36,LI,.3,10)+LB('Move the',4,50,'#fff',1.4,7.4)+LB('right joint',4,60,'#fff',1.9,7.4)+GL(127,42,7,7,LI,1.8))},
+ {dur:6.5,cap:L2("مثال: من يلمس أصابعه بظهر مستدير، يطيل ظهره أكثر من فخذه.","For example, someone who touches their toes with a round back stretches the back more than the hamstrings."),art:l=>IM(TOE)+SV(LB('Round back',4,30,CO,1.6,8.4)+LB('Back: more',4,46,'#fff',3,7)+LB('Hamstrings: less',4,58,'#fff',4.2,6))},
+ {dur:3.4,cap:L2("مل من الورك، وابق الصدر مرفوعًا.","Hinge from the hips, and keep your chest up."),art:l=>IM(HIN)+SV(LB('Hip hinge',4,40,LI,.3,10)+LB('Chest up',4,54,'#fff',1.6,8.4)+GL(127,42,7,7,LI,.4))},
+],
+quiz:[
+{q:L2("ما أهم رقم في جرعة المرونة؟","Which number matters most in a flexibility dose?"),o:[L2("عدد الثواني في المرة الواحدة","Seconds in one hold"),L2("مجموع الدقائق للعضلة في الأسبوع","Total minutes for the muscle in a week"),L2("عدد التمارين المختلفة","The number of different exercises"),L2("لون البساط","The color of the mat")],a:1,w:L2("ولهذا يمكنك تقسيم الدقائق كما يناسب المتدرب.","That is why you can divide the minutes to suit the client.")},
+{q:L2("ما الحد الأدنى الذي تقترحه الكلية الأمريكية للطب الرياضي؟","What minimum does the American College of Sports Medicine suggest?"),o:[L2("مرة في الشهر","Once a month"),L2("ساعة كل يوم","One hour every day"),L2("5 ثوانٍ في السنة","5 seconds a year"),L2("يومان أو أكثر، 60 ثانية لكل تمرين","2 or more days, 60 seconds per exercise")],a:3,w:L2("ويمكن تقسيم الستين: 2 × 30 أو 4 × 15.","You can divide the sixty: 2 × 30 or 4 × 15.")},
+{q:L2("متدرب يعمل 4 × 30 ثانية للعضلة، 5 أيام. كم المجموع؟","A client does 4 × 30 seconds per muscle, 5 days a week. What is the total?"),o:[L2("دقيقتان","2 minutes"),L2("5 دقائق","5 minutes"),L2("10 دقائق","10 minutes"),L2("30 دقيقة","30 minutes")],a:2,w:L2("دقيقتان في اليوم × 5 أيام.","2 minutes a day × 5 days.")},
+{q:L2("متدرب يعمل 25 دقيقة في الأسبوع لعضلة واحدة ويريد زيادة. ماذا تقول؟","A client does 25 minutes a week for one muscle and wants more. What do you say?"),o:[L2("الفائدة تقف تقريبًا عند 10. وزع وقتك على عضلات أخرى","Gains level off near 10. Spend the time on other muscles"),L2("ضاعفها إلى 50","Double it to 50"),L2("توقف تمامًا","Stop completely"),L2("اجعل الشد مؤلمًا","Make the pull painful")],a:0,w:L2("بعد 10 دقائق تقريبًا لم تظهر فائدة إضافية.","After about 10 minutes there was no extra benefit.")},
+{q:L2("كم ثانية تجرب مع سيدة عمرها 72 سنة؟","How many seconds would you try with a 72-year-old woman?"),o:[L2("5 ثوانٍ","5 seconds"),L2("60 ثانية","60 seconds"),L2("10 دقائق متواصلة","10 minutes nonstop"),L2("لا إطالة بعد السبعين","No stretching after 70")],a:1,w:L2("في تجربة على كبار السن، كانت 60 ثانية أسرع من 30.","In a trial of older adults, 60 seconds was faster than 30.")},
+{q:L2("متدرب يقول: «اضغط أكثر، أتحمل». ما ردك؟","A client says: “Push harder, I can take it.” What do you say?"),o:[L2("حسنًا، حتى الألم","Fine, until it hurts"),L2("نجعلها ارتدادية","Let’s bounce"),L2("الشد المريح يعطي نفس المدى تقريبًا","A comfortable pull gives almost the same range"),L2("احبس نفسك وأدفع","Hold your breath and I push")],a:2,w:L2("في التحليل الكبير، شدة الإطالة لم تغير النتيجة.","In the large analysis, stretch intensity did not change the result.")},
+{q:L2("متدربة تلمس أصابع قدميها بظهر مستدير. ماذا تصحح؟","A client touches the toes with a round back. What do you correct?"),o:[L2("أطلب ظهرًا أكثر استدارة","Ask for an even rounder back"),L2("أدفع رقبتها إلى أسفل","Push the neck down"),L2("لا شيء، المهم أن تلمس","Nothing, touching is all that matters"),L2("الميل من الورك والصدر مرفوع","Hinge from the hips with the chest up")],a:3,w:L2("الظهر المستدير يطيل الظهر أكثر من خلف الفخذ.","A round back stretches the back more than the hamstrings.")},
+{q:L2("من يكسب مدى أكثر غالبًا؟","Who usually gains the most range?"),o:[L2("من بدأ بمدى أقل","Those who start with less range"),L2("لاعب الجمباز المحترف","A professional gymnast"),L2("من يحبس نفسه","Those who hold their breath"),L2("من يتألم أكثر","Those who suffer the most")],a:0,w:L2("خبر جيد لأكثر متدربيك تيبسًا.","Good news for your stiffest clients.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("الحد الأدنى للبداية","Minimum to start"),c:0},{t:L2("السقف في الأسبوع","Weekly ceiling"),c:1},{t:L2("السقف في الجلسة","Session ceiling"),c:2},{t:L2("الراحة بين المرات","Rest between holds"),c:3},{t:L2("الدفء قبل الإطالة","Warmth before stretching"),c:4}],right:[L2("يومان، 60 ثانية لكل تمرين","2 days, 60 seconds per exercise"),L2("نحو 10 دقائق للعضلة","About 10 minutes per muscle"),L2("4 دقائق للعضلة","4 minutes per muscle"),L2("10 إلى 30 ثانية","10 to 30 seconds"),L2("5 إلى 10 دقائق حركة خفيفة","5 to 10 minutes of light movement")],order:[2, 4, 1, 0, 3],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("ما أهم رقم في الجرعة؟","What is the key number in the dose?"),b:L2("مجموع الدقائق للعضلة في الأسبوع.","Total minutes per muscle per week.")},{f:L2("أين يقف التحسن؟","Where do gains level off?"),b:L2("قرب 10 دقائق للعضلة في الأسبوع.","Near 10 minutes per muscle per week.")},{f:L2("كيف أقسم 60 ثانية؟","How can I divide 60 seconds?"),b:L2("2 × 30، أو 3 × 20، أو 4 × 15.","2 × 30, 3 × 20 or 4 × 15.")},{f:L2("كم ثانية في المرة للبالغين؟","How many seconds per hold for adults?"),b:L2("30 ثانية رقم جيد، وبعد 65 سنة جرب 60.","30 is a good number; after 65, try 60.")},{f:L2("متى أزفر؟","When do I breathe out?"),b:L2("وأنت تدخل في الوضعية، ثم تنفس ببطء.","As you go into the position, then breathe slowly.")},{f:L2("ما الميل من الورك؟","What is a hip hinge?"),b:L2("أن تميل من مفصل الورك والصدر مرفوع، لا من الظهر.","You lean from the hip joint with the chest up, not from the back.")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>
