@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test, Then Build the Program | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · تدريب المرونة · الدرس 12</span><span class="en">Professional Fitness Trainer · Flexibility Training · Lesson 12</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">قس، ثم ابن البرنامج</span><span class="en">Test, Then Build the Program</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2.5 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2.5 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">قس، ثم ابن البرنامج</span><span class="en">Test, Then Build the Program</span></h2>
+    <p class="sn-lead"><span class="ar">قبل أن تختار أي تمرين، قس. في هذا الدرس تتعلم 3 اختبارات سريعة، ثم تبني برنامج 8 أسابيع لسلمى، وخطة بلا وقت إضافي لكريم.</span><span class="en">Before you choose any exercise, measure. In this lesson you learn 3 quick tests, then build an 8-week program for Salma and a plan with no extra time for Karim.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">ثلاثة اختبارات سريعة</span><span class="en">Three quick tests</span></h3></div>
+<figure class="sn-fig"><img src="media/rt-p15/2ankle.jpg" alt="" loading="lazy"><span class="pin g" style="left:54%;top:60%">1</span><span class="pin y" style="left:56%;top:87%">2</span><figcaption><span class="ar">اختبار الركبة نحو الحائط. 1 الركبة تتجه إلى الحائط. 2 الكعب على الأرض، والمسافة من الإصبع الكبير إلى الحائط.</span><span class="en">The knee-to-wall test. 1 The knee moves toward the wall. 2 Heel on the floor, and the distance from the big toe to the wall.</span></figcaption></figure>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">الاختبار</span><span class="en">Test</span></th><th><span class="ar">الطريقة</span><span class="en">Method</span></th><th><span class="ar">ماذا تسجل؟</span><span class="en">What you record</span></th></tr></thead><tbody><tr><th><span class="ar">الركبة نحو الحائط (Knee-to-Wall)</span><span class="en">Knee-to-wall</span></th><td><span class="ar">الركبة تلمس الحائط، والكعب على الأرض</span><span class="en">Knee touches the wall, heel on the floor</span></td><td><span class="ar">سنتيمترات من الحائط إلى الإصبع الكبير</span><span class="en">Centimeters from the wall to the big toe</span></td></tr><tr><th><span class="ar">رفع الساق المفرودة (Straight Leg Raise)</span><span class="en">Straight leg raise</span></th><td><span class="ar">مستلقيًا، والساق الأخرى على الأرض</span><span class="en">Lying down, with the other leg on the floor</span></td><td><span class="ar">صورة من الجانب</span><span class="en">A photo from the side</span></td></tr><tr><th><span class="ar">رفع الذراعين (Arm Raise)</span><span class="en">Arm raise</span></th><td><span class="ar">الظهر للحائط، والذراعان لأعلى</span><span class="en">Back to the wall, arms up</span></td><td><span class="ar">المسافة بين الإبهام والحائط</span><span class="en">Distance from the thumb to the wall</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar">في اختبار الحائط، تغير أقل من نحو 2 سم قد يكون خطأ قياس (Measurement Error) فقط (Powden 2015). لذلك كرر الاختبار بنفس الطريقة، وفي نفس الوقت من اليوم.</span><span class="en">In the wall test, a change of less than about 2 cm may be measurement error only (Powden 2015). So repeat the test in the same way and at the same time of day.</span></p>
+<div class="sn-cards"><div class="sn-card" style="--c:#4da3ff"><b><span class="ar">اختبار الجلوس والمد</span><span class="en">Sit-and-reach test</span></b><small><span class="ar">يقيس أوتار الركبة بدرجة متوسطة، وأسفل الظهر بدرجة ضعيفة (Mayorga-Vega 2014).</span><span class="en">It measures the hamstrings moderately and the lower back poorly (Mayorga-Vega 2014).</span></small></div><div class="sn-card" style="--c:#ff7a59"><b><span class="ar">حدود الاختبار</span><span class="en">The limits of a test</span></b><small><span class="ar">هذه الاختبارات لا تتنبأ بالإصابة. هي نقطة بداية للمقارنة.</span><span class="en">These tests do not predict injury. They are a starting point for comparison.</span></small></div></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">سلمى: عضلتان فقط</span><span class="en">Salma: only two muscles</span></h3></div>
+<figure class="sn-fig"><img src="media/fx-p12/1salma.jpg" alt="" loading="lazy"><span class="pin o" style="left:68%;top:90%">1</span><figcaption><span class="ar">قبل البرنامج: 1 الكعب يرتفع عن الأرض في أسفل القرفصاء.</span><span class="en">Before the program: 1 the heel lifts off the floor at the bottom of the squat.</span></figcaption></figure>
+<p style="margin:14px 0"><span class="ar">كاحلان محدودان وأوتار ركبة مشدودة، بينما الصدر والكتف جيدان. نختار الأولوية (Priority): ربلة الساق وخلف الفخذ. جرعة كاملة لعضلتين أفضل من جرعة ضائعة على 10.</span><span class="en">Limited ankles and tight hamstrings, while the chest and shoulders are good. We choose a priority: the calf and the hamstrings. A full dose for two muscles is better than a dose lost across 10.</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">الأسابيع</span><span class="en">Weeks</span></th><th><span class="ar">الجرعة لكل ساق</span><span class="en">Dose for each leg</span></th><th><span class="ar">المجموع للعضلة</span><span class="en">Total for the muscle</span></th></tr></thead><tbody><tr><th><span class="ar">1 و2</span><span class="en">1 and 2</span></th><td><span class="ar">3 أيام، 2 × 30 ثانية</span><span class="en">3 days, 2 × 30 seconds</span></td><td><span class="ar">3 دقائق</span><span class="en">3 minutes</span></td></tr><tr><th><span class="ar">3 و4</span><span class="en">3 and 4</span></th><td><span class="ar">4 أيام، 3 × 30 ثانية</span><span class="en">4 days, 3 × 30 seconds</span></td><td><span class="ar">6 دقائق</span><span class="en">6 minutes</span></td></tr><tr><th><span class="ar">5 إلى 8</span><span class="en">5 to 8</span></th><td><span class="ar">5 أيام، 4 × 30 ثانية</span><span class="en">5 days, 4 × 30 seconds</span></td><td><span class="ar">10 دقائق</span><span class="en">10 minutes</span></td></tr><tr><th><span class="ar">بعد 8</span><span class="en">After 8</span></th><td><span class="ar">نقلل ونقيس</span><span class="en">Reduce and measure</span></td><td><span class="ar">حسب القياس</span><span class="en">Depends on the test</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar">هذا مثال عملي. تحليل حديث وجد أن المكسب يقل بعد نحو 10 دقائق للعضلة في الأسبوع (Ingram 2025). ولا يوجد رقم مؤكد لمرحلة الحفاظ (Maintenance Phase)، لذلك نقيس.</span><span class="en">This is a practical example. A recent analysis found that gains level off after about 10 minutes a week for the muscle (Ingram 2025). There is no confirmed number for the maintenance phase, so we measure.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">كريم: القوة كإطالة</span><span class="en">Karim: strength as stretching</span></h3></div>
+<p style="margin:14px 0"><span class="ar">تمارين القوة بمدى كامل تزيد المرونة، وفي المقارنة المباشرة لم يظهر فرق واضح بينها وبين الإطالة (Alizadeh 2023). والتركيز على النزول البطيء (Slow Eccentric) قد يفيد (Warneke 2025).</span><span class="en">Full-range strength exercises increase flexibility, and direct comparisons showed no clear difference from stretching (Alizadeh 2023). Focusing on a slow eccentric may help (Warneke 2025).</span></p>
+<ul class="sn-list"><li><span class="d g">1</span><div><b><span class="ar">الرفعة الرومانية (Romanian Deadlift)</span><span class="en">Romanian deadlift</span></b><small><span class="ar">لخلف الفخذ. ظهر طويل، وميل من الورك</span><span class="en">For the hamstrings. Long back, hinge from the hips</span></small></div></li><li><span class="d y">2</span><div><b><span class="ar">الاندفاع الخلفي (Reverse Lunge)</span><span class="en">Reverse lunge</span></b><small><span class="ar">لمقدمة الورك. حوض ثابت، وجذع مرتفع</span><span class="en">For the front of the hip. Steady pelvis, tall trunk</span></small></div></li><li><span class="d o">3</span><div><b><span class="ar">رفع الكعب من درجة (Calf Raise)</span><span class="en">Calf raise from a step</span></b><small><span class="ar">لربلة الساق. الكعب ينزل تحت الحافة ببطء</span><span class="en">For the calf. The heel lowers slowly below the edge</span></small></div></li></ul>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">ثلاث أفكار تبقى معك</span><span class="en">Three ideas to keep</span></h3></div>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/fx-p12/3shelf2.jpg" alt="" loading="lazy"><span class="pin g" style="left:84%;top:12%">1</span><figcaption><span class="ar">السيدة من أول درس تصل إلى الرف. 1 كانت تحتاج إلى 10 درجات فقط.</span><span class="en">The woman from the first lesson reaches the shelf. 1 She only needed 10 degrees.</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d g">1</span><div><b><span class="ar">قس قبل أن تطيل</span><span class="en">Measure before you stretch</span></b><small><span class="ar">الرقم يختار التمرين</span><span class="en">The number chooses the exercise</span></small></div></li><li><span class="d y">2</span><div><b><span class="ar">فكر في دقائق الأسبوع</span><span class="en">Think about weekly minutes</span></b><small><span class="ar">وليس في ألم اللحظة</span><span class="en">Not the pain of the moment</span></small></div></li><li><span class="d o">3</span><div><b><span class="ar">عد بما هو صحيح</span><span class="en">Promise what is true</span></b><small><span class="ar">الإطالة تزيد المدى، ولا تعالج كل شيء</span><span class="en">Stretching adds range; it does not fix everything</span></small></div></li></ul>
+    </div>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>نصيحة للمدرب:</b> التقط صورة الاختبار من نفس المكان وبنفس الارتفاع كل مرة. ضع علامة صغيرة على الأرض. صورتان من مكانين مختلفين تظهران تقدمًا غير حقيقي.</span><span class="en"><b>Coach tip:</b> take the test photo from the same spot and the same height every time. Put a small mark on the floor. Two photos from different places show progress that is not real.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><rect x="8" y="14" width="184" height="36" rx="10" fill="#e0533a" opacity=".92"/><text class="ar" x="100" y="37" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">نفس المكان</text><text class="en" x="100" y="37" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Same spot</text><text class="fr" x="100" y="37" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Même endroit</text><text class="es" x="100" y="37" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Mismo sitio</text><text class="de" x="100" y="37" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Gleicher Punkt</text><rect x="8" y="64" width="184" height="36" rx="10" fill="#2f6fe4" opacity=".92"/><text class="ar" x="100" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">نفس الارتفاع</text><text class="en" x="100" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Same height</text><text class="fr" x="100" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Même hauteur</text><text class="es" x="100" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Misma altura</text><text class="de" x="100" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Gleiche Höhe</text><rect x="8" y="114" width="184" height="36" rx="10" fill="#1f9d5b" opacity=".92"/><text class="ar" x="100" y="137" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">نفس الوقت</text><text class="en" x="100" y="137" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Same time</text><text class="fr" x="100" y="137" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Même heure</text><text class="es" x="100" y="137" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Misma hora</text><text class="de" x="100" y="137" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Gleiche Zeit</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>قس أولًا، وقارن الجانبين، وسجل الأرقام.</li><li>تغير أقل من 2 سم في اختبار الحائط قد يكون خطأ قياس.</li><li>عضلتان بجرعة كاملة أفضل من 10 بجرعة ضائعة.</li><li>لمن وقته ضيق: قوة بمدى كامل ونزول بطيء.</li></ul>
+      <ul class="en"><li>Measure first, compare both sides, and write down the numbers.</li><li>A change under 2 cm in the wall test may be measurement error.</li><li>Two muscles with a full dose beat 10 with a lost dose.</li><li>For clients with little time: full-range strength with a slow descent.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">طبق اختبار الركبة نحو الحائط على 3 أشخاص أصحاء، وسجل الساقين. اختر أحدهم، واكتب له أسبوعين من البرنامج في 4 أسطر فقط، ثم قس مرة ثانية. توقف إذا ظهر ألم حاد أو انحشار في مقدمة الكاحل. من عنده إصابة أو عملية في الكاحل أو الركبة يستشير المختص أولًا.</span><span class="en">Use the knee-to-wall test with 3 healthy people and record both legs. Choose one of them, write two weeks of the program in only 4 lines, then measure again. Stop with any sharp pain or pinching at the front of the ankle. Anyone with an ankle or knee injury or surgery should ask a specialist first.</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Powden CJ, et al. Reliability and minimal detectable change of the weight-bearing lunge test: A systematic review. Man Ther. 2015;20(4):524-32. <a href="https://doi.org/10.1016/j.math.2015.01.004">doi.org/10.1016/j.math.2015.01.004</a></li>
+      <li>Mayorga-Vega D, et al. Criterion-Related Validity of Sit-and-Reach Tests for Estimating Hamstring and Lumbar Extensibility: a Meta-Analysis. J Sports Sci Med. 2014;13(1):1-14. <a href="https://pubmed.ncbi.nlm.nih.gov/24570599/">pubmed.ncbi.nlm.nih.gov/24570599/</a></li>
+      <li>Ingram LA, et al. Optimising the Dose of Static Stretching to Improve Flexibility: A Systematic Review, Meta-analysis and Multivariate Meta-regression. Sports Med. 2025;55(3):597-617. <a href="https://doi.org/10.1007/s40279-024-02143-9">doi.org/10.1007/s40279-024-02143-9</a></li>
+      <li>Alizadeh S, et al. Resistance Training Induces Improvements in Range of Motion: A Systematic Review and Meta-Analysis. Sports Med. 2023;53(3):707-722. <a href="https://doi.org/10.1007/s40279-022-01804-x">doi.org/10.1007/s40279-022-01804-x</a></li>
+      <li>Warneke K, et al. Practical recommendations on stretching exercise: A Delphi consensus statement of international research experts. J Sport Health Sci. 2025;14:101067. <a href="https://doi.org/10.1016/j.jshs.2025.101067">doi.org/10.1016/j.jshs.2025.101067</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="fx-p11.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="../index.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ كل دروس الكورس</span><span class="en">← All course lessons</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-fx-p12.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c}${c==='#0a1a7a'?'':';paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px'}">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-Math.min(shift,h*16/9-w)}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+/* row of boxes: [big, small, colour, delay] */
+const BXS=(y,h,s1,s2,...r)=>{const n=r.length,w=(146-(n-1)*4)/n;return r.map(([a,b,c,d],i)=>BOX(7+i*(w+4),y,w,h,c,d,TX(a,7+i*(w+4)+w/2,y+h*(b?.46:.6),s1,c,'middle',800)+(b?TX(b,7+i*(w+4)+w/2,y+h*.8,s2,'#fff','middle',700):''))).join('')};
+/* numbered list at the left: [text, colour, delay] */
+const NL=(y,g,s,...r)=>r.map(([t,c,d],i)=>RING(9,y+i*g,c,d,s*.78)+LB(i+1,9,y+i*g+s*.36,c,d,s,'middle')+LB(t,17,y+i*g+s*.38,'#fff',d,s)).join('');
+/* small whole picture with a frame and a label under it */
+const TI=(file,x,y,t,c,d,w=46)=>{const h=w*9/16;return F(d,`<image href="${MD}${file}.jpg" x="${x}" y="${y}" width="${w}" height="${h}"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="1.5" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+6.6,5.6,c,'middle',800))};
+/* small person icon */
+const PP=(x,y,c,d,s=1)=>F(d,`<circle cx="${x}" cy="${y}" r="${2.6*s}" style="fill:${c}"/><path d="M${x-3.6*s} ${y+13*s}v${-6*s}a${3.6*s} ${3.6*s} 0 0 1 ${7.2*s} 0v${6*s}z" style="fill:${c}"/>`);
+/* round dial with a needle: a = needle angle from straight up */
+const DL=(x,y,t,c,d,a=-40,r=15)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:1"/><path d="M${x} ${y}L${(x+r*.7*Math.sin(a*Math.PI/180)).toFixed(1)} ${(y-r*.7*Math.cos(a*Math.PI/180)).toFixed(1)}" style="fill:none;stroke:${c};stroke-width:2.2;stroke-linecap:round"/><circle cx="${x}" cy="${y}" r="1.8" style="fill:#fff"/>`+TX(t,x,y+r+9,6.4,'#fff','middle',800));
+/* range on a scale: x positions, text above and under */
+const RG=(x1,x2,y,h,c,d,a,b='')=>F(d,`<rect x="${x1}" y="${y}" width="${x2-x1}" height="${h}" rx="2" style="fill:${c}"/>`+TX(a,(x1+x2)/2,y-3,6,c,'middle',800)+(b?TX(b,(x1+x2)/2,y+h+7.5,5.6,'#fff','middle',700):''));
+/* still picture without camera move, so that drawn lines stay on the body */
+const SI=f=>`<image href="${MD}${f}.jpg" x="0" y="0" width="160" height="90"/>`;
+const DL2=(a,b,c,e,d,k='#fff')=>F(d,`<path d="M${a} ${b}L${c} ${e}" style="fill:none;stroke:${k};stroke-width:.9;stroke-dasharray:3 2"/>`);
+/* week row: 7 squares, filled ones in colour */
+const WK=(x,y,on,c,d,w=11)=>Array.from({length:7},(_,i)=>F((d+i*.08).toFixed(2),`<rect x="${x+i*(w+2)}" y="${y}" width="${w}" height="${w}" rx="1.8" style="fill:${on.includes(i)?c:'rgba(255,255,255,.12)'}"/>`)).join('');
+const KTW='rt-p15/2ankle',SLR='rt-p15/5strap',ARM='fx-p12/4wall',S1='fx-p12/1salma',S2='fx-p12/2salma2',SH1='fx-p1/1shelf',SH2='fx-p12/3shelf2',RDL='rt-p10/2rdl',LUN='rt-p9/4lunge',CAL='rt-p10/9calf',FB='hf-p7/11bball',TIM='ta-p5/3watch',CO1='fx-p1/3coach';
+const WEEK=(t,on,sets,tot,c)=>HD(t)+WK(12,30,on,c,.6)+LB(sets,12,59,'#fff',2,8.4)+LB(tot,12,71,c,3,8);
+window.LESSON={
+id:'fx-p12',
+scenes:[
+ {dur:3.6,cap:L2("قبل أن تختار التمارين، قس.","Before you choose the exercises, measure."),art:l=>IM(CO1)+SV(LB('Measure',4,32,LI,1.4,10))},
+ {dur:7.4,cap:L2("الأول: ركبتك تلمس الحائط، والكعب على الأرض. قس المسافة من الحائط إلى الإصبع الكبير.","First: your knee touches the wall, with the heel on the floor. Measure from the wall to the big toe."),art:l=>IM(KTW)+SV(LB('1',4,28,LI,.1,15)+LB('Knee to wall',4,41,LI,.5,8)+LB('Heel down',4,53,'#fff',2.4,7.4)+LB('Wall to toe',4,64,YE,4.4,7.4))},
+ {dur:6.0,cap:L2("الثاني: مستلقيًا، ارفع ساقًا مفرودة. صورها من الجانب.","Second: lying down, raise a straight leg. Take a photo from the side."),art:l=>IM(SLR)+SV(LB('2',4,24,LI,.1,15)+LB('Raise a straight leg',4,37,LI,1.4,6.8)+LB('Side photo',4,48,'#fff',3.4,7.4))},
+ {dur:4.3,cap:L2("الثالث: ظهرك للحائط، وارفع ذراعيك.","Third: with your back to the wall, raise your arms."),art:l=>IM(ARM)+SV(LB('3',4,30,LI,.1,15)+LB('Back to the wall',4,43,'#fff',1,7.4)+LB('Raise your arms',4,54,LI,2.2,7.4))},
+ {dur:3.4,cap:L2("قارن الجانبين، وسجل الأرقام.","Compare both sides, and write down the numbers."),art:l=>SV(HD('Knee to wall')+BXS(28,36,14,6.4,['8 cm','Left',LI,.4],['10 cm','Right',YE,1.1]))},
+ {dur:5.4,cap:L2("في اختبار الحائط، تغير أقل من سنتيمترين قد يكون خطأ قياس.","In the wall test, a change of less than two centimeters may be a measurement error."),art:l=>SV(HD('Knee to wall')+LB('Under 2 cm',80,46,CO,1.6,16,'middle')+LB('may be measurement error',80,61,'#fff',3.4,7.6,'middle'))},
+ {dur:3.2,cap:L2("فلا تحتفل بنصف سنتيمتر.","So do not celebrate half a centimeter."),art:l=>SV(NO(40,42,1.2,1.8)+LB('0.5 cm',90,48,'#fff',.8,18,'middle')+LB('Not a real change yet',80,66,YE,1.6,7.6,'middle'))},
+ {dur:3.5,cap:L2("سلمى عمرها أربعة وثلاثون، وتعمل على مكتب.","Salma is thirty-four, and works at a desk."),art:l=>IM(S1)+SV(LB('Salma, 34',4,50,LI,.1,9)+LB('Desk job',4,62,'#fff',1.7,8))},
+ {dur:3.4,cap:L2("تريد أن تنزل في القرفصاء دون أن يرتفع كعبها.","She wants to squat down without her heels lifting."),art:l=>IM(S1)+SV(LB('Goal:',4,46,'#fff',.2,8)+LB('heels down',4,58,LI,1.6,9.4))},
+ {dur:4.3,cap:L2("الاختبار: كاحلان محدودان، وأوتار ركبة مشدودة.","The tests: limited ankles, and tight hamstrings."),art:l=>SV(HD('Limited')+PIC('pga',KTW,14,30,'Ankles',CO,.7,60,42,22)+PIC('pgb',SLR,86,30,'Hamstrings',CO,2,60,42,22))},
+ {dur:2.3,cap:L2("الصدر والكتف جيدان.","Her chest and shoulders are good."),art:l=>IM(ARM)+SV(TK(42,8,[1,'Chest',.2],[1,'Shoulders',.8]))},
+ {dur:2.5,cap:L2("هل نعطيها عشرة تمارين؟","Do we give her ten exercises?"),art:l=>SV(LB('10',80,50,CO,.6,32,'middle')+LB('exercises?',80,65,'#fff',.9,9,'middle'))},
+ {dur:4.8,cap:L2("لا. نختار عضلتين: ربلة الساق، وخلف الفخذ.","No. We choose two muscles: the calf, and the hamstrings."),art:l=>SV(HD('Two muscles')+PIC('pgc','fx-p9/11calfs',14,30,'Calf',LI,1.8,60,42,22)+PIC('pgd','fx-p3/3ham',86,16,'Hamstrings',YE,2.6,60,42,22))},
+ {dur:4.8,cap:L2("الجرعة الكاملة لعضلتين، أفضل من جرعة ضائعة على عشر.","A full dose for two muscles is better than a dose lost across ten."),art:l=>SV([0,1].map(i=>BOX(14+i*22,22,16,40,LI,.3+i*.3,'')).join('')+LB('Two: full',33,73,LI,.8,7,'middle')+Array.from({length:10},(_,i)=>BOX(80+i*7,54,5,8,CO,2.4+i*.08,'')).join('')+LB('Ten: too little',114,73,CO,2.8,7,'middle'))},
+ {dur:4.8,cap:L2("أول أسبوعين: ثلاثة أيام، مرتان في ثلاثين ثانية.","The first two weeks: three days, two times thirty seconds."),art:l=>SV(WEEK('Weeks 1 and 2',[0,2,4],'2 × 30 s','3 minutes a week',LI))},
+ {dur:3.8,cap:L2("الأسبوعان التاليان: أربعة أيام، ثلاث مرات.","The next two weeks: four days, three times."),art:l=>SV(WEEK('Weeks 3 and 4',[0,2,4,6],'3 × 30 s','6 minutes a week',YE))},
+ {dur:4.6,cap:L2("ومن الخامس إلى الثامن: خمسة أيام، أربع مرات.","And from week five to week eight: five days, four times."),art:l=>SV(WEEK('Weeks 5 to 8',[0,1,3,4,6],'4 × 30 s','10 minutes a week',GR))},
+ {dur:3.3,cap:L2("هذه عشر دقائق للعضلة في الأسبوع.","That is ten minutes for the muscle per week."),art:l=>SV(HD('Minutes for each muscle')+[[3,'Weeks 1–2',LI],[6,'Weeks 3–4',YE],[10,'Weeks 5–8',GR]].map(([v,t,c],i)=>{const h=v*3.7,x=22+i*43;return BOX(x,62-h,30,h,c,.2+i*.3,'')+LB(v+'',x+15,59,'#fff',.4+i*.3,9,'middle')+LB(t,x+15,71,c,.4+i*.3,5.6,'middle')}).join(''))},
+ {dur:4.3,cap:L2("ومع الإطالة، قرفصاء بمدى كامل، مرتين في الأسبوع.","And with the stretching, full-range squats, twice a week."),art:l=>IM(S2)+SV(LB('Full-range',4,46,'#fff',1.2,7.6)+LB('squats',4,57,LI,1.8,9)+LB('2 × week',4,69,YE,3,8))},
+ {dur:5.0,cap:L2("نقيس كل أسبوعين بنفس الطريقة، وفي نفس الوقت.","We measure every two weeks, in the same way, and at the same time of day."),art:l=>IM(TIM)+SV(LB('Every 2 weeks',4,36,LI,.6,8)+TK(49,7.4,[1,'Same way',2.2],[1,'Same time',3.4]))},
+ {dur:5.3,cap:L2("بعد الثامن نقلل الأيام، ونراقب: هل بقي المدى؟","After week eight, we reduce the days, and watch: did the range stay?"),art:l=>SV(HD('After week 8')+WK(12,30,[1,4],LI,.8)+LB('Fewer days',12,58,'#fff',1.4,8.4)+LB('Did the range stay?',12,70,YE,3.4,8))},
+ {dur:3.5,cap:L2("كريم لاعب كرة، ووقته ضيق.","Karim plays football, and he has little time."),art:l=>IM(LUN)+SV(LB('Karim, football',4,42,LI,.1,7.6)+LB('Little time',4,54,'#fff',1.6,8.4))},
+ {dur:3.0,cap:L2("لا يريد جلسة إطالة منفصلة.","He does not want a separate stretching session."),art:l=>IM(TIM)+SV(LB('No separate',4,40,'#fff',.4,7.8)+LB('stretch session',4,52,CO,1.4,7.4))},
+ {dur:4.5,cap:L2("نستخدم تمارين قوة تصل إلى مدى طويل.","So we use strength exercises that reach a long range."),art:l=>IM(LUN)+SV(LB('Strength',4,42,LI,.8,9.6)+LB('Long range',4,55,'#fff',2,8.6))},
+ {dur:3.2,cap:L2("رفعة رومانية لخلف الفخذ.","The Romanian deadlift, for the hamstrings."),art:l=>VD(RDL)+SV(LB('Romanian',4,38,LI,.2,8.4)+LB('deadlift',4,49,LI,.6,8.4)+CH('Hamstrings',4,62,YE,1.4,7))},
+ {dur:3.1,cap:L2("واندفاع خلفي لمقدمة الورك.","The reverse lunge, for the front of the hip."),art:l=>IM(LUN)+SV(LB('Reverse lunge',4,42,LI,.2,7.8)+CH('Front of the hip',4,56,YE,1.2,6.6))},
+ {dur:4.0,cap:L2("ورفع كعب من حافة درجة لربلة الساق.","And the calf raise from the edge of a step, for the calf."),art:l=>IM(CAL)+SV(LB('Calf raise',4,38,LI,.3,8)+LB('Step edge',4,49,'#fff',1.3,7)+CH('Calf',4,62,YE,2.2,7))},
+ {dur:5.0,cap:L2("النزول بطيء، والمدى كامل، والوزن مناسب.","Lower slowly, use the full range, and choose a suitable weight."),art:l=>VD(RDL)+SV(TK(34,7.6,[1,'Lower slowly',.2],[1,'Full range',1.6],[1,'Suitable weight',3]))},
+ {dur:3.8,cap:L2("قوة ومرونة، في نفس الدقائق.","Strength and flexibility, in the same minutes."),art:l=>SV(BXS(24,30,10,5.6,['Strength','Same exercise',LI,.1],['Flexibility','Same exercise',YE,.8])+LB('Same minutes',80,69,'#fff',1.7,8.4,'middle'))},
+ {dur:4.4,cap:L2("نهاية الموديول. ثلاث أفكار تبقى معك.","This is the end of the module. Three ideas stay with you."),art:l=>SV(LB('3',80,52,LI,1.8,34,'middle')+LB('ideas',80,67,'#fff',2.2,9,'middle'))},
+ {dur:2.5,cap:L2("قس قبل أن تطيل.","Measure before you stretch."),art:l=>IM(KTW)+SV(LB('1',4,34,LI,.1,16)+LB('Measure',4,48,'#fff',.2,8.4)+LB('before you stretch',4,58,'#fff',.8,6.6))},
+ {dur:4.2,cap:L2("فكر في دقائق الأسبوع، وليس في ألم اللحظة.","Think about the minutes of the week, not the pain of the moment."),art:l=>IM(TIM)+SV(LB('2',4,34,YE,.1,16)+TK(48,6.8,[1,'Weekly minutes',.6],[0,'Pain now',2.2]))},
+ {dur:4.3,cap:L2("ولا تعد المتدرب بما لا تستطيع الإطالة أن تفعله.","And do not promise your client what stretching cannot do."),art:l=>IM('pp-p3/photo')+SV(LB('3',4,34,OR,.1,16)+LB('Honest',4,48,'#fff',.8,8.4)+LB('promises',4,59,'#fff',1.2,8.4))},
+ {dur:2.6,cap:L2("تذكر السيدة والرف العالي؟","Remember the woman and the high shelf?"),art:l=>IM(SH1)+SV(LB('Remember her?',4,46,LI,.2,8.6))},
+ {dur:2.8,cap:L2("لم تكن تحتاج إلى أن تصبح لاعبة جمباز.","She did not need to become a gymnast."),art:l=>IM(SH1)+SV(TK(46,9,[0,'Gymnast',1.2]))},
+ {dur:2.3,cap:L2("كانت تحتاج إلى عشر درجات.","She needed ten degrees."),art:l=>IM(SH2)+SV(LB('10°',4,52,LI,.6,26)+LB('was enough',4,66,'#fff',1.1,8))},
+ {dur:3.7,cap:L2("ابحث عن الدرجات العشر عند متدربك القادم.","Look for those ten degrees in your next client."),art:l=>IM(SH2)+SV(LB('Find the 10°',4,46,LI,.2,9)+LB('in your next client',4,58,'#fff',1.2,7))},
+],
+quiz:[
+{q:L2("ما أول خطوة قبل اختيار تمارين الإطالة؟","What comes first, before you choose stretching exercises?"),o:[L2("شراء أسطوانة","Buying a roller"),L2("إطالة قوية","A strong stretch"),L2("القياس","Measuring"),L2("عشرة تمارين للجميع","Ten exercises for everyone")],a:2,w:L2("الرقم يحدد أين تبدأ.","The number tells you where to start.")},
+{q:L2("اختبار الحائط تغير من 9 إلى 9.5 سم. ماذا تقول؟","The wall test changed from 9 to 9.5 cm. What do you say?"),o:[L2("قد يكون خطأ قياس، ونكمل","It may be measurement error, and we continue"),L2("تقدم مؤكد","Certain progress"),L2("نوقف البرنامج","We stop the program"),L2("الكاحل مصاب","The ankle is injured")],a:0,w:L2("أقل من 2 سم قد لا يكون تغيرًا حقيقيًا.","Less than 2 cm may not be a real change.")},
+{q:L2("سلمى عندها كاحلان محدودان وأوتار ركبة مشدودة. ماذا تختار؟","Salma has limited ankles and tight hamstrings. What do you choose?"),o:[L2("الصدر والكتف","The chest and shoulders"),L2("كل عضلات الجسم","Every muscle in the body"),L2("الرقبة فقط","Only the neck"),L2("ربلة الساق وخلف الفخذ","The calf and the hamstrings")],a:3,w:L2("عضلتان بجرعة كاملة.","Two muscles with a full dose.")},
+{q:L2("5 أيام، 4 مرات، 30 ثانية. كم دقيقة في الأسبوع؟","5 days, 4 times, 30 seconds. How many minutes a week?"),o:[L2("5","5"),L2("10","10"),L2("20","20"),L2("60","60")],a:1,w:L2("5 × 4 × 30 = 600 ثانية، أي 10 دقائق.","5 × 4 × 30 = 600 seconds, which is 10 minutes.")},
+{q:L2("متى وكيف نعيد القياس؟","When and how do we measure again?"),o:[L2("كل يوم بطريقة مختلفة","Every day in a different way"),L2("مرة في السنة","Once a year"),L2("كل أسبوعين، بنفس الطريقة ونفس الوقت","Every two weeks, same way and same time"),L2("عندما يطلب المتدرب فقط","Only when the client asks")],a:2,w:L2("حتى يكون الفرق حقيقيًا، وليس من طريقة القياس.","So the difference is real and not from the method.")},
+{q:L2("كريم وقته ضيق. ما الخطة المناسبة؟","Karim has little time. What plan fits?"),o:[L2("ساعة إطالة كل يوم","One hour of stretching every day"),L2("لا شيء","Nothing"),L2("إطالة سريعة بارتداد قوي","Fast stretching with a hard bounce"),L2("تمارين قوة بمدى كامل","Full-range strength exercises")],a:3,w:L2("قوة ومرونة في نفس الدقائق.","Strength and flexibility in the same minutes.")},
+{q:L2("ما تمرين القوة الذي يصل بخلف الفخذ إلى مدى طويل؟","Which strength exercise takes the hamstrings to a long range?"),o:[L2("الرفعة الرومانية","The Romanian deadlift"),L2("رفع الكعب","The calf raise"),L2("دوائر الذراعين","Arm circles"),L2("تمرين البلانك","The plank")],a:0,w:L2("ورفع الكعب من درجة لربلة الساق.","The calf raise from a step is for the calf.")},
+{q:L2("متدرب يقول: «الإطالة ستعالج ظهري وتمنع كل إصابة». ما ردك؟","A client says: “Stretching will fix my back and prevent every injury.” What is your reply?"),o:[L2("نعم، بالتأكيد","Yes, certainly"),L2("تزيد المدى، ولا أعدك بأكثر من ذلك","It adds range, and I do not promise more than that"),L2("فقط لو كان مؤلمًا","Only if it hurts"),L2("فقط في الصباح","Only in the morning")],a:1,w:L2("ومع ألم الظهر المستمر، أحله إلى مختص.","With ongoing back pain, refer to a specialist.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("اختبار الركبة نحو الحائط (Knee-to-Wall Test)","Knee-to-wall test"),c:0},{t:L2("رفع الساق المفرودة (Straight Leg Raise)","Straight leg raise"),c:1},{t:L2("خطأ القياس (Measurement Error)","Measurement error"),c:2},{t:L2("النزول البطيء (Slow Eccentric)","Slow eccentric"),c:3},{t:L2("مرحلة الحفاظ (Maintenance Phase)","Maintenance phase"),c:4}],right:[L2("مدى الكاحل بالسنتيمتر","Ankle range in centimeters"),L2("مدى خلف الفخذ في صورة جانبية","Hamstring range in a side photo"),L2("فرق صغير ليس تقدمًا حقيقيًا","A small difference that is not real progress"),L2("خفض الوزن بتحكم","Lowering the weight with control"),L2("نقلل الأيام ونراقب المدى","Fewer days while we watch the range")],order:[2, 4, 1, 0, 3],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("ما أول ثلاثة اختبارات في هذا الدرس؟","What are the three tests in this lesson?"),b:L2("الركبة نحو الحائط، ورفع الساق المفرودة، ورفع الذراعين.","Knee-to-wall, straight leg raise, and arm raise.")},{f:L2("متى يكون التغير في اختبار الحائط حقيقيًا غالبًا؟","When is a change in the wall test likely real?"),b:L2("عندما يصل إلى نحو 2 سم أو أكثر.","When it reaches about 2 cm or more.")},{f:L2("كم عضلة نختار في البداية؟","How many muscles do we choose at first?"),b:L2("عضلتين، حسب الاختبار.","Two, based on the test.")},{f:L2("ما جرعة سلمى في أول أسبوعين؟","What is Salma’s dose in the first two weeks?"),b:L2("3 أيام، 2 × 30 ثانية لكل ساق.","3 days, 2 × 30 seconds for each leg.")},{f:L2("ماذا نفعل بعد الأسبوع الثامن؟","What do we do after week eight?"),b:L2("نقلل الأيام، ونقيس: هل بقي المدى؟","We reduce the days and measure: did the range stay?")},{f:L2("ما الفكرة الأخيرة في الموديول؟","What is the last idea of the module?"),b:L2("لا تعد المتدرب بما لا تستطيع الإطالة أن تفعله.","Do not promise your client what stretching cannot do.")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>
