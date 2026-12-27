@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Often and How Long? | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · التدريب القلبي التنفسي · الدرس 3</span><span class="en">Professional Fitness Trainer · Cardiorespiratory Training · Lesson 3</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">كم مرة وكم دقيقة؟</span><span class="en">How Often and How Long?</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2.5 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2.5 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">كم مرة وكم دقيقة؟</span><span class="en">How Often and How Long?</span></h2>
+    <p class="sn-lead"><span class="ar">تعرف أن التدريب القلبي مفيد، لكن كم يحتاج المتدرب؟ في هذا الدرس تتعلم الأسئلة الستة لأي وصفة تدريب، والهدف الأسبوعي، وماذا تفعل مع من لا وقت لديه، وكم خطوة تكفي.</span><span class="en">You know cardio is useful, but how much does a client need? In this lesson you learn the six questions of any exercise prescription, the weekly target, what to do with someone who has no time, and how many steps are enough.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">ستة أسئلة لأي وصفة</span><span class="en">Six questions for any prescription</span></h3></div>
+<div class="sn-cards"><div class="sn-card" style="--c:#3ddc84"><b><span class="ar">F: التكرار الأسبوعي</span><span class="en">F: Frequency</span></b><small><span class="ar">كم مرة في الأسبوع؟</span><span class="en">How many times a week?</span></small></div><div class="sn-card" style="--c:#ff7a59"><b><span class="ar">I: الشدة</span><span class="en">I: Intensity</span></b><small><span class="ar">كم الجهد؟</span><span class="en">How hard?</span></small></div><div class="sn-card" style="--c:#4da3ff"><b><span class="ar">T: المدة</span><span class="en">T: Time</span></b><small><span class="ar">كم دقيقة؟</span><span class="en">How many minutes?</span></small></div><div class="sn-card" style="--c:#ffd23f"><b><span class="ar">T: النوع</span><span class="en">T: Type</span></b><small><span class="ar">أي نشاط؟</span><span class="en">Which activity?</span></small></div><div class="sn-card" style="--c:#ff9f1c"><b><span class="ar">V: الحجم</span><span class="en">V: Volume</span></b><small><span class="ar">كم المجموع في الأسبوع؟</span><span class="en">What is the weekly total?</span></small></div><div class="sn-card" style="--c:#a3d91f"><b><span class="ar">P: التدرج</span><span class="en">P: Progression</span></b><small><span class="ar">كيف نزيد مع الوقت؟</span><span class="en">How do we increase it over time?</span></small></div></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">الهدف الأسبوعي</span><span class="en">The weekly target</span></h3></div>
+<p style="margin:14px 0"><span class="ar"><b>150 إلى 300 دقيقة</b> بشدة متوسطة، أو <b>75 إلى 150 دقيقة</b> بشدة عالية، أو خليط من الاثنين. والدقيقة العالية تساوي نحو دقيقتين متوسطتين.</span><span class="en"><b>150 to 300 minutes</b> at moderate intensity, or <b>75 to 150 minutes</b> at vigorous intensity, or a mix of both. One vigorous minute equals about two moderate minutes.</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">الشدة</span><span class="en">Intensity</span></th><th><span class="ar">عدد الأيام</span><span class="en">Days a week</span></th><th><span class="ar">المدة في اليوم</span><span class="en">Time per day</span></th></tr></thead><tbody><tr><th><span class="ar">متوسطة</span><span class="en">Moderate</span></th><td><span class="ar">5 أيام أو أكثر</span><span class="en">5 days or more</span></td><td><span class="ar">30 إلى 60 دقيقة</span><span class="en">30 to 60 minutes</span></td></tr><tr><th><span class="ar">عالية</span><span class="en">Vigorous</span></th><td><span class="ar">3 أيام أو أكثر</span><span class="en">3 days or more</span></td><td><span class="ar">20 إلى 60 دقيقة</span><span class="en">20 to 60 minutes</span></td></tr><tr><th><span class="ar">خليط</span><span class="en">A mix</span></th><td><span class="ar">3 إلى 5 أيام</span><span class="en">3 to 5 days</span></td><td><span class="ar">حسب الخليط</span><span class="en">Depends on the mix</span></td></tr></tbody></table></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">إذا كان الوقت قصيرًا</span><span class="en">When time is short</span></h3></div>
+<p style="margin:14px 0"><span class="ar">حُذفت القاعدة القديمة التي تشترط عشر دقائق متصلة. الآن كل دقيقة تُحسب. و<b>وجبات التمرين الخفيفة</b> (Exercise snacks) هي نوبات قصيرة، خمس دقائق أو أقل، مرتين على الأقل في اليوم. حسنت اللياقة عند أشخاص لا يتدربون، وكانت الزيادة في تجربة السلم متواضعة.</span><span class="en">The old rule of ten continuous minutes was removed. Now every minute counts. <b>Exercise snacks</b> are short bouts of five minutes or less, at least twice a day. They improved fitness in people who did not train, and the gain in the stair trial was modest.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">كم يومًا في الأسبوع؟</span><span class="en">How many days a week?</span></h3></div>
+<ul class="sn-list"><li><span class="d ">1</span><div><b><span class="ar">ثلاثة إلى خمسة أيام تناسب أغلب الناس.</span><span class="en">Three to five days suit most people.</span></b></div></li><li><span class="d ">2</span><div><b><span class="ar">كلما زادت الشدة، قل عدد الأيام.</span><span class="en">The higher the intensity, the fewer the days.</span></b></div></li><li><span class="d ">3</span><div><b><span class="ar">المبتدئ يمكن أن يبدأ بيومين.</span><span class="en">A beginner can start with two days.</span></b></div></li><li><span class="d ">4</span><div><b><span class="ar">نشاط نهاية الأسبوع فقط مفيد أيضًا إذا كان المجموع متساويًا، لكنه لا يناسب بداية المبتدئ.</span><span class="en">Weekend-only activity also helps when the total is equal, but it is not how a beginner should start.</span></b></div></li></ul>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">5</span><h3><span class="ar">والخطوات؟</span><span class="en">What about steps?</span></h3></div>
+<p style="margin:14px 0"><span class="ar">أغلب الفائدة تظهر عند نحو <b>5 إلى 7 آلاف خطوة</b> في اليوم، ثم ترتفع ببطء. ابدأ من عدد المتدرب الحالي وزد ألف خطوة. وتذكر أن <b>100 خطوة في الدقيقة</b> علامة سهلة للمشي المتوسط، وتختلف قليلًا من شخص إلى آخر.</span><span class="en">Most of the benefit appears at about <b>5 to 7 thousand steps</b> a day, then rises slowly. Start from the client’s current number and add one thousand. Remember that <b>100 steps a minute</b> is an easy sign of moderate walking, and it differs a little between people.</span></p>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>مثال للمدرب:</b> مدير مشغول يقول: ليس عندي وقت. احسب معه دقائقه الحالية: 10 دقائق مشي سريع إلى العمل ومثلها في العودة، خمسة أيام، تساوي 100 دقيقة. ينقصه 50 فقط. الآن الهدف يبدو ممكنًا.</span><span class="en"><b>Coach example:</b> a busy manager says: I have no time. Count his current minutes with him: a 10-minute brisk walk to work and the same back, five days, equals 100 minutes. He needs only 50 more. Now the target looks possible.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><rect x="14" y="52" width="172" height="30" rx="8" fill="#dfe5f5"/><rect x="14" y="52" width="115" height="30" rx="8" fill="#1f9d5b"/><text class="ar" x="71" y="72" text-anchor="middle" style="font-size:16px;font-weight:700;fill:#fff">100</text><text class="en" x="71" y="72" text-anchor="middle" style="font-size:16px;font-weight:700;fill:#fff">100</text><text class="fr" x="71" y="72" text-anchor="middle" style="font-size:16px;font-weight:700;fill:#fff">100</text><text class="es" x="71" y="72" text-anchor="middle" style="font-size:16px;font-weight:700;fill:#fff">100</text><text class="de" x="71" y="72" text-anchor="middle" style="font-size:16px;font-weight:700;fill:#fff">100</text><text class="ar" x="157" y="72" text-anchor="middle" style="font-size:15px;font-weight:700;fill:#e0533a">+50</text><text class="en" x="157" y="72" text-anchor="middle" style="font-size:15px;font-weight:700;fill:#e0533a">+50</text><text class="fr" x="157" y="72" text-anchor="middle" style="font-size:15px;font-weight:700;fill:#e0533a">+50</text><text class="es" x="157" y="72" text-anchor="middle" style="font-size:15px;font-weight:700;fill:#e0533a">+50</text><text class="de" x="157" y="72" text-anchor="middle" style="font-size:15px;font-weight:700;fill:#e0533a">+50</text><text class="ar" x="100" y="36" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">دقائقه الآن</text><text class="en" x="100" y="36" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">His minutes now</text><text class="fr" x="100" y="36" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Ses minutes</text><text class="es" x="100" y="36" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Sus minutos</text><text class="de" x="100" y="36" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Seine Minuten</text><text class="ar" x="100" y="112" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">الهدف: 150 دقيقة</text><text class="en" x="100" y="112" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Target: 150 min</text><text class="fr" x="100" y="112" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Objectif : 150 min</text><text class="es" x="100" y="112" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Meta: 150 min</text><text class="de" x="100" y="112" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Ziel: 150 Min.</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>أي وصفة تجيب عن ستة أسئلة: كم مرة، وبأي شدة، وكم دقيقة، وأي نشاط، وكم المجموع، وكيف نزيد.</li><li>الهدف: 150 إلى 300 دقيقة متوسطة، أو 75 إلى 150 دقيقة عالية، أو خليط.</li><li>كل دقيقة تُحسب، حتى النوبات الأقصر من خمس دقائق.</li><li>أغلب فائدة الخطوات عند 5 إلى 7 آلاف في اليوم. ابدأ من الرقم الحالي وزد ألفًا.</li></ul>
+      <ul class="en"><li>Any prescription answers six questions: how often, how hard, how long, which activity, what total, and how to progress.</li><li>Target: 150 to 300 moderate minutes, or 75 to 150 vigorous minutes, or a mix.</li><li>Every minute counts, even bouts shorter than five minutes.</li><li>Most of the benefit of steps comes at 5 to 7 thousand a day. Start from the current number and add one thousand.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">اجمع نشاط شخص تعرفه في أسبوع واحد: دقائق متوسطة ودقائق عالية. احسب المجموع (دقائق عالية × 2 + دقائق متوسطة). كم ينقصه للوصول إلى 150؟ اكتب طريقتين سهلتين لإضافة هذه الدقائق إلى يومه.</span><span class="en">Add up one week of activity for someone you know: moderate minutes and vigorous minutes. Work out the total (vigorous minutes × 2 + moderate minutes). How many are missing to reach 150? Write two easy ways to add these minutes to their day.</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Garber CE, et al. ACSM position stand: Quantity and quality of exercise. Med Sci Sports Exerc. 2011;43(7):1334-59. <a href="https://doi.org/10.1249/MSS.0b013e318213fefb">doi.org/10.1249/MSS.0b013e318213fefb</a></li>
+      <li>Bull FC, et al. World Health Organization 2020 guidelines on physical activity and sedentary behaviour. Br J Sports Med. 2020;54(24):1451-62. <a href="https://doi.org/10.1136/bjsports-2020-102955">doi.org/10.1136/bjsports-2020-102955</a></li>
+      <li>Jakicic JM, et al. Association between Bout Duration of Physical Activity and Health: Systematic Review. Med Sci Sports Exerc. 2019;51(6):1213-1219. <a href="https://doi.org/10.1249/MSS.0000000000001933">doi.org/10.1249/MSS.0000000000001933</a></li>
+      <li>Rodríguez MÁ, et al. Effect of exercise snacks on fitness and cardiometabolic health in physically inactive individuals: systematic review and meta-analysis. Br J Sports Med. 2026;60(2):133-141. <a href="https://doi.org/10.1136/bjsports-2025-110027">doi.org/10.1136/bjsports-2025-110027</a></li>
+      <li>Jenkins EM, et al. Do stair climbing exercise "snacks" improve cardiorespiratory fitness? Appl Physiol Nutr Metab. 2019;44(6):681-684. <a href="https://doi.org/10.1139/apnm-2018-0675">doi.org/10.1139/apnm-2018-0675</a></li>
+      <li>Dos Santos M, et al. Association of the "Weekend Warrior" and Other Leisure-time Physical Activity Patterns With All-Cause and Cause-Specific Mortality: A Nationwide Cohort Study. JAMA Intern Med. 2022;182(8):840-848. <a href="https://doi.org/10.1001/jamainternmed.2022.2488">doi.org/10.1001/jamainternmed.2022.2488</a></li>
+      <li>Ding D, et al. Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis. Lancet Public Health. 2025;10(8):e668-e681. <a href="https://doi.org/10.1016/S2468-2667(25)00164-1">doi.org/10.1016/S2468-2667(25)00164-1</a></li>
+      <li>Paluch AE, et al. Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts. Lancet Public Health. 2022;7(3):e219-e228. <a href="https://doi.org/10.1016/S2468-2667(21)00302-9">doi.org/10.1016/S2468-2667(21)00302-9</a></li>
+      <li>Tudor-Locke C, et al. How fast is fast enough? Walking cadence (steps/min) as a practical estimate of intensity in adults: a narrative review. Br J Sports Med. 2018;52(12):776-788. <a href="https://doi.org/10.1136/bjsports-2017-097628">doi.org/10.1136/bjsports-2017-097628</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="cr-p2.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="cr-p4.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي ←</span><span class="en">Next lesson →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-cr-p3.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c}${c==='#0a1a7a'?'':';paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px'}">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-Math.min(shift,h*16/9-w)}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+/* row of boxes: [big, small, colour, delay] */
+const BXS=(y,h,s1,s2,...r)=>{const n=r.length,w=(146-(n-1)*4)/n;return r.map(([a,b,c,d],i)=>BOX(7+i*(w+4),y,w,h,c,d,TX(a,7+i*(w+4)+w/2,y+h*(b?.46:.6),s1,c,'middle',800)+(b?TX(b,7+i*(w+4)+w/2,y+h*.8,s2,'#fff','middle',700):''))).join('')};
+/* numbered list at the left: [text, colour, delay] */
+const NL=(y,g,s,...r)=>r.map(([t,c,d],i)=>RING(9,y+i*g,c,d,s*.78)+LB(i+1,9,y+i*g+s*.36,c,d,s,'middle')+LB(t,17,y+i*g+s*.38,'#fff',d,s)).join('');
+/* small whole picture with a frame and a label under it */
+const TI=(file,x,y,t,c,d,w=46)=>{const h=w*9/16;return F(d,`<image href="${MD}${file}.jpg" x="${x}" y="${y}" width="${w}" height="${h}"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="1.5" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+6.6,5.6,c,'middle',800))};
+/* small person icon */
+const PP=(x,y,c,d,s=1)=>F(d,`<circle cx="${x}" cy="${y}" r="${2.6*s}" style="fill:${c}"/><path d="M${x-3.6*s} ${y+13*s}v${-6*s}a${3.6*s} ${3.6*s} 0 0 1 ${7.2*s} 0v${6*s}z" style="fill:${c}"/>`);
+/* round dial with a needle: a = needle angle from straight up */
+const DL=(x,y,t,c,d,a=-40,r=15)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:1"/><path d="M${x} ${y}L${(x+r*.7*Math.sin(a*Math.PI/180)).toFixed(1)} ${(y-r*.7*Math.cos(a*Math.PI/180)).toFixed(1)}" style="fill:none;stroke:${c};stroke-width:2.2;stroke-linecap:round"/><circle cx="${x}" cy="${y}" r="1.8" style="fill:#fff"/>`+TX(t,x,y+r+9,6.4,'#fff','middle',800));
+/* range on a scale: x positions, text above and under */
+const RG=(x1,x2,y,h,c,d,a,b='')=>F(d,`<rect x="${x1}" y="${y}" width="${x2-x1}" height="${h}" rx="2" style="fill:${c}"/>`+TX(a,(x1+x2)/2,y-3,6,c,'middle',800)+(b?TX(b,(x1+x2)/2,y+h+7.5,5.6,'#fff','middle',700):''));
+/* week row: 7 squares, filled ones in colour */
+const WK=(x,y,on,c,d,w=11)=>Array.from({length:7},(_,i)=>F((d+i*.08).toFixed(2),`<rect x="${x+i*(w+2)}" y="${y}" width="${w}" height="${w}" rx="1.8" style="fill:${on.includes(i)?c:'rgba(255,255,255,.12)'}"/>`)).join('');
+const Z='cr-p3/',SNACK=Z+'1snack',HIKE=Z+'2hike',WATCH='ep-p7/2watch',CLK='ps-p5/watch',SW='ta-p5/3watch',WALK='cr-p1/3walk',RUN='cr-p1/4run',BIKE='cr-p1/5bike',PEN='rt-p1/2plan',COACH='cr-p1/8coach',STAIR='cr-p1/1stairs',WS='ep-p1/5walk',DESK='hf-p8/6desk',PARK='hf-p8/9walk',TALK='hf-p1/5talk',KNEE='m3-p5/6knee',DOOR='hf-p9/3door';
+/* the six letters; k = number shown, last one lit */
+const COLS=[GR,CO,BL,YE,OR,LI],WRD=['Frequency','Intensity','Time','Type','Volume','Progression'];
+const SIX=(k,d,sub)=>['F','I','T','T','V','P'].map((c,i)=>{const X=7+i*24.6,on=i==k,done=i<k;return (on?F(d,`<rect x="${X}" y="30" width="22.6" height="26" rx="3" style="fill:${COLS[i]}"/>`+TX(c,X+11.3,49,17,'#0a1a7a','middle',800)):`<rect x="${X}" y="30" width="22.6" height="26" rx="3" style="fill:${done?COLS[i]:'#fff'};fill-opacity:${done?.28:.08};stroke:${done?COLS[i]:'rgba(255,255,255,.3)'};stroke-width:.7"/>`+TX(done?c:'',X+11.3,49,17,COLS[i],'middle',800))}).join('')+LB(WRD[k],80,20,COLS[k],d,10,'middle')+LB(sub,80,71,'#fff',d+.2,8,'middle',700);
+const ALLSIX=(d,st)=>['F','I','T','T','V','P'].map((c,i)=>{const X=7+i*24.6;return F((d+i*st).toFixed(2),`<rect x="${X}" y="26" width="22.6" height="26" rx="3" style="fill:${COLS[i]}"/>`+TX(c,X+11.3,45,17,'#0a1a7a','middle',800)+TX(WRD[i],X+11.3,60,3.9,'#fff','middle',700))}).join('');
+/* minute blocks: n blocks of 10 minutes */
+const MB=(x,y,n,c,d,w=9,op=1)=>Array.from({length:n},(_,i)=>F((d+i*.06).toFixed(2),`<rect x="${x+i*(w+1)}" y="${y}" width="${w}" height="13" rx="1.4" style="fill:${c};fill-opacity:${op}"/>`)).join('');
+/* benefit curve for daily steps */
+const STEPS=(d)=>AX(22,16,126,54)+TX('Benefit',4,20,5,'#fff','start',700)+[3,5,7,10].map(k=>TX(k+',000',22+k*11,76.5,4.8,'#fff','middle',700)).join('')+CUR('M33 68C50 40 66 27 99 22C115 20 130 19 142 18.5',150,LI,d,d+1.6,2.4);
+window.LESSON={
+id:'cr-p3',
+scenes:[
+ {dur:3.8,cap:L2("أي وصفة تدريب تجيب عن ستة أسئلة.","Any exercise prescription answers six questions."),art:l=>IM(PEN)+SV(LB('6',4,46,LI,.9,26)+LB('questions',4,60,'#fff',1.3,10))},
+ {dur:3.5,cap:L2("كم مرة في الأسبوع؟ هذا هو التكرار الأسبوعي.","How many times a week? This is frequency."),art:l=>SV(SIX(0,.3,'How many times a week?'))},
+ {dur:1.9,cap:L2("بأي شدة؟","At what intensity?"),art:l=>SV(SIX(1,.2,'How hard?'))},
+ {dur:1.9,cap:L2("كم دقيقة؟","For how many minutes?"),art:l=>SV(SIX(2,.2,'How many minutes?'))},
+ {dur:2.0,cap:L2("وأي نشاط؟","And which activity?"),art:l=>SV(SIX(3,.2,'Which activity?'))},
+ {dur:3.7,cap:L2("كم المجموع في الأسبوع؟ هذا هو الحجم.","What is the total for the week? This is volume."),art:l=>SV(SIX(4,.3,'Total for the week'))},
+ {dur:4.2,cap:L2("وكيف نزيد مع الوقت؟ هذا هو التدرج.","And how do we increase it over time? This is progression."),art:l=>SV(SIX(5,.3,'How do we increase it?'))},
+ {dur:5.6,cap:L2("في الإنجليزية تجمعها ست حروف: FITT-VP.","In English, six letters sum it up: F I T T, V P."),art:l=>SV(ALLSIX(1.4,.35))},
+ {dur:2.5,cap:L2("ما الهدف الذي نعمل نحوه؟","What target are we working toward?"),art:l=>IM(COACH)+SV(LB('The target',4,42,LI,.3,11)+LB('per week?',4,55,'#fff',.7,10))},
+ {dur:4.8,cap:L2("من مئة وخمسين إلى ثلاثمئة دقيقة في الأسبوع بشدة متوسطة.","One hundred and fifty to three hundred minutes a week at moderate intensity."),art:l=>VD(WALK)+SV(LB('Moderate',4,30,GR,2.6,9.6)+LB('150 to 300',4,47,'#fff',.4,13)+LB('min a week',4,59,'#fff',1.7,8.6))},
+ {dur:5.0,cap:L2("أو من خمس وسبعين إلى مئة وخمسين دقيقة بشدة عالية.","Or seventy-five to one hundred and fifty minutes at vigorous intensity."),art:l=>VD(RUN)+SV(LB('Vigorous',4,30,CO,2.6,9.6)+LB('75 to 150',4,47,'#fff',.4,13)+LB('min a week',4,59,'#fff',1.7,8.6))},
+ {dur:2.2,cap:L2("أو خليط من الاثنين.","Or a mix of both."),art:l=>SV(MID('Or a mix',16,9)+TI(WALK,12,24,'Moderate',GR,.4,62)+TI(RUN,86,24,'Vigorous',CO,.7,62)+LB('+',80,45,'#fff',.6,12,'middle'))},
+ {dur:5.7,cap:L2("والحساب سهل: دقيقة شديدة تساوي تقريبًا دقيقتين متوسطتين.","And the math is easy: one vigorous minute equals about two moderate minutes."),art:l=>SV(MB(40,33,1,CO,1.5,18)+LB('1 vigorous',49,57,CO,1.5,6.4,'middle')+LB('=',72,44,'#fff',2.6,12,'middle')+MB(84,33,2,GR,3.2,18)+LB('2 moderate',103,57,GR,3.2,6.4,'middle')+MID('Easy math',17,8.4))},
+ {dur:5.2,cap:L2("مثال: تسعون دقيقة مشي سريع، وثلاثون دقيقة جري.","For example: ninety minutes of brisk walking, and thirty minutes of running."),art:l=>SV(TI(WALK,12,16,'Brisk walk: 90 min',GR,.7,62)+TI(RUN,86,16,'Running: 30 min',CO,2.4,62))},
+ {dur:4.7,cap:L2("تسعون، زائد ستين. المجموع مئة وخمسون.","Ninety, plus sixty. The total is one hundred and fifty."),art:l=>SV(MB(5,26,9,GR,.2,8.8)+MB(95,26,6,CO,1.2,8.8)+LB('90',49,51,GR,.2,11,'middle')+LB('30 × 2 = 60',124,51,CO,1.2,8.4,'middle')+LB('= 150 min',80,70,LI,2.8,14,'middle'))},
+ {dur:4.9,cap:L2("القاعدة القديمة تقول: النشاط أقل من عشر دقائق لا يُحسب.","The old rule said: activity shorter than ten minutes does not count."),art:l=>IM(SW)+SV(LB('Old rule',4,30,CO,.3,9)+LB('< 10 min',4,48,'#fff',2,13)+LB('does not count',4,60,'#fff',3.2,7.6))},
+ {dur:3.6,cap:L2("هذه القاعدة أُلغيت. كل دقيقة تُحسب.","That rule is gone. Every minute counts."),art:l=>IM(SW)+SV(LB('Every minute',4,42,LI,1.3,9.4)+LB('counts',4,56,LI,1.8,12))},
+ {dur:6.0,cap:L2("تجارب حديثة اختبرت نوبات قصيرة جدًا، خمس دقائق أو أقل، مرتين في اليوم على الأقل.","Recent trials tested very short bouts, five minutes or less, at least twice a day."),art:l=>SV(MID('Very short bouts',17,8.6)+BXS(28,34,15,7,['≤ 5 min','each bout',LI,2.4],['2 × a day','or more',YE,4]))},
+ {dur:3.7,cap:L2("تحسنت اللياقة عند أشخاص لا يتدربون.","Fitness improved in people who did not exercise."),art:l=>IM(SNACK)+SV(LB('Fitness',4,42,GR,.3,11)+LB('improved',4,56,GR,.6,11))},
+ {dur:3.0,cap:L2("تسمى وجبات التمرين الخفيفة.","They are called exercise snacks."),art:l=>IM(SNACK)+SV(LB('Exercise',4,42,LI,.7,12)+LB('snacks',4,57,LI,1.1,12))},
+ {dur:5.7,cap:L2("سلم ثلاثة أدوار، بسرعة، عدة مرات في اليوم: هذه بداية حقيقية.","Three floors of stairs, quickly, several times a day: that is a real start."),art:l=>IM(SNACK)+SV(LB('3 floors',4,36,'#fff',.2,11)+LB('quickly',4,50,YE,1.5,10)+LB('× several a day',4,63,LI,2.3,7.4))},
+ {dur:5.2,cap:L2("النوبات القصيرة أسهل لمن لا وقت لديه، ولمن يتعب بسرعة.","Short bouts are easier for people with no time, and for those who tire quickly."),art:l=>SV(MID('Short bouts help',15,8.6)+PIC('p1',DESK,10,30,'No time',BL,1.8,62,42,24)+PIC('p2','ep-p11/3tired',88,20,'Tire quickly',OR,3.6,62,42,24))},
+ {dur:2.7,cap:L2("معظم الناس يناسبهم من ثلاثة إلى خمسة أيام.","Three to five days suit most people."),art:l=>SV(MID('3 to 5 days',20,13)+WK(23,36,[0,2,4],GR,.5,14.5)+WK(23,56,[0,1,2,4,5],GR,1.2,14.5))},
+ {dur:3.4,cap:L2("كلما ارتفعت الشدة، قلت الأيام.","The higher the intensity, the fewer the days."),art:l=>SV(LB('Moderate',6,34,GR,.3,7.4)+WK(52,24,[0,1,2,3,4],GR,.3,12.6)+LB('Vigorous',6,59,CO,1.2,7.4)+WK(52,49,[0,2,4],CO,1.2,12.6)+LB('Harder = fewer days',80,76,LI,1.8,7,'middle'))},
+ {dur:4.8,cap:L2("والمبتدئ يمكن أن يبدأ بيومين. يومان أفضل من لا شيء.","And a beginner can start with two days. Two days are better than none."),art:l=>SV(MID('Beginner: 2 days',20,10)+WK(23,32,[1,4],LI,1,14.5)+LB('2 is better than 0',80,66,'#fff',2.7,9.4,'middle'))},
+ {dur:3.5,cap:L2("وماذا عن من لا يجد وقتًا إلا في العطلة؟","And what about someone who only has time on the weekend?"),art:l=>IM(HIKE)+SV(LB('Only the',4,42,'#fff',.8,10)+LB('weekend?',4,56,YE,1.3,12))},
+ {dur:4.5,cap:L2("دراسة تابعت أكثر من ثلاثمئة وخمسين ألف شخص.","One study followed more than three hundred and fifty thousand people."),art:l=>SV(LB('350,000+',80,46,LI,1,24,'middle')+LB('people followed',80,62,'#fff',1.6,9,'middle'))},
+ {dur:8.2,cap:L2("من جمع نشاطه في يوم أو يومين كان خطر الوفاة لديه قريبًا ممن وزعه على الأسبوع، عندما تساوى المجموع.","Those who packed their activity into one or two days had a risk of death close to those who spread it over the week, when the total was equal."),art:l=>SV(MID('Same total, close risk',16,8.6)+LB('1–2 days',6,38,YE,1.2,7.4)+WK(52,28,[5,6],YE,1.2,12.6)+LB('Spread',6,61,GR,4.6,7.4)+WK(52,51,[0,1,3,4,6],GR,4.6,12.6))},
+ {dur:6.3,cap:L2("لكن لا تبدأ مبتدئًا بجلسة طويلة وحيدة. التوزيع ألطف على المفاصل.","But do not start a beginner with a single long session. Spreading it out is gentler on the joints."),art:l=>IM('hf-p8/5beginner')+SV(TK(36,8,[0,'1 long session',1.2],[1,'Spread it out',3.4])+LB('gentler on joints',4,67,GR,4.4,7.6))},
+ {dur:4.3,cap:L2("متدربك يسأل: هل يجب أن أمشي عشرة آلاف خطوة؟","Your client asks: do I have to walk ten thousand steps?"),art:l=>IM(WATCH)+SV(LB('10,000',4,46,YE,1.8,18)+LB('steps?',4,62,'#fff',2.3,11))},
+ {dur:3.9,cap:L2("هذا الرقم مشهور، لكنه ليس حدًا سحريًا.","The number is famous, but it is not a magic line."),art:l=>IM(WATCH)+SV(LB('Famous number',4,38,'#fff',.3,8.4)+NO(8,53,1.8,1.1)+LB('Magic line',16,56,CO,1.8,9))},
+ {dur:6.7,cap:L2("مراجعة حديثة وجدت أن معظم الفائدة تظهر قبل ذلك، عند خمسة إلى سبعة آلاف خطوة تقريبًا.","A recent review found that most of the benefit appears before that, at about five to seven thousand steps."),art:l=>SV(F(4.6,`<rect x="77" y="16" width="22" height="54" style="fill:${GR};fill-opacity:.28"/>`)+STEPS(1)+LB('Most of the benefit',88,44,GR,4.6,6.6,'middle')+LB('Daily steps',84,11,'#fff',.2,6.6,'middle'))},
+ {dur:3.1,cap:L2("بعدها تزيد الفائدة ببطء.","After that, the benefit rises slowly."),art:l=>SV(STEPS(-3)+LB('Daily steps',84,11,'#fff',0,6.6,'middle')+ARW(102,30,140,27,YE,1.4)+LB('Rises slowly',121,40,YE,.6,7.6,'middle'))},
+ {dur:4.6,cap:L2("من يمشي ثلاثة آلاف، اجعل هدفه أربعة، ثم خمسة.","If someone walks three thousand, make the goal four, then five."),art:l=>VD(WS)+SV(LB('3,000',4,34,'#fff',.7,11)+LB('→ 4,000',4,50,YE,1.9,11)+LB('→ 5,000',4,66,LI,2.7,11))},
+ {dur:3.0,cap:L2("والخطوات لا تخبرنا بالشدة.","And steps do not tell us the intensity."),art:l=>IM(WATCH)+SV(LB('Steps',4,42,'#fff',.2,11)+NO(8,54,1.2,1.1)+LB('Intensity',16,57,CO,1.2,10))},
+ {dur:4.4,cap:L2("مئة خطوة في الدقيقة هي علامة سهلة على المشي بشدة متوسطة.","One hundred steps a minute is an easy sign of moderate walking."),art:l=>VD(WS)+SV(LB('100',4,42,LI,.2,20)+LB('steps a minute',4,54,'#fff',.6,7.6)+LB('= moderate',4,68,GR,2,9.4))},
+],
+quiz:[
+{q:L2("ماذا يعني الحجم في وصفة التدريب؟","What does volume mean in a prescription?"),o:[L2("سرعة الجهاز","Machine speed"),L2("المجموع في الأسبوع","The weekly total"),L2("حجم العضلة","Muscle size"),L2("نوع النشاط","The type of activity")],a:1,w:L2("الحجم هو مجموع ما يقوم به المتدرب في الأسبوع.","Volume is the total work done in a week.")},
+{q:L2("ما الهدف الأسبوعي بشدة متوسطة؟","What is the weekly target at moderate intensity?"),o:[L2("150 إلى 300 دقيقة","150 to 300 minutes"),L2("20 إلى 30 دقيقة","20 to 30 minutes"),L2("600 دقيقة على الأقل","At least 600 minutes"),L2("75 دقيقة بالضبط","Exactly 75 minutes")],a:0,w:L2("هذا هو الهدف العام للبالغين. وبشدة عالية يكفي 75 إلى 150 دقيقة.","This is the general target for adults. At vigorous intensity, 75 to 150 minutes are enough.")},
+{q:L2("مشت 60 دقيقة بسرعة، وجرت 45 دقيقة. كم المجموع بالدقائق المتوسطة؟","She walked briskly for 60 minutes and ran for 45. What is the total in moderate minutes?"),o:[L2("105","105"),L2("120","120"),L2("150","150"),L2("210","210")],a:2,w:L2("60 + (45 × 2) = 150. الجري شدته عالية، ودقيقته تساوي دقيقتين.","60 + (45 × 2) = 150. Running is vigorous, so one minute counts as two.")},
+{q:L2("متدرب يصعد السلم أربع دقائق ثلاث مرات في اليوم. هل تُحسب؟","A client climbs stairs for four minutes, three times a day. Does it count?"),o:[L2("لا، أقل من عشر دقائق","No, it is under ten minutes"),L2("لا، إلا في صالة رياضية","No, only in a gym"),L2("نعم، لكن يوم الراحة فقط","Yes, but only on a rest day"),L2("نعم، كل دقيقة تُحسب","Yes, every minute counts")],a:3,w:L2("حُذف شرط الدقائق العشر من الإرشادات الحديثة.","The ten-minute condition was removed from current guidelines.")},
+{q:L2("ماذا يحدث لعدد الأيام عندما ترتفع الشدة؟","What happens to the number of days when intensity rises?"),o:[L2("يزيد","It goes up"),L2("يقل","It goes down"),L2("لا يتغير أبدًا","It never changes"),L2("يصبح سبعة أيام","It becomes seven days")],a:1,w:L2("الشدة العالية تحتاج إلى تعافٍ أكثر، فتكفي أيام أقل.","Vigorous work needs more recovery, so fewer days are enough.")},
+{q:L2("ماذا وجدت الدراسة الكبيرة عن نشاط نهاية الأسبوع؟","What did the large study find about weekend activity?"),o:[L2("لا فائدة منه","It has no benefit"),L2("أفضل من كل الطرق","It is better than every other way"),L2("خطر الوفاة قريب ممن وزعوا نفس المجموع","Risk of death was close to those who spread the same total"),L2("يسبب إصابات للجميع","It injures everyone")],a:2,w:L2("المجموع الأسبوعي هو الأهم. لكن المبتدئ يبدأ بجلسات موزعة.","The weekly total matters most. But a beginner starts with spread-out sessions.")},
+{q:L2("متدربة تمشي 3000 خطوة في اليوم. ما الهدف المناسب الآن؟","A client walks 3,000 steps a day. What is a suitable goal now?"),o:[L2("4000 خطوة","4,000 steps"),L2("10000 خطوة من الغد","10,000 steps from tomorrow"),L2("15000 خطوة","15,000 steps"),L2("لا داعي للزيادة","No need to increase")],a:0,w:L2("نبدأ من الرقم الحالي ونزيد بالتدريج: أربعة آلاف، ثم خمسة.","We start from the current number and add gradually: four thousand, then five.")},
+{q:L2("ما العلامة السهلة للمشي المتوسط الشدة؟","What is an easy sign of moderate walking?"),o:[L2("40 خطوة في الدقيقة","40 steps a minute"),L2("1000 خطوة في اليوم","1,000 steps a day"),L2("250 خطوة في الدقيقة","250 steps a minute"),L2("نحو 100 خطوة في الدقيقة","About 100 steps a minute")],a:3,w:L2("العدد اليومي لا يخبرنا بالشدة. عدد الخطوات في الدقيقة أقرب إليها.","The daily count does not tell us intensity. Steps per minute come closer.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("التكرار الأسبوعي","Frequency"),c:0},{t:L2("الحجم","Volume"),c:1},{t:L2("التدرج","Progression"),c:2},{t:L2("وجبات التمرين الخفيفة","Exercise snacks"),c:3},{t:L2("إيقاع المشي","Walking cadence"),c:4}],right:[L2("كم مرة في الأسبوع","How many times a week"),L2("المجموع في الأسبوع","The weekly total"),L2("كيف نزيد مع الوقت","How we increase over time"),L2("نوبات من خمس دقائق أو أقل","Bouts of five minutes or less"),L2("عدد الخطوات في الدقيقة","Steps per minute")],order:[3, 0, 4, 2, 1],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("ما الأسئلة الستة؟","What are the six questions?"),b:L2("كم مرة، وبأي شدة، وكم دقيقة، وأي نشاط، وكم المجموع، وكيف نزيد (FITT-VP).","How often, how hard, how long, which activity, what total, how to progress (FITT-VP).")},{f:L2("كم دقيقة متوسطة تساوي دقيقة عالية؟","How many moderate minutes equal one vigorous minute?"),b:L2("نحو دقيقتين.","About two.")},{f:L2("هل تُحسب نوبة أقصر من عشر دقائق؟","Does a bout under ten minutes count?"),b:L2("نعم. كل دقيقة تُحسب.","Yes. Every minute counts.")},{f:L2("بكم يوم يبدأ المبتدئ؟","How many days can a beginner start with?"),b:L2("يومان في الأسبوع أفضل من لا شيء.","Two days a week are better than none.")},{f:L2("هل 10000 خطوة شرط؟","Are 10,000 steps required?"),b:L2("لا. أغلب الفائدة تظهر عند 5 إلى 7 آلاف خطوة.","No. Most of the benefit appears at 5 to 7 thousand steps.")},{f:L2("كيف تعرف أن المشي متوسط الشدة؟","How do you know walking is moderate?"),b:L2("نحو 100 خطوة في الدقيقة، ويستطيع الكلام ولا يستطيع الغناء.","About 100 steps a minute, able to talk but not sing.")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>

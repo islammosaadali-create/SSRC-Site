@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build a Complete Program | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · التدريب القلبي التنفسي · الدرس 12</span><span class="en">Professional Fitness Trainer · Cardiorespiratory Training · Lesson 12</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">بناء برنامج كامل</span><span class="en">Build a Complete Program</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 3.5 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 3.5 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">بناء برنامج كامل</span><span class="en">Build a Complete Program</span></h2>
+    <p class="sn-lead"><span class="ar">ست خطوات تكفي لأي متدرب. في هذا الدرس نطبقها على أربعة أشخاص: مبتدئة، ورجل ضغطه مرتفع، وسيدة مصابة بالسكري، ورجل كبير يخاف من السقوط.</span><span class="en">Six steps are enough for any client. In this lesson we apply them to four people: a beginner, a man with high blood pressure, a woman with diabetes, and an older man who is afraid of falling.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">وصفة التمرين (Exercise prescription) في صفحة</span><span class="en">The exercise prescription on one page</span></h3></div>
+<ul class="sn-list"><li><span class="d b">1</span><div><b><span class="ar">الصحة ومستوى النشاط</span><span class="en">Health and activity level</span></b><small><span class="ar">أمراض، أدوية، أعراض، ونشاطه الآن.</span><span class="en">Diseases, medicines, symptoms, and activity now.</span></small></div></li><li><span class="d b">2</span><div><b><span class="ar">الهدف في جملة</span><span class="en">The goal in one sentence</span></b><small><span class="ar">بكلمات المتدرب نفسه.</span><span class="en">In the client’s own words.</span></small></div></li><li><span class="d g">3</span><div><b><span class="ar">نشاط يحبه</span><span class="en">An activity they enjoy</span></b><small><span class="ar">وقريب من بيته ووقته.</span><span class="en">Close to home, and it fits their schedule.</span></small></div></li><li><span class="d g">4</span><div><b><span class="ar">الجرعة</span><span class="en">The dose</span></b><small><span class="ar">أيام، دقائق، وشدة بمقياسين.</span><span class="en">Days, minutes, and intensity by two measures.</span></small></div></li><li><span class="d o">5</span><div><b><span class="ar">خطة الزيادة</span><span class="en">The plan to progress</span></b><small><span class="ar">زر واحد كل أسبوع أو أسبوعين.</span><span class="en">One dial every one or two weeks.</span></small></div></li><li><span class="d o">6</span><div><b><span class="ar">رقم للقياس</span><span class="en">A number to measure</span></b><small><span class="ar">كل 4 إلى 6 أسابيع.</span><span class="en">Every 4 to 6 weeks.</span></small></div></li></ul>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">هدى: برنامج المبتدئ (Beginner program)</span><span class="en">Huda: a beginner program</span></h3></div>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">الأسابيع</span><span class="en">Weeks</span></th><th><span class="ar">الأيام × الدقائق</span><span class="en">Days × minutes</span></th><th><span class="ar">المجموع</span><span class="en">Total</span></th></tr></thead><tbody><tr><th><span class="ar">1 إلى 2</span><span class="en">1–2</span></th><td><span class="ar">⁦3 × 15⁩</span><span class="en">3 × 15</span></td><td><span class="ar">45 دقيقة</span><span class="en">45 minutes</span></td></tr><tr><th><span class="ar">3 إلى 4</span><span class="en">3–4</span></th><td><span class="ar">⁦3 × 25⁩</span><span class="en">3 × 25</span></td><td><span class="ar">75 دقيقة</span><span class="en">75 minutes</span></td></tr><tr><th><span class="ar">5 إلى 6</span><span class="en">5–6</span></th><td><span class="ar">⁦4 × 25⁩</span><span class="en">4 × 25</span></td><td><span class="ar">100 دقيقة</span><span class="en">100 minutes</span></td></tr><tr><th><span class="ar">7</span><span class="en">7</span></th><td><span class="ar">⁦4 × 30⁩</span><span class="en">4 × 30</span></td><td><span class="ar">120 دقيقة</span><span class="en">120 minutes</span></td></tr><tr><th><span class="ar">8 إلى 9</span><span class="en">8–9</span></th><td><span class="ar">⁦5 × 30⁩</span><span class="en">5 × 30</span></td><td><span class="ar">150 دقيقة</span><span class="en">150 minutes</span></td></tr><tr><th><span class="ar">10 إلى 12</span><span class="en">10–12</span></th><td><span class="ar">5 × 30، منها يوم فترات مشي</span><span class="en">5 × 30, with one day of walking intervals</span></td><td><span class="ar">150 دقيقة</span><span class="en">150 minutes</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar">الشدة: نبض من 112 إلى 131، وإحساس بالجهد من 3 إلى 4 من 10. وهذا مثال عملي، وليس قاعدة لكل مبتدئ.</span><span class="en">Intensity: heart rate 112 to 131, and effort 3 to 4 out of 10. This is a practical example, not a rule for every beginner.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">سامي: ضغط مرتفع وحاصرات بيتا (Beta-blockers)</span><span class="en">Sami: high blood pressure and beta-blockers</span></h3></div>
+<p style="margin:14px 0"><span class="ar">وافق طبيبه على التمرين. 5 أيام × 30 دقيقة، مع تسخين وتهدئة 10 دقائق لكل منهما. نستخدم اختبار الكلام والإحساس بالجهد، لأن الدواء يخفض النبض. يخفض التمرين الهوائي المنتظم <b>الضغط الانقباضي</b> (Systolic blood pressure) بنحو 4 إلى 5 مم زئبق في المتوسط، <b>ولا يعني هذا إيقاف الدواء</b>.</span><span class="en">His doctor approved exercise. 5 days × 30 minutes, with a 10-minute warm-up and a 10-minute cool-down. We use the talk test and effort, because the medicine lowers heart rate. Regular aerobic training lowers <b>systolic blood pressure</b> by about 4 to 5 mmHg on average, <b>and this does not mean stopping the medicine</b>.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">منى: السكري من النوع الثاني (Type 2 diabetes)</span><span class="en">Mona: type 2 diabetes</span></h3></div>
+<p style="margin:14px 0"><span class="ar">المشي السريع 5 أيام × 30 دقيقة، وبعض المشي بعد الوجبات. <b>لا أكثر من يومين متتاليين بلا نشاط</b>، لأن تأثير الجلسة على السكر مؤقت. ومع الإنسولين أو دواء قد يخفض السكر كثيرًا، تقيس قبل الجلسة وبعدها حسب خطة طبيبها.</span><span class="en">Brisk walking 5 days × 30 minutes, and some walking after meals. <b>No more than two days in a row without activity</b>, because the effect of a session on blood sugar is temporary. With insulin or a medicine that can drop blood sugar too low, she checks before and after, following her doctor’s plan.</span></p>
+<div class="sn-cards"><div class="sn-card" style="--c:#ff7a59"><b><span class="ar">علامات هبوط السكر (Hypoglycemia)</span><span class="en">Signs of hypoglycemia</span></b><small><span class="ar">رعشة أو عرق بارد أو تشوش: توقف، قس، وخذ سكرًا سريعًا.</span><span class="en">Shaking, cold sweat or confusion: stop, check, and take fast sugar.</span></small></div><div class="sn-card" style="--c:#3ddc84"><b><span class="ar">قبل كل جلسة</span><span class="en">Before every session</span></b><small><span class="ar">سكر سريع معها، وفحص القدمين كل يوم، وحذاء مناسب.</span><span class="en">Fast sugar with her, a daily foot check, and the right shoes.</span></small></div></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">5</span><h3><span class="ar">إبراهيم: كبار السن (Older adults) والتوازن (Balance)</span><span class="en">Ibrahim: older adults and balance</span></h3></div>
+<p style="margin:14px 0"><span class="ar">يبدأ بمشي 10 دقائق مرتين في اليوم، والشدة بالإحساس. ونضيف التوازن والقوة 3 مرات في الأسبوع، لأن المشي وحده لا يكفي <b>للوقاية من السقوط</b> (Fall prevention). في مراجعة كبيرة، قللت برامج التمرين السقوط بنحو الربع.</span><span class="en">He starts with 10 minutes of walking twice a day, with intensity by feel. We add balance and strength 3 times a week, because walking alone is not enough for <b>fall prevention</b>. In a large review, exercise programs cut falls by about a quarter.</span></p>
+<ol class="sn-q" style="grid-template-columns:1fr"><li><div><span class="ar">الاستمرارية (Consistency) أهم من البرنامج المثالي: أفضل برنامج هو الذي ما زال متدربك يؤديه بعد سنة.</span><span class="en">Consistency matters more than a perfect program: the best program is the one your client is still doing after a year.</span></div></li></ol>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>مثال للمدرب:</b> اكتب صفحة هدى الأولى هكذا: «الهدف: صعود سلم البيت دون توقف. المشي 3 أيام × 15 دقيقة. تتكلم بجمل قصيرة. نزيد شيئًا واحدًا كل أسبوعين. نقيس السلم كل 4 أسابيع.»</span><span class="en"><b>Coach example:</b> write Huda’s first page like this: “Goal: climb the home stairs without stopping. Walk 3 days × 15 minutes. She can speak in short sentences. We increase one thing every two weeks. We test the stairs every 4 weeks.”</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><rect x="30" y="10" width="140" height="146" rx="10" fill="none" stroke="currentColor" stroke-width="3"/><text class="ar" x="100" y="36" text-anchor="middle" style="font-size:15px;font-weight:700;fill:currentColor">صفحة هدى</text><text class="en" x="100" y="36" text-anchor="middle" style="font-size:15px;font-weight:700;fill:currentColor">Huda’s page</text><text class="fr" x="100" y="36" text-anchor="middle" style="font-size:15px;font-weight:700;fill:currentColor">La page de Huda</text><text class="es" x="100" y="36" text-anchor="middle" style="font-size:15px;font-weight:700;fill:currentColor">La página de Huda</text><text class="de" x="100" y="36" text-anchor="middle" style="font-size:15px;font-weight:700;fill:currentColor">Hudas Seite</text><path d="M46 46H154" stroke="#2f6fe4" stroke-width="3"/><path d="M46 64l5 5 9-10M46 86l5 5 9-10M46 108l5 5 9-10M46 130l5 5 9-10" fill="none" stroke="#1f9d5b" stroke-width="4" stroke-linecap="round"/><text class="ar" x="112" y="70" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">السلم</text><text class="en" x="112" y="70" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Stairs</text><text class="fr" x="112" y="70" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Escalier</text><text class="es" x="112" y="70" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Escaleras</text><text class="de" x="112" y="70" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Treppe</text><text x="112" y="92" text-anchor="middle" style="font:800 15px Archivo,sans-serif;fill:currentColor">3 × 15</text><text class="ar" x="112" y="114" text-anchor="middle" style="font-size:12px;font-weight:700;fill:currentColor">جمل قصيرة</text><text class="en" x="112" y="114" text-anchor="middle" style="font-size:12px;font-weight:700;fill:currentColor">Short sentences</text><text class="fr" x="112" y="114" text-anchor="middle" style="font-size:12px;font-weight:700;fill:currentColor">Phrases courtes</text><text class="es" x="112" y="114" text-anchor="middle" style="font-size:12px;font-weight:700;fill:currentColor">Frases cortas</text><text class="de" x="112" y="114" text-anchor="middle" style="font-size:12px;font-weight:700;fill:currentColor">Kurze Sätze</text><text class="ar" x="112" y="136" text-anchor="middle" style="font-size:12px;font-weight:700;fill:currentColor">كل 4 أسابيع</text><text class="en" x="112" y="136" text-anchor="middle" style="font-size:12px;font-weight:700;fill:currentColor">Every 4 weeks</text><text class="fr" x="112" y="136" text-anchor="middle" style="font-size:12px;font-weight:700;fill:currentColor">Toutes les 4 sem.</text><text class="es" x="112" y="136" text-anchor="middle" style="font-size:12px;font-weight:700;fill:currentColor">Cada 4 semanas</text><text class="de" x="112" y="136" text-anchor="middle" style="font-size:12px;font-weight:700;fill:currentColor">Alle 4 Wochen</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>ست خطوات: الصحة، الهدف، النشاط، الجرعة، خطة الزيادة، والقياس.</li><li>مع حاصرات بيتا، استخدم الكلام والإحساس بالجهد، وليس نبضًا محسوبًا من العمر.</li><li>مع السكري: لا أكثر من يومين متتاليين بلا نشاط، وسكر سريع في الجيب.</li><li>لكبار السن: أضف التوازن والقوة 3 مرات في الأسبوع.</li></ul>
+      <ul class="en"><li>Six steps: health, goal, activity, dose, plan and measurement.</li><li>With beta-blockers, use talking and effort, not a heart rate calculated from age.</li><li>With diabetes: no more than two days in a row without activity, and fast sugar on hand.</li><li>For older adults: add balance and strength 3 times a week.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">خذ شخصًا حقيقيًا من حولك. اكتب له صفحة واحدة بالخطوات الست، ثم اشرح له الشدة باختبار الكلام فقط. إذا فهمها دون أي مصطلح، فقد نجحت.</span><span class="en">Take a real person around you. Write one page for them with the six steps, then explain intensity using only the talk test. If they understand it without any technical term, you have succeeded.</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Garber CE, et al. ACSM position stand: Quantity and quality of exercise. Med Sci Sports Exerc. 2011;43(7):1334-59. <a href="https://doi.org/10.1249/MSS.0b013e318213fefb">doi.org/10.1249/MSS.0b013e318213fefb</a></li>
+      <li>Bull FC, et al. World Health Organization 2020 guidelines on physical activity and sedentary behaviour. Br J Sports Med. 2020;54(24):1451-62. <a href="https://doi.org/10.1136/bjsports-2020-102955">doi.org/10.1136/bjsports-2020-102955</a></li>
+      <li>Edwards JJ, et al. Exercise training and resting blood pressure. Br J Sports Med. 2023;57(20):1317-26. <a href="https://doi.org/10.1136/bjsports-2022-106503">doi.org/10.1136/bjsports-2022-106503</a></li>
+      <li>Tsai SW, et al. Influence of β-blockers on heart rate recovery and rating of perceived exertion when determining training intensity for cardiac rehabilitation. J Chin Med Assoc. 2015;78(9):520-5. <a href="https://doi.org/10.1016/j.jcma.2015.05.009">doi.org/10.1016/j.jcma.2015.05.009</a></li>
+      <li>Kanaley JA, et al. Exercise/physical activity in individuals with type 2 diabetes. Med Sci Sports Exerc. 2022;54(2):353-68. <a href="https://doi.org/10.1249/MSS.0000000000002800">doi.org/10.1249/MSS.0000000000002800</a></li>
+      <li>Sherrington C, et al. Exercise for preventing falls in older people living in the community. Cochrane Database Syst Rev. 2019;1(1):CD012424. <a href="https://doi.org/10.1002/14651858.CD012424.pub2">doi.org/10.1002/14651858.CD012424.pub2</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="cr-p11.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="../index.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ كل دروس الكورس</span><span class="en">← All course lessons</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-cr-p12.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c}${c==='#0a1a7a'?'':';paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px'}">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-Math.min(shift,h*16/9-w)}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+/* row of boxes: [big, small, colour, delay] */
+const BXS=(y,h,s1,s2,...r)=>{const n=r.length,w=(146-(n-1)*4)/n;return r.map(([a,b,c,d],i)=>BOX(7+i*(w+4),y,w,h,c,d,TX(a,7+i*(w+4)+w/2,y+h*(b?.46:.6),s1,c,'middle',800)+(b?TX(b,7+i*(w+4)+w/2,y+h*.8,s2,'#fff','middle',700):''))).join('')};
+/* numbered list at the left: [text, colour, delay] */
+const NL=(y,g,s,...r)=>r.map(([t,c,d],i)=>RING(9,y+i*g,c,d,s*.78)+LB(i+1,9,y+i*g+s*.36,c,d,s,'middle')+LB(t,17,y+i*g+s*.38,'#fff',d,s)).join('');
+/* small whole picture with a frame and a label under it */
+const TI=(file,x,y,t,c,d,w=46)=>{const h=w*9/16;return F(d,`<image href="${MD}${file}.jpg" x="${x}" y="${y}" width="${w}" height="${h}"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="1.5" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+6.6,5.6,c,'middle',800))};
+/* small person icon */
+const PP=(x,y,c,d,s=1)=>F(d,`<circle cx="${x}" cy="${y}" r="${2.6*s}" style="fill:${c}"/><path d="M${x-3.6*s} ${y+13*s}v${-6*s}a${3.6*s} ${3.6*s} 0 0 1 ${7.2*s} 0v${6*s}z" style="fill:${c}"/>`);
+/* round dial with a needle: a = needle angle from straight up */
+const DL=(x,y,t,c,d,a=-40,r=15)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:1"/><path d="M${x} ${y}L${(x+r*.7*Math.sin(a*Math.PI/180)).toFixed(1)} ${(y-r*.7*Math.cos(a*Math.PI/180)).toFixed(1)}" style="fill:none;stroke:${c};stroke-width:2.2;stroke-linecap:round"/><circle cx="${x}" cy="${y}" r="1.8" style="fill:#fff"/>`+TX(t,x,y+r+9,6.4,'#fff','middle',800));
+/* range on a scale: x positions, text above and under */
+const RG=(x1,x2,y,h,c,d,a,b='')=>F(d,`<rect x="${x1}" y="${y}" width="${x2-x1}" height="${h}" rx="2" style="fill:${c}"/>`+TX(a,(x1+x2)/2,y-3,6,c,'middle',800)+(b?TX(b,(x1+x2)/2,y+h+7.5,5.6,'#fff','middle',700):''));
+/* week row: 7 squares, filled ones in colour */
+const WK=(x,y,on,c,d,w=11)=>Array.from({length:7},(_,i)=>F((d+i*.08).toFixed(2),`<rect x="${x+i*(w+2)}" y="${y}" width="${w}" height="${w}" rx="1.8" style="fill:${on.includes(i)?c:'rgba(255,255,255,.12)'}"/>`)).join('');
+const Z='cr-p12/',HUDA=Z+'1huda',STAIR=Z+'2stairs',SAMI=Z+'3sami',MONA=Z+'4mona',IBRA=Z+'5ibra',PLAN='rt-p1/2plan',CONS='nu-p10/8consult',COACH='cr-p1/8coach',DANCE='hf-p7/2dance',BP='ep-p2/11bp',DOC='rt-p1/12doctor',BIKE='ep-p3/3bike',TALK='ep-p4/6talk',RESI='rt-p5/1nadia',SHOE='ps-p1/9shoe',MEAL='nu-p10/7breakfast',PHARM='nu-p9/2pharm',DIZ='ep-p3/5dizzy',OLD='ep-p12/2old',WALKERS='hf-p5/4seniors',BAL='pp-p8/balance',BAL2='rt-p16/3bal',CHAIR='hf-p4/1chair',HIGH='hf-p8/4highfive',SUN='hf-p2/7sunrise',TEAM='ep-p12/5team',W3='cr-p1/3walk',GRP='hf-p8/10group',WARM='ep-p6/1warm';
+const STP=(n,t,s,c)=>LB(n,4,36,c||LI,.1,24)+LB(t,4,54,'#fff',.5,9)+(s?LB(s,4,66,c||LI,1.1,7.2):'');
+/* name card for each client */
+const WHO=(n,a,c)=>LB(n,4,36,c,.2,13)+LB(a,4,47,'#fff',.7,8);
+/* Huda's minutes a week, up to bar k */
+const HB=(k,d)=>[45,75,100,120,150,150].map((v,i)=>{const h=v*.29,x=14+i*23,on=i<=k;return F(on?.15*i+d*0:0,`<rect x="${x}" y="${66-h}" width="17" height="${h}" rx="2" style="fill:${i==5?LI:i==k?GR:BL};opacity:${on?1:.18}"/>`+(on?TX(v,x+8.5,63-h,5.8,'#fff','middle',800):''))+TX(['1–2','3–4','5–6','7','8–9','10–12'][i],x+8.5,73,5.2,'#fff','middle',700)}).join('');
+window.LESSON={
+id:'cr-p12',
+scenes:[
+ {dur:3.1,cap:L2("الآن اجمع كل ما تعلمته.","Now put together everything you have learned."),art:l=>IM(PLAN)+SV(LB('Six steps',4,46,LI,.4,12)+LB('One page',4,60,'#fff',1.3,10))},
+ {dur:3.6,cap:L2("واحد: افحص الحالة الصحية، ومستوى النشاط.","One: check their health and activity level."),art:l=>IM(CONS)+SV(STP('1','Health','+ activity level'))},
+ {dur:3.6,cap:L2("اثنان: اكتب الهدف بجملة واحدة.","Two: write the goal in one sentence."),art:l=>SV(LB('2',12,40,LI,.1,26)+LB('Goal',42,32,'#fff',.4,10)+BOX(42,40,108,22,LI,.8,TX('One sentence',96,54,9,LI,'middle',800)))},
+ {dur:4.1,cap:L2("ثلاثة: اختر نشاطًا يحبه المتدرب.","Three: choose an activity your client enjoys."),art:l=>IM(DANCE)+SV(STP('3','Activity','they enjoy'))},
+ {dur:5.0,cap:L2("أربعة: حدد الجرعة: أيام، ودقائق، وشدة.","Four: set the dose: days, minutes, and intensity."),art:l=>SV(LB('4',6,28,LI,.1,20)+LB('Dose',26,26,'#fff',.4,10)+DL(30,46,'Days',GR,1,30,15)+DL(80,46,'Minutes',BL,1.6,30,15)+DL(130,46,'Intensity',CO,2.2,-10,15))},
+ {dur:4.9,cap:L2("خمسة: خطط لزر واحد من الزيادة كل أسبوع أو أسبوعين.","Five: plan to turn up one dial every one to two weeks."),art:l=>SV(LB('5',6,28,LI,.1,20)+LB('Plan',26,26,'#fff',.4,10)+LB('One dial, every 1–2 weeks',80,74,YE,1.6,7.4,'middle')+[0,1,2,3].map(i=>F(.6+i*.35,`<rect x="${26+i*28}" y="${58-i*7}" width="22" height="${6+i*7}" rx="2" style="fill:${[BL,GR,YE,LI][i]}"/>`)).join(''))},
+ {dur:4.6,cap:L2("ستة: اختر رقمًا تقيسه كل أربعة إلى ستة أسابيع.","Six: choose a number to measure every four to six weeks."),art:l=>IM('ta-p5/3watch')+SV(LB('6',4,36,LI,.1,24)+LB('Measure',4,54,'#fff',.5,9)+LB('every 4–6 weeks',4,66,LI,1.6,6.8))},
+ {dur:4.2,cap:L2("ست خطوات، وصفحة واحدة. لا تحتاج إلى أكثر.","Six steps, and one page. You do not need more."),art:l=>SV([['1','Health',BL],['2','Goal',LI],['3','Activity',GR],['4','Dose',YE],['5','Plan',OR],['6','Measure',CO]].map((r,i)=>BOX(8+(i%3)*49,16+Math.floor(i/3)*30,46,25,r[2],.15*i,TX(r[0],31+(i%3)*49,27+Math.floor(i/3)*30,9,r[2],'middle',800)+TX(r[1],31+(i%3)*49,37+Math.floor(i/3)*30,7,'#fff','middle',700))).join(''))},
+ {dur:5.7,cap:L2("تذكر هدى؟ عمرها اثنان وخمسون، ولا تتدرب، ولا مرض لديها.","Remember Huda? She is fifty-two, does not exercise, and has no disease."),art:l=>IM('cr-p4/1huda')+SV(WHO('Huda','52 years',LI)+CS(57,['No exercise',YE,2.6],['No disease',GR,3.8]))},
+ {dur:4.0,cap:L2("هدفها: أن تصعد سلم بيتها دون توقف.","Her goal: to climb the stairs at home without stopping."),art:l=>IM('cr-p1/1stairs')+SV(LB('Goal',4,36,LI,.2,11)+LB('Home stairs,',4,51,'#fff',.8,8)+LB('no stopping',4,62,'#fff',1.8,8))},
+ {dur:4.2,cap:L2("تبدأ بالمشي، ثلاثة أيام، خمس عشرة دقيقة.","She starts with walking, three days, fifteen minutes."),art:l=>VD(HUDA)+SV(LB('Walking',4,38,'#fff',.4,10)+LB('3 × 15',4,56,LI,1.2,15)+LB('min',4,67,'#fff',2,7))},
+ {dur:6.0,cap:L2("النبض من مئة واثنتي عشرة إلى مئة وواحد وثلاثين، والإحساس ثلاثة إلى أربعة.","Heart rate from one hundred and twelve to one hundred and thirty-one, and an effort of three to four."),art:l=>SV(BXS(24,38,15,7.6,['112–131','beats a minute',CO,.8],['3–4','effort out of 10',YE,3.6]))},
+ {dur:3.4,cap:L2("كل أسبوعين نزيد شيئًا واحدًا.","Every two weeks, we increase one thing."),art:l=>SV(HB(2,.3)+TX('Minutes a week',10,16,6.4,'#fff','start',800))},
+ {dur:3.9,cap:L2("في الأسبوع الثامن تصل إلى مئة وخمسين دقيقة.","In week eight, she reaches one hundred and fifty minutes."),art:l=>SV(HB(4,0)+TX('Minutes a week',10,16,6.4,'#fff','start',800))},
+ {dur:4.0,cap:L2("وبعدها فقط، نضيف يوم فترات بالمشي.","And only after that, we add a day of walking intervals."),art:l=>SV(HB(5,0)+LB('+ 1 day walking intervals',10,16,LI,.8,6.4))},
+ {dur:3.4,cap:L2("في الأسبوع الثاني عشر، نصعد السلم معًا.","In week twelve, we climb the stairs together."),art:l=>IM(STAIR)+SV(LB('Week 12',4,44,LI,.2,12)+LB('Together',4,58,'#fff',1.2,9))},
+ {dur:7.6,cap:L2("سامي عمره ستون. ضغطه مرتفع ومنضبط بحاصرات بيتا، وطبيبه وافق على التمرين.","Sami is sixty. His blood pressure is high and controlled with beta-blockers, and his doctor approved exercise."),art:l=>IM(SAMI)+SV(LB('Sami',4,24,LI,.2,12)+LB('60 years',4,35,'#fff',.7,7.4)+CS(45,['High BP',CO,2],['Beta-blockers',OR,3.2])+OK(7,72,5.4,.9)+LB('Doctor OK',13,74.5,GR,5.4,6.6))},
+ {dur:5.2,cap:L2("النشاط: دراجة أو مشي، خمسة أيام، ثلاثون دقيقة.","The activity: cycling or walking, five days, thirty minutes."),art:l=>VD('cr-p5/1sami')+SV(LB('Bike or walk',4,38,'#fff',.6,8)+LB('5 × 30',4,56,LI,2,15)+LB('min',4,67,'#fff',2.8,7))},
+ {dur:7.0,cap:L2("الشدة بالكلام والإحساس: ثلاثة إلى أربعة. ليس بالنبض المحسوب من العمر.","Intensity by talking and effort: three to four. Not by a heart rate calculated from age."),art:l=>VD(TALK)+SV(TK(38,7.6,[1,'Talk test',.8],[1,'Effort 3–4',1.8],[0,'Age formula',4]))},
+ {dur:3.4,cap:L2("إحماء وتهدئة عشر دقائق لكل منهما.","A warm-up and a cool-down, ten minutes each."),art:l=>SV(MID('Longer start and finish',18,8,'#fff')+F(.3,`<rect x="10" y="36" width="35" height="18" rx="3" style="fill:${OR}"/>`+TX('10',27.5,48.5,9,'#06122e','middle',800))+F(.1,`<rect x="47" y="36" width="66" height="18" rx="3" style="fill:${GR}"/>`+TX('30',80,48.5,9,'#06122e','middle',800))+F(1.2,`<rect x="115" y="36" width="35" height="18" rx="3" style="fill:${BL}"/>`+TX('10',132.5,48.5,9,'#06122e','middle',800))+LB('Warm-up',27.5,65,OR,.3,6.4,'middle')+LB('Main part',80,65,GR,.1,6.4,'middle')+LB('Cool-down',132.5,65,BL,1.2,6.4,'middle'))},
+ {dur:6.4,cap:L2("التدريب الهوائي المنتظم يخفض الضغط الانقباضي نحو أربعة إلى خمسة مليمترات زئبق.","Regular aerobic training lowers systolic blood pressure by about four to five millimeters of mercury."),art:l=>IM(BP)+SV(LB('Systolic',4,34,'#fff',1.4,9)+LB('−4 to 5',4,52,GR,3,13)+LB('mmHg',4,64,'#fff',4.2,8))},
+ {dur:4.7,cap:L2("هذا لا يعني إيقاف الدواء. الطبيب وحده يقرر.","This does not mean stopping the medicine. Only the doctor decides."),art:l=>IM(PHARM)+SV(NO(8,38,1,1.1)+LB('Stop medicine',16,41,CO,1,6.6)+LB('Only the',4,58,LI,2.4,8.4)+LB('doctor decides',4,69,LI,2.6,7.4))},
+ {dur:6.2,cap:L2("ونضيف يومين من تمارين المقاومة بأوزان خفيفة إلى متوسطة، وبلا حبس للنفس.","And we add two days of resistance training with light to moderate weights, without holding the breath."),art:l=>VD('rt-p9/2goblet')+SV(LB('+ 2 days',4,28,LI,.6,11)+LB('Light to moderate',4,41,'#fff',2.4,6.4)+TK(56,7.4,[1,'Keep breathing',4],[0,'Breath holding',4.8]))},
+ {dur:4.2,cap:L2("منى عمرها ثمانية وأربعون، ولديها سكري من النوع الثاني.","Mona is forty-eight, and she has type two diabetes."),art:l=>IM(MONA)+SV(WHO('Mona','48 years',LI)+CS(58,['Type 2 diabetes',CO,1.8]))},
+ {dur:5.4,cap:L2("أهم قاعدة: لا يمر أكثر من يومين متتاليين دون نشاط.","The most important rule: no more than two days in a row without activity."),art:l=>SV(MID('Two days off is the limit',18,8,'#fff')+['M','T','W','T','F','S','S'].map((t,i)=>{const on=[1,0,0,1,0,1,1][i];return F(.4+i*.2,`<circle cx="${20+i*20}" cy="42" r="8.2" style="fill:${on?GR:'none'};stroke:${on?GR:'#fff'};stroke-width:1.3"/>`+TX(t,20+i*20,45,7,on?'#06122e':'#fff','middle',800))}).join('')+LB('max 2 in a row',50,64,YE,2.6,7,'middle'))},
+ {dur:3.9,cap:L2("لأن أثر الجلسة على السكر مؤقت.","Because the effect of a session on blood sugar is temporary."),art:l=>SV(AX(16,18,134,50)+TX('Blood sugar',18,15,5.8,'#fff','start',700)+TX('Time',148,75.5,5.6,'#fff','end',700)+CUR('M18 30H40C52 30 56 54 72 54C96 54 110 32 144 30',150,GR,.4,2.4,2.6)+LB('Session',40,25,YE,.6,6,'middle')+LB('Lower for a while',74,64,GR,1.4,6.4,'middle'))},
+ {dur:7.2,cap:L2("النشاط: مشي سريع، ثلاثون دقيقة، خمسة أيام. وبعض المشي بعد الوجبات.","The activity: brisk walking, thirty minutes, five days. And some walking after meals."),art:l=>IM(MONA)+SV(LB('Brisk walk',4,32,'#fff',.6,8.6)+LB('5 × 30',4,50,LI,1.6,14)+LB('+ after meals',4,65,OR,4,7.4))},
+ {dur:8.7,cap:L2("إذا كانت تأخذ إنسولين أو دواء قد يخفض السكر بشدة، تقيس قبل الجلسة وبعدها، حسب خطة طبيبها.","If she takes insulin or a medicine that can drop blood sugar too low, she checks before and after the session, following her doctor's plan."),art:l=>IM(CONS)+SV(LB('Insulin or similar?',4,26,YE,.8,6.2)+TK(43,7.8,[1,'Check before',4],[1,'Check after',4.7])+LB("Doctor's plan",4,70,LI,6.4,7))},
+ {dur:2.6,cap:L2("يكون معها سكر سريع المفعول.","She carries fast-acting sugar."),art:l=>SV(LB('Carry fast sugar',80,22,LI,.4,10,'middle')+BXS(32,28,8.6,6.8,['Juice','small box',OR,.9],['Glucose','tablets',GR,1.3]))},
+ {dur:4.1,cap:L2("وتفحص قدميها كل يوم، وتلبس حذاء مناسبًا.","And she checks her feet every day, and wears the right shoes."),art:l=>IM(SHOE)+SV(LB('Check feet',4,28,LI,.4,8.4)+LB('every day',4,39,'#fff',1.2,8)+LB('Right shoes',4,58,GR,2.2,8))},
+ {dur:6.5,cap:L2("رعشة، أو عرق بارد، أو ارتباك: توقف، وقياس، وسكر سريع.","Shaking, cold sweat, or confusion: stop, check, and take fast sugar."),art:l=>IM(DIZ)+SV(CS(10,['Shaking',CO,.2],['Cold sweat',CO,1],['Confusion',CO,1.9])+LB('Stop',4,54,CO,2.8,8)+LB('Check',4,64,YE,3.4,8)+LB('Sugar',4,74,GR,4,8))},
+ {dur:4.1,cap:L2("إبراهيم عمره خمسة وسبعون، ويخاف من السقوط.","Ibrahim is seventy-five, and he is afraid of falling."),art:l=>IM(IBRA)+SV(WHO('Ibrahim','75 years',LI)+CS(58,['Fear of falling',CO,1.8]))},
+ {dur:5.8,cap:L2("يبدأ بالمشي عشر دقائق، مرتين في اليوم. هذا أسهل من عشرين متصلة.","He starts with ten minutes of walking, twice a day. That is easier than twenty in a row."),art:l=>SV(BOX(8,24,40,30,GR,.6,TX('10',28,40,14,GR,'middle',800)+TX('morning',28,49,6,'#fff','middle',700))+LB('+',54,43,'#fff',1.4,12,'middle')+BOX(60,24,40,30,GR,1.6,TX('10',80,40,14,GR,'middle',800)+TX('evening',80,49,6,'#fff','middle',700))+LB('easier than',126,28,'#fff',3.2,6,'middle')+LB('20',126,46,YE,3.8,16,'middle')+LB('in a row',126,54,'#fff',4,6,'middle')+MID('minutes of walking',70,7,'#fff'))},
+ {dur:5.7,cap:L2("الشدة بالإحساس، لأن نبض كل شخص في هذا العمر مختلف.","Intensity is by feel, because heart rate differs from person to person at this age."),art:l=>VD(WALKERS)+SV(LB('By feel',4,44,LI,.6,12)+LB('Heart rate varies',4,58,CO,2.2,6.6))},
+ {dur:3.9,cap:L2("لكن المشي وحده لا يكفي لمنع السقوط.","But walking alone is not enough to prevent falls."),art:l=>IM(IBRA)+SV(LB('Walking alone',4,42,'#fff',.4,8)+LB('is not enough',4,54,CO,1.4,8))},
+ {dur:4.1,cap:L2("نضيف تمارين توازن وقوة ثلاث مرات في الأسبوع.","We add balance and strength exercises three times a week."),art:l=>SV(PIC('p1',BAL2,8,24,'Balance',GR,.5,70,46,16)+PIC('p2',CHAIR,82,24,'Strength',OR,1.4,70,46,16)+LB('3 times a week',80,12,LI,2.4,7.4,'middle'))},
+ {dur:8.7,cap:L2("برامج التمرين قللت السقوط بنحو ربع في مراجعة كبيرة، وأوضح النتائج كانت مع تمارين التوازن والحركة الوظيفية.","Exercise programs cut falls by about a quarter in a large review, and the clearest results came with balance and functional exercises."),art:l=>SV(MID('Falls',16,9,'#fff')+LB('Without',12,34,'#fff',.4,6.8)+BAR(52,27,96,10,1,CO,.4,.5)+LB('Exercise',12,51,'#fff',1.2,6.8)+BAR(52,44,96,10,.77,GR,1.2,.6)+LB('≈ ¼ fewer',80,71,LI,2,9.4,'middle'))},
+ {dur:2.5,cap:L2("وصلنا إلى نهاية الموديول.","We have reached the end of the module."),art:l=>IM(TEAM)+SV(LB('End of',4,46,'#fff',.4,9)+LB('the module',4,58,LI,.8,10))},
+ {dur:2.5,cap:L2("تذكر ثلاث أفكار.","Remember three ideas."),art:l=>SV(LB('3',80,50,LI,.2,34,'middle')+LB('ideas',80,65,'#fff',.6,10,'middle'))},
+ {dur:4.3,cap:L2("ابدأ من مكان المتدرب، وليس من مكان الجدول.","Start from where your client is, not from where the table is."),art:l=>IM(COACH)+SV(LB('1',4,28,LI,.1,16)+LB('Start from',4,44,'#fff',.4,8.6)+LB('your client',4,55,LI,.8,8.6)+LB('not the table',4,67,CO,2.2,6.8))},
+ {dur:4.9,cap:L2("استخدم مقياسين للشدة، ولا تنس أن تنظر إلى وجهه.","Use two measures of intensity, and do not forget to look at their face."),art:l=>VD(TALK)+SV(LB('2',4,28,LI,.1,16)+LB('Two measures',4,44,'#fff',.4,8)+LB('+ their face',4,57,LI,2.4,8.4))},
+ {dur:3.2,cap:L2("وزد شيئًا واحدًا في كل مرة.","And increase one thing at a time."),art:l=>SV(LB('3',14,48,LI,.1,30)+LB('One thing',52,42,'#fff',.4,13)+LB('at a time',52,57,LI,.8,13))},
+ {dur:5.1,cap:L2("أفضل برنامج قلبي هو البرنامج الذي ما زال المتدرب يفعله بعد سنة.","The best cardio program is the one your client is still doing after a year."),art:l=>VD(GRP)+SV(LB('Still going',4,48,LI,1.6,9)+LB('after a year',4,60,'#fff',2.6,8.6))},
+ {dur:3.8,cap:L2("اختر الآن متدربًا واحدًا، واكتب له الصفحة الأولى.","Now choose one client, and write their first page."),art:l=>IM(PLAN)+SV(LB('Write',4,46,LI,1.2,12)+LB('page one',4,60,'#fff',1.6,11))},
+],
+quiz:[
+{q:L2("ما الخطوة الأولى قبل كتابة أي برنامج؟","What is the first step before writing any program?"),o:[L2("اختيار الموسيقى","Choosing music"),L2("اختبار أقصى جهد","An all-out test"),L2("مراجعة الصحة ومستوى النشاط","Checking health and activity level"),L2("شراء ساعة ذكية","Buying a smart watch")],a:2,w:L2("الصحة أولًا، ثم الهدف، ثم النشاط والجرعة.","Health first, then the goal, then activity and dose.")},
+{q:L2("هدى تمشي 3 أيام × 15 دقيقة منذ أسبوعين بسهولة. ما الخطوة التالية؟","Huda has walked 3 days × 15 minutes easily for two weeks. What is next?"),o:[L2("3 أيام × 25 دقيقة","3 days × 25 minutes"),L2("6 أيام × 60 دقيقة","6 days × 60 minutes"),L2("جري سريع كل يوم","Fast running every day"),L2("راحة أسبوعين","Two weeks of rest")],a:0,w:L2("نغير المدة فقط، والأيام والشدة كما هي.","We change only time. Days and intensity stay the same.")},
+{q:L2("سامي يأخذ حاصرات بيتا. كيف تتابع شدته؟","Sami takes beta-blockers. How do you track his intensity?"),o:[L2("220 ناقص العمر","220 minus age"),L2("كمية العرق","How much he sweats"),L2("لا نتابعها","We do not track it"),L2("اختبار الكلام والإحساس بالجهد","The talk test and effort")],a:3,w:L2("الدواء يخفض النبض، فالرقم المحسوب من العمر قد يضلله.","The medicine lowers heart rate, so a number from age can mislead.")},
+{q:L2("انخفض ضغط سامي بعد ثلاثة أشهر ويريد إيقاف الدواء. ماذا تقول؟","Sami’s blood pressure dropped after three months and he wants to stop his medicine. What do you say?"),o:[L2("أوقفه اليوم","Stop it today"),L2("القرار لطبيبك وحده","Only your doctor decides"),L2("خذ نصف الجرعة","Take half the dose"),L2("خذه في أيام الراحة فقط","Take it only on rest days")],a:1,w:L2("المدرب لا يغير الأدوية.","A coach does not change medicines.")},
+{q:L2("منى تدربت يوم الاثنين. ما آخر يوم يجب أن تتحرك فيه؟","Mona trained on Monday. By which day should she be active again at the latest?"),o:[L2("الأحد","Sunday"),L2("السبت","Saturday"),L2("الخميس","Thursday"),L2("الاثنين التالي","The next Monday")],a:2,w:L2("الثلاثاء والأربعاء يومان متتاليان، وهذا هو الحد.","Tuesday and Wednesday are two days in a row, and that is the limit.")},
+{q:L2("أثناء المشي، شعرت منى برعشة وعرق بارد. ماذا تفعل أولًا؟","During a walk, Mona feels shaky with a cold sweat. What comes first?"),o:[L2("تتوقف وتقيس وتأخذ سكرًا سريعًا","Stop, check, and take fast sugar"),L2("تسرع لتنتهي","Speed up to finish"),L2("تأخذ جرعة إنسولين","Take insulin"),L2("تكمل وتتجاهل","Continue and ignore it")],a:0,w:L2("هذه علامات هبوط سكر الدم.","These are signs of low blood sugar.")},
+{q:L2("إبراهيم يمشي كل يوم ويخاف السقوط. ماذا تضيف؟","Ibrahim walks every day and fears falling. What do you add?"),o:[L2("جري سريع","Fast running"),L2("لا شيء، المشي يكفي","Nothing, walking is enough"),L2("راحة أطول","More rest"),L2("توازن وقوة 3 مرات في الأسبوع","Balance and strength 3 times a week")],a:3,w:L2("قللت برامج التمرين السقوط بنحو الربع، خصوصًا مع التوازن والتمارين الوظيفية.","Exercise programs cut falls by about a quarter, especially with balance and functional exercises.")},
+{q:L2("ما أفضل برنامج كارديو؟","What is the best cardio program?"),o:[L2("الأصعب","The hardest one"),L2("الذي ما زال المتدرب يؤديه بعد سنة","The one the client still does after a year"),L2("الأطول","The longest one"),L2("برنامج بطل مشهور","A famous champion’s program")],a:1,w:L2("الاستمرارية هي التي تصنع النتيجة.","Consistency is what makes the result.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("حاصرات بيتا","Beta-blockers"),c:0},{t:L2("هبوط سكر الدم","Hypoglycemia"),c:1},{t:L2("الضغط الانقباضي","Systolic blood pressure"),c:2},{t:L2("الوقاية من السقوط","Fall prevention"),c:3},{t:L2("وصفة التمرين","Exercise prescription"),c:4}],right:[L2("دواء يخفض النبض","Medicine that lowers heart rate"),L2("رعشة وعرق بارد","Shaking and cold sweat"),L2("الرقم الأعلى في قياس الضغط","The top number of a blood pressure reading"),L2("تمارين توازن وقوة","Balance and strength exercises"),L2("أيام ودقائق وشدة ونوع","Days, minutes, intensity and type")],order:[2, 4, 1, 0, 3],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("ما الخطوات الست؟","What are the six steps?"),b:L2("الصحة، الهدف، النشاط، الجرعة، خطة الزيادة، القياس.","Health, goal, activity, dose, plan, measurement.")},{f:L2("متى نضيف الفترات للمبتدئ؟","When do we add intervals for a beginner?"),b:L2("في مثال هدى: بعد الوصول إلى 150 دقيقة في الأسبوع.","In Huda’s example: after reaching 150 minutes a week.")},{f:L2("كم ينخفض الضغط الانقباضي مع التمرين الهوائي؟","How much does aerobic training lower systolic pressure?"),b:L2("نحو 4 إلى 5 مم زئبق في المتوسط.","About 4 to 5 mmHg on average.")},{f:L2("كم يومًا متتاليًا بلا نشاط مع السكري؟","How many days in a row without activity with diabetes?"),b:L2("يومان كحد أقصى.","Two at most.")},{f:L2("لماذا نعتمد على الإحساس مع كبار السن؟","Why do we go by feel with older adults?"),b:L2("لأن النبض يختلف كثيرًا من شخص لآخر.","Because heart rate differs a lot from person to person.")},{f:L2("ما الأفكار الثلاث الأخيرة؟","What are the last three ideas?"),b:L2("ابدأ من مكان المتدرب، استخدم مقياسين للشدة، وزد شيئًا واحدًا.","Start from the client, use two intensity measures, and increase one thing.")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>
