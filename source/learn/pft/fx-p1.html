@@ -115,7 +115,7 @@
       <li>Nuzzo JL. The Case for Retiring Flexibility as a Major Component of Physical Fitness. Sports Med. 2020;50(5):853-870. <a href="https://doi.org/10.1007/s40279-019-01248-w">doi.org/10.1007/s40279-019-01248-w</a></li>
     </ol>
     <div class="lnav">
-      <a class="btn" href="../index.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ كل دروس الكورس</span><span class="en">← All course lessons</span></a>
+      <a class="btn" href="fx-p2.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي ←</span><span class="en">Next lesson →</span></a>
     </div>
     <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
   </div>
@@ -206,11 +206,12 @@ const PP=(x,y,c,d,s=1)=>F(d,`<circle cx="${x}" cy="${y}" r="${2.6*s}" style="fil
 const DL=(x,y,t,c,d,a=-40,r=15)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:1"/><path d="M${x} ${y}L${(x+r*.7*Math.sin(a*Math.PI/180)).toFixed(1)} ${(y-r*.7*Math.cos(a*Math.PI/180)).toFixed(1)}" style="fill:none;stroke:${c};stroke-width:2.2;stroke-linecap:round"/><circle cx="${x}" cy="${y}" r="1.8" style="fill:#fff"/>`+TX(t,x,y+r+9,6.4,'#fff','middle',800));
 /* range on a scale: x positions, text above and under */
 const RG=(x1,x2,y,h,c,d,a,b='')=>F(d,`<rect x="${x1}" y="${y}" width="${x2-x1}" height="${h}" rx="2" style="fill:${c}"/>`+TX(a,(x1+x2)/2,y-3,6,c,'middle',800)+(b?TX(b,(x1+x2)/2,y+h+7.5,5.6,'#fff','middle',700):''));
+/* still picture without camera move, so that drawn lines stay on the body */
+const SI=f=>`<image href="${MD}${f}.jpg" x="0" y="0" width="160" height="90"/>`;
+const DL2=(a,b,c,e,d,k='#fff')=>F(d,`<path d="M${a} ${b}L${c} ${e}" style="fill:none;stroke:${k};stroke-width:.9;stroke-dasharray:3 2"/>`);
 /* week row: 7 squares, filled ones in colour */
 const WK=(x,y,on,c,d,w=11)=>Array.from({length:7},(_,i)=>F((d+i*.08).toFixed(2),`<rect x="${x+i*(w+2)}" y="${y}" width="${w}" height="${w}" rx="1.8" style="fill:${on.includes(i)?c:'rgba(255,255,255,.12)'}"/>`)).join('');
 const Z='fx-p1/',SHELF=Z+'1shelf',HIP=Z+'2hip',COA=Z+'3coach',OWN=Z+'4own',GYM=Z+'5gym',SHOE=Z+'6shoe',BODY=Z+'7body',HAM=Z+'8ham',RUNR='ta-p4/2runner',SQT='ta-p1/10squat',INJ='pp-p3/injury',SORE='ta-p1/7sore',DESK='hf-p8/6desk',TALK='pp-p3/photo',GRP='cr-p1/9group';
-/* still picture without camera move, so that drawn angles stay on the body */
-const SI=f=>`<image href="${MD}${f}.jpg" x="0" y="0" width="160" height="90"/>`;
 /* range of a joint: wedge from 0 to a degrees, opening from the horizontal line */
 const RA=(x,y,r,a,c,d)=>{const t=a*Math.PI/180,X=(x+r*Math.cos(t)).toFixed(1),Y=(y-r*Math.sin(t)).toFixed(1);return `<path d="M${x-r} ${y}H${x+r}" style="stroke:rgba(255,255,255,.35);stroke-width:.7"/>`+F(d,`<path d="M${x} ${y}H${x+r}A${r} ${r} 0 ${a>180?1:0} 0 ${X} ${Y}Z" style="fill:${c};fill-opacity:.28;stroke:${c};stroke-width:1.1"/><circle cx="${x}" cy="${y}" r="1.6" style="fill:#fff"/>`)};
 window.LESSON={
