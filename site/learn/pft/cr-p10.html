@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Session: Warm-Up to Cool-Down | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · التدريب القلبي التنفسي · الدرس 10</span><span class="en">Professional Fitness Trainer · Cardiorespiratory Training · Lesson 10</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">الجلسة من الإحماء إلى التهدئة</span><span class="en">The Session: Warm-Up to Cool-Down</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2.5 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2.5 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">الجلسة من الإحماء إلى التهدئة</span><span class="en">The Session: Warm-Up to Cool-Down</span></h2>
+    <p class="sn-lead"><span class="ar">الجلسة الجيدة لها بداية ووسط ونهاية. في هذا الدرس تتعلم الإحماء والتهدئة، والتدريب في الحر، والعلامات التي توقف عندها التمرين فورًا.</span><span class="en">A good session has a beginning, a middle and an end. In this lesson you learn the warm-up and cool-down, training in the heat, and the signs that mean stop right away.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">شكل الجلسة</span><span class="en">The shape of a session</span></h3></div>
+<div class="sn-cards"><div class="sn-card" style="--c:#4da3ff"><b><span class="ar">الإحماء (Warm-up)</span><span class="en">Warm-up</span></b><small><span class="ar">5 إلى 10 دقائق من نفس النشاط بهدوء. أطول مع الجلسة القوية ومع كبار السن.</span><span class="en">5 to 10 gentle minutes of the same activity. Longer for a hard session or an older client.</span></small></div><div class="sn-card" style="--c:#ff7a59"><b><span class="ar">الجزء الأساسي</span><span class="en">Main part</span></b><small><span class="ar">الشدة والمدة حسب الخطة.</span><span class="en">Intensity and time according to the plan.</span></small></div><div class="sn-card" style="--c:#3ddc84"><b><span class="ar">التهدئة (Cool-down)</span><span class="en">Cool-down</span></b><small><span class="ar">5 إلى 10 دقائق أخف. القلب والتنفس يعودان إلى الهدوء.</span><span class="en">5 to 10 lighter minutes. The heart and breathing return to calm.</span></small></div></div>
+<p style="margin:14px 0"><span class="ar">الدليل على آلية الإحماء محدود، فأغلبه من دراسات قديمة وصغيرة. والتهدئة <b>لا تمنع ألم العضلات</b>، ولم يثبت أنها تمنع الإصابات.</span><span class="en">Evidence on how the warm-up works is limited, mostly from old, small studies. The cool-down <b>does not prevent muscle soreness</b>, and it has not been shown to prevent injuries.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">في الحر</span><span class="en">In the heat</span></h3></div>
+<ul class="sn-list"><li><span class="d o">1</span><div><b><span class="ar">اضبط الجهد، وليس السرعة</span><span class="en">Adjust effort, not speed</span></b><small><span class="ar">نفس السرعة في الحر ترفع النبض أكثر.</span><span class="en">The same speed raises heart rate more in the heat.</span></small></div></li><li><span class="d g">2</span><div><b><span class="ar">اختر الوقت والمكان</span><span class="en">Choose the time and place</span></b><small><span class="ar">الصباح الباكر أو المساء، والظل، وملابس خفيفة.</span><span class="en">Early morning or evening, shade, light clothes.</span></small></div></li><li><span class="d b">3</span><div><b><span class="ar">اشرب حسب العطش والعرق</span><span class="en">Drink to thirst and sweat</span></b><small><span class="ar">كثرة الماء خطيرة أيضًا.</span><span class="en">Too much water is dangerous too.</span></small></div></li><li><span class="d g">4</span><div><b><span class="ar">امنح الجسم أسبوعًا إلى أسبوعين</span><span class="en">Give the body one to two weeks</span></b><small><span class="ar">للتأقلم مع الحر (Heat acclimatization).</span><span class="en">For heat acclimatization.</span></small></div></li></ul>
+<ol class="sn-q" style="grid-template-columns:1fr"><li><div><span class="ar">ارتباك أو تصرف غريب أو سقوط في الحر قد يكون ضربة شمس جهدية (Exertional heat stroke): اتصل بالإسعاف وابدأ التبريد فورًا.</span><span class="en">Confusion, strange behavior or collapse in the heat may be exertional heat stroke: call emergency services and start cooling right away.</span></div></li></ol>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">أوقف التمرين فورًا</span><span class="en">Stop right away</span></h3></div>
+<ul class="sn-list"><li><span class="d o">1</span><div><b><span class="ar">ألم أو ضغط في الصدر</span><span class="en">Pain or pressure in the chest</span></b><small><span class="ar">أو ألم يمتد إلى الذراع أو الفك</span><span class="en">Or pain that spreads to the arm or jaw</span></small></div></li><li><span class="d o">2</span><div><b><span class="ar">ضيق نفس أكبر بكثير من الجهد</span><span class="en">Breathlessness far greater than the effort</span></b></div></li><li><span class="d o">3</span><div><b><span class="ar">دوخة شديدة أو إغماء</span><span class="en">Severe dizziness or fainting</span></b></div></li><li><span class="d o">4</span><div><b><span class="ar">ضربات قلب غير منتظمة</span><span class="en">An irregular heartbeat</span></b></div></li><li><span class="d o">5</span><div><b><span class="ar">ألم حاد في الساق أو المفصل</span><span class="en">Sharp pain in the leg or a joint</span></b></div></li></ul>
+<p style="margin:14px 0"><span class="ar">إذا استمر ألم الصدر أو فقد الشخص الوعي: اتصل بالإسعاف، وأحضر جهاز الصدمات (AED).</span><span class="en">If chest pain continues or the person loses consciousness: call emergency services and get the defibrillator (AED).</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">هل التمرين العنيف خطر؟</span><span class="en">Is hard exercise risky?</span></h3></div>
+<p style="margin:14px 0"><span class="ar">الجهد العالي يرفع خطر الأزمة القلبية <b>مؤقتًا</b>، خصوصًا عند من لا يتدرب ثم يقوم بجهد مفاجئ. لكنها حدث نادر، والتدريب المنتظم يقلل خطر أمراض القلب على المدى الطويل.</span><span class="en">Vigorous effort raises the risk of a heart attack <b>temporarily</b>, especially in people who do not train and then make a sudden effort. But the event is rare, and regular training lowers the risk of heart disease in the long term.</span></p>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>مثال للمدرب:</b> علق ورقة صغيرة عند مكتبك: رقم الإسعاف، وعنوان الصالة بالضبط، ومكان جهاز الصدمات. تدرب مع زملائك على السيناريو مرة كل ثلاثة أشهر.</span><span class="en"><b>Coach example:</b> put a small sheet by your desk: the emergency number, the exact address of the gym, and where the defibrillator is. Practice the scenario with your colleagues once every three months.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><rect x="26" y="12" width="148" height="140" rx="10" fill="none" stroke="#e0533a" stroke-width="4"/><circle cx="50" cy="42" r="11" fill="#e0533a"/><circle cx="50" cy="82" r="11" fill="#2f6fe4"/><circle cx="50" cy="122" r="11" fill="#1f9d5b"/><text class="ar" x="116" y="47" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">رقم الإسعاف</text><text class="en" x="116" y="47" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Emergency no.</text><text class="fr" x="116" y="47" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">N° d’urgence</text><text class="es" x="116" y="47" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Emergencias</text><text class="de" x="116" y="47" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Notruf</text><text class="ar" x="116" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">عنوان الصالة</text><text class="en" x="116" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Gym address</text><text class="fr" x="116" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Adresse</text><text class="es" x="116" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Dirección</text><text class="de" x="116" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Adresse</text><text class="ar" x="116" y="127" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">مكان الجهاز</text><text class="en" x="116" y="127" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">AED place</text><text class="fr" x="116" y="127" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Lieu du DAE</text><text class="es" x="116" y="127" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">Lugar del DEA</text><text class="de" x="116" y="127" text-anchor="middle" style="font-size:13px;font-weight:700;fill:currentColor">AED-Standort</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>إحماء 5 إلى 10 دقائق، وتهدئة 5 إلى 10 دقائق، بنفس النشاط وبهدوء.</li><li>في الحر، اضبط الجهد وليس السرعة، واشرب حسب العطش والعرق.</li><li>ألم الصدر، والإغماء، وضيق النفس الشديد، وعدم انتظام القلب، والألم الحاد: توقف فورًا.</li><li>لا تبدأ مع مبتدئ بجلسة قصوى.</li></ul>
+      <ul class="en"><li>Warm up for 5 to 10 minutes and cool down for 5 to 10, gently, with the same activity.</li><li>In the heat, adjust effort, not speed, and drink to thirst and sweat.</li><li>Chest pain, fainting, severe breathlessness, irregular heartbeat, sharp pain: stop right away.</li><li>Never start a beginner with an all-out session.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">اكتب جلسة كاملة مدتها 35 دقيقة على السير لمتدربة عمرها 60 سنة: كم دقيقة لكل جزء، وما السرعة أو الإحساس بالجهد فيه. ثم اذهب إلى أقرب صالة واسأل: أين جهاز الصدمات؟ وكم ثانية تحتاج للوصول إليه؟</span><span class="en">Write a full 35-minute treadmill session for a 60-year-old client: how many minutes for each part, and the speed or effort in it. Then go to the nearest gym and ask: where is the defibrillator? How many seconds do you need to reach it?</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Barnard RJ, et al. Cardiovascular responses to sudden strenuous exercise: heart rate, blood pressure, and ECG. J Appl Physiol. 1973;34(6):833-7. <a href="https://doi.org/10.1152/jappl.1973.34.6.833">doi.org/10.1152/jappl.1973.34.6.833</a></li>
+      <li>Duncan HW, et al. Cardiovascular response to sudden strenuous exercise. Basic Res Cardiol. 1987;82(3):226-32. <a href="https://doi.org/10.1007/BF01906853">doi.org/10.1007/BF01906853</a></li>
+      <li>Van Hooren B, Peake JM. Do We Need a Cool-Down After Exercise? A Narrative Review of the Psychophysiological Effects and the Effects on Performance, Injuries and the Long-Term Adaptive Response. Sports Med. 2018;48(7):1575-1595. <a href="https://doi.org/10.1007/s40279-018-0916-2">doi.org/10.1007/s40279-018-0916-2</a></li>
+      <li>Sawka MN, et al. ACSM position stand: Exercise and fluid replacement. Med Sci Sports Exerc. 2007;39(2):377-90. <a href="https://doi.org/10.1249/mss.0b013e31802ca597">doi.org/10.1249/mss.0b013e31802ca597</a></li>
+      <li>Roberts WO, et al. ACSM expert consensus statement on exertional heat illness. Curr Sports Med Rep. 2021;20(9):470-84. <a href="https://doi.org/10.1249/JSR.0000000000000878">doi.org/10.1249/JSR.0000000000000878</a></li>
+      <li>Franklin BA, et al. Exercise-Related Acute Cardiovascular Events and Potential Deleterious Adaptations Following Long-Term Exercise Training: Placing the Risks Into Perspective-An Update: A Scientific Statement From the American Heart Association. Circulation. 2020;141(13):e705-e736. <a href="https://doi.org/10.1161/CIR.0000000000000749">doi.org/10.1161/CIR.0000000000000749</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="cr-p9.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="cr-p11.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي ←</span><span class="en">Next lesson →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-cr-p10.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c}${c==='#0a1a7a'?'':';paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px'}">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-Math.min(shift,h*16/9-w)}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+/* row of boxes: [big, small, colour, delay] */
+const BXS=(y,h,s1,s2,...r)=>{const n=r.length,w=(146-(n-1)*4)/n;return r.map(([a,b,c,d],i)=>BOX(7+i*(w+4),y,w,h,c,d,TX(a,7+i*(w+4)+w/2,y+h*(b?.46:.6),s1,c,'middle',800)+(b?TX(b,7+i*(w+4)+w/2,y+h*.8,s2,'#fff','middle',700):''))).join('')};
+/* numbered list at the left: [text, colour, delay] */
+const NL=(y,g,s,...r)=>r.map(([t,c,d],i)=>RING(9,y+i*g,c,d,s*.78)+LB(i+1,9,y+i*g+s*.36,c,d,s,'middle')+LB(t,17,y+i*g+s*.38,'#fff',d,s)).join('');
+/* small whole picture with a frame and a label under it */
+const TI=(file,x,y,t,c,d,w=46)=>{const h=w*9/16;return F(d,`<image href="${MD}${file}.jpg" x="${x}" y="${y}" width="${w}" height="${h}"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="1.5" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+6.6,5.6,c,'middle',800))};
+/* small person icon */
+const PP=(x,y,c,d,s=1)=>F(d,`<circle cx="${x}" cy="${y}" r="${2.6*s}" style="fill:${c}"/><path d="M${x-3.6*s} ${y+13*s}v${-6*s}a${3.6*s} ${3.6*s} 0 0 1 ${7.2*s} 0v${6*s}z" style="fill:${c}"/>`);
+/* round dial with a needle: a = needle angle from straight up */
+const DL=(x,y,t,c,d,a=-40,r=15)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:1"/><path d="M${x} ${y}L${(x+r*.7*Math.sin(a*Math.PI/180)).toFixed(1)} ${(y-r*.7*Math.cos(a*Math.PI/180)).toFixed(1)}" style="fill:none;stroke:${c};stroke-width:2.2;stroke-linecap:round"/><circle cx="${x}" cy="${y}" r="1.8" style="fill:#fff"/>`+TX(t,x,y+r+9,6.4,'#fff','middle',800));
+/* range on a scale: x positions, text above and under */
+const RG=(x1,x2,y,h,c,d,a,b='')=>F(d,`<rect x="${x1}" y="${y}" width="${x2-x1}" height="${h}" rx="2" style="fill:${c}"/>`+TX(a,(x1+x2)/2,y-3,6,c,'middle',800)+(b?TX(b,(x1+x2)/2,y+h+7.5,5.6,'#fff','middle',700):''));
+/* week row: 7 squares, filled ones in colour */
+const WK=(x,y,on,c,d,w=11)=>Array.from({length:7},(_,i)=>F((d+i*.08).toFixed(2),`<rect x="${x+i*(w+2)}" y="${y}" width="${w}" height="${w}" rx="1.8" style="fill:${on.includes(i)?c:'rgba(255,255,255,.12)'}"/>`)).join('');
+const Z='cr-p10/',SHADE=Z+'1shade',CALF=Z+'2calf',PAIN='cr-p2/1pain',WALK='cr-p1/3walk',WARM='ep-p6/1warm',BREATH='ep-p6/2recov',HEARTV='ep-p2/9heart',HEAT='ep-p11/4heat',COOL='ep-p11/6cool',DIZZY='ep-p3/5dizzy',AED='pp-p3/aed',STOP='ep-p10/3stop',WATER='nu-p8/1water',TALK='ep-p4/6talk',COACH='cr-p1/8coach',SPR='ep-p5/1sprint',SOFA='hf-p3/8sofa',GRP='hf-p5/1walkers',CALL='hf-p3/3call',TIRED='ep-p11/3tired',SUN='hf-p2/7sunrise',KNEE='m3-p5/6knee',VEIN='ep-p2/10vein',DOC='pp-p2/doctor',HUDA='cr-p12/1huda';
+/* flight-like shape of a session; k = part that is lit: 0 all, 1 warm-up, 2 main, 3 cool-down */
+const FLY=(k,d,sub)=>{const P=[['M10 66L46 30',51,BL,1],['M46 30H114',68,CO,2],['M114 30L150 66',51,GR,3]];return P.map(([p,l,c,i])=>k==0?CUR(p,l,c,d+(i-1)*.9,d+i*.9,4.4):`<path d="${p}" style="fill:none;stroke:${c};stroke-width:${k==i?5:2.4};stroke-opacity:${k==i?1:.4};stroke-linecap:round"/>`).join('')+(sub||'')};
+/* big stop sign shape */
+const SIGN=(x,y,r,d)=>F(d,`<polygon points="${Array.from({length:8},(_,i)=>{const a=(i+.5)*Math.PI/4;return (x+r*Math.cos(a)).toFixed(1)+','+(y+r*Math.sin(a)).toFixed(1)}).join(' ')}" style="fill:${CO};stroke:#fff;stroke-width:1.6"/>`+TX('STOP',x,y+r*.2,r*.56,'#fff','middle',800));
+window.LESSON={
+id:'cr-p10',
+scenes:[
+ {dur:4.9,cap:L2("الجلسة مثل رحلة طائرة: إقلاع، وطيران، وهبوط.","A session is like a flight: takeoff, cruise, and landing."),art:l=>SV(FLY(0,1.2)+LB('Takeoff',18,26,BL,2.1,7)+LB('Cruise',80,24,CO,3,7,'middle')+LB('Landing',142,26,GR,3.8,7,'end'))},
+ {dur:3.7,cap:L2("الإقلاع هو الإحماء: من خمس إلى عشر دقائق.","Takeoff is the warm-up: five to ten minutes."),art:l=>SV(FLY(1,0,LB('Warm-up',80,50,BL,.6,11,'middle')+LB('5 to 10 min',80,65,'#fff',1.9,9.6,'middle')))},
+ {dur:4.3,cap:L2("نفس النشاط، لكن بهدوء، ثم أسرع قليلًا.","The same activity, but gently, then a little faster."),art:l=>VD(WALK)+SV(LB('Same activity',4,36,'#fff',.2,8)+LB('Gently',4,52,BL,1.4,11)+LB('then faster',4,65,LI,2.5,8.6))},
+ {dur:5.1,cap:L2("لماذا؟ القلب يحتاج إلى وقت حتى يزيد وصول الدم إلى عضلته.","Why? The heart needs time to increase the blood flow to its own muscle."),art:l=>VD(HEARTV)+SV(LB('Why?',4,30,'#fff',.1,9)+LB('Heart needs time',4,48,LI,1.2,7)+LB('for its own blood',4,60,CO,3.2,7))},
+ {dur:5.6,cap:L2("البداية المفاجئة العنيفة تطلب من القلب أكثر مما يصله في الثواني الأولى.","A sudden, violent start asks the heart for more than it receives in the first seconds."),art:l=>VD(HEARTV)+SV(LB('Sudden start',4,36,CO,.4,8.6)+LB('Needs more',4,52,'#fff',1.8,8)+LB('than it gets',4,63,'#fff',2.4,8))},
+ {dur:5.0,cap:L2("وكلما ارتفعت شدة الجلسة، أو زاد عمر المتدرب، أطلنا الإحماء.","And the harder the session, or the older the client, the longer we warm up."),art:l=>IM('ep-p12/2old')+SV(LB('Harder session',4,34,'#fff',.4,7.4)+LB('Older client',4,46,'#fff',1.8,7.4)+LB('Longer warm-up',4,63,BL,3,7.6))},
+ {dur:5.2,cap:L2("علامة الجاهزية: دفء، وعرق خفيف، ونفس منتظم.","Signs of readiness: warmth, light sweat, and steady breathing."),art:l=>VD(WARM)+SV(LB('Ready?',4,24,LI,.2,10)+TK(42,8,[1,'Warmth',1.2],[1,'Light sweat',1.9],[1,'Steady breath',2.9]))},
+ {dur:4.6,cap:L2("والهبوط هو التهدئة: من خمس إلى عشر دقائق أخف.","And landing is the cool-down: five to ten lighter minutes."),art:l=>SV(FLY(3,0,LB('Cool-down',80,50,GR,.8,11,'middle')+LB('5 to 10 min',80,65,'#fff',2,9.6,'middle')))},
+ {dur:2.0,cap:L2("لماذا لا نتوقف فجأة؟","Why not stop suddenly?"),art:l=>VD(BREATH)+SV(LB('Why not',4,42,'#fff',.2,10)+LB('stop suddenly?',4,56,CO,.7,7.8))},
+ {dur:7.2,cap:L2("العضلات تساعد الدم على الرجوع إلى القلب. إذا وقفت فجأة، يبقى الدم في الساقين، وقد تشعر بدوخة.","The muscles help blood return to the heart. If you stop suddenly, blood stays in the legs, and you may feel dizzy."),art:l=>IM(CALF)+SV(LB('Muscles push',4,28,'#fff',.6,8)+LB('blood back',4,39,LI,1.4,8)+LB('Sudden stop:',4,56,CO,3,7.6)+LB('maybe dizzy',4,67,YE,6.2,7.6))},
+ {dur:2.6,cap:L2("لكن لا تبالغ في وعودك.","But do not promise too much."),art:l=>IM(COACH)+SV(LB('Do not',4,42,'#fff',.4,10)+LB('promise',4,55,YE,.7,10)+LB('too much',4,68,YE,1,10))},
+ {dur:5.7,cap:L2("التهدئة لا تمنع ألم العضلات، ولم يثبت أنها تمنع الإصابات.","The cool-down does not prevent muscle soreness, and it has not been shown to prevent injuries."),art:l=>VD(WALK)+SV(LB('Cool-down',4,28,GR,.2,9.6)+NO(8,42,1.4,1.1)+LB('Stops soreness',16,45,'#fff',1.4,6.6)+NO(8,59,3.4,1.1)+LB('Stops injuries',16,62,'#fff',3.4,6.6))},
+ {dur:4.8,cap:L2("فائدتها الأوضح: رجوع القلب والتنفس إلى الهدوء.","Its clearest benefit: the heart and breathing return to calm."),art:l=>VD(HEARTV)+SV(LB('Clearest benefit',4,32,'#fff',.3,7)+TK(50,8.6,[1,'Calm heart',1.8],[1,'Calm breath',2.7]))},
+ {dur:4.2,cap:L2("وهي أفضل وقت لتسأل المتدرب: كيف كانت الجلسة؟","And it is the best time to ask your client: how was the session?"),art:l=>VD(TALK)+SV(LB('Best time to ask',4,36,'#fff',.4,7)+LB('How was',4,52,LI,2.2,9.6)+LB('the session?',4,64,LI,2.5,9))},
+ {dur:4.0,cap:L2("في الحر، نفس السرعة تحتاج إلى نبض أعلى.","In the heat, the same speed needs a higher heart rate."),art:l=>VD(HEAT)+SV(LB('Heat',4,34,OR,.2,13)+LB('Same speed',4,50,'#fff',1,8.4)+LB('Higher HR',4,64,CO,2,9.6))},
+ {dur:3.1,cap:L2("لذلك اضبط الجهد، وليس السرعة.","So adjust the effort, not the speed."),art:l=>VD(HEAT)+SV(OK(8,41,.6,1.2)+LB('Effort',16,44,GR,.6,10)+NO(8,59,1.6,1.2)+LB('Speed',16,62,'#fff',1.6,10))},
+ {dur:4.6,cap:L2("اختر الصباح الباكر أو المساء، والظل، وملابس خفيفة.","Choose early morning or evening, shade, and light clothes."),art:l=>IM(SHADE)+SV(CS(22,['Early or evening',YE,.8],['Shade',GR,2.6],['Light clothes',BL,3.4]))},
+ {dur:5.5,cap:L2("الجسم يتأقلم مع الحر خلال أسبوع إلى أسبوعين تقريبًا. ابدأ أقصر وأخف.","The body adapts to heat in about one to two weeks. Start shorter and lighter."),art:l=>IM(SHADE)+SV(LB('Adapts in',4,30,'#fff',.8,8.4)+LB('1–2 weeks',4,46,YE,2,11)+LB('Start shorter',4,62,LI,4,7.6)+LB('and lighter',4,72,LI,4.5,7.6))},
+ {dur:4.7,cap:L2("اشرب قبل الجلسة وأثناءها حسب العطش والعرق.","Drink before and during the session, according to thirst and sweat."),art:l=>IM(WATER)+SV(LB('Drink',4,34,BL,.2,12)+TK(52,8,[1,'Before',.6],[1,'During',1.1]))},
+ {dur:4.5,cap:L2("ولا تفرط في الماء. الإفراط خطر أيضًا.","And do not drink too much water. Too much is dangerous too."),art:l=>IM(WATER)+SV(LB('Too much',4,42,CO,.4,11)+LB('Dangerous too',4,57,'#fff',2,7.8))},
+ {dur:8.0,cap:L2("ارتباك، أو سلوك غريب، أو انهيار في الحر: اتصل بالإسعاف، وابدأ التبريد فورًا.","Confusion, strange behavior, or collapse in the heat: call emergency services, and start cooling right away."),art:l=>IM(COOL)+SV(CS(18,['Confusion',CO,.2],['Strange behavior',CO,1.2],['Collapse',CO,2.2])+LB('Call emergency',4,62,'#fff',3.6,6.8)+LB('Cool now',4,74,BL,5.2,9.6))},
+ {dur:2.2,cap:L2("احفظ هذه العلامات.","Memorize these signs."),art:l=>SV(SIGN(80,38,26,.2)+LB('5 warning signs',80,75,'#fff',.6,7.6,'middle'))},
+ {dur:5.1,cap:L2("ألم أو ضغط في الصدر، أو يمتد إلى الذراع أو الفك.","Pain or pressure in the chest, or pain that spreads to the arm or jaw."),art:l=>IM(PAIN)+SV(RING(10,20,CO,.1,6)+LB('1',10,23,CO,.1,8,'middle')+LB('Chest pain',4,42,CO,.4,9.6)+LB('Arm or jaw',4,56,'#fff',3.2,9))},
+ {dur:3.4,cap:L2("ضيق نفس أكبر بكثير من الجهد.","Breathlessness far greater than the effort."),art:l=>VD(BREATH)+SV(RING(10,20,CO,.1,6)+LB('2',10,23,CO,.1,8,'middle')+LB('Breathless',4,42,CO,.3,9.6)+LB('beyond effort',4,55,'#fff',1.4,8))},
+ {dur:2.8,cap:L2("دوخة شديدة أو إغماء.","Severe dizziness or fainting."),art:l=>IM(DIZZY)+SV(RING(10,20,CO,.1,6)+LB('3',10,23,CO,.1,8,'middle')+LB('Severe',4,42,CO,.2,9.6)+LB('dizziness',4,54,CO,.4,9.6)+LB('or fainting',4,67,'#fff',1.3,8.4))},
+ {dur:2.1,cap:L2("خفقان غير منتظم.","An irregular heartbeat."),art:l=>SV(RING(14,20,CO,.1,6)+LB('4',14,23,CO,.1,8,'middle')+LB('Irregular heartbeat',28,23.5,CO,.3,9.6)+CUR('M6 56h14l2-3l2 3h3l2 3l3-24l3 28l2-7h9l2-3l2 3h3l2 3l3-24l3 28l2-7h30l2-3l2 3h3l2 3l3-24l3 28l2-7h4l2-3l2 3h3l2 3l3-24l3 28l2-7h16',470,'#fff',.4,2.4,1.5))},
+ {dur:3.0,cap:L2("ألم حاد في الساق أو المفصل.","Sharp pain in the leg or a joint."),art:l=>IM(CALF)+SV(RING(10,20,CO,.1,6)+LB('5',10,23,CO,.1,8,'middle')+LB('Sharp pain',4,42,CO,.3,9.6)+LB('leg or joint',4,55,'#fff',1,8.4))},
+ {dur:6.3,cap:L2("في هذه الحالات، نتوقف فورًا. لا نقول: أكمل الدقيقتين.","In these cases, we stop right away. We do not say: finish the last two minutes."),art:l=>SV(SIGN(42,42,25,.5)+LB('Right away',84,36,'#fff',1.4,9.6)+NO(88,55,3.4,1.1)+LB('Last 2 min',96,58,CO,3.4,8))},
+ {dur:7.5,cap:L2("إذا استمر ألم الصدر أو فقد الشخص وعيه، اتصل بالإسعاف، وأحضر جهاز الصدمات.","If chest pain continues or the person loses consciousness, call emergency services, and get the defibrillator."),art:l=>IM(AED)+SV(LB('1. Call',4,40,CO,3.6,10)+LB('emergency',4,51,CO,3.8,9)+LB('2. Get the AED',4,68,LI,5.2,7.6))},
+ {dur:2.2,cap:L2("هل تعرف مكانه في صالتك؟","Do you know where it is in your gym?"),art:l=>IM(AED)+SV(LB('Where is it',4,44,'#fff',.2,9)+LB('in your gym?',4,57,YE,.8,8.6))},
+ {dur:3.8,cap:L2("سؤال صعب، ويستحق إجابة صادقة.","A hard question, and it deserves an honest answer."),art:l=>IM(DOC)+SV(LB('Is hard',4,42,'#fff',.2,10)+LB('exercise risky?',4,56,YE,.8,7.6))},
+ {dur:6.4,cap:L2("الجهد العالي يرفع خطر النوبة القلبية مؤقتًا، أثناء الجلسة وبعدها بقليل.","Vigorous effort raises the risk of a heart attack temporarily, during the session and shortly after."),art:l=>SV(LB('Risk rises for a short time',80,16,CO,.8,8,'middle')+AX(12,24,138,44)+F(.6,`<rect x="50" y="24" width="38" height="44" style="fill:${CO};fill-opacity:.2"/>`+TX('Session',69,75,5.8,'#fff','middle',700))+CUR('M14 60H50C56 38 62 34 74 34H86C96 36 100 58 116 60H148',158,CO,1,3.4,2.4))},
+ {dur:5.0,cap:L2("والخطر أعلى عند من لا يتدرب ثم يبذل جهدًا مفاجئًا.","And the risk is higher in people who do not train and then make a sudden effort."),art:l=>SV(MID('Higher risk',15,9,CO)+PIC('p1',SOFA,10,34,'Does not train',OR,1,62,42,22)+PIC('p2',SPR,88,20,'Sudden effort',CO,2.4,62,42,22)+LB('+',80,47,'#fff',2,11,'middle'))},
+ {dur:5.7,cap:L2("لكن الحدث نادر، والتدريب المنتظم يقلل خطر أمراض القلب على المدى الطويل.","But the event is rare, and regular training lowers the risk of heart disease in the long term."),art:l=>VD(GRP)+SV(LB('Rare',4,34,LI,.6,13)+LB('Regular training',4,52,'#fff',1.8,7)+LB('Lower risk',4,66,GR,3.2,9.6))},
+ {dur:4.7,cap:L2("لذلك القاعدة: لا تبدأ أبدًا مبتدئًا بجلسة قصوى.","So the rule: never start a beginner with an all-out session."),art:l=>IM(SPR)+SV(LB('Never',4,38,CO,.6,14)+LB('all-out',4,54,'#fff',2,10)+LB('for a beginner',4,67,'#fff',1.4,7.6))},
+ {dur:4.8,cap:L2("أسابيع من الجهد الخفيف والمتوسط أولًا، ثم الشدة.","Weeks of light and moderate effort first, then intensity."),art:l=>SV(MID('Build first',16,9.4)+[14,17,20,23,26,30].map((h,i)=>F((.4+i*.22).toFixed(2),`<rect x="${12+i*17}" y="${64-h}" width="14" height="${h}" rx="1.6" style="fill:${GR}"/>`)).join('')+[36,40].map((h,i)=>F((2.6+i*.3).toFixed(1),`<rect x="${116+i*17}" y="${64-h}" width="14" height="${h}" rx="1.6" style="fill:${CO}"/>`)).join('')+LB('Light, moderate',62,74,GR,.6,7,'middle')+LB('Intensity',132,74,CO,2.6,7,'middle'))},
+],
+quiz:[
+{q:L2("كم مدة الإحماء المناسبة لأغلب الناس؟","How long is a suitable warm-up for most people?"),o:[L2("دقيقة واحدة","One minute"),L2("5 إلى 10 دقائق","5 to 10 minutes"),L2("30 دقيقة","30 minutes"),L2("لا حاجة للإحماء","No warm-up is needed")],a:1,w:L2("وتكون أطول قبل الجلسة القوية ومع كبار السن.","It is longer before a hard session and with older clients.")},
+{q:L2("لماذا لا نتوقف فجأة بعد جهد قوي؟","Why not stop suddenly after hard effort?"),o:[L2("لأن العضلات تختفي","Because muscles disappear"),L2("لأن الشاشة لا تحفظ السعرات","Because the screen does not save the calories"),L2("لأن الدم قد يبقى في الساقين وتحدث دوخة","Because blood may stay in the legs and cause dizziness"),L2("لأن ذلك يمنع ألم العضلات","Because that stops soreness")],a:2,w:L2("حركة العضلات تساعد الدم على الرجوع إلى القلب.","Moving muscles help blood return to the heart.")},
+{q:L2("متدرب يسأل: هل التهدئة تمنع ألم العضلات غدًا؟","A client asks: will the cool-down prevent soreness tomorrow?"),o:[L2("لا، لكنها تعيد القلب والتنفس إلى الهدوء","No, but it returns the heart and breathing to calm"),L2("نعم، دائمًا","Yes, always"),L2("نعم، إذا كانت 30 دقيقة","Yes, if it lasts 30 minutes"),L2("لا، وهي بلا أي فائدة","No, and it has no benefit at all")],a:0,w:L2("كن صادقًا في الوعد: لم يثبت أيضًا أنها تمنع الإصابات.","Be honest in what you promise: it has not been shown to prevent injuries either.")},
+{q:L2("يوم حار ورطب. متدربة تجري عادة بسرعة 9. ماذا تفعل؟","It is a hot, humid day. A client usually runs at speed 9. What do you do?"),o:[L2("أبقي السرعة 9 مهما حدث","Keep speed 9 no matter what"),L2("أزيد السرعة حتى تنتهي أسرع","Go faster to finish sooner"),L2("أمنع الماء","Allow no water"),L2("أخفض السرعة وأتبع الإحساس بالجهد","Lower the speed and follow the effort")],a:3,w:L2("نفس السرعة في الحر ترفع النبض أكثر.","The same speed raises heart rate more in the heat.")},
+{q:L2("متدرب في الحر أصبح مرتبكًا ثم سقط. ما أول تصرف؟","A client in the heat becomes confused and collapses. What do you do first?"),o:[L2("أنتظر نصف ساعة","Wait half an hour"),L2("أتصل بالإسعاف وأبدأ التبريد","Call emergency services and start cooling"),L2("أطلب منه أن يكمل ببطء","Ask him to go on slowly"),L2("أعطيه قهوة","Give him coffee")],a:1,w:L2("قد تكون ضربة شمس جهدية، وكل دقيقة تأخير خطيرة.","It may be exertional heat stroke, and every minute of delay is dangerous.")},
+{q:L2("بقي دقيقتان، وقال المتدرب إن لديه ضغطًا في الصدر. ماذا تقول؟","Two minutes are left and the client says he feels pressure in his chest. What do you say?"),o:[L2("أكمل الدقيقتين","Finish the two minutes"),L2("خفف قليلًا وأكمل","Ease off and continue"),L2("توقف الآن","Stop now"),L2("اشرب ماء وأكمل","Drink water and continue")],a:2,w:L2("وإذا استمر الألم، اتصل بالإسعاف وأحضر جهاز الصدمات.","If it continues, call emergency services and get the defibrillator.")},
+{q:L2("من الأكثر عرضة لأزمة قلبية أثناء جهد عنيف؟","Who is at higher risk of a heart attack during vigorous effort?"),o:[L2("من لا يتدرب ثم يقوم بجهد مفاجئ","Someone who does not train and makes a sudden effort"),L2("من يتدرب بانتظام","Someone who trains regularly"),L2("من يمشي كل يوم","Someone who walks every day"),L2("من يقوم بالإحماء","Someone who warms up")],a:0,w:L2("لذلك نبدأ بأسابيع من الجهد الخفيف والمتوسط.","So we begin with weeks of light and moderate effort.")},
+{q:L2("هل التدريب المنتظم خطر على القلب في المدى الطويل؟","Is regular training bad for the heart in the long term?"),o:[L2("نعم، دائمًا","Yes, always"),L2("نعم، بعد سن الأربعين","Yes, after age forty"),L2("لا يؤثر","It has no effect"),L2("لا، بل يقلل خطر أمراض القلب","No, it lowers the risk of heart disease")],a:3,w:L2("الخطر المؤقت أثناء الجهد نادر، والفائدة الطويلة أكبر.","The temporary risk during effort is rare, and the long-term benefit is greater.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("الإحماء","Warm-up"),c:0},{t:L2("التهدئة","Cool-down"),c:1},{t:L2("التأقلم مع الحر","Heat acclimatization"),c:2},{t:L2("علامات التوقف","Warning signs"),c:3},{t:L2("جهاز الصدمات","Defibrillator (AED)"),c:4}],right:[L2("بداية هادئة بنفس النشاط","A gentle start with the same activity"),L2("دقائق أخف في نهاية الجلسة","Lighter minutes at the end of the session"),L2("يحتاج إلى أسبوع أو أسبوعين","Takes one to two weeks"),L2("ألم الصدر أو الإغماء مثلًا","For example chest pain or fainting"),L2("اعرف مكانه قبل أن تحتاج إليه","Know where it is before you need it")],order:[2, 4, 1, 0, 3],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("ما علامات الاستعداد بعد الإحماء؟","What are the signs of readiness after a warm-up?"),b:L2("دفء، وعرق خفيف، وتنفس منتظم.","Warmth, light sweat, steady breathing.")},{f:L2("ما أوضح فائدة للتهدئة؟","What is the clearest benefit of a cool-down?"),b:L2("عودة القلب والتنفس إلى الهدوء.","The heart and breathing return to calm.")},{f:L2("كيف تتدرب في الحر؟","How do you train in the heat?"),b:L2("اتبع الجهد وليس السرعة، وابدأ أقصر وأخف.","Follow effort, not speed, and start shorter and lighter.")},{f:L2("هل كثرة الماء آمنة؟","Is drinking a lot of water always safe?"),b:L2("لا. الكثير جدًا خطير أيضًا.","No. Too much is dangerous too.")},{f:L2("ماذا تفعل إذا فقد المتدرب الوعي؟","What do you do if a client loses consciousness?"),b:L2("اتصل بالإسعاف وأحضر جهاز الصدمات.","Call emergency services and get the defibrillator.")},{f:L2("ما القاعدة مع المبتدئ؟","What is the rule with a beginner?"),b:L2("أسابيع من الجهد الخفيف والمتوسط أولًا، ثم الشدة.","Weeks of light and moderate effort first, then intensity.")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>
