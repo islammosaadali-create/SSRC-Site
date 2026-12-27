@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Principle 1: Progressive Overload | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · تدريب المقاومة · الدرس 2</span><span class="en">Professional Fitness Trainer · Resistance Training · Lesson 2</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">المبدأ الأول: الحمل التدريجي</span><span class="en">Principle 1: Progressive Overload</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2.5 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2.5 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">المبدأ الأول: الحمل التدريجي</span><span class="en">Principle 1: Progressive Overload</span></h2>
+    <p class="sn-lead"><span class="ar">الجسم يتكيف مع ما تطلبه منه. إذا بقي الطلب كما هو، توقف التحسن. في هذا الدرس تعرف متى تزيد، وكم تزيد، ومتى تنتظر.</span><span class="en">The body adapts to what you ask of it. If the demand stays the same, improvement stops. In this lesson you learn when to add, how much to add, and when to wait.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">من أين جاء المبدأ؟</span><span class="en">Where did the principle come from?</span></h3></div>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/rt-p2/1ward.jpg" alt="" loading="lazy"><figcaption><span class="ar">مستشفى عسكري في الأربعينيات (صورة توضيحية)</span><span class="en">A military hospital in the 1940s (illustration)</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d y">1</span><div><b><span class="ar">في 1945</span><span class="en">In 1945</span></b><small><span class="ar">جرب الطبيب توماس ديلورم أوزانًا ثقيلة مع الجنود المصابين</span><span class="en">Doctor Thomas DeLorme tried heavy weights with injured soldiers</span></small></div></li><li><span class="d o">2</span><div><b><span class="ar">الطريقة</span><span class="en">The method</span></b><small><span class="ar">مجموعات من 10، بأثقل وزن يمكن رفعه 10 مرات</span><span class="en">Sets of 10 with the heaviest weight that can be lifted 10 times</span></small></div></li><li><span class="d g">3</span><div><b><span class="ar">الاسم</span><span class="en">The name</span></b><small><span class="ar">تمارين المقاومة المتدرجة (Progressive resistance exercise)</span><span class="en">Progressive resistance exercise</span></small></div></li></ul>
+    </div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">خمسة أزرار للتدرج</span><span class="en">Five dials to progress</span></h3></div>
+<p style="margin:14px 0"><span class="ar"><b>الحمل التدريجي</b> (Progressive overload) هو طلب أكبر قليلًا مما اعتاد عليه الجسم. في تجربة من 8 أسابيع، من زادوا الوزن ومن زادوا التكرارات حققوا نموًا متشابهًا في العضلات. فالوزن ليس الطريق الوحيد.</span><span class="en"><b>Progressive overload</b> is asking for a little more than the body is used to. In an 8-week trial, people who added load and people who added repetitions had similar muscle growth. So load is not the only way.</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">الزر</span><span class="en">Dial</span></th><th><span class="ar">مثال</span><span class="en">Example</span></th><th><span class="ar">متى تختاره؟</span><span class="en">When to choose it</span></th></tr></thead><tbody><tr><th><span class="ar">الوزن</span><span class="en">Load</span></th><td><span class="ar">40 ثم 42.5 كغ</span><span class="en">40, then 42.5 kg</span></td><td><span class="ar">الهدف قوة، والأداء ثابت</span><span class="en">The goal is strength and technique is steady</span></td></tr><tr><th><span class="ar">التكرارات</span><span class="en">Repetitions</span></th><td><span class="ar">8 ثم 10</span><span class="en">8, then 10</span></td><td><span class="ar">الوزن التالي كبير جدًا</span><span class="en">The next weight is too big a jump</span></td></tr><tr><th><span class="ar">المجموعات</span><span class="en">Sets</span></th><td><span class="ar">2 ثم 3</span><span class="en">2, then 3</span></td><td><span class="ar">تعافٍ جيد ووقت كافٍ</span><span class="en">Good recovery and enough time</span></td></tr><tr><th><span class="ar">مدى الحركة</span><span class="en">Range of motion</span></th><td><span class="ar">صندوق أقل ارتفاعًا</span><span class="en">A lower box</span></td><td><span class="ar">المتدرب يتحكم في الوضع الجديد</span><span class="en">The client controls the new position</span></td></tr><tr><th><span class="ar">صعوبة التمرين</span><span class="en">Exercise difficulty</span></th><td><span class="ar">كرسي ثم دمبل</span><span class="en">Chair, then dumbbell</span></td><td><span class="ar">الحركة الأساسية أصبحت سهلة</span><span class="en">The basic movement has become easy</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar">حرك زرًا واحدًا في كل مرة. وإبطاء الحركة عمدًا ليس زرًا سحريًا: السرعات المختلفة (من نصف ثانية إلى 8 ثوانٍ للتكرار) أعطت نموًا متشابهًا.</span><span class="en">Turn one dial at a time. Slowing the movement on purpose is not a magic dial: different speeds (half a second to 8 seconds per repetition) gave similar growth.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">قاعدة اثنين في اثنين</span><span class="en">The 2-for-2 rule</span></h3></div>
+<p style="margin:14px 0"><span class="ar">إذا أدى المتدرب <b>تكرارين زيادة</b> عن المطلوب في <b>جلستين متتاليتين</b>، زد الوزن من <b>2 إلى 10%</b>، ثم عد إلى التكرارات المطلوبة.</span><span class="en">If the client does <b>2 extra repetitions</b> in <b>2 sessions in a row</b>, add <b>2 to 10%</b> load, then go back to the target repetitions.</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">الجلسة</span><span class="en">Session</span></th><th><span class="ar">المطلوب</span><span class="en">Target</span></th><th><span class="ar">ما حدث</span><span class="en">What happened</span></th><th><span class="ar">القرار</span><span class="en">Decision</span></th></tr></thead><tbody><tr><th><span class="ar">الأحد</span><span class="en">Sunday</span></th><td><span class="ar">10 × 40 كغ</span><span class="en">10 × 40 kg</span></td><td><span class="ar">12</span><span class="en">12</span></td><td><span class="ar">انتظر</span><span class="en">Wait</span></td></tr><tr><th><span class="ar">الأربعاء</span><span class="en">Wednesday</span></th><td><span class="ar">10 × 40 كغ</span><span class="en">10 × 40 kg</span></td><td><span class="ar">12</span><span class="en">12</span></td><td><span class="ar">زد في المرة القادمة</span><span class="en">Add next time</span></td></tr><tr><th><span class="ar">الأحد التالي</span><span class="en">Next Sunday</span></th><td><span class="ar">10 × 42.5 كغ</span><span class="en">10 × 42.5 kg</span></td><td><span class="ar">10</span><span class="en">10</span></td><td><span class="ar">ابدأ العد من جديد</span><span class="en">Start counting again</span></td></tr></tbody></table></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">الزيادة نسبة، وليست كيلوغرامات</span><span class="en">An increase is a percentage, not kilograms</span></h3></div>
+<div class="sn-cards"><div class="sn-card" style="--c:#3ddc84"><b><span class="ar">القرفصاء: 60 ثم 62.5 كغ</span><span class="en">Squat: 60, then 62.5 kg</span></b><small><span class="ar">زيادة 4% فقط. خطوة سهلة.</span><span class="en">Only 4% more. An easy step.</span></small></div><div class="sn-card" style="--c:#ff7a59"><b><span class="ar">الرفرفة الجانبية: 4 ثم 5 كغ</span><span class="en">Lateral raise: 4, then 5 kg</span></b><small><span class="ar">زيادة 25%. زد التكرارات أولًا من 10 إلى 15 أو أكثر.</span><span class="en">25% more. Add repetitions first, from 10 to 15 or more.</span></small></div></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">5</span><h3><span class="ar">متى لا تزيد؟</span><span class="en">When not to progress</span></h3></div>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/rt-p2/2log.jpg" alt="" loading="lazy"><figcaption><span class="ar">سجل التدريب يحفظ ما ينساه المتدرب</span><span class="en">The training log keeps what the client forgets</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d g">1</span><div><b><span class="ar">الحركة ثابتة في آخر تكرار؟</span><span class="en">Technique steady on the last repetition?</span></b></div></li><li><span class="d b">2</span><div><b><span class="ar">المدى كامل كما كان؟</span><span class="en">Range as full as before?</span></b></div></li><li><span class="d c">3</span><div><b><span class="ar">لا ألم في المفصل؟</span><span class="en">No joint pain?</span></b><small><span class="ar">إجابة واحدة لا تعني: نفس الوزن</span><span class="en">One no means: same weight</span></small></div></li></ul>
+    </div>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>نصيحة للمدرب:</b> افتح سجل متدرب حقيقي وابحث عن تمرين لم يتغير منذ شهر. اختر زرًا واحدًا فقط من الخمسة، واكتب الهدف الجديد بجوار التمرين قبل الجلسة القادمة.</span><span class="en"><b>Coach tip:</b> open a real client’s log and find an exercise that has not changed for a month. Choose only one of the five dials and write the new target next to the exercise before the next session.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><rect x="14" y="14" width="172" height="36" rx="10" fill="#2f6fe4" opacity=".9"/><rect x="14" y="64" width="172" height="36" rx="10" fill="#d9822b" opacity=".9"/><rect x="14" y="114" width="172" height="36" rx="10" fill="#1f9d5b" opacity=".9"/><text class="ar" x="100" y="37" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#fff">+2 تكرار</text><text class="en" x="100" y="37" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#fff">+2 reps</text><text class="fr" x="100" y="37" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#fff">+2 répétitions</text><text class="es" x="100" y="37" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#fff">+2 repeticiones</text><text class="de" x="100" y="37" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#fff">+2 Wdh.</text><text class="ar" x="100" y="87" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#fff">جلستان متتاليتان</text><text class="en" x="100" y="87" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#fff">2 sessions in a row</text><text class="fr" x="100" y="87" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#fff">2 séances de suite</text><text class="es" x="100" y="87" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#fff">2 sesiones seguidas</text><text class="de" x="100" y="87" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#fff">2 Einheiten in Folge</text><text class="ar" x="100" y="137" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#fff">زد 2 إلى 10%</text><text class="en" x="100" y="137" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#fff">Add 2 to 10%</text><text class="fr" x="100" y="137" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#fff">+2 à 10 %</text><text class="es" x="100" y="137" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#fff">Sube 2 a 10 %</text><text class="de" x="100" y="137" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#fff">+2 bis 10 %</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>الحمل التدريجي طلب أكبر قليلًا مما اعتاد عليه الجسم.</li><li>لديك خمسة أزرار: الوزن، والتكرارات، والمجموعات، والمدى، وصعوبة التمرين. حرك واحدًا في كل مرة.</li><li>تكراران زيادة في جلستين متتاليتين؟ زد الوزن من 2 إلى 10%.</li><li>لا تزد إذا تغيرت الحركة، أو قل المدى، أو ظهر ألم في المفصل.</li></ul>
+      <ul class="en"><li>Progressive overload is a demand a little greater than the body is used to.</li><li>You have five dials: load, repetitions, sets, range, and exercise difficulty. Turn one at a time.</li><li>Two extra repetitions in two sessions in a row? Add 2 to 10% load.</li><li>Do not add if technique changes, range gets smaller, or a joint hurts.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">اختر ثلاثة تمارين تؤديها أنت أو أحد المتدربين: تمرين كبير، وتمرين صغير، وتمرين بوزن الجسم. لكل تمرين اكتب: الوزن والتكرارات اليوم، والزر الذي ستحركه، والهدف بعد أسبوعين. احسب نسبة الزيادة إذا اخترت الوزن.</span><span class="en">Choose three exercises that you or a client does: a big one, a small one, and a bodyweight one. For each, write today’s load and repetitions, the dial you will turn, and the target in two weeks. If you choose load, calculate the percentage increase.</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Todd JS, et al. Thomas L. DeLorme and the science of progressive resistance exercise. J Strength Cond Res. 2012;26(11):2913-23. <a href="https://doi.org/10.1519/JSC.0b013e31825adcb4">doi.org/10.1519/JSC.0b013e31825adcb4</a></li>
+      <li>Paluch AE, et al. Resistance Exercise Training in Individuals With and Without Cardiovascular Disease: 2023 Update: A Scientific Statement From the American Heart Association. Circulation. 2024;149(3):e217-e231. <a href="https://doi.org/10.1161/CIR.0000000000001189">doi.org/10.1161/CIR.0000000000001189</a></li>
+      <li>Plotkin D, et al. Progressive overload without progressing load? The effects of load or repetition progression on muscular adaptations. PeerJ. 2022;10:e14142. <a href="https://doi.org/10.7717/peerj.14142">doi.org/10.7717/peerj.14142</a></li>
+      <li>American College of Sports Medicine. Position stand: progression models in resistance training for healthy adults. Med Sci Sports Exerc. 2009;41(3):687-708. <a href="https://doi.org/10.1249/MSS.0b013e3181915670">doi.org/10.1249/MSS.0b013e3181915670</a></li>
+      <li>Schoenfeld BJ, et al. Effect of repetition duration during resistance training on muscle hypertrophy: a systematic review and meta-analysis. Sports Med. 2015;45(4):577-85. <a href="https://doi.org/10.1007/s40279-015-0304-0">doi.org/10.1007/s40279-015-0304-0</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="rt-p1.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="rt-p3.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي ←</span><span class="en">Next lesson →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-rt-p2.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c}${c==='#0a1a7a'?'':';paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px'}">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-Math.min(shift,h*16/9-w)}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+/* row of boxes: [big, small, colour, delay] */
+const BXS=(y,h,s1,s2,...r)=>{const n=r.length,w=(146-(n-1)*4)/n;return r.map(([a,b,c,d],i)=>BOX(7+i*(w+4),y,w,h,c,d,TX(a,7+i*(w+4)+w/2,y+h*(b?.46:.6),s1,c,'middle',800)+(b?TX(b,7+i*(w+4)+w/2,y+h*.8,s2,'#fff','middle',700):''))).join('')};
+/* numbered list at the left: [text, colour, delay] */
+const NL=(y,g,s,...r)=>r.map(([t,c,d],i)=>RING(9,y+i*g,c,d,s*.78)+LB(i+1,9,y+i*g+s*.36,c,d,s,'middle')+LB(t,17,y+i*g+s*.38,'#fff',d,s)).join('');
+const WARD='rt-p2/1ward',LOG='rt-p2/2log',PLATE='ta-p4/1plate',SQ='rt-p9/1stand',GOB='rt-p9/2goblet',CHAIR='ta-p3/1chair',LAT='rt-p11/5lat',COACH='ta-p1/11coach',OLDW='rt-p1/1lift';
+/* control panel with five dials; one can be lit */
+const DIAL=(on,d0,st)=>['Load','Reps','Sets','Range','Difficulty'].map((t,i)=>{const X=20+i*30,c=on<0||on==i?[LI,YE,OR,BL,GR][i]:'rgba(255,255,255,.35)',d=d0+i*st;return F(d,`<circle cx="${X}" cy="42" r="11" style="fill:rgba(0,0,0,.28);stroke:${c};stroke-width:2.6"/><path d="M${X} 42L${X+(on==i?6.4:-5)} 35" style="stroke:${c};stroke-width:2.8;stroke-linecap:round"/>`+TX(t,X,63,5.8,c,'middle',800))}).join('');
+const WKB=(day,x,n,c,d)=>BOX(x,28,62,38,c,d,TX(day,x+31,41,6.6,'#fff','middle',700)+TX(n,x+31,58,12,c,'middle',800));
+window.LESSON={
+id:'rt-p2',
+scenes:[
+ {dur:5.9,cap:L2("في عام 1945 كانت المستشفيات العسكرية الأمريكية مزدحمة بالجنود المصابين.","In nineteen forty-five, American military hospitals were crowded with injured soldiers."),art:l=>IM(WARD)+SV(LB('1945',4,40,LI,.4,17)+LB('Military',4,54,'#fff',2,7.6)+LB('hospitals',4,64,'#fff',2.2,7.6))},
+ {dur:5.3,cap:L2("جرب الطبيب توماس ديلورم طريقة جديدة: تدريب بأوزان ثقيلة.","Doctor Thomas DeLorme tried a new method: training with heavy weights."),art:l=>IM(WARD)+SV(LB('Dr. DeLorme',4,34,YE,.4,9)+LB('Heavy',4,53,LI,3,11)+LB('weights',4,65,LI,3.2,11))},
+ {dur:5.7,cap:L2("مجموعات من عشرة تكرارات، بأثقل وزن يستطيع المريض رفعه عشر مرات.","Sets of ten repetitions, with the heaviest weight the patient could lift ten times."),art:l=>IM(WARD)+SV(LB('Sets of 10',4,38,LI,.3,10)+LB('with a 10-rep',4,55,'#fff',2.4,7.6)+LB('maximum load',4,65,'#fff',2.8,7.6))},
+ {dur:3.4,cap:L2("وكلما أصبح المريض أقوى، زاد الوزن.","And as the patient got stronger, the weight went up."),art:l=>SV(MID('Stronger patient, more load',17,7.6)+[0,1,2,3,4].map(i=>{const h=12+i*8;return `<path d="M${30+i*25} 74V${74-h}" stroke-dasharray="${h} 80" data-at="stroke-dashoffset|0:${h} ${(.5+i*.5).toFixed(1)}:${h} ${(1+i*.5).toFixed(1)}:0" style="fill:none;stroke:${i==4?GR:LI};stroke-width:14"/>`}).join(''))},
+ {dur:4.0,cap:L2("تفوقت الطريقة على البروتوكولات القديمة، وانتشرت.","The method did better than the older protocols, and it spread."),art:l=>IM(WARD)+SV(LB('Better than',4,36,'#fff',.8,8)+LB('older methods',4,47,GR,1.4,8)+LB('It spread',4,64,LI,3.2,9))},
+ {dur:3.5,cap:L2("سماها: تمارين المقاومة المتدرجة.","He called it progressive resistance exercise."),art:l=>IM(WARD)+SV(LB('Progressive',4,34,LI,.8,9.4)+LB('Resistance',4,46,LI,1.2,9.4)+LB('Exercise',4,58,LI,1.8,9.4))},
+ {dur:4.0,cap:L2("ومن هنا بدأ المبدأ الأول في هذا الموديول.","And this is where the first principle in this module began."),art:l=>IM(PLATE)+SV(LB('Principle',4,32,'#fff',1.2,9)+LB('1',6,66,LI,1.6,34))},
+ {dur:4.9,cap:L2("الحمل التدريجي يعني طلبًا أكبر قليلًا مما اعتاد عليه الجسم.","Progressive overload means asking for a little more than the body is used to."),art:l=>IM(PLATE)+SV(LB('Progressive',4,32,LI,.2,9.4)+LB('Overload',4,44,LI,.6,9.4)+LB('A little more',4,60,'#fff',2,7.6)+LB('than usual',4,70,'#fff',2.6,7.6))},
+ {dur:2.4,cap:L2("ولديك خمسة أزرار.","And you have five dials."),art:l=>SV(MID('Five dials',18,9)+DIAL(-1,.3,.25))},
+ {dur:4.2,cap:L2("الوزن: من أربعين كيلوغرامًا إلى اثنين وأربعين ونصف.","Load: from forty kilograms to forty-two and a half."),art:l=>SV(LB('Load',7,18,LI,.1,8)+DIAL(0,0,0)+LB('40 kg',60,18,'#fff',.8,8)+LB('to 42.5 kg',90,18,LI,2,8))},
+ {dur:3.1,cap:L2("التكرارات: من ثمانية إلى عشرة.","Repetitions: from eight to ten."),art:l=>SV(LB('Repetitions',7,18,YE,.1,8)+DIAL(1,0,0)+LB('8',88,18,'#fff',1,8)+LB('to 10',100,18,YE,1.4,8))},
+ {dur:2.9,cap:L2("المجموعات: من اثنتين إلى ثلاث.","Sets: from two to three."),art:l=>SV(LB('Sets',7,18,OR,.1,8)+DIAL(2,0,0)+LB('2',88,18,'#fff',.8,8)+LB('to 3',100,18,OR,1.2,8))},
+ {dur:4.1,cap:L2("مدى الحركة: نزول أعمق بنفس التحكم.","Range of motion: going deeper with the same control."),art:l=>VD(GOB)+SV(LB('Range of',4,34,BL,.2,9)+LB('motion',4,45,BL,.4,9)+LB('Deeper, same',4,61,'#fff',1.6,7)+LB('control',4,70.5,'#fff',2.2,7))},
+ {dur:4.7,cap:L2("وصعوبة التمرين: من القرفصاء على كرسي إلى القرفصاء بدمبل.","And exercise difficulty: from a chair squat to a dumbbell squat."),art:l=>SV(PIC('d1',CHAIR,14,28,'Chair squat','#fff',1.4,58,48,18)+PIC('d2',GOB,88,28,'Dumbbell squat',GR,2.8,58,48,18)+MID('Exercise difficulty',13,7,GR))},
+ {dur:3.6,cap:L2("حرك زرًا واحدًا في كل مرة، حتى تعرف ما الذي نجح.","Turn one dial at a time, so you know what worked."),art:l=>SV(MID('One dial at a time',18,9)+DIAL(1,.2,0))},
+ {dur:3.0,cap:L2("متى تزيد الوزن بالضبط؟","So when exactly do you add weight?"),art:l=>IM(LOG)+SV(LB('When do you',4,40,'#fff',.4,8.4)+LB('add weight?',4,53,LI,1.2,8.4))},
+ {dur:3.3,cap:L2("هناك قاعدة سهلة اسمها اثنين في اثنين.","There is an easy rule called two for two."),art:l=>IM(LOG)+SV(LB('2-for-2',4,46,LI,1.2,16)+LB('rule',4,61,'#fff',1.6,10))},
+ {dur:5.7,cap:L2("إذا زاد المتدرب تكرارين عن المطلوب، في جلستين متتاليتين، زد الوزن.","If your client does two extra repetitions, in two sessions in a row, add weight."),art:l=>SV(BXS(26,40,12,5,['+2','extra repetitions',YE,.8],['x2','sessions in a row',OR,2.4],['+ load','next session',LI,4]))},
+ {dur:3.5,cap:L2("مثال: المطلوب عشرة تكرارات.","For example, the target is ten repetitions."),art:l=>IM(LOG)+SV(LB('Target',4,36,'#fff',.6,9)+LB('10 reps',4,54,LI,1.4,14))},
+ {dur:4.4,cap:L2("يوم الأحد أدى اثني عشر. ويوم الأربعاء أدى اثني عشر.","On Sunday they did twelve. On Wednesday they did twelve."),art:l=>SV(MID('Target: 10',18,8,'#fff')+WKB('Sunday',14,'12',YE,.5)+WKB('Wednesday',84,'12',YE,2))},
+ {dur:4.3,cap:L2("الجلسة القادمة: وزن أكبر، من اثنين إلى عشرة بالمئة.","Next session: a heavier load, by two to ten percent."),art:l=>IM(PLATE)+SV(LB('Next session',4,32,'#fff',.2,8)+LB('+2–10%',4,52,LI,2,15)+LB('load',4,65,'#fff',1.4,8))},
+ {dur:2.6,cap:L2("وعد إلى عشرة تكرارات.","And go back to ten repetitions."),art:l=>IM(PLATE)+SV(LB('Back to',4,38,'#fff',.2,9)+LB('10 reps',4,54,YE,.8,14))},
+ {dur:3.3,cap:L2("كيلوغرام واحد قد يكون قليلًا أو كثيرًا.","One kilogram can be a little, or a lot."),art:l=>IM(PLATE)+SV(LB('1 kg',4,42,LI,.1,18)+LB('A little?',4,58,'#fff',1.2,8)+LB('A lot?',4,70,CO,2,8))},
+ {dur:5.7,cap:L2("في القرفصاء، من ستين إلى اثنين وستين ونصف: زيادة أربعة بالمئة.","In the squat, going from sixty to sixty-two and a half is a four percent increase."),art:l=>VD(SQ)+SV(LB('Squat',4,24,'#fff',.1,8)+LB('60 to 62.5 kg',4,38,'#fff',1,7.4)+LB('+4%',4,62,GR,3.2,20))},
+ {dur:5.7,cap:L2("وفي الرفرفة الجانبية، من أربعة إلى خمسة: زيادة خمسة وعشرين بالمئة!","In the lateral raise, going from four to five is a twenty-five percent increase!"),art:l=>VD(LAT)+SV(LB('Lateral raise',4,24,'#fff',.1,7.6)+LB('4 to 5 kg',4,38,'#fff',1.2,7.4)+LB('+25%',4,62,CO,2.8,20))},
+ {dur:4.1,cap:L2("لذلك في التمارين الصغيرة، زد التكرارات أولًا.","So in small exercises, add repetitions first."),art:l=>VD(LAT)+SV(LB('Small exercises',4,34,'#fff',.4,6.8)+LB('Reps',4,52,YE,1.6,14)+LB('first',4,65,YE,2,9))},
+ {dur:4.3,cap:L2("انتقل من عشرة إلى خمسة عشر أو أكثر، ثم جرب الدمبل التالي.","Go from ten to fifteen or more, then try the next dumbbell."),art:l=>VD(LAT)+SV(NL(34,20,7,['10 to 15+ reps',YE,.5],['Next dumbbell',LI,2.4]))},
+ {dur:4.2,cap:L2("واطلب من الصالة أقراصًا صغيرة. فرقها كبير.","And ask the gym for small plates. They make a big difference."),art:l=>IM(PLATE)+SV(LB('Small plates',4,42,LI,.8,8.6)+LB('Big difference',4,57,'#fff',2.4,7.4))},
+ {dur:3.4,cap:L2("قبل الزيادة، اسأل ثلاثة أسئلة.","Before you add weight, ask three questions."),art:l=>IM(COACH)+SV(LB('3',4,50,LI,1.2,30)+LB('questions first',4,65,'#fff',1.5,6.8))},
+ {dur:3.5,cap:L2("هل الحركة ثابتة في آخر تكرار؟","Is the technique still steady on the last repetition?"),art:l=>IM(COACH)+SV(TK(32,6.2,[1,'Steady technique?',.5]))},
+ {dur:2.8,cap:L2("هل المدى كامل كما كان؟","Is the range as full as it was?"),art:l=>IM(COACH)+SV(TK(32,6.2,[1,'Steady technique?',0],[1,'Full range?',.6]))},
+ {dur:2.7,cap:L2("هل المتدرب بلا ألم في المفصل؟","Is your client free of joint pain?"),art:l=>IM(COACH)+SV(TK(32,6.2,[1,'Steady technique?',0],[1,'Full range?',0],[1,'No joint pain?',.8]))},
+ {dur:3.7,cap:L2("إجابة واحدة لا تعني: ابق على نفس الوزن.","One no means: stay at the same weight."),art:l=>IM(COACH)+SV(NO(12,36,.2,1.6)+LB('One no?',24,39,CO,.2,9)+LB('Same weight',4,59,'#fff',1.4,9))},
+ {dur:5.4,cap:L2("واكتب كل شيء: الوزن، والتكرارات، والإحساس بالجهد.","And write everything down: the load, the repetitions, and how hard it felt."),art:l=>IM(LOG)+SV(HD('Write it down',7.4,20)+CS(36,['Load',LI,1.3],['Repetitions',YE,2],['Effort',OR,3.2]))},
+ {dur:3.5,cap:L2("المتدرب ينسى. الدفتر لا ينسى.","Clients forget. The training log does not."),art:l=>IM(LOG)+SV(LB('Training',4,40,LI,1.2,11)+LB('log',4,53,LI,1.4,11))},
+ {dur:5.1,cap:L2("وعندما يرى رقمه بعد شهرين، يعرف أنه يتقدم.","And when they see their number after two months, they know they are improving."),art:l=>IM(LOG)+SV(LB('Week 1',4,30,'#fff',.4,6.4)+LB('40 kg',4,42,'#fff',.6,10)+LB('Week 8',4,56,GR,1.8,6.4)+LB('50 kg',4,69,GR,2,12))},
+],
+quiz:[
+{q:L2("ما معنى الحمل التدريجي؟","What does progressive overload mean?"),o:[L2("أثقل وزن ممكن كل جلسة","The heaviest weight possible every session"),L2("تغيير التمارين كل يوم","Changing exercises every day"),L2("طلب أكبر قليلًا مما اعتاد عليه الجسم","Asking for a little more than the body is used to"),L2("التدريب حتى الألم","Training until it hurts")],a:2,w:L2("الزيادة الصغيرة المنتظمة هي التي تدفع التكيف.","Small, regular increases are what drive adaptation.")},
+{q:L2("المطلوب 10 تكرارات. أدى المتدرب 12 يوم الأحد و12 يوم الأربعاء. ماذا تفعل؟","The target is 10 repetitions. The client did 12 on Sunday and 12 on Wednesday. What do you do?"),o:[L2("أزيد الوزن من 2 إلى 10% وأعود إلى 10","Add 2 to 10% load and go back to 10"),L2("أضاعف الوزن","Double the load"),L2("أوقف التمرين","Stop the exercise"),L2("لا أغير شيئًا أبدًا","Never change anything")],a:0,w:L2("هذه هي قاعدة اثنين في اثنين: تكراران زيادة، في جلستين متتاليتين.","This is the 2-for-2 rule: two extra repetitions, in two sessions in a row.")},
+{q:L2("متدربة ترفرف جانبيًا بـ 4 كغ، والدمبل التالي 5 كغ. ما الأفضل؟","A client does lateral raises with 4 kg, and the next dumbbell is 5 kg. What is best?"),o:[L2("الانتقال فورًا، فالفرق كيلو واحد","Move up now, it is only 1 kg"),L2("زيادة التكرارات أولًا إلى 15 أو أكثر","Add repetitions first, up to 15 or more"),L2("الانتقال إلى 8 كغ","Move to 8 kg"),L2("ترك التمرين","Drop the exercise")],a:1,w:L2("من 4 إلى 5 كغ زيادة 25%. هذه خطوة كبيرة لعضلة صغيرة.","From 4 to 5 kg is a 25% increase. That is a big step for a small muscle.")},
+{q:L2("الوزن من 60 إلى 62.5 كغ في القرفصاء. كم نسبة الزيادة تقريبًا؟","The squat goes from 60 to 62.5 kg. About what percentage is that?"),o:[L2("25%","25%"),L2("10%","10%"),L2("40%","40%"),L2("4%","4%")],a:3,w:L2("2.5 ÷ 60 يساوي نحو 0.04، أي 4%.","2.5 ÷ 60 is about 0.04, which is 4%.")},
+{q:L2("المتدرب أكمل التكرارات، لكن ظهره ينحني في آخر تكرارين. ما القرار؟","The client finished the repetitions, but their back rounds in the last two. What is the decision?"),o:[L2("زيادة الوزن ليقوى الظهر","Add load to strengthen the back"),L2("نفس الوزن حتى تثبت الحركة","Same load until technique is steady"),L2("إضافة مجموعتين","Add two sets"),L2("تقليل الراحة","Cut the rest")],a:1,w:L2("الحركة الثابتة في آخر تكرار شرط قبل أي زيادة.","Steady technique on the last repetition comes before any increase.")},
+{q:L2("لماذا تحرك زرًا واحدًا فقط في كل مرة؟","Why turn only one dial at a time?"),o:[L2("لأن القانون يمنع غير ذلك","Because the rules forbid anything else"),L2("لتوفير الأقراص","To save plates"),L2("لأن العضلة لا تحس إلا بالوزن","Because muscle only senses load"),L2("لتعرف ما الذي نجح","To know what worked")],a:3,w:L2("إذا غيرت كل شيء معًا، فلن تعرف سبب التقدم أو سبب التعب.","If you change everything together, you will not know what caused the progress or the fatigue.")},
+{q:L2("ماذا وجدت تجربة قارنت زيادة الوزن بزيادة التكرارات لمدة 8 أسابيع؟","What did an 8-week trial comparing more load with more repetitions find?"),o:[L2("نمو متشابه في العضلات","Similar muscle growth"),L2("لم تنم أي عضلة","No muscle grew"),L2("زيادة التكرارات تصغر العضلة","More repetitions shrink muscle"),L2("زيادة الوزن خطيرة دائمًا","More load is always dangerous")],a:0,w:L2("الطريقتان تعملان لحجم العضلات. اختر المناسبة للتمرين.","Both ways work for muscle size. Choose the one that suits the exercise.")},
+{q:L2("ما أهم فائدة لسجل التدريب؟","What is the main benefit of a training log?"),o:[L2("زينة للمكتب","It decorates the desk"),L2("يقلل السعرات","It lowers calories"),L2("يبين التقدم ويساعد على القرار القادم","It shows progress and guides the next decision"),L2("يغني عن المدرب","It replaces the coach")],a:2,w:L2("بدون أرقام مكتوبة لا تعرف متى تزيد.","Without written numbers you cannot know when to add.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("الحمل التدريجي","Progressive overload"),c:0},{t:L2("قاعدة اثنين في اثنين","The 2-for-2 rule"),c:1},{t:L2("مدى الحركة","Range of motion"),c:2},{t:L2("نسبة الزيادة","Percent increase"),c:3},{t:L2("سجل التدريب","Training log"),c:4}],right:[L2("طلب أكبر قليلًا مما اعتاد عليه الجسم","Asking for a little more than the body is used to"),L2("تكراران زيادة في جلستين متتاليتين، ثم وزن أكبر","Two extra reps in two sessions in a row, then more load"),L2("المسافة التي تتحركها في التكرار","How far you move in each repetition"),L2("الزيادة مقسومة على الوزن القديم","The increase divided by the old load"),L2("الوزن والتكرارات والجهد لكل جلسة","Load, repetitions, and effort for each session")],order:[2, 4, 1, 0, 3],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("من بدأ تمارين المقاومة المتدرجة؟","Who started progressive resistance exercise?"),b:L2("الطبيب توماس ديلورم، مع جنود مصابين في 1945.","Doctor Thomas DeLorme, with injured soldiers in 1945.")},{f:L2("ما الأزرار الخمسة؟","What are the five dials?"),b:L2("الوزن، والتكرارات، والمجموعات، والمدى، وصعوبة التمرين.","Load, repetitions, sets, range, and exercise difficulty.")},{f:L2("كم تزيد الوزن في كل خطوة؟","How much load do you add in each step?"),b:L2("من 2 إلى 10%.","2 to 10%.")},{f:L2("الدمبل التالي ثقيل جدًا. ماذا تفعل؟","The next dumbbell is too heavy. What do you do?"),b:L2("أزيد التكرارات أولًا.","Add repetitions first.")},{f:L2("ما الأسئلة الثلاثة قبل الزيادة؟","What are the three questions before you add?"),b:L2("الحركة ثابتة؟ المدى كامل؟ لا ألم في المفصل؟","Steady technique? Full range? No joint pain?")},{f:L2("هل الوزن هو الطريق الوحيد؟","Is load the only way?"),b:L2("لا. زيادة التكرارات أعطت نموًا متشابهًا في تجربة من 8 أسابيع.","No. Adding repetitions gave similar growth in an 8-week trial.")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>

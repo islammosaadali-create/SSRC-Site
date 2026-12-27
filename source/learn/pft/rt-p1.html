@@ -125,7 +125,7 @@
       <li>Radaelli R, et al. Effects of resistance training volume on physical function, lean body mass and lower-body muscle hypertrophy and strength in older adults: a systematic review and network meta-analysis of 151 randomised trials. Sports Med. 2025;55(1):167-192. <a href="https://doi.org/10.1007/s40279-024-02123-z">doi.org/10.1007/s40279-024-02123-z</a></li>
     </ol>
     <div class="lnav">
-      <a class="btn" href="../index.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ كل دروس الكورس</span><span class="en">← All course lessons</span></a>
+      <a class="btn" href="rt-p2.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي ←</span><span class="en">Next lesson →</span></a>
     </div>
     <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
   </div>
@@ -156,7 +156,7 @@ const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.
  requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
 /* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
 const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
-const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c};paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px">${t}</text>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c}${c==='#0a1a7a'?'':';paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px'}">${t}</text>`;
 const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
 const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
 const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
@@ -198,12 +198,16 @@ const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${
 const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
 /* trace of heart beats that runs across the screen */
 const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
-const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-shift}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-Math.min(shift,h*16/9-w)}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
 /* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
 const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
 const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
 /* list with a tick or a cross */
 const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+/* row of boxes: [big, small, colour, delay] */
+const BXS=(y,h,s1,s2,...r)=>{const n=r.length,w=(146-(n-1)*4)/n;return r.map(([a,b,c,d],i)=>BOX(7+i*(w+4),y,w,h,c,d,TX(a,7+i*(w+4)+w/2,y+h*(b?.46:.6),s1,c,'middle',800)+(b?TX(b,7+i*(w+4)+w/2,y+h*.8,s2,'#fff','middle',700):''))).join('')};
+/* numbered list at the left: [text, colour, delay] */
+const NL=(y,g,s,...r)=>r.map(([t,c,d],i)=>RING(9,y+i*g,c,d,s*.78)+LB(i+1,9,y+i*g+s*.36,c,d,s,'middle')+LB(t,17,y+i*g+s*.38,'#fff',d,s)).join('');
 const Z='rt-p1/',LIFT=Z+'1lift',PLAN=Z+'2plan',GRP=Z+'3group',FEAR=Z+'4fear',MACH=Z+'5machine',FREE=Z+'6free',BND=Z+'7band',PUSH=Z+'8push',YOU=Z+'9youth',SEN=Z+'10senior',BOD=Z+'11body',DOC=Z+'12doctor',GEAR=Z+'13gear';
 /* 12 weeks as columns; the load column grows a little every week */
 const WK=(x,y,d,st)=>Array.from({length:12},(_,i)=>{const h=8+i*2.7,X=x+3+i*8;return `<path d="M${X} ${y}V${(y-h).toFixed(1)}" stroke-dasharray="${h.toFixed(1)} 60" data-at="stroke-dashoffset|0:${h.toFixed(1)} ${(d+i*st).toFixed(2)}:${h.toFixed(1)} ${(d+i*st+.35).toFixed(2)}:0" style="fill:none;stroke:${i%4==3?GR:LI};stroke-width:6"/>`}).join('');

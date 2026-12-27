@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Principle 2: Specificity | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · تدريب المقاومة · الدرس 3</span><span class="en">Professional Fitness Trainer · Resistance Training · Lesson 3</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">المبدأ الثاني: التخصص</span><span class="en">Principle 2: Specificity</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2.5 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2.5 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">المبدأ الثاني: التخصص</span><span class="en">Principle 2: Specificity</span></h2>
+    <p class="sn-lead"><span class="ar">الجسم يتعلم ما تدربه عليه بالضبط. في هذا الدرس تختار التمرين الذي يخدم الهدف بخمسة أسئلة، وتترك التمرين الذي لا يخدمه.</span><span class="en">The body learns exactly what you train it to do. In this lesson you use five questions to choose the exercise that serves the goal, and to leave out the one that does not.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">تقوى فيما تتدرب عليه</span><span class="en">You get strong at what you do</span></h3></div>
+<p style="margin:14px 0"><span class="ar">القوة مهارة أيضًا. هذا هو <b>مبدأ التخصص</b> (Specificity). في تحليل المقارنة، من تدربوا بالأوزان الحرة تحسنوا أكثر في اختبار الأوزان الحرة. ومن تدربوا على الأجهزة مالوا إلى التحسن أكثر على الأجهزة، لكن هذا الفرق لم يكن مؤكدًا إحصائيًا.</span><span class="en">Strength is also a skill. This is the principle of <b>specificity</b>. In the comparison, people who trained with free weights improved more in free-weight tests. People who trained on machines tended to improve more on machines, but that difference was not statistically certain.</span></p>
+<div class="sn-cards"><div class="sn-card" style="--c:#c6f432"><b><span class="ar">الهدف رفعة معينة</span><span class="en">The goal is a certain lift</span></b><small><span class="ar">تدرب على هذه الرفعة نفسها</span><span class="en">Train that lift itself</span></small></div><div class="sn-card" style="--c:#4da3ff"><b><span class="ar">الهدف عضلة أقوى أو أكبر</span><span class="en">The goal is a stronger or bigger muscle</span></b><small><span class="ar">طرق كثيرة تعمل: أجهزة، أو أوزان، أو حبال</span><span class="en">Many ways work: machines, weights, or bands</span></small></div></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">خمسة أسئلة لكل تمرين</span><span class="en">Five questions for every exercise</span></h3></div>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/ta-p10/3stepup.jpg" alt="" loading="lazy"><figcaption><span class="ar">مثال: متدربة تريد صعود السلم بسهولة</span><span class="en">Example: a client who wants to climb stairs easily</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d y">1</span><div><b><span class="ar">أي عضلات؟</span><span class="en">Which muscles?</span></b><small><span class="ar">الفخذ والمؤخرة</span><span class="en">Thighs and glutes</span></small></div></li><li><span class="d o">2</span><div><b><span class="ar">أي حركة؟</span><span class="en">Which movement?</span></b><small><span class="ar">صعود بساق واحدة في كل مرة</span><span class="en">Stepping up with one leg at a time</span></small></div></li><li><span class="d c">3</span><div><b><span class="ar">أي مدى؟</span><span class="en">What range?</span></b><small><span class="ar">ارتفاع قريب من درجة السلم</span><span class="en">A height close to a stair</span></small></div></li><li><span class="d b">4</span><div><b><span class="ar">أي سرعة؟</span><span class="en">What speed?</span></b><small><span class="ar">طبيعية وتحت السيطرة</span><span class="en">Natural and under control</span></small></div></li><li><span class="d g">5</span><div><b><span class="ar">أي حمل؟</span><span class="en">What load?</span></b><small><span class="ar">وزن الجسم، ثم دمبل</span><span class="en">Body weight, then dumbbells</span></small></div></li></ul>
+    </div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">المدى والسرعة</span><span class="en">Range and speed</span></h3></div>
+<p style="margin:14px 0"><span class="ar">في تحليل لـ 16 دراسة، <b>المدى الكامل</b> (Full range of motion) زاد القوة أكثر من المدى الجزئي، وزاد حجم عضلات الجزء السفلي أكثر. وللقفز والحركة السريعة، استخدم وزنًا متوسطًا وارفع بسرعة.</span><span class="en">In an analysis of 16 studies, a <b>full range of motion</b> increased strength more than a partial range, and increased lower-body muscle size more. For jumping and fast movement, use a moderate load and lift fast.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">من الهدف إلى الأرقام</span><span class="en">From goal to numbers</span></h3></div>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">الهدف</span><span class="en">Goal</span></th><th><span class="ar">الحمل من أقصى وزن</span><span class="en">Load, % of maximum</span></th><th><span class="ar">المفتاح</span><span class="en">The key</span></th></tr></thead><tbody><tr><th><span class="ar">القوة</span><span class="en">Strength</span></th><td><span class="ar">80% أو أكثر</span><span class="en">80% or more</span></td><td><span class="ar">وزن ثقيل وراحة طويلة</span><span class="en">Heavy load and long rest</span></td></tr><tr><th><span class="ar">حجم العضلات</span><span class="en">Muscle size</span></th><td><span class="ar">خفيف إلى ثقيل</span><span class="en">Light to heavy</span></td><td><span class="ar">10 مجموعات أسبوعيًا أو أكثر للعضلة</span><span class="en">10 or more sets per muscle a week</span></td></tr><tr><th><span class="ar">القدرة</span><span class="en">Power</span></th><td><span class="ar">30 إلى 70%</span><span class="en">30 to 70%</span></td><td><span class="ar">السرعة</span><span class="en">Speed</span></td></tr><tr><th><span class="ar">التحمل العضلي</span><span class="en">Muscular endurance</span></th><td><span class="ar">40 إلى 60%</span><span class="en">40 to 60%</span></td><td><span class="ar">أكثر من 15 تكرارًا</span><span class="en">More than 15 repetitions</span></td></tr><tr><th><span class="ar">الصحة العامة</span><span class="en">General health</span></th><td><span class="ar">ما يسمح بـ 8 إلى 12 تكرارًا</span><span class="en">What allows 8 to 12 repetitions</span></td><td><span class="ar">كل العضلات، مرتان أسبوعيًا</span><span class="en">All muscles, twice a week</span></td></tr></tbody></table></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">5</span><h3><span class="ar">خرافة: تكرارات كثيرة لحرق الدهون</span><span class="en">Myth: high repetitions for fat loss</span></h3></div>
+<p style="margin:14px 0"><span class="ar">بيان جمعية القلب الأمريكية 2024 يوضح أن تمارين المقاومة وحدها لا يُتوقع أن تعطي نقصًا كبيرًا في الوزن. فائدتها أنها <b>تحافظ على العضلات أو تزيدها</b> وتقلل نسبة الدهون قليلًا. لذلك درب القوة كالمعتاد، وأضف نشاطًا هوائيًا وخطة طعام مناسبة.</span><span class="en">A 2024 American Heart Association statement explains that resistance exercise alone is not expected to cause large weight loss. Its benefit is that it <b>keeps or builds muscle</b> and lowers body fat a little. So train strength as usual, and add aerobic activity and a suitable food plan.</span></p>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>نصيحة للمدرب:</b> خذ تمرينين من برنامج أحد متدربيك، واسأل عن كل منهما الأسئلة الخمسة. إذا لم يخدم التمرين الهدف في ثلاثة منها على الأقل، فابحث عن بديل.</span><span class="en"><b>Coach tip:</b> take two exercises from a client’s program and ask the five questions about each. If an exercise does not serve the goal in at least three of them, look for another one.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><circle cx="100" cy="66" r="48" fill="#1f9d5b" opacity=".9"/><text class="ar" x="100" y="80" text-anchor="middle" style="font-size:38px;font-weight:700;fill:#fff">3 / 5</text><text class="en" x="100" y="80" text-anchor="middle" style="font-size:38px;font-weight:700;fill:#fff">3 / 5</text><text class="fr" x="100" y="80" text-anchor="middle" style="font-size:38px;font-weight:700;fill:#fff">3 / 5</text><text class="es" x="100" y="80" text-anchor="middle" style="font-size:38px;font-weight:700;fill:#fff">3 / 5</text><text class="de" x="100" y="80" text-anchor="middle" style="font-size:38px;font-weight:700;fill:#fff">3 / 5</text><text class="ar" x="100" y="142" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">ثلاث إجابات على الأقل</text><text class="en" x="100" y="142" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">At least three yes</text><text class="fr" x="100" y="142" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Au moins trois oui</text><text class="es" x="100" y="142" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Al menos tres sí</text><text class="de" x="100" y="142" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Mindestens dreimal ja</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>القوة مهارة: تتحسن أكثر في الحركة والأداة التي تتدرب عليها.</li><li>اسأل خمسة أسئلة: العضلات، والحركة، والمدى، والسرعة، والحمل.</li><li>الهدف يحدد الأرقام: 80% أو أكثر للقوة، و10 مجموعات أو أكثر أسبوعيًا للعضلة لزيادة الحجم.</li><li>لإنقاص الدهون: درب القوة كالمعتاد، وأضف نشاطًا هوائيًا وخطة طعام.</li></ul>
+      <ul class="en"><li>Strength is a skill: it improves most in the movement and tool you train.</li><li>Ask five questions: muscles, movement, range, speed, and load.</li><li>The goal decides the numbers: 80% or more for strength, 10 or more weekly sets per muscle for size.</li><li>For fat loss: train strength as usual, and add aerobic activity and a food plan.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">اختر هدفًا من الحياة اليومية، مثل حمل حقيبة سفر إلى رف عالٍ أو النهوض من الأرض. أجب عن الأسئلة الخمسة لهذا الهدف، ثم اختر تمرينًا واحدًا يخدمه، واكتب نسخة أسهل ونسخة أصعب منه.</span><span class="en">Choose an everyday goal, such as lifting a suitcase to a high shelf or getting up from the floor. Answer the five questions for this goal, then choose one exercise that serves it and write an easier and a harder version.</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Haugen ME, et al. Effect of free-weight vs. machine-based strength training on maximal strength, hypertrophy and jump performance - a systematic review and meta-analysis. BMC Sports Sci Med Rehabil. 2023;15(1):103. <a href="https://doi.org/10.1186/s13102-023-00713-4">doi.org/10.1186/s13102-023-00713-4</a></li>
+      <li>Pallarés JG, et al. Effects of range of motion on resistance training adaptations: A systematic review and meta-analysis. Scand J Med Sci Sports. 2021;31(10):1866-1881. <a href="https://doi.org/10.1111/sms.14006">doi.org/10.1111/sms.14006</a></li>
+      <li>Currier BS, et al. ACSM position stand on resistance training prescription. Med Sci Sports Exerc. 2026;58(4):851-72. <a href="https://doi.org/10.1249/MSS.0000000000003897">doi.org/10.1249/MSS.0000000000003897</a></li>
+      <li>Paluch AE, et al. Resistance Exercise Training in Individuals With and Without Cardiovascular Disease: 2023 Update: A Scientific Statement From the American Heart Association. Circulation. 2024;149(3):e217-e231. <a href="https://doi.org/10.1161/CIR.0000000000001189">doi.org/10.1161/CIR.0000000000001189</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="rt-p2.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="rt-p4.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي ←</span><span class="en">Next lesson →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-rt-p3.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c}${c==='#0a1a7a'?'':';paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px'}">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-Math.min(shift,h*16/9-w)}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+/* row of boxes: [big, small, colour, delay] */
+const BXS=(y,h,s1,s2,...r)=>{const n=r.length,w=(146-(n-1)*4)/n;return r.map(([a,b,c,d],i)=>BOX(7+i*(w+4),y,w,h,c,d,TX(a,7+i*(w+4)+w/2,y+h*(b?.46:.6),s1,c,'middle',800)+(b?TX(b,7+i*(w+4)+w/2,y+h*.8,s2,'#fff','middle',700):''))).join('')};
+/* numbered list at the left: [text, colour, delay] */
+const NL=(y,g,s,...r)=>r.map(([t,c,d],i)=>RING(9,y+i*g,c,d,s*.78)+LB(i+1,9,y+i*g+s*.36,c,d,s,'middle')+LB(t,17,y+i*g+s*.38,'#fff',d,s)).join('');
+const PRESS='rt-p9/3press',SQ='rt-p9/1stand',MACH='rt-p11/6mach',FREE='rt-p1/6free',STEP='ta-p10/3stepup',STAIR='ta-p1/2easy',GOB='rt-p9/2goblet',BOX1='rt-p6/1box',FAT='ta-p6/3fat',WLK='ep-p1/5walk',FOOD='ep-p5/4food',GRP='rt-p1/3group',CURL='rt-p1/1lift',DEAD='rt-p10/3stand',HOP='ta-p8/3hop',LUN='rt-p9/4stand';
+const Q5=(k)=>NL(20,12.2,6.2,...['Muscles?','Movement?','Range?','Speed?','Load?'].slice(0,k+1).map((t,i)=>[t,[LI,YE,OR,BL,GR][i],i<k?0:.5]));
+window.LESSON={
+id:'rt-p3',
+scenes:[
+ {dur:3.4,cap:L2("متدرب زاد وزنه على جهاز ضغط الساق كثيرًا.","A client improved a lot on the leg press machine."),art:l=>VD(PRESS)+SV(LB('Leg press',4,40,'#fff',1.4,9)+LB('Much better',4,55,GR,.8,9))},
+ {dur:4.1,cap:L2("ثم جرب القرفصاء بالبار، فوجد الزيادة أقل.","Then they tried the barbell squat, and the improvement was smaller."),art:l=>VD(SQ)+SV(LB('Barbell squat',4,40,'#fff',.8,8)+LB('Smaller gain',4,55,OR,2.6,8))},
+ {dur:3.8,cap:L2("لماذا؟ لأن القوة مهارة أيضًا.","Why? Because strength is also a skill."),art:l=>VD(SQ)+SV(LB('Strength',4,38,LI,1.6,11)+LB('is also a skill',4,53,'#fff',2.2,8.4))},
+ {dur:6.8,cap:L2("في تحليل المقارنة، من تدرب بأوزان حرة تحسن أكثر في اختبار الأوزان الحرة.","In the analysis that compared tools, people who trained with free weights improved more in free weight tests."),art:l=>SV(PIC('s1',FREE,14,28,'Train: free weights',OR,1.8,58,46,17)+PIC('s2',SQ,88,34,'Test: better',GR,5,58,46,17))},
+ {dur:4.8,cap:L2("ومن تدرب على الأجهزة مال إلى التحسن أكثر في اختبار الأجهزة.","And people who trained on machines tended to improve more in machine tests."),art:l=>SV(PIC('s3',MACH,14,28,'Train: machines',BL,.8,58,46,17)+PIC('s4',PRESS,88,28,'Test: tended better',GR,2.8,58,46,17))},
+ {dur:4.5,cap:L2("إذن إذا كان الهدف رفعة معينة، فتدرب على هذه الرفعة.","So if the goal is a certain lift, train that lift."),art:l=>VD(DEAD)+SV(LB('Goal: a lift',4,38,'#fff',.8,8.6)+LB('Train that lift',4,54,LI,2.6,8))},
+ {dur:4.0,cap:L2("وإذا كان الهدف عضلة أقوى، فالطرق كثيرة.","And if the goal is a stronger muscle, there are many ways."),art:l=>VD(CURL)+SV(LB('Goal: a stronger',4,36,'#fff',.6,7)+LB('muscle',4,46,'#fff',.9,7)+LB('Many ways',4,62,LI,2.6,10))},
+ {dur:4.7,cap:L2("كيف تعرف أن التمرين يخدم الهدف؟ اسأل خمسة أسئلة.","How do you know an exercise serves the goal? Ask five questions."),art:l=>IM(STEP)+SV(LB('5',4,48,LI,2.6,30)+LB('questions',4,63,'#fff',2.9,9))},
+ {dur:2.4,cap:L2("أي عضلات يحتاجها الهدف؟","Which muscles does the goal need?"),art:l=>IM(STEP)+SV(Q5(0))},
+ {dur:1.5,cap:L2("وأي حركة؟","Which movement?"),art:l=>IM(STEP)+SV(Q5(1))},
+ {dur:1.7,cap:L2("وفي أي مدى؟","In what range?"),art:l=>IM(STEP)+SV(Q5(2))},
+ {dur:1.6,cap:L2("وبأي سرعة؟","At what speed?"),art:l=>IM(STEP)+SV(Q5(3))},
+ {dur:1.9,cap:L2("وبأي حمل؟","And with what load?"),art:l=>IM(STEP)+SV(Q5(4))},
+ {dur:3.9,cap:L2("مثال: متدربة تريد صعود السلم بسهولة.","For example, a client wants to climb stairs easily."),art:l=>VD(STAIR)+SV(LB('Goal',4,38,'#fff',.4,8)+LB('Easy stairs',4,52,LI,1.8,9.4))},
+ {dur:5.5,cap:L2("عضلات الفخذ والمؤخرة، وساق واحدة في كل مرة، وارتفاع قريب من الدرجة.","The thigh and glute muscles, one leg at a time, at a height close to a stair."),art:l=>IM(STEP)+SV(CS(28,['Thighs and glutes',LI,.4],['One leg at a time',YE,2],['Stair height',OR,4]))},
+ {dur:4.2,cap:L2("التمرين المناسب: الصعود على صندوق، ثم إضافة وزن.","The right exercise is the step-up, and then we add weight."),art:l=>IM(STEP)+SV(LB('Step-up',4,42,LI,1.2,13)+LB('then add weight',4,58,'#fff',2.8,7.4))},
+ {dur:3.0,cap:L2("التخصص يشمل المدى أيضًا.","Specificity includes range too."),art:l=>VD(GOB)+SV(LB('Specificity',4,40,LI,.2,9.6)+LB('Range too',4,55,BL,1.6,9))},
+ {dur:6.4,cap:L2("في تحليل لست عشرة دراسة، المدى الكامل زاد القوة أكثر من المدى الجزئي.","In an analysis of sixteen studies, full range increased strength more than partial range."),art:l=>SV(MID('16 studies: strength',18,8)+LB('Full range',10,37,GR,2.4,7)+BAR(10,41,130,9,.85,GR,2.6,1)+LB('Partial range',10,62,OR,4.4,7)+BAR(10,66,130,9,.6,OR,4.6,.8)+LB('Illustration, not measured data',150,34,'#fff',2,3.8,'end',600))},
+ {dur:3.4,cap:L2("وزاد حجم عضلات الجزء السفلي أكثر.","And it increased lower body muscle size more."),art:l=>VD(GOB)+SV(LB('Full range',4,36,GR,.2,9)+LB('Bigger lower-',4,52,'#fff',1,7.6)+LB('body muscles',4,62,'#fff',1.4,7.6))},
+ {dur:2.0,cap:L2("والسرعة مهمة كذلك.","Speed matters as well."),art:l=>VD(HOP)+SV(LB('Speed',4,42,BL,.1,13)+LB('matters too',4,57,'#fff',.6,8.4))},
+ {dur:4.9,cap:L2("للقفز والحركة السريعة، استخدم وزنًا متوسطًا، وارفع بسرعة.","For jumping and fast movement, use a moderate load, and lift fast."),art:l=>IM(BOX1)+SV(LB('Jump, move fast',4,30,'#fff',.4,6.8)+CH('Moderate load',4,47,YE,2.2,6)+CH('Lift fast',4,63,BL,3.4,6))},
+ {dur:5.7,cap:L2("وللقوة القصوى، الوزن الثقيل يتحرك ببطء، حتى لو حاولت الإسراع.","For maximum strength, a heavy load moves slowly, even when you try to go fast."),art:l=>VD(DEAD)+SV(LB('Maximum',4,32,'#fff',.4,8.4)+LB('strength',4,43,'#fff',.6,8.4)+CH('Heavy = slow',4,60,CO,1.8,6))},
+ {dur:4.3,cap:L2("فلا تتدرب ببطء وتنتظر أن تصبح أسرع.","So do not train slowly and expect to become faster."),art:l=>SV(BXS(24,42,11,7,['Train slow','Slow',CO,.4],['Train fast','Fast',GR,2])+MID('You get what you train',17,7.4,'#fff'))},
+ {dur:2.4,cap:L2("الهدف يحدد الأرقام.","The goal decides the numbers."),art:l=>IM(GRP)+SV(LB('Goal',4,40,LI,.1,14)+LB('decides',4,54,'#fff',.6,8.4)+LB('the numbers',4,65,'#fff',.9,8.4))},
+ {dur:4.3,cap:L2("للقوة: ثمانون بالمئة أو أكثر، ومجموعتان إلى ثلاث.","For strength: eighty percent or more, for two to three sets."),art:l=>VD(DEAD)+SV(LB('Strength',4,30,LI,.2,10)+LB('80% +',4,50,'#fff',1.4,14)+LB('2–3 sets',4,65,'#fff',3,8))},
+ {dur:6.0,cap:L2("لحجم العضلات: عشر مجموعات أو أكثر للعضلة في الأسبوع، بجهد قريب من الفشل.","For muscle size: ten or more sets per muscle each week, with effort close to failure."),art:l=>VD(CURL)+SV(LB('Muscle size',4,27,OR,.2,8.6)+LB('10+ sets',4,45,'#fff',1.4,12)+LB('per muscle a week',4,56,'#fff',2.4,5.8)+CH('Close to failure',4,70,OR,4.4,5.4))},
+ {dur:5.2,cap:L2("للقدرة: وزن متوسط، وسرعة عالية، وتكرارات قليلة.","For power: a moderate load, high speed, and few repetitions."),art:l=>IM(BOX1)+SV(LB('Power',4,27,BL,.2,11)+CS(42,['30–70% load',YE,1.2],['High speed',BL,2.4],['Few reps',GR,3.4]))},
+ {dur:4.1,cap:L2("للتحمل: وزن أخف، وتكرارات كثيرة.","For endurance: a lighter load, and many repetitions."),art:l=>VD(LUN)+SV(LB('Endurance',4,30,GR,.2,9.4)+CS(48,['Lighter load',YE,1.2],['Many reps',GR,2.4]))},
+ {dur:2.7,cap:L2("ومعظم المتدربين يريدون الصحة.","And most clients want health."),art:l=>IM(GRP)+SV(LB('Most clients',4,40,'#fff',.2,8)+LB('want health',4,53,GR,1.2,9))},
+ {dur:4.6,cap:L2("لهم يكفي أن تبدأ بثمانية إلى عشرة تمارين، مرتين في الأسبوع.","For them, eight to ten exercises, twice a week, is a good start."),art:l=>IM(GRP)+SV(LB('8–10',4,40,LI,.8,17)+LB('exercises',4,51,'#fff',1.2,7.4)+LB('2 x a week',4,67,YE,2.4,9))},
+ {dur:4.3,cap:L2("يقال: وزن خفيف وتكرارات كثيرة لحرق الدهون.","People say: light weights and high repetitions burn fat."),art:l=>VD(CURL)+SV(LB('Myth',4,32,CO,.2,12)+LB('Light weights',4,49,'#fff',1.2,7)+LB('burn fat?',4,59,'#fff',2.6,7))},
+ {dur:4.8,cap:L2("لكن تمارين المقاومة وحدها نادرًا ما تخفض الوزن بشكل كبير.","But resistance exercise alone rarely causes a large weight loss."),art:l=>VD(CURL)+SV(LB('Alone:',4,38,'#fff',.8,8.4)+LB('rarely large',4,51,CO,1.8,8)+LB('weight loss',4,61,CO,2.4,8))},
+ {dur:6.2,cap:L2("فائدتها مختلفة: تحافظ على العضلات أو تزيدها، وتقلل نسبة الدهون قليلًا.","Its benefit is different: it keeps or builds muscle, and lowers body fat a little."),art:l=>SV(MID('Real benefit',13,7.4)+PIC('f1',FAT,14,0,'Keeps or builds muscle',GR,1.8,58,46,18)+PIC('f2',FAT,88,24,'A little less fat',YE,4,58,46,18))},
+ {dur:4.5,cap:L2("إذن لا تغير البرنامج إلى وزن خفيف لأن الهدف إنقاص الوزن.","So do not switch to light weights because the goal is weight loss."),art:l=>IM(CURL)+SV(NO(13,36,.8,1.8)+LB('Do not switch',4,56,'#fff',.6,7.4)+LB('to light weights',4,66,'#fff',1,7.4))},
+ {dur:2.4,cap:L2("درب القوة كالمعتاد.","Train for strength as usual."),art:l=>VD(DEAD)+SV(OK(13,38,.3,1.8)+LB('Strength',4,57,LI,.4,9.6)+LB('as usual',4,68,'#fff',.9,8))},
+ {dur:3.9,cap:L2("وأضف نشاطًا هوائيًا، وخطة طعام مناسبة.","And add aerobic activity, and a suitable food plan."),art:l=>SV(PIC('a1',CURL,8,28,'Strength',LI,.1,46,44,19)+PIC('a2',WLK,57,26,'Aerobic',BL,.6,46,44,19)+PIC('a3',FOOD,106,26,'Food plan',GR,2,46,44,19))},
+ {dur:4.7,cap:L2("العضلة التي تحافظ عليها اليوم، تستخدمها طوال عمرك.","The muscle you keep today is muscle you will use all your life."),art:l=>VD(STAIR)+SV(LB('Keep muscle',4,38,LI,.4,8.4)+LB('today',4,49,LI,1,8.4)+LB('Use it for life',4,64,'#fff',2.4,7.4))},
+],
+quiz:[
+{q:L2("متدرب تحسن كثيرًا على جهاز ضغط الساق، ثم وجد تحسنه في القرفصاء أقل. لماذا؟","A client improved a lot on the leg press but less in the squat. Why?"),o:[L2("لأن الأجهزة بلا فائدة","Because machines are useless"),L2("لأن القوة مهارة تخص الحركة التي تتدرب عليها","Because strength is a skill of the movement you train"),L2("لأنه لم يشرب ماء","Because they did not drink water"),L2("لأن القرفصاء لا تقوي الساق","Because squats do not strengthen the legs")],a:1,w:L2("هذا هو التخصص: التحسن أكبر في ما تدربت عليه.","This is specificity: the gain is larger in what you trained.")},
+{q:L2("أي سؤال ليس من أسئلة التخصص الخمسة؟","Which is not one of the five specificity questions?"),o:[L2("أي عضلات؟","Which muscles?"),L2("أي مدى؟","What range?"),L2("أي سرعة؟","What speed?"),L2("ما لون الجهاز؟","What color is the machine?")],a:3,w:L2("الأسئلة هي: العضلات، والحركة، والمدى، والسرعة، والحمل.","The questions are: muscles, movement, range, speed, and load.")},
+{q:L2("أفضل تمرين لمن تريد صعود السلم بسهولة؟","What is the best exercise for a client who wants to climb stairs easily?"),o:[L2("الصعود على صندوق","Step-up"),L2("ثني الذراع","Biceps curl"),L2("ثني المعصم","Wrist curl"),L2("رفع الكتفين","Shoulder shrug")],a:0,w:L2("نفس العضلات، وساق واحدة في كل مرة، وارتفاع قريب من الدرجة.","The same muscles, one leg at a time, and a height close to a stair.")},
+{q:L2("ماذا وجد تحليل 16 دراسة عن المدى الكامل؟","What did an analysis of 16 studies find about full range?"),o:[L2("يضعف العضلات","It weakens muscle"),L2("لا أثر له على القوة","It has no effect on strength"),L2("زاد القوة أكثر من المدى الجزئي","It increased strength more than partial range"),L2("يصلح للرياضيين فقط","It only suits athletes")],a:2,w:L2("وزاد حجم عضلات الجزء السفلي أكثر أيضًا.","It also increased lower-body muscle size more.")},
+{q:L2("لاعب يريد أن يقفز أعلى. أي طريقة تخدمه؟","An athlete wants to jump higher. Which method helps?"),o:[L2("وزن خفيف جدًا وحركة بطيئة","Very light load and slow movement"),L2("الإطالة فقط","Stretching only"),L2("30 تكرارًا حتى التعب","30 repetitions to fatigue"),L2("وزن متوسط ورفع سريع","Moderate load and fast lifting")],a:3,w:L2("القدرة تحتاج إلى السرعة: من 30 إلى 70% من أقصى وزن.","Power needs speed: 30 to 70% of maximum load.")},
+{q:L2("ما الأرقام المناسبة لزيادة القوة القصوى؟","Which numbers suit maximum strength?"),o:[L2("80% أو أكثر","80% or more"),L2("10%","10%"),L2("20%","20%"),L2("30%","30%")],a:0,w:L2("القوة تحتاج إلى وزن ثقيل وراحة طويلة.","Strength needs a heavy load and long rest.")},
+{q:L2("متدربة تريد إنقاص الدهون وتطلب أوزانًا خفيفة جدًا. ماذا تقول؟","A client wants to lose fat and asks for very light weights. What do you say?"),o:[L2("معك حق، 50 تكرارًا لكل تمرين","You are right, 50 repetitions for each exercise"),L2("ندرب القوة كالمعتاد، ونضيف نشاطًا هوائيًا وخطة طعام","We train strength as usual, and add aerobic activity and a food plan"),L2("اتركي المقاومة","Stop resistance training"),L2("لا تأكلي","Do not eat")],a:1,w:L2("المقاومة تحافظ على العضلات أثناء إنقاص الدهون.","Resistance training keeps muscle while fat goes down.")},
+{q:L2("بداية جيدة لمتدرب هدفه الصحة العامة؟","What is a good start for a client whose goal is general health?"),o:[L2("20 تمرينًا كل يوم","20 exercises every day"),L2("تمرين واحد في الشهر","One exercise a month"),L2("8 إلى 10 تمارين، مرتين أسبوعيًا","8 to 10 exercises, twice a week"),L2("أوزان قصوى كل جلسة","Maximum weights every session")],a:2,w:L2("تمارين لكل العضلات الكبيرة، بوزن يسمح بـ 8 إلى 12 تكرارًا.","Exercises for all large muscles, with a load that allows 8 to 12 repetitions.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("التخصص","Specificity"),c:0},{t:L2("القوة","Strength"),c:1},{t:L2("حجم العضلات","Muscle size"),c:2},{t:L2("القدرة","Power"),c:3},{t:L2("التحمل العضلي","Muscular endurance"),c:4}],right:[L2("الجسم يتحسن أكثر في ما يتدرب عليه","The body improves most in what it trains"),L2("80% أو أكثر من أقصى وزن","80% or more of maximum load"),L2("10 مجموعات أسبوعيًا أو أكثر للعضلة","10 or more sets per muscle a week"),L2("وزن متوسط ورفع سريع","Moderate load and fast lifting"),L2("أكثر من 15 تكرارًا بوزن أخف","More than 15 repetitions with a lighter load")],order:[3, 0, 4, 2, 1],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("ما معنى التخصص؟","What does specificity mean?"),b:L2("الجسم يتحسن أكثر في ما يتدرب عليه","The body improves most in what it trains")},{f:L2("ما الأسئلة الخمسة لاختيار التمرين؟","What are the five questions for choosing an exercise?"),b:L2("العضلات، والحركة، والمدى، والسرعة، والحمل.","Muscles, movement, range, speed, and load.")},{f:L2("مدى كامل أم جزئي؟","Full or partial range?"),b:L2("الكامل زاد القوة أكثر في تحليل لـ 16 دراسة.","Full range increased strength more in an analysis of 16 studies.")},{f:L2("كيف تدرب القدرة؟","How do you train power?"),b:L2("من 30 إلى 70% من أقصى وزن، مع رفع سريع.","30 to 70% of maximum load, lifted fast.")},{f:L2("هل الأوزان الخفيفة تحرق الدهون؟","Do light weights burn fat?"),b:L2("المقاومة وحدها نادرًا ما تخفض الوزن كثيرًا، لكنها تحافظ على العضلات.","Resistance exercise alone rarely lowers weight a lot, but it keeps muscle.")},{f:L2("الهدف رفعة معينة. ماذا تدرب؟","The goal is a certain lift. What do you train?"),b:L2("تدرب على هذه الرفعة نفسها","Train that lift itself")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>
