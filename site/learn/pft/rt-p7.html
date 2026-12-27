@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finding the Right Load | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · تدريب المقاومة · الدرس 7</span><span class="en">Professional Fitness Trainer · Resistance Training · Lesson 7</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">كيف تختار الوزن؟</span><span class="en">Finding the Right Load</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2.5 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2.5 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">كيف تختار الوزن؟</span><span class="en">Finding the Right Load</span></h2>
+    <p class="sn-lead"><span class="ar">«كم أرفع؟» هو أول سؤال يسمعه المدرب. في هذا الدرس تجيب عنه بثلاث طرق: النسبة من أقصى وزن، والتقدير، والتكرارات المتبقية.</span><span class="en">“How much should I lift?” is the first question a coach hears. In this lesson you answer it in three ways: percentage of the maximum, an estimate, and repetitions in reserve.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">ما هو أقصى تكرار؟</span><span class="en">What is a repetition maximum?</span></h3></div>
+<p style="margin:14px 0"><span class="ar"><b>10RM</b> هو أقصى وزن ترفعه 10 مرات بحركة سليمة، والمرة 11 لا تكتمل. و<b>1RM</b> (One-repetition maximum) هو أقصى وزن لمرة واحدة، ويساوي 100%.</span><span class="en"><b>10RM</b> is the heaviest weight you can lift 10 times with good technique, when the 11th fails. The <b>one-repetition maximum (1RM)</b> is the heaviest weight for one repetition, and equals 100%.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">النسبة والتكرارات</span><span class="en">Percentage and repetitions</span></h3></div>
+<p style="margin:14px 0"><span class="ar">دراسة جمعت نتائج نحو 7000 شخص وجدت أن عدد التكرارات عند النسبة نفسها يختلف من تمرين لآخر، ومن شخص لآخر. الجدول بداية، وليس حكمًا.</span><span class="en">A study that combined results from about 7,000 people found that the repetitions at the same percentage differ between exercises and between people. The table is a start, not a verdict.</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">النسبة من 1RM</span><span class="en">Percentage of 1RM</span></th><th><span class="ar">ضغط البنش</span><span class="en">Bench press</span></th><th><span class="ar">ضغط الساق</span><span class="en">Leg press</span></th></tr></thead><tbody><tr><th><span class="ar">90%</span><span class="en">90%</span></th><td><span class="ar">نحو 4</span><span class="en">About 4</span></td><td><span class="ar">نحو 9</span><span class="en">About 9</span></td></tr><tr><th><span class="ar">80%</span><span class="en">80%</span></th><td><span class="ar">نحو 9</span><span class="en">About 9</span></td><td><span class="ar">نحو 13</span><span class="en">About 13</span></td></tr><tr><th><span class="ar">70%</span><span class="en">70%</span></th><td><span class="ar">نحو 14</span><span class="en">About 14</span></td><td><span class="ar">نحو 19</span><span class="en">About 19</span></td></tr></tbody></table></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">هل نختبر أقصى وزن؟</span><span class="en">Should we test the maximum?</span></h3></div>
+<p style="margin:14px 0"><span class="ar">الاختبار <b>ثابت النتائج</b> في مراجعة لـ 32 دراسة. ولم تسجل حوادث قلبية مهمة أثناءه في الدراسات التي راجعتها جمعية القلب الأمريكية، وكانت على أصحاء ومرضى منخفضي الخطورة. لكنه ليس ضروريًا لكل متدرب.</span><span class="en">The test gives <b>consistent results</b> in a review of 32 studies. No significant heart events were reported in the studies reviewed by the American Heart Association, which covered healthy people and low-risk patients. But not every client needs it.</span></p>
+<div class="sn-cards"><div class="sn-card" style="--c:#3ddc84"><b><span class="ar">متى يفيد؟</span><span class="en">When does it help?</span></b><small><span class="ar">متدرب خبير، وهدف قوة، وإشراف، ومعدات أمان</span><span class="en">Experienced client, strength goal, supervision, and safety equipment</span></small></div><div class="sn-card" style="--c:#ff7a59"><b><span class="ar">متى تتركه؟</span><span class="en">When do you skip it?</span></b><small><span class="ar">مبتدئ: حركته تتغير، والرقم يصبح قديمًا بعد أسابيع</span><span class="en">A beginner: technique is changing, and the number is old in a few weeks</span></small></div></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">قدّر بدل أن تختبر</span><span class="en">Estimate instead of testing</span></h3></div>
+<p style="margin:14px 0"><span class="ar">هذه المعادلة من دراسة على 70 شخصًا، وتخص <b>ضغط البنش بالبار فقط</b>، وخطأ التقدير نحو 3 كغ.</span><span class="en">This equation comes from a study of 70 people. It is for the <b>barbell bench press only</b>, and the estimate can be off by about 3 kg.</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">الخطوة</span><span class="en">Step</span></th><th><span class="ar">مثال</span><span class="en">Example</span></th></tr></thead><tbody><tr><th><span class="ar">وزن لخمسة تكرارات فقط</span><span class="en">A weight for only 5 repetitions</span></th><td><span class="ar">50 كغ</span><span class="en">50 kg</span></td></tr><tr><th><span class="ar">اضرب في 1.1307</span><span class="en">Multiply by 1.1307</span></th><td><span class="ar">56.5 كغ</span><span class="en">56.5 kg</span></td></tr><tr><th><span class="ar">أضف 0.7</span><span class="en">Add 0.7</span></th><td><span class="ar">نحو 57 كغ</span><span class="en">About 57 kg</span></td></tr><tr><th><span class="ar">80% للقوة</span><span class="en">80% for strength</span></th><td><span class="ar">نحو 46 كغ</span><span class="en">About 46 kg</span></td></tr></tbody></table></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">5</span><h3><span class="ar">وزن البداية للمبتدئ</span><span class="en">Starting load for a beginner</span></h3></div>
+<p style="margin:14px 0"><span class="ar">اطلب 10 تكرارات بوزن خفيف جدًا، ثم اسأل: كم تكرارًا كان باقيًا؟ جمعية القلب الأمريكية تقترح نحو 40 إلى 60% من أقصى وزن للبداية.</span><span class="en">Ask for 10 repetitions with a very light weight, then ask: how many were left? The American Heart Association suggests about 40 to 60% of the maximum to start.</span></p>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/rt-p7/2start.jpg" alt="" loading="lazy"><figcaption><span class="ar">الجهاز بداية سهلة لمعرفة الوزن المناسب</span><span class="en">A machine is an easy way to find the right load</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d g">1</span><div><b><span class="ar">بقي 6 أو أكثر</span><span class="en">6 or more left</span></b><small><span class="ar">زد قليلًا وأعد بعد الراحة</span><span class="en">Add a little and repeat after a rest</span></small></div></li><li><span class="d y">2</span><div><b><span class="ar">بقي نحو 3</span><span class="en">About 3 left</span></b><small><span class="ar">هذا وزن البداية</span><span class="en">This is the starting load</span></small></div></li><li><span class="d c">3</span><div><b><span class="ar">بقي 0 أو 1</span><span class="en">0 or 1 left</span></b><small><span class="ar">خفف الوزن</span><span class="en">Make it lighter</span></small></div></li></ul>
+    </div>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>نصيحة للمدرب:</b> جرب التقدير على نفسك في ضغط البنش مع مراقب: وزن لخمسة تكرارات فقط، ثم احسب. بعدها استخدم 80% من الناتج، وتأكد هل تستطيع نحو تسعة تكرارات.</span><span class="en"><b>Coach tip:</b> try the estimate on yourself in the bench press with a spotter: a weight for only five repetitions, then calculate. Then use 80% of the result and check whether you can do about nine repetitions.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><rect x="14" y="16" width="172" height="100" rx="14" fill="#2f6fe4" opacity=".9"/><text class="ar" x="100" y="52" text-anchor="middle" style="font-size:19px;font-weight:700;fill:#fff">50 × 1.13 + 0.7</text><text class="en" x="100" y="52" text-anchor="middle" style="font-size:19px;font-weight:700;fill:#fff">50 × 1.13 + 0.7</text><text class="fr" x="100" y="52" text-anchor="middle" style="font-size:19px;font-weight:700;fill:#fff">50 × 1,13 + 0,7</text><text class="es" x="100" y="52" text-anchor="middle" style="font-size:19px;font-weight:700;fill:#fff">50 × 1,13 + 0,7</text><text class="de" x="100" y="52" text-anchor="middle" style="font-size:19px;font-weight:700;fill:#fff">50 × 1,13 + 0,7</text><text class="ar" x="100" y="94" text-anchor="middle" style="font-size:28px;font-weight:700;fill:#fff">≈ 57 كغ</text><text class="en" x="100" y="94" text-anchor="middle" style="font-size:28px;font-weight:700;fill:#fff">≈ 57 kg</text><text class="fr" x="100" y="94" text-anchor="middle" style="font-size:28px;font-weight:700;fill:#fff">≈ 57 kg</text><text class="es" x="100" y="94" text-anchor="middle" style="font-size:28px;font-weight:700;fill:#fff">≈ 57 kg</text><text class="de" x="100" y="94" text-anchor="middle" style="font-size:28px;font-weight:700;fill:#fff">≈ 57 kg</text><text class="ar" x="100" y="144" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">ضغط البنش فقط</text><text class="en" x="100" y="144" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Bench press only</text><text class="fr" x="100" y="144" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Développé couché seulement</text><text class="es" x="100" y="144" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Solo press de banca</text><text class="de" x="100" y="144" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Nur Bankdrücken</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>1RM هو أقصى وزن لمرة واحدة بحركة سليمة، ويساوي 100%.</li><li>80% تعني نحو 9 تكرارات في ضغط البنش، ونحو 13 في ضغط الساق.</li><li>المبتدئ لا يحتاج إلى اختبار أقصى وزن. التقدير يكفي.</li><li>وزن البداية هو الذي يؤدي به 10 تكرارات ويبقى له نحو 3.</li></ul>
+      <ul class="en"><li>1RM is the heaviest weight for one repetition with good technique. It equals 100%.</li><li>80% means about 9 repetitions in the bench press and about 13 in the leg press.</li><li>A beginner does not need a maximum test. An estimate is enough.</li><li>The starting load is the one that allows 10 repetitions with about 3 left.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">اختر تمرينين على الأجهزة، وحدد وزن البداية لصديق أو متدرب بطريقة التكرارات المتبقية. سجل كل مجموعة: الوزن، والتكرارات، وكم بقي. ثم اكتب الوزن النهائي، وعدد المجموعات التي احتجت إليها.</span><span class="en">Choose two machine exercises and find the starting load for a friend or client with the repetitions-in-reserve method. Record each set: weight, repetitions, and how many were left. Then write the final weight and how many sets you needed.</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Nuzzo JL, et al. Maximal Number of Repetitions at Percentages of the One Repetition Maximum: A Meta-Regression and Moderator Analysis of Sex, Age, Training Status, and Exercise. Sports Med. 2024;54(2):303-321. <a href="https://doi.org/10.1007/s40279-023-01937-7">doi.org/10.1007/s40279-023-01937-7</a></li>
+      <li>Grgic J, et al. Test-Retest Reliability of the One-Repetition Maximum (1RM) Strength Assessment: a Systematic Review. Sports Med Open. 2020;6(1):31. <a href="https://doi.org/10.1186/s40798-020-00260-z">doi.org/10.1186/s40798-020-00260-z</a></li>
+      <li>Paluch AE, et al. Resistance Exercise Training in Individuals With and Without Cardiovascular Disease: 2023 Update: A Scientific Statement From the American Heart Association. Circulation. 2024;149(3):e217-e231. <a href="https://doi.org/10.1161/CIR.0000000000001189">doi.org/10.1161/CIR.0000000000001189</a></li>
+      <li>Reynolds JM, et al. Prediction of one repetition maximum strength from multiple repetition maximum testing and anthropometry. J Strength Cond Res. 2006;20(3):584-92. <a href="https://doi.org/10.1519/R-15304.1">doi.org/10.1519/R-15304.1</a></li>
+      <li>Zourdos MC, et al. Novel resistance training-specific RPE scale measuring repetitions in reserve. J Strength Cond Res. 2016;30(1):267-75. <a href="https://doi.org/10.1519/JSC.0000000000001049">doi.org/10.1519/JSC.0000000000001049</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="rt-p6.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="rt-p8.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي ←</span><span class="en">Next lesson →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-rt-p7.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c}${c==='#0a1a7a'?'':';paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px'}">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-Math.min(shift,h*16/9-w)}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+/* row of boxes: [big, small, colour, delay] */
+const BXS=(y,h,s1,s2,...r)=>{const n=r.length,w=(146-(n-1)*4)/n;return r.map(([a,b,c,d],i)=>BOX(7+i*(w+4),y,w,h,c,d,TX(a,7+i*(w+4)+w/2,y+h*(b?.46:.6),s1,c,'middle',800)+(b?TX(b,7+i*(w+4)+w/2,y+h*.8,s2,'#fff','middle',700):''))).join('')};
+/* numbered list at the left: [text, colour, delay] */
+const NL=(y,g,s,...r)=>r.map(([t,c,d],i)=>RING(9,y+i*g,c,d,s*.78)+LB(i+1,9,y+i*g+s*.36,c,d,s,'middle')+LB(t,17,y+i*g+s*.38,'#fff',d,s)).join('');
+const BEN='rt-p11/1bench',PRESS='rt-p9/3press',MAX='rt-p7/1max',START='rt-p7/2start',LOG='rt-p2/2log',DEAD='rt-p10/3stand',PIN='rt-p14/1pin',COACH='ta-p1/11coach',PYR='rt-p14/2pyr';
+const DOTS=(n,y,c,d,st)=>Array.from({length:n},(_,i)=>F(d+i*st,`<circle cx="${12+i*10}" cy="${y}" r="3.7" style="fill:${c}"/>`)).join('');
+const CALC=(k)=>[['50 kg x 5 reps','#fff'],['x 1.13','#fff'],['+ 0.7 kg','#fff'],['= about 57 kg',LI]].slice(0,k).map(([t,c],i)=>LB(t,80,30+i*14.5,c,i<k-1?0:.6,10,'middle')).join('');
+const RIR=(n,t,c,d)=>LB(n,4,44,c,d,20)+LB('reps left',4,55,'#fff',d+.2,7)+LB(t,4,70,c,d+1.4,8);
+window.LESSON={
+id:'rt-p7',
+scenes:[
+ {dur:4.1,cap:L2("متدرب يرفع خمسة وسبعين كيلوغرامًا عشر مرات.","A client lifts seventy-five kilograms ten times."),art:l=>VD(BEN)+SV(LB('75 kg',4,42,LI,.6,15)+LB('10 reps',4,58,'#fff',2,10))},
+ {dur:2.8,cap:L2("والمرة الحادية عشرة لا تكتمل.","The eleventh repetition fails."),art:l=>VD(BEN)+SV(LB('Rep 11',4,42,'#fff',.2,12)+NO(14,59,1,2)+LB('fails',27,62,CO,1,9))},
+ {dur:4.7,cap:L2("إذن خمسة وسبعون هي أقصى وزن لعشرة تكرارات عنده.","So seventy-five is their heaviest weight for ten repetitions."),art:l=>VD(BEN)+SV(LB('75 kg',4,38,LI,.3,13)+LB('heaviest for',4,52,'#fff',1.6,7.6)+LB('10 reps',4,63,'#fff',2.4,8.6))},
+ {dur:2.9,cap:L2("نكتبها: عشرة آر إم.","We write it as ten R M."),art:l=>VD(BEN)+SV(LB('10RM',4,50,LI,.8,20)+LB('Repetition maximum',4,64,'#fff',1.2,5.8))},
+ {dur:6.3,cap:L2("وأقصى وزن لمرة واحدة هو الواحد آر إم، ويساوي مئة بالمئة.","And the heaviest weight for one repetition is the one R M. It equals one hundred percent."),art:l=>IM(MAX)+SV(LB('1RM',4,42,LI,2,19)+LB('= 100%',4,60,'#fff',4,11))},
+ {dur:2.9,cap:L2("ومنه نحسب النسب.","From it, we calculate percentages."),art:l=>SV(MID('1RM = 100 kg',17,8.4)+[['80%','80 kg',YE],['60%','60 kg',OR],['40%','40 kg',GR]].map(([a,b,c],i)=>LB(a,10,37+i*16,c,.6+i*.4,8)+BAR(38,30.5+i*16,84,8,[.8,.6,.4][i],c,.7+i*.4,.7)+LB(b,150,37+i*16,'#fff',1+i*.4,7.4,'end')).join(''))},
+ {dur:5.6,cap:L2("شرط مهم: التكرار لا يحسب إلا إذا كانت الحركة سليمة.","One important condition: a repetition counts only if the technique is good."),art:l=>VD(DEAD)+SV(LB('Counts only if',4,36,'#fff',1.4,7.4)+LB('technique',4,50,LI,3,10)+LB('is good',4,62,LI,3.3,10))},
+ {dur:3.3,cap:L2("كم تكرارًا تستطيع عند ثمانين بالمئة؟","How many repetitions can you do at eighty percent?"),art:l=>VD(BEN)+SV(LB('80%',4,42,YE,1.6,19)+LB('How many reps?',4,58,'#fff',.4,7.4))},
+ {dur:4.3,cap:L2("دراسة جمعت نتائج نحو سبعة آلاف شخص.","One study combined results from about seven thousand people."),art:l=>SV(LB('About',80,24,'#fff',1.2,8.4,'middle')+LB('7,000',80,50,LI,1.4,28,'middle')+LB('people',80,65,'#fff',2,8.4,'middle'))},
+ {dur:3.5,cap:L2("في ضغط البنش: نحو تسعة تكرارات.","In the bench press: about nine repetitions."),art:l=>VD(BEN)+SV(LB('80%',4,30,YE,.1,9)+LB('9',4,58,LI,1.2,30)+LB('reps',30,58,'#fff',1.4,9))},
+ {dur:2.9,cap:L2("وفي ضغط الساق: نحو ثلاثة عشر.","And in the leg press: about thirteen."),art:l=>VD(PRESS)+SV(LB('80%',4,28,YE,.1,9)+LB('13',4,56,OR,1.2,28)+LB('reps',4,68,'#fff',1.4,8))},
+ {dur:3.1,cap:L2("نفس النسبة، ونتيجة مختلفة.","The same percentage, with a different result."),art:l=>SV(MID('Same 80%',16,8.4,YE)+LB('Bench press',10,34,LI,.4,6.6)+DOTS(9,43,LI,.5,.06)+LB('Leg press',10,59,OR,1.2,6.6)+DOTS(13,68,OR,1.3,.06))},
+ {dur:2.7,cap:L2("والناس يختلفون أيضًا فيما بينهم.","And people also differ from each other."),art:l=>IM('rt-p1/3group')+SV(LB('People',4,40,'#fff',.2,10)+LB('differ too',4,54,YE,.9,10))},
+ {dur:4.3,cap:L2("لذلك استخدم الجدول كبداية، ثم صحح حسب ما تراه.","So use the table as a start, then adjust to what you see."),art:l=>IM(COACH)+SV(NL(36,20,7.4,['Table = start',YE,.6],['Then adjust',LI,2.2]))},
+ {dur:2.8,cap:L2("هل اختبار أقصى وزن خطير؟","Is testing the maximum dangerous?"),art:l=>IM(MAX)+SV(LB('Testing',4,38,'#fff',.2,10)+LB('the max?',4,52,YE,.6,10))},
+ {dur:7.0,cap:L2("الاختبار موثوق: مراجعة لاثنتين وثلاثين دراسة وجدت نتائجه ثابتة عند الإعادة.","The test is reliable: a review of thirty-two studies found that its results stay consistent when repeated."),art:l=>IM(MAX)+SV(OK(10,28,.8,1.5)+LB('Reliable',20,31,GR,.8,8)+LB('32 studies',4,49,'#fff',2.4,8.4)+LB('Stable results',4,63,'#fff',4,7))},
+ {dur:6.5,cap:L2("وفي الدراسات التي راجعتها جمعية القلب الأمريكية، لم تسجل حوادث قلبية مهمة أثناءه.","And in studies reviewed by the American Heart Association, no significant heart events were reported during it."),art:l=>IM(MAX)+SV(LB('No significant',4,34,GR,4,7.4)+LB('heart events',4,45,GR,4.3,7.4)+LB('in the reviewed',4,60,'#fff',5.4,6)+LB('studies',4,69,'#fff',5.6,6))},
+ {dur:2.4,cap:L2("لكن المبتدئ لا يحتاجه.","But a beginner does not need it."),art:l=>IM(START)+SV(LB('Beginner',4,40,'#fff',.3,10)+LB('No need',4,55,YE,1.3,10))},
+ {dur:4.4,cap:L2("حركته ما زالت تتغير، والرقم سيصبح قديمًا بعد أسابيع.","Their technique is still changing, and the number will be old in a few weeks."),art:l=>IM(START)+SV(CS(34,['Technique changing',OR,.6,5.6],['Number soon old',CO,2.4,5.6]))},
+ {dur:6.0,cap:L2("استخدمه مع متدرب خبير، وهدف قوة، وإشراف، ومعدات أمان.","Use it with an experienced client, a strength goal, supervision, and safety equipment."),art:l=>IM(MAX)+SV(CS(20,['Experienced',LI,1,5.8],['Strength goal',YE,2.2,5.8],['Supervision',OR,3.4,5.8],['Safety equipment',GR,4.4,5.8]))},
+ {dur:3.1,cap:L2("ولغيرهم، يكفي أن نقدر.","And for everyone else, an estimate is enough."),art:l=>IM(START)+SV(LB('Everyone else',4,40,'#fff',.3,7.8)+LB('Estimate',4,56,LI,1.4,11.4))},
+ {dur:3.8,cap:L2("اختر وزنًا يستطيع المتدرب رفعه خمس مرات فقط.","Choose a weight your client can lift only five times."),art:l=>VD(BEN)+SV(LB('5',4,52,LI,2.2,30)+LB('reps only',28,52,'#fff',2.4,7.4))},
+ {dur:3.7,cap:L2("هذا أفضل من عشرين، لأن التقدير أدق.","This is better than twenty, because the estimate is more accurate."),art:l=>SV(BXS(26,40,19,7,['5','More accurate',GR,.4],['20','Less accurate',CO,1]))},
+ {dur:4.6,cap:L2("في ضغط البنش: اضرب الوزن في واحد وثلاثة عشر من مئة، تقريبًا.","For the bench press, multiply the weight by about one point one three."),art:l=>SV(MID('Bench press only',17,7.4,YE)+LB('Load x 1.13',80,48,'#fff',1.4,16,'middle'))},
+ {dur:3.3,cap:L2("ثم أضف سبعة أعشار كيلوغرام.","Then add zero point seven kilograms."),art:l=>SV(MID('Bench press only',17,7.4,YE)+LB('Load x 1.13',80,42,'#fff',0,16,'middle')+LB('+ 0.7 kg',80,61,LI,.6,16,'middle'))},
+ {dur:4.0,cap:L2("مثال: خمسون كيلوغرامًا، خمس مرات.","For example: fifty kilograms, five times."),art:l=>SV(MID('Example',16,7,YE)+CALC(1))},
+ {dur:3.1,cap:L2("أقصى وزن متوقع: نحو سبعة وخمسين.","The expected maximum is about fifty-seven."),art:l=>SV(MID('Example',16,7,YE)+CALC(4))},
+ {dur:3.6,cap:L2("لا تستخدم أكثر من عشرة تكرارات في التقدير.","Do not use more than ten repetitions for an estimate."),art:l=>SV(DOTS(10,40,LI,.3,.08)+F(1.4,`<circle cx="112" cy="40" r="3.7" style="fill:${CO}"/>`)+NO(128,40,1.6,1.4)+LB('10 reps or fewer',80,62,'#fff',1.8,9,'middle'))},
+ {dur:3.4,cap:L2("والرقم تقدير، وليس حقيقة.","And the number is an estimate, not a fact."),art:l=>IM(LOG)+SV(LB('An estimate',4,40,YE,.6,8.4)+LB('not a fact',4,54,'#fff',1.4,8.4))},
+ {dur:3.4,cap:L2("متدربة جديدة، ولا تعرف أي رقم عنها.","A new client, and you know no numbers about her."),art:l=>IM(START)+SV(LB('New client',4,40,LI,.2,9.4)+LB('No numbers yet',4,54,'#fff',1.4,7))},
+ {dur:4.2,cap:L2("ابدأ بوزن خفيف جدًا، واطلب عشرة تكرارات.","Start with a very light weight, and ask for ten repetitions."),art:l=>IM(PIN)+SV(LB('Very light',4,38,GR,.8,9.4)+LB('10 reps',4,55,'#fff',2.4,12))},
+ {dur:3.1,cap:L2("واسأل: كم تكرارًا كان باقيًا؟","And ask: how many repetitions were left?"),art:l=>IM(START)+SV(LB('How many',4,40,'#fff',.8,9)+LB('were left?',4,53,YE,1.4,9))},
+ {dur:4.3,cap:L2("ستة أو أكثر؟ زد الوزن قليلًا، وأعد بعد الراحة.","Six or more? Add a little weight, and repeat after a rest."),art:l=>IM(PIN)+SV(RIR('6+','Add a little',GR,.1))},
+ {dur:3.2,cap:L2("ثلاثة تقريبًا؟ هذا وزن البداية.","About three? This is the starting load."),art:l=>IM(PIN)+SV(RIR('3','Starting load',LI,.1))},
+ {dur:2.9,cap:L2("صفر أو واحد؟ خفف.","Zero or one? Make it lighter."),art:l=>IM(PIN)+SV(RIR('0–1','Make it lighter',CO,.1))},
+ {dur:3.5,cap:L2("عادة تجد الوزن في مجموعتين أو ثلاث.","You usually find the weight in two or three sets."),art:l=>IM(PIN)+SV(LB('2–3 sets',4,42,LI,1.6,12)+LB('to find it',4,57,'#fff',.6,8.4))},
+ {dur:3.7,cap:L2("اكتبه. هذا هو رقم اليوم الأول.","Write it down. This is the day one number."),art:l=>IM(LOG)+SV(LB('Day 1',4,42,LI,1.2,14)+LB('Write it down',4,57,'#fff',.1,7.4))},
+],
+quiz:[
+{q:L2("متدرب رفع 60 كغ 8 مرات، ولم تكتمل التاسعة. ماذا نكتب؟","A client lifted 60 kg 8 times and the ninth failed. What do we write?"),o:[L2("⁦1RM = 60 kg⁩","1RM = 60 kg"),L2("⁦8RM = 60 kg⁩","8RM = 60 kg"),L2("⁦9RM = 60 kg⁩","9RM = 60 kg"),L2("⁦60RM = 8 kg⁩","60RM = 8 kg")],a:1,w:L2("الرقم قبل RM هو عدد التكرارات التي اكتملت.","The number before RM is how many repetitions were completed.")},
+{q:L2("عند 80%، أدى المتدرب 13 تكرارًا في ضغط الساق و9 في ضغط البنش. ما السبب؟","At 80%, a client did 13 repetitions in the leg press and 9 in the bench press. Why?"),o:[L2("الجهاز معطل","The machine is broken"),L2("المتدرب يغش","The client is cheating"),L2("الحساب خطأ دائمًا","The math is always wrong"),L2("التكرارات عند نفس النسبة تختلف بين التمارين","Repetitions at the same percentage differ between exercises")],a:3,w:L2("هذا ما وجدته دراسة جمعت نحو 7000 شخص.","This is what a study combining about 7,000 people found.")},
+{q:L2("من يناسبه اختبار أقصى وزن؟","Who is a good candidate for a maximum test?"),o:[L2("متدرب خبير هدفه القوة، مع إشراف ومعدات أمان","An experienced client with a strength goal, supervision, and safety equipment"),L2("مبتدئ في يومه الأول","A beginner on day one"),L2("أي شخص وحده في المنزل","Anyone alone at home"),L2("متدربة عندها ألم في الكتف","A client with shoulder pain")],a:0,w:L2("لغيره، يكفي التقدير.","For everyone else, an estimate is enough.")},
+{q:L2("ضغط بنش: 60 كغ لخمسة تكرارات فقط. كم أقصى وزن متوقع تقريبًا؟","Bench press: 60 kg for only five repetitions. What is the expected maximum, roughly?"),o:[L2("60 kg","60 kg"),L2("90 kg","90 kg"),L2("68.5 kg","68.5 kg"),L2("120 kg","120 kg")],a:2,w:L2("60 × 1.13 = 67.8، ثم + 0.7 = نحو 68.5 كغ.","60 × 1.13 = 67.8, then + 0.7 = about 68.5 kg.")},
+{q:L2("لماذا نختار 5 تكرارات للتقدير وليس 20؟","Why choose 5 repetitions for the estimate and not 20?"),o:[L2("لأن 20 ممنوعة","Because 20 is forbidden"),L2("لأن التقدير أدق مع تكرارات قليلة","Because the estimate is more accurate with few repetitions"),L2("لأن 5 أسهل في العد","Because 5 is easier to count"),L2("لا فرق","It makes no difference")],a:1,w:L2("لا تستخدم أكثر من 10 تكرارات في التقدير.","Do not use more than 10 repetitions for an estimate.")},
+{q:L2("متدربة جديدة أدت 10 تكرارات وقالت: «بقي لي نحو 8». ماذا تفعل؟","A new client did 10 repetitions and said: “I had about 8 left.” What do you do?"),o:[L2("أتوقف عن التمرين","Stop the exercise"),L2("أخفف الوزن","Reduce the weight"),L2("أزيد الوزن قليلًا وأعيد بعد الراحة","Add a little weight and repeat after a rest"),L2("أختبر أقصى وزن فورًا","Test the maximum right away")],a:2,w:L2("6 أو أكثر متبقية تعني أن الوزن خفيف على البداية.","Six or more left means the weight is too light to start with.")},
+{q:L2("ما الوزن المناسب لبداية المبتدئ؟","Which weight suits a beginner’s start?"),o:[L2("10 تكرارات ويبقى نحو 3","10 repetitions with about 3 left"),L2("10 تكرارات ولا يبقى شيء","10 repetitions with none left"),L2("تكرار واحد بأقصى وزن","One repetition at maximum"),L2("10 تكرارات ويبقى 15","10 repetitions with 15 left")],a:0,w:L2("هذا جهد كافٍ مع مساحة لتعلم الحركة.","That is enough effort, with room to learn the movement.")},
+{q:L2("متى لا يحسب التكرار؟","When does a repetition not count?"),o:[L2("إذا كان بطيئًا قليلًا","When it is a little slow"),L2("إذا كان الأخير","When it is the last one"),L2("إذا كان المتدرب متعبًا","When the client is tired"),L2("إذا فسدت الحركة","When the technique breaks down")],a:3,w:L2("أقصى تكرار يعني آخر تكرار بحركة سليمة.","A repetition maximum means the last repetition with good technique.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("1RM","1RM"),c:0},{t:L2("10RM","10RM"),c:1},{t:L2("النسبة من 1RM","Percentage of 1RM"),c:2},{t:L2("معادلة التقدير","Prediction equation"),c:3},{t:L2("وزن البداية","Starting load"),c:4}],right:[L2("أقصى وزن لتكرار واحد","The heaviest weight for one repetition"),L2("أقصى وزن لعشرة تكرارات","The heaviest weight for ten repetitions"),L2("الوزن مقسومًا على أقصى وزن","The weight divided by the maximum"),L2("حساب أقصى وزن دون اختباره","Calculating the maximum without testing it"),L2("10 تكرارات ويبقى نحو 3","10 repetitions with about 3 left")],order:[3, 0, 4, 2, 1],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("ما معنى 10RM؟","What does 10RM mean?"),b:L2("أقصى وزن ترفعه 10 مرات بحركة سليمة.","The heaviest weight you can lift 10 times with good technique.")},{f:L2("كم تكرارًا عند 80%؟","How many repetitions at 80%?"),b:L2("نحو 9 في ضغط البنش، ونحو 13 في ضغط الساق.","About 9 in the bench press, and about 13 in the leg press.")},{f:L2("هل اختبار 1RM ثابت النتائج؟","Is the 1RM test consistent?"),b:L2("نعم، في مراجعة لـ 32 دراسة.","Yes, in a review of 32 studies.")},{f:L2("كيف تقدر أقصى وزن في ضغط البنش؟","How do you estimate the bench press maximum?"),b:L2("وزن الخمسة تكرارات × 1.13، ثم أضف 0.7 كغ.","Five-repetition weight × 1.13, then add 0.7 kg.")},{f:L2("بقي 0 أو 1 مع مبتدئ. ماذا تفعل؟","A beginner had 0 or 1 left. What do you do?"),b:L2("خفف الوزن","Make it lighter")},{f:L2("كم مجموعة تحتاج لتجد الوزن؟","How many sets do you need to find the load?"),b:L2("عادة مجموعتان أو ثلاث.","Usually two or three.")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>

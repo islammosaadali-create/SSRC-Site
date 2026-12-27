@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Advanced Techniques: When and Why | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · تدريب المقاومة · الدرس 14</span><span class="en">Professional Fitness Trainer · Resistance Training · Lesson 14</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">الأساليب المتقدمة: متى ولماذا؟</span><span class="en">Advanced Techniques: When and Why</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 3 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 3 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">الأساليب المتقدمة: متى ولماذا؟</span><span class="en">Advanced Techniques: When and Why</span></h2>
+    <p class="sn-lead"><span class="ar">هذه الأساليب أدوات، وليست سرًا. فائدتها الأوضح توفير الوقت، والأساس يبقى الجهد والتدرج والاستمرار.</span><span class="en">These methods are tools, not secrets. Their clearest benefit is saving time, and the base is still effort, progression, and consistency.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">ماذا وجدت الأبحاث؟</span><span class="en">What did research find?</span></h3></div>
+<p style="margin:14px 0"><span class="ar">تحليل لـ 23 دراسة لم يجد ميزة واضحة لهذه الأساليب في حجم العضلات، ووجد ميزة في القوة لبعضها.</span><span class="en">An analysis of 23 studies found no clear advantage of these methods for muscle size, and a strength advantage for some of them.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">توفير الوقت</span><span class="en">Saving time</span></h3></div>
+<div class="sn-cards"><div class="sn-card" style="--c:#c6f432"><b><span class="ar">مجموعة مزدوجة (Superset)</span><span class="en">Superset</span></b><small><span class="ar">تمرينان متتاليان دون راحة تقريبًا. الأفضل عضلتان متعاكستان</span><span class="en">Two exercises in a row with almost no rest. Opposite muscles work best</span></small></div><div class="sn-card" style="--c:#ff9f1c"><b><span class="ar">إنقاص الوزن (Drop set)</span><span class="en">Drop set</span></b><small><span class="ar">قرب الفشل، انقص 20 إلى 30% وأكمل فورًا</span><span class="en">Close to failure, remove 20 to 30% and continue right away</span></small></div><div class="sn-card" style="--c:#4da3ff"><b><span class="ar">راحة قصيرة (Rest-pause)</span><span class="en">Rest-pause</span></b><small><span class="ar">توقف 15 إلى 30 ثانية، ثم أكمل بنفس الوزن</span><span class="en">Stop for 15 to 30 seconds, then continue with the same weight</span></small></div></div>
+<p style="margin:14px 0"><span class="ar">زيادة القوة والحجم في هذه الطرق كانت مشابهة للطريقة العادية، لكن المتدرب يشعر بجهد أكبر في المجموعات المزدوجة.</span><span class="en">Strength and size gains with these methods were similar to the usual way, but clients feel more effort in supersets.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">الهرم والتعب المسبق</span><span class="en">Pyramids and pre-exhaustion</span></h3></div>
+<figure class="sn-fig"><img src="media/rt-p14/2pyr.jpg" alt="" loading="lazy"><figcaption><span class="ar">في الهرم يزيد الوزن وتقل التكرارات</span><span class="en">In a pyramid the weight goes up and the reps go down</span></figcaption></figure>
+<p style="margin:14px 0"><span class="ar">تجربة من 12 أسبوعًا وجدت نتيجة متشابهة للهرم والطريقة العادية بنفس الحجم. أما التعب المسبق، فيضعفك في التمرين الكبير بعده، فلا تجعله اختيارك الأول.</span><span class="en">A 12-week trial found a similar result for the pyramid and the usual method at the same volume. Pre-exhaustion makes you weaker in the big exercise after it, so do not make it your first choice.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">من يستخدم ماذا؟</span><span class="en">Who should use what?</span></h3></div>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">الأسلوب</span><span class="en">Method</span></th><th><span class="ar">ميزته</span><span class="en">Its benefit</span></th><th><span class="ar">لمن؟</span><span class="en">For whom?</span></th></tr></thead><tbody><tr><th><span class="ar">المجموعات المزدوجة</span><span class="en">Supersets</span></th><td><span class="ar">توفر الوقت</span><span class="en">Save time</span></td><td><span class="ar">معظم المتدربين</span><span class="en">Most clients</span></td></tr><tr><th><span class="ar">إنقاص الوزن</span><span class="en">Drop sets</span></th><td><span class="ar">يوفر الوقت</span><span class="en">Saves time</span></td><td><span class="ar">بعد إتقان التمرين</span><span class="en">After mastering the exercise</span></td></tr><tr><th><span class="ar">راحة قصيرة</span><span class="en">Rest-pause</span></th><td><span class="ar">توفر الوقت</span><span class="en">Saves time</span></td><td><span class="ar">متوسط ومتقدم</span><span class="en">Intermediate and advanced</span></td></tr><tr><th><span class="ar">الهرمي</span><span class="en">Pyramid</span></th><td><span class="ar">تدرج في الإحماء</span><span class="en">A gradual warm-up</span></td><td><span class="ar">من يحبه</span><span class="en">Those who like it</span></td></tr><tr><th><span class="ar">المساعدة والسلبية</span><span class="en">Forced and negative reps</span></th><td><span class="ar">تنويع</span><span class="en">Variety</span></td><td><span class="ar">متقدم مع إشراف</span><span class="en">Advanced, supervised</span></td></tr><tr><th><span class="ar">التعب المسبق</span><span class="en">Pre-exhaustion</span></th><td><span class="ar">لا ميزة مثبتة</span><span class="en">No proven benefit</span></td><td><span class="ar">حالات خاصة</span><span class="en">Special cases</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar">قاعدة الأمان: أسلوب واحد جديد في كل مرة، وراقب التعافي أسبوعين. إذا نزلت أوزان التمارين الأساسية، ارجع خطوة.</span><span class="en">Safety rule: one new method at a time, and watch recovery for two weeks. If the weights in the main lifts go down, take a step back.</span></p>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>نصيحة للمدرب:</b> خذ متدربًا يشتكي من ضيق الوقت. حول تمرينين من برنامجه إلى مجموعة مزدوجة (دفع مع سحب)، وقس وقت الجلسة قبل التغيير وبعده.</span><span class="en"><b>Coach tip:</b> take a client who complains about time. Turn two exercises in their program into a superset (a push with a pull), and time the session before and after the change.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><rect x="18" y="46" width="164" height="26" rx="6" fill="#ff9f1c"/><rect x="18" y="98" width="104" height="26" rx="6" fill="#1f9d57"/><text class="ar" x="100" y="64" text-anchor="middle" style="font-size:15px;font-weight:700;fill:#fff">قبل</text><text class="en" x="100" y="64" text-anchor="middle" style="font-size:15px;font-weight:700;fill:#fff">Before</text><text class="fr" x="100" y="64" text-anchor="middle" style="font-size:15px;font-weight:700;fill:#fff">Avant</text><text class="es" x="100" y="64" text-anchor="middle" style="font-size:15px;font-weight:700;fill:#fff">Antes</text><text class="de" x="100" y="64" text-anchor="middle" style="font-size:15px;font-weight:700;fill:#fff">Vorher</text><text class="ar" x="70" y="116" text-anchor="middle" style="font-size:15px;font-weight:700;fill:#fff">بعد</text><text class="en" x="70" y="116" text-anchor="middle" style="font-size:15px;font-weight:700;fill:#fff">After</text><text class="fr" x="70" y="116" text-anchor="middle" style="font-size:15px;font-weight:700;fill:#fff">Après</text><text class="es" x="70" y="116" text-anchor="middle" style="font-size:15px;font-weight:700;fill:#fff">Después</text><text class="de" x="70" y="116" text-anchor="middle" style="font-size:15px;font-weight:700;fill:#fff">Nachher</text><text class="ar" x="100" y="28" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">وقت الجلسة</text><text class="en" x="100" y="28" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Session time</text><text class="fr" x="100" y="28" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Durée de la séance</text><text class="es" x="100" y="28" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Tiempo de sesión</text><text class="de" x="100" y="28" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Dauer der Einheit</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>لا ميزة واضحة لهذه الأساليب في حجم العضلات.</li><li>المجموعات المزدوجة لعضلتين متعاكستين توفر الوقت لمعظم المتدربين.</li><li>إنقاص الوزن والراحة القصيرة: آخر مجموعة، وعلى الأجهزة.</li><li>المبتدئ لا يحتاج إلى أي أسلوب متقدم في أول ثلاثة أشهر.</li></ul>
+      <ul class="en"><li>These methods have no clear advantage for muscle size.</li><li>Supersets for opposite muscles save time for most clients.</li><li>Drop sets and rest-pause: last set, and on machines.</li><li>A beginner needs no advanced method in the first three months.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">خذ برنامجًا مكتوبًا لمتدرب عنده 40 دقيقة فقط. حدد تمرينين لعضلتين متعاكستين، واجعلهما مجموعة مزدوجة. قس وقت الجلسة قبل التغيير وبعده، واكتب شعور المتدرب بالجهد من 1 إلى 10 في المرتين.</span><span class="en">Take a written program for a client who has only 40 minutes. Choose two exercises for opposite muscles and make them a superset. Time the session before and after the change, and write the client’s effort from 1 to 10 both times.</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Tsartsapakis I, et al. Effects of Advanced Resistance Training Systems on Muscle Hypertrophy and Strength in Recreationally Trained Adults: A Systematic Review and Meta-Analysis. J Funct Morphol Kinesiol. 2026;11(1). <a href="https://doi.org/10.3390/jfmk11010080">doi.org/10.3390/jfmk11010080</a></li>
+      <li>Zhang X, et al. Superset Versus Traditional Resistance Training Prescriptions: A Systematic Review and Meta-analysis Exploring Acute and Chronic Effects on Mechanical, Metabolic, and Perceptual Variables. Sports Med. 2025;55(4):953-975. <a href="https://doi.org/10.1007/s40279-025-02176-8">doi.org/10.1007/s40279-025-02176-8</a></li>
+      <li>Sødal LK, et al. Effects of Drop Sets on Skeletal Muscle Hypertrophy: A Systematic Review and Meta-analysis. Sports Med Open. 2023;9(1):66. <a href="https://doi.org/10.1186/s40798-023-00620-5">doi.org/10.1186/s40798-023-00620-5</a></li>
+      <li>Prestes J, et al. Strength and Muscular Adaptations After 6 Weeks of Rest-Pause vs. Traditional Multiple-Sets Resistance Training in Trained Subjects. J Strength Cond Res. 2019;33 Suppl 1:S113-S121. <a href="https://doi.org/10.1519/JSC.0000000000001923">doi.org/10.1519/JSC.0000000000001923</a></li>
+      <li>Angleri V, et al. Crescent pyramid and drop-set systems do not promote greater strength gains, muscle hypertrophy, and changes on muscle architecture compared with traditional resistance training in well-trained men. Eur J Appl Physiol. 2017;117(2):359-369. <a href="https://doi.org/10.1007/s00421-016-3529-1">doi.org/10.1007/s00421-016-3529-1</a></li>
+      <li>Nunes JP, et al. What influence does resistance exercise order have on muscular strength gains and muscle hypertrophy? A systematic review and meta-analysis. Eur J Sport Sci. 2021;21(2):149-157. <a href="https://doi.org/10.1080/17461391.2020.1733672">doi.org/10.1080/17461391.2020.1733672</a></li>
+      <li>Drinkwater EJ, et al. Increased number of forced repetitions does not enhance strength development with resistance training. J Strength Cond Res. 2007;21(3):841-7. <a href="https://doi.org/10.1519/R-20666.1">doi.org/10.1519/R-20666.1</a></li>
+      <li>Schoenfeld BJ, et al. Hypertrophic Effects of Concentric vs. Eccentric Muscle Actions: A Systematic Review and Meta-analysis. J Strength Cond Res. 2017;31(9):2599-2608. <a href="https://doi.org/10.1519/JSC.0000000000001983">doi.org/10.1519/JSC.0000000000001983</a></li>
+      <li>Wolf M, et al. Lengthened partial repetitions elicit similar muscular adaptations as full range of motion repetitions during resistance training in trained individuals. PeerJ. 2025;13:e18904. <a href="https://doi.org/10.7717/peerj.18904">doi.org/10.7717/peerj.18904</a></li>
+      <li>Currier BS, et al. ACSM position stand on resistance training prescription. Med Sci Sports Exerc. 2026;58(4):851-72. <a href="https://doi.org/10.1249/MSS.0000000000003897">doi.org/10.1249/MSS.0000000000003897</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="rt-p13.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="rt-p15.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي ←</span><span class="en">Next lesson →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-rt-p14.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c}${c==='#0a1a7a'?'':';paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px'}">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-Math.min(shift,h*16/9-w)}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+/* row of boxes: [big, small, colour, delay] */
+const BXS=(y,h,s1,s2,...r)=>{const n=r.length,w=(146-(n-1)*4)/n;return r.map(([a,b,c,d],i)=>BOX(7+i*(w+4),y,w,h,c,d,TX(a,7+i*(w+4)+w/2,y+h*(b?.46:.6),s1,c,'middle',800)+(b?TX(b,7+i*(w+4)+w/2,y+h*.8,s2,'#fff','middle',700):''))).join('')};
+/* numbered list at the left: [text, colour, delay] */
+const NL=(y,g,s,...r)=>r.map(([t,c,d],i)=>RING(9,y+i*g,c,d,s*.78)+LB(i+1,9,y+i*g+s*.36,c,d,s,'middle')+LB(t,17,y+i*g+s*.38,'#fff',d,s)).join('');
+const PIN='rt-p14/1pin',PYR='rt-p14/2pyr',WAT='ta-p5/3watch',SPOT='ep-p7/3bench',MAC='rt-p1/5machine',CHEST='rt-p11/1bench',ROW='rt-p12/1row',SQ='rt-p9/1stand',DEAD='rt-p10/3stand',LEGX='rt-p10/8ext',PLAN='rt-p1/2plan',TIRED='ep-p11/3tired',LOG='rt-p2/2log',CHO='ta-p3/2choose',CO1='ta-p1/11coach',BEG='rt-p9/2goblet',FULL='rt-p9/1squat',PRESS='rt-p9/3press';
+const SEQ=(y,c,d,...w)=>w.map((v,i)=>F(d+i*.35,`<rect x="${v[0]}" y="${y}" width="${v[1]}" height="11" rx="2" style="fill:${v[2]||c}"/>`)).join('');
+window.LESSON={
+id:'rt-p14',
+scenes:[
+ {dur:6.0,cap:L2("أسماء كثيرة: دروب سيت، سوبر سيت، هرمي، راحة قصيرة.","There are many names: drop sets, supersets, pyramids, and rest-pause."),art:l=>IM(PIN)+SV(CS(26,['Drop sets',LI,1.2,7],['Supersets',YE,2.2,7],['Pyramids',OR,3.2,7],['Rest-pause',BL,4,7]))},
+ {dur:2.1,cap:L2("هل تعطي نتائج أفضل؟","Do they give better results?"),art:l=>IM(PIN)+SV(LB('Better',4,42,'#fff',.3,10)+LB('results?',4,56,YE,.7,11))},
+ {dur:5.3,cap:L2("تحليل لثلاث وعشرين دراسة لم يجد ميزة واضحة لها في حجم العضلات.","An analysis of twenty-three studies found no clear advantage for muscle size."),art:l=>SV(MID('23 studies',18,8.4,YE)+BXS(30,38,8.4,6.6,['Muscle size','No clear advantage','#fff',1.8]))},
+ {dur:3.2,cap:L2("ووجد ميزة في القوة لبعضها.","And it found a strength advantage for some of them."),art:l=>SV(MID('23 studies',18,8.4,YE)+BXS(30,38,8.4,6.2,['Muscle size','No clear advantage','#fff',0],['Strength','Advantage for some',LI,.6]))},
+ {dur:2.0,cap:L2("فلماذا نستخدمها إذن؟","So why do we use them?"),art:l=>IM(CO1)+SV(LB('So why',4,42,'#fff',.2,10)+LB('use them?',4,56,YE,.6,11))},
+ {dur:2.4,cap:L2("لأن بعضها يوفر الوقت.","Because some of them save time."),art:l=>IM(WAT)+SV(LB('Some save',4,42,'#fff',.4,9)+LB('time',4,58,LI,1.2,15))},
+ {dur:2.7,cap:L2("ولأن بعض المتدربين يستمتعون بها.","And because some clients enjoy them."),art:l=>VD(ROW)+SV(LB('Some clients',4,42,'#fff',.4,8.4)+LB('enjoy them',4,55,GR,1.4,9))},
+ {dur:6.6,cap:L2("استخدمها كأداة. الأساس يبقى: جهد، وتدرج، واستمرار.","Use them as a tool. The base stays the same: effort, progression, and consistency."),art:l=>IM(LOG)+SV(LB('The base:',4,24,'#fff',1.8,8)+CS(37,['Effort',LI,3,7],['Progression',YE,3.8,7],['Consistency',GR,4.8,7]))},
+ {dur:4.8,cap:L2("المجموعة المزدوجة: تمرينان متتاليان دون راحة تقريبًا.","A superset is two exercises in a row, with almost no rest."),art:l=>SV(MID('Superset',14,9)+PIC('a1',CHEST,14,30,'Exercise 1',LI,.6,58,46,19)+PIC('a2',ROW,88,28,'Exercise 2',OR,1.4,58,46,19))},
+ {dur:4.9,cap:L2("تحليل كبير وجد أن القوة والحجم يزيدان مثل الطريقة العادية.","A large analysis found that strength and size increase like the usual method."),art:l=>SV(MID('Superset vs. usual method',18,8)+BXS(30,36,9,6.4,['Strength','Similar gain',LI,1.8],['Size','Similar gain',YE,2.6]))},
+ {dur:2.2,cap:L2("والجلسة أقصر.","And the session is shorter."),art:l=>SV(MID('Session time',16,8.4)+LB('Usual',10,38,'#fff',.2,7)+BAR(48,31,96,10,1,OR,.3,.6)+LB('Superset',10,60,'#fff',.8,7)+BAR(48,53,96,10,.62,LI,.9,.6)+LB('Illustration, not measured data',150,75,'#fff',1,4.4,'end',600))},
+ {dur:2.7,cap:L2("لكن المتدرب يشعر بجهد أكبر.","But the client feels more effort."),art:l=>IM(TIRED)+SV(LB('But it feels',4,42,'#fff',.3,8.4)+LB('harder',4,57,CO,1,13))},
+ {dur:2.6,cap:L2("كيف تختار التمرينين؟","How do you choose the two exercises?"),art:l=>IM(PLAN)+SV(LB('Which two',4,42,'#fff',.3,9)+LB('exercises?',4,55,YE,.8,9.6))},
+ {dur:5.3,cap:L2("عضلتان متعاكستان: ضغط صدر مع تجديف. هذا الأفضل.","Two opposite muscles: a chest press with a row. This is the best choice."),art:l=>SV(MID('Opposite muscles: best choice',13,7.6,GR)+PIC('a1',CHEST,14,30,'Chest press',LI,1.4,58,46,18)+PIC('a2',ROW,88,28,'Row',OR,2.4,58,46,18))},
+ {dur:4.7,cap:L2("أما تمرينان لنفس العضلة، فيقللان عدد التكرارات.","But two exercises for the same muscle reduce the number of repetitions."),art:l=>SV(MID('Same muscle twice',13,7.6,YE)+PIC('a1',PRESS,14,28,'Leg press',YE,.4,58,42,18)+PIC('a2',LEGX,88,28,'Leg extension',YE,.8,58,42,18)+F(2.4,`<rect x="48" y="27" width="64" height="16" rx="3" style="fill:#0a1a7a;stroke:${CO};stroke-width:1"/>`)+LB('Fewer reps',80,38,CO,2.4,8.4,'middle'))},
+ {dur:5.1,cap:L2("ولا تضع تمرينين صعبين مثل القرفصاء والرفعة الميتة معًا.","And do not pair two hard exercises, like the squat and the deadlift."),art:l=>SV(MID('Do not pair these',13,7.6,CO)+PIC('s1',SQ,14,27,'Squat','#fff',.8,58,44,18)+PIC('s2',DEAD,88,27,'Deadlift','#fff',1.4,58,44,18)+NO(80,40,2,2.4))},
+ {dur:3.8,cap:L2("في مجموعة إنقاص الوزن، ارفع حتى تقترب من الفشل.","In a drop set, lift until you are close to failure."),art:l=>IM(PIN)+SV(LB('Drop set',4,38,LI,.2,11)+LB('Close to failure',4,54,'#fff',1.4,7.4))},
+ {dur:4.6,cap:L2("ثم انقص نحو عشرين إلى ثلاثين بالمئة، وأكمل فورًا.","Then remove about twenty to thirty percent, and continue right away."),art:l=>IM(PIN)+SV(LB('Remove',4,34,'#fff',.4,8.4)+LB('20–30%',4,51,LI,1.2,14)+LB('Continue now',4,66,OR,2.8,8))},
+ {dur:3.3,cap:L2("النتيجة في حجم العضلات مثل المجموعات العادية.","The result for muscle size is like normal sets."),art:l=>SV(MID('Muscle size',16,8.4)+LB('Drop sets',10,38,'#fff',.4,6.6)+BAR(60,31,84,10,.7,LI,.5,.7)+LB('Normal sets',10,60,'#fff',1,6.6)+BAR(60,53,84,10,.7,YE,1.1,.7)+LB('Illustration, not measured data',150,75,'#fff',1,4.4,'end',600))},
+ {dur:4.0,cap:L2("وفي بعض الدراسات، كان الوقت نصفه أو ثلثه.","And in some studies, it took half the time, or a third."),art:l=>IM(WAT)+SV(LB('Time needed',4,36,'#fff',.4,7.8)+LB('1/2 or 1/3',4,53,LI,1.6,12)+LB('in some studies',4,65,'#fff',2,6.6))},
+ {dur:5.8,cap:L2("أما الراحة القصيرة، فتوقف خمس عشرة إلى ثلاثين ثانية، ثم أكمل بنفس الوزن.","In rest-pause, stop for fifteen to thirty seconds, then continue with the same weight."),art:l=>IM(WAT)+SV(LB('Rest-pause',4,32,BL,.2,10)+LB('Stop 15–30 s',4,48,'#fff',1.4,8.6)+LB('Same weight',4,63,LI,3.6,8.4))},
+ {dur:3.0,cap:L2("والقوة فيها كانت مثل الطريقة العادية.","And strength increased like the usual method."),art:l=>IM(WAT)+SV(LB('Strength',4,42,LI,.3,11)+LB('Similar gain',4,57,'#fff',1.4,8.6))},
+ {dur:3.4,cap:L2("استخدمهما في آخر مجموعة، وعلى الأجهزة.","Use them in the last set, and on machines."),art:l=>IM(MAC)+SV(LB('Last set',4,42,LI,.6,10)+LB('On machines',4,56,YE,1.6,9))},
+ {dur:5.0,cap:L2("في الهرم، يزيد الوزن وتقل التكرارات في كل مجموعة.","In a pyramid, the weight goes up and the repetitions go down in each set."),art:l=>SV(MID('Pyramid',14,9)+[[12,'40 kg'],[10,'50 kg'],[8,'60 kg'],[6,'70 kg']].map(([r,k],i)=>LB(k,32+i*32,54-i*9,LI,.8+i*.6,6.4,'middle')+F(.8+i*.6,`<rect x="${20+i*32}" y="${57-i*9}" width="24" height="${11+i*9}" rx="2" style="fill:${[BL,GR,YE,OR][i]}"/>`)+F(1+i*.6,TX(r+' reps',32+i*32,65,5.4,'#0a1a7a','middle',800))).join('')+LB('Example weights',150,76,'#fff',1,4.4,'end',600))},
+ {dur:5.2,cap:L2("تجربة من اثني عشر أسبوعًا قارنت الهرم بالطريقة العادية، بنفس الحجم.","A twelve-week trial compared the pyramid with the usual method, at the same volume."),art:l=>SV(MID('12 weeks, same volume',18,8,YE)+BXS(26,36,9,6.4,['Pyramid','Weight goes up',LI,1.4],['Usual','Same weight',OR,2.6]))},
+ {dur:1.9,cap:L2("النتيجة متشابهة.","The result was similar."),art:l=>SV(MID('12 weeks, same volume',18,8,YE)+BXS(26,36,9,6.4,['Pyramid','Weight goes up',LI,0],['Usual','Same weight',OR,0])+MID('Similar result',74,7.6,GR))},
+ {dur:3.6,cap:L2("لكنه طريقة لطيفة للإحماء والوصول إلى وزن ثقيل.","But it is a nice way to warm up and reach a heavy weight."),art:l=>IM(PYR)+SV(LB('Good way to',4,28,'#fff',.4,8)+LB('warm up',4,42,LI,1.2,11))},
+ {dur:5.3,cap:L2("والتعب المسبق يعني أن تتعب العضلة بتمرين معزول أولًا.","And pre-exhaustion means tiring the muscle with an isolation exercise first."),art:l=>SV(MID('Pre-exhaustion',13,8.4)+PIC('a1',LEGX,14,28,'1  Isolation first',YE,1.4,58,44,18)+PIC('a2',PRESS,88,28,'2  Big exercise',LI,2.6,58,44,18))},
+ {dur:4.3,cap:L2("المشكلة: ستضعف في التمرين الكبير بعده.","The problem: you will be weaker in the big exercise after it."),art:l=>IM(PRESS)+SV(LB('Weaker in the',4,42,'#fff',.8,8)+LB('big exercise',4,55,CO,1.6,8.8))},
+ {dur:2.7,cap:L2("لذلك لا تجعله اختيارك الأول.","So do not make it your first choice."),art:l=>IM(CO1)+SV(NO(10,40,.4,1.6)+LB('Not your',20,43,'#fff',.4,8.4)+LB('first choice',20,55,CO,.9,8.4))},
+ {dur:4.2,cap:L2("التكرارات المساعدة: المراقب يساعد بعد الفشل.","Forced repetitions: the spotter helps after failure."),art:l=>IM(SPOT)+SV(LB('Forced reps',4,28,LI,.2,8.6)+LB('Spotter helps',4,41,'#fff',1,7))},
+ {dur:3.9,cap:L2("في تجربة، زيادة عددها لم تزد القوة.","In one trial, doing more of them did not add strength."),art:l=>IM(SPOT)+SV(LB('More of them',4,28,'#fff',.6,8)+LB('no extra',4,41,CO,1.5,8)+LB('strength',4,51,CO,1.7,8))},
+ {dur:4.3,cap:L2("التكرارات السلبية: نزول ثقيل بتحكم.","Negative repetitions: a heavy lowering, with control."),art:l=>VD(CHEST)+SV(LB('Negative reps',4,22,YE,.2,8.4)+LB('Heavy lowering',4,35,'#fff',1.2,7))},
+ {dur:5.6,cap:L2("قد تعطي حجمًا أكبر قليلًا، لكنها تسبب ألمًا أكثر لمن لم يعتد عليها.","They may give slightly more size, but they cause more soreness in people who are not used to them."),art:l=>SV(MID('Negative reps',15,8.4,YE)+BXS(28,40,8,5.8,['A little more size','Maybe',LI,.6],['More soreness','If not used to it',CO,2.6]))},
+ {dur:3.4,cap:L2("والجزئية: حركة قصيرة.","And partial repetitions: a short movement."),art:l=>VD(SQ)+SV(LB('Partial reps',4,42,OR,.3,9)+LB('Short movement',4,55,'#fff',1.4,7))},
+ {dur:3.8,cap:L2("إذا استخدمتها، فاجعلها في الجزء الذي تكون فيه العضلة ممدودة.","If you use them, do them in the part where the muscle is stretched."),art:l=>VD(SQ)+SV(LB('Use the part',4,42,'#fff',.8,7.6)+LB('with a stretch',4,55,LI,2,8))},
+ {dur:4.3,cap:L2("الثلاثة للمتقدمين فقط، ومع إشراف.","All three are only for advanced clients, with supervision."),art:l=>IM(SPOT)+SV(LB('Advanced only',4,24,CO,.8,8)+LB('+ supervision',4,37,'#fff',2,8))},
+ {dur:5.1,cap:L2("المبتدئ: لا يحتاج إلى أي منها. ثلاثة أشهر من الأساسيات أولًا.","The beginner: does not need any of them. Three months of basics first."),art:l=>VD(BEG)+SV(LB('Beginner',4,34,LI,.2,10)+LB('None needed',4,48,'#fff',1.2,8)+LB('3 months basics',4,62,YE,2.6,7))},
+ {dur:4.0,cap:L2("المشغول: مجموعات مزدوجة لعضلات متعاكسة.","The busy client: supersets for opposite muscles."),art:l=>IM(WAT)+SV(LB('Busy',4,34,YE,.2,11)+LB('Supersets',4,50,LI,1,9)+LB('Opposite muscles',4,63,'#fff',1.8,6.8))},
+ {dur:6.2,cap:L2("المتقدم: إنقاص الوزن أو راحة قصيرة، لتمرين أو اثنين في الجلسة.","The advanced client: drop sets or rest-pause, for one or two exercises in a session."),art:l=>IM(MAC)+SV(LB('Advanced',4,32,OR,.2,10)+LB('Drop sets or',4,46,'#fff',1,7.4)+LB('rest-pause',4,56,'#fff',1.4,7.4)+LB('1–2 exercises',4,69,LI,2.8,7.4))},
+ {dur:3.7,cap:L2("قاعدة الأمان: أسلوب واحد جديد في كل مرة.","A safety rule: one new method at a time."),art:l=>SV(MID('1',46,34,LI)+MID('new method at a time',64,8.6,'#fff'))},
+ {dur:2.7,cap:L2("وراقب التعافي أسبوعين.","And watch recovery for two weeks."),art:l=>IM(LOG)+SV(LB('Watch',4,40,'#fff',.3,9)+LB('recovery',4,52,LI,.7,10)+LB('2 weeks',4,67,YE,1.4,9))},
+ {dur:4.0,cap:L2("إذا نزلت أوزان التمارين الأساسية، ارجع خطوة.","If the weights in the main lifts go down, take a step back."),art:l=>IM(LOG)+SV(LB('Weights down?',4,42,CO,.8,7.6)+LB('Step back',4,57,LI,2.4,10))},
+ {dur:4.5,cap:L2("البرنامج الممتاز قد لا يحتوي على أي أسلوب متقدم.","An excellent program may not include any advanced method."),art:l=>IM(PLAN)+SV(LB('Excellent',4,32,LI,.4,10)+LB('program',4,44,LI,.6,10)+LB('0 advanced',4,59,'#fff',1.8,8.4)+LB('methods',4,69,'#fff',2,8.4))},
+],
+quiz:[
+{q:L2("ماذا وجد تحليل الـ23 دراسة عن حجم العضلات؟","What did the analysis of 23 studies find about muscle size?"),o:[L2("الأساليب المتقدمة تضاعف الحجم","Advanced methods double the size"),L2("لا ميزة واضحة للأساليب المتقدمة","No clear advantage for advanced methods"),L2("الأساليب المتقدمة تقلل الحجم","Advanced methods reduce size"),L2("الهرم هو الأفضل دائمًا","The pyramid is always best")],a:1,w:L2("وجد ميزة في القوة لبعض الأساليب فقط.","It found a strength advantage only for some methods.")},
+{q:L2("أي زوج أفضل للمجموعة المزدوجة؟","Which pair is best for a superset?"),o:[L2("قرفصاء مع رفعة ميتة","Squat with deadlift"),L2("ضغط ساق مع تمديد ساق","Leg press with leg extension"),L2("ضغط صدر مع ضغط كتف","Chest press with shoulder press"),L2("ضغط صدر مع تجديف","Chest press with a row")],a:3,w:L2("العضلتان متعاكستان، فترتاح واحدة أثناء عمل الأخرى.","The muscles are opposite, so one rests while the other works.")},
+{q:L2("كم تنقص من الوزن في مجموعة إنقاص الوزن؟","How much weight do you remove in a drop set?"),o:[L2("نحو 20 إلى 30%","About 20 to 30%"),L2("نحو 5%","About 5%"),L2("نحو 80%","About 80%"),L2("لا تنقص شيئًا","Nothing at all")],a:0,w:L2("ثم أكمل فورًا دون راحة طويلة.","Then continue right away, without a long rest.")},
+{q:L2("ما الذي يميز الراحة القصيرة؟","What defines rest-pause?"),o:[L2("وزن أخف كل مرة","A lighter weight each time"),L2("تمرينان مختلفان","Two different exercises"),L2("توقف 15 إلى 30 ثانية ثم نفس الوزن","A 15 to 30 second stop, then the same weight"),L2("راحة خمس دقائق","A five-minute rest")],a:2,w:L2("الوزن ثابت، والتوقف قصير.","The weight stays the same, and the stop is short.")},
+{q:L2("ما مشكلة التعب المسبق؟","What is the problem with pre-exhaustion?"),o:[L2("يحتاج إلى مراقب دائمًا","It always needs a spotter"),L2("يقصر الجلسة كثيرًا","It makes the session too short"),L2("يمنع الإحماء","It prevents the warm-up"),L2("ضعف في التمرين الكبير بعده","Weakness in the big exercise after it")],a:3,w:L2("ابدأ بالتمرين الأهم وأنت نشيط.","Start with the most important exercise while you are fresh.")},
+{q:L2("متدرب في أسبوعه الثالث يطلب مجموعات إنقاص الوزن. ماذا تفعل؟","A client in week three asks for drop sets. What do you do?"),o:[L2("أضعها في كل التمارين","Put them in every exercise"),L2("أكمل الأساسيات أولًا، نحو ثلاثة أشهر","Finish the basics first, about three months"),L2("أبدأ بالتكرارات السلبية","Start with negative reps"),L2("أوقف البرنامج","Stop the program")],a:1,w:L2("المبتدئ يتقدم جيدًا بالطريقة العادية.","A beginner progresses well with the usual method.")},
+{q:L2("أضفت أسلوبًا جديدًا، ونزلت أوزان القرفصاء. ماذا تفعل؟","You added a new method, and the squat weights went down. What do you do?"),o:[L2("أرجع خطوة","Take a step back"),L2("أضيف أسلوبًا آخر","Add another method"),L2("أزيد التكرارات المساعدة","Add forced reps"),L2("أتجاهل السجل","Ignore the log")],a:0,w:L2("نزول التمارين الأساسية علامة أن التعافي لا يكفي.","A drop in the main lifts is a sign that recovery is not enough.")},
+{q:L2("إذا استخدمت التكرارات الجزئية، فأين تكون؟","If you use partial reps, where should they be?"),o:[L2("في أعلى الحركة فقط","Only at the top"),L2("في أي مكان، دون تحكم","Anywhere, without control"),L2("في الجزء الذي تكون العضلة فيه ممدودة","In the part where the muscle is stretched"),L2("مع الظهر المنحني","With a rounded back")],a:2,w:L2("والمدى الكامل يبقى اختيارك الأول.","And the full range is still your first choice.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("مجموعة مزدوجة","Superset"),c:0},{t:L2("إنقاص الوزن","Drop set"),c:1},{t:L2("راحة قصيرة","Rest-pause"),c:2},{t:L2("الهرمي","Pyramid"),c:3},{t:L2("التعب المسبق","Pre-exhaustion"),c:4}],right:[L2("تمرينان متتاليان","Two exercises in a row"),L2("انقص الوزن وأكمل فورًا","Reduce the weight and continue"),L2("توقف قصير، ونفس الوزن","A short stop, same weight"),L2("الوزن يزيد والتكرارات تقل","Weight goes up, reps go down"),L2("تمرين معزول قبل الكبير","Isolation before the big exercise")],order:[2, 4, 1, 0, 3],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("لماذا نستخدم الأساليب المتقدمة؟","Why do we use advanced methods?"),b:L2("لتوفير الوقت، ولأن البعض يستمتع بها.","To save time, and because some enjoy them.")},{f:L2("ما أفضل زوج للمجموعة المزدوجة؟","What is the best superset pair?"),b:L2("عضلتان متعاكستان، مثل الدفع والسحب.","Opposite muscles, like a push and a pull.")},{f:L2("أين تضع إنقاص الوزن؟","Where do you put a drop set?"),b:L2("في آخر مجموعة، وعلى جهاز.","In the last set, on a machine.")},{f:L2("هل الهرم أفضل؟","Is the pyramid better?"),b:L2("النتيجة متشابهة عند تساوي الحجم.","The result is similar at the same volume.")},{f:L2("لمن التكرارات السلبية؟","Who are negative reps for?"),b:L2("للمتقدمين فقط، ومع إشراف.","Advanced clients only, with supervision.")},{f:L2("ما قاعدة الأمان؟","What is the safety rule?"),b:L2("أسلوب واحد جديد في كل مرة.","One new method at a time.")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>

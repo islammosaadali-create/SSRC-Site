@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planning the Session and Exercise Order | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المحترف · تدريب المقاومة · الدرس 6</span><span class="en">Professional Fitness Trainer · Resistance Training · Lesson 6</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">تخطيط الجلسة وترتيب التمارين</span><span class="en">Planning the Session and Exercise Order</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2.5 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2.5 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">تخطيط الجلسة وترتيب التمارين</span><span class="en">Planning the Session and Exercise Order</span></h2>
+    <p class="sn-lead"><span class="ar">ستة قرارات تصنع أي جلسة. في هذا الدرس تختار التمارين، وترتبها، وتحدد الراحة، وتعرف أي تمرين يحتاج إلى وجودك.</span><span class="en">Six decisions make any session. In this lesson you choose exercises, put them in order, set the rest, and learn which ones need you to be there.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">القرارات الستة</span><span class="en">The six decisions</span></h3></div>
+<ol class="sn-q" style="grid-template-columns:1fr"><li><div><span class="ar">أي تمارين؟</span><span class="en">Which exercises?</span></div></li><li><div><span class="ar">بأي ترتيب؟</span><span class="en">In what order?</span></div></li><li><div><span class="ar">بأي وزن؟</span><span class="en">With what load?</span></div></li><li><div><span class="ar">كم مجموعة وتكرارًا؟</span><span class="en">How many sets and reps?</span></div></li><li><div><span class="ar">كم راحة؟</span><span class="en">How much rest?</span></div></li><li><div><span class="ar">كم مرة في الأسبوع؟</span><span class="en">How many times a week?</span></div></li></ol>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">متعدد المفاصل، أم معزول؟</span><span class="en">Multi-joint or isolation?</span></h3></div>
+<div class="sn-cards"><div class="sn-card" style="--c:#c6f432"><b><span class="ar">متعدد المفاصل (Multi-joint)</span><span class="en">Multi-joint</span></b><small><span class="ar">قرفصاء، وتجديف، وضغط. ابدأ به، لأنه يدرب عضلات أكثر في وقت أقل.</span><span class="en">Squat, row, press. Start here, because it trains more muscles in less time.</span></small></div><div class="sn-card" style="--c:#ff9f1c"><b><span class="ar">معزول (Isolation)</span><span class="en">Isolation</span></b><small><span class="ar">ثني ذراع، وتمديد ساق. أضفه لوقت متاح، أو هدف محدد، أو عضلة متأخرة.</span><span class="en">Biceps curl, leg extension. Add it for spare time, a specific goal, or a muscle that is behind.</span></small></div></div>
+<p style="margin:14px 0"><span class="ar">في مراجعة لـ 23 دراسة، لم تضف التمارين المعزولة فرقًا واضحًا لعضلات الذراع فوق التمارين متعددة المفاصل. معظم التجارب قصيرة، فهذا لا يعني أن العزل بلا فائدة.</span><span class="en">In a review of 23 studies, isolation exercises did not add a clear difference for arm muscles on top of multi-joint exercises. Most of the trials were short, so this does not mean isolation is useless.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">الأهم أولًا</span><span class="en">The most important first</span></h3></div>
+<p style="margin:14px 0"><span class="ar">في تحليل لـ 11 دراسة، زادت <b>القوة</b> أكثر في التمرين الذي تبدأ به. أما <b>حجم العضلات</b> فكان متشابهًا في الترتيبين. فالقاعدة ليست «الكبير قبل الصغير دائمًا»، بل «الأهم أولًا».</span><span class="en">In an analysis of 11 studies, <b>strength</b> increased more in the exercise done first. <b>Muscle size</b> was similar in both orders. So the rule is not “big always before small” but “the most important first”.</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">الترتيب</span><span class="en">Order</span></th><th><span class="ar">النوع</span><span class="en">Type</span></th><th><span class="ar">مثال</span><span class="en">Example</span></th></tr></thead><tbody><tr><th><span class="ar">1</span><span class="en">1</span></th><td><span class="ar">سريع أو يحتاج إلى مهارة</span><span class="en">Fast or skilled</span></td><td><span class="ar">قفز على صندوق</span><span class="en">Box jump</span></td></tr><tr><th><span class="ar">2</span><span class="en">2</span></th><td><span class="ar">الأهم للهدف</span><span class="en">Most important for the goal</span></td><td><span class="ar">قرفصاء</span><span class="en">Squat</span></td></tr><tr><th><span class="ar">3</span><span class="en">3</span></th><td><span class="ar">متعدد المفاصل</span><span class="en">Multi-joint</span></td><td><span class="ar">تجديف، وضغط صدر</span><span class="en">Row, chest press</span></td></tr><tr><th><span class="ar">4</span><span class="en">4</span></th><td><span class="ar">معزول ومساعد</span><span class="en">Isolation and accessory</span></td><td><span class="ar">ثني ذراع، وسمانة</span><span class="en">Biceps curl, calf raise</span></td></tr><tr><th><span class="ar">5</span><span class="en">5</span></th><td><span class="ar">الجذع</span><span class="en">Core</span></td><td><span class="ar">بلانك</span><span class="en">Plank</span></td></tr></tbody></table></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">كم ترتاح؟</span><span class="en">How long to rest?</span></h3></div>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/ep-p5/5rest.jpg" alt="" loading="lazy"><figcaption><span class="ar">الراحة جزء من التمرين</span><span class="en">Rest is part of the exercise</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d c">1</span><div><b><span class="ar">أوزان ثقيلة</span><span class="en">Heavy weights</span></b><small><span class="ar">من 3 إلى 5 دقائق</span><span class="en">3 to 5 minutes</span></small></div></li><li><span class="d o">2</span><div><b><span class="ar">حجم العضلات</span><span class="en">Muscle size</span></b><small><span class="ar">أكثر من دقيقة، ودقيقتان مناسبتان لمعظم التمارين</span><span class="en">More than 1 minute, and 2 minutes suits most exercises</span></small></div></li><li><span class="d g">3</span><div><b><span class="ar">التحمل العضلي</span><span class="en">Muscular endurance</span></b><small><span class="ar">أقل من 90 ثانية</span><span class="en">Less than 90 seconds</span></small></div></li><li><span class="d b">4</span><div><b><span class="ar">لتوفير الوقت</span><span class="en">To save time</span></b><small><span class="ar">اجمع تمرين دفع مع تمرين سحب</span><span class="en">Pair a push with a pull</span></small></div></li></ul>
+    </div>
+<p style="margin:14px 0"><span class="ar">تقصير الراحة لا يبني عضلات أكثر. الراحة القصيرة جدًا تقلل تكرارات المجموعة التالية.</span><span class="en">Shorter rest does not build more muscle. Very short rest lowers the repetitions in the next set.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">5</span><h3><span class="ar">عين المدرب</span><span class="en">The coach’s eye</span></h3></div>
+<p style="margin:14px 0"><span class="ar">في تجربة من 8 أسابيع على 36 متدربًا، زادت المجموعة التي معها إشراف أكثر في القرفصاء وفي حجم بعض العضلات، ولم يختلف ضغط البنش. وفي تجربة أقدم على رجال، رفع المتدربون مع المدرب أوزانًا أكبر فزادت قوتهم أكثر.</span><span class="en">In an 8-week trial with 36 people, the supervised group gained more in the squat and in the size of some muscles, while the bench press did not differ. In an older trial in men, those with a trainer lifted heavier weights and gained more strength.</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">مع المدرب</span><span class="en">With the coach</span></th><th><span class="ar">بدون المدرب</span><span class="en">Without the coach</span></th></tr></thead><tbody><tr><th><span class="ar">قرفصاء بالبار، ورفعة ميتة</span><span class="en">Barbell squat, deadlift</span></th><td><span class="ar">ضغط الساق، وثني الساق</span><span class="en">Leg press, leg curl</span></td></tr><tr><th><span class="ar">ضغط بنش ثقيل</span><span class="en">Heavy bench press</span></th><td><span class="ar">جهاز ضغط الصدر، وتمرين الضغط</span><span class="en">Chest press machine, push-ups</span></td></tr><tr><th><span class="ar">أي تمرين جديد</span><span class="en">Any new exercise</span></th><td><span class="ar">تمارين يتقنها منذ أسابيع</span><span class="en">Exercises mastered for weeks</span></td></tr></tbody></table></div>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>نصيحة للمدرب:</b> ارسم جلسة من خمسة تمارين، وضع بجوار كل تمرين: ترتيبه، وعدد المجموعات، والراحة. ثم احسب الوقت. إذا زاد عن ساعة، اجمع تمرينين متضادين.</span><span class="en"><b>Coach tip:</b> sketch a session of five exercises, and next to each write its order, number of sets, and rest. Then calculate the time. If it is over an hour, pair two opposing exercises.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><rect x="12" y="40" width="80" height="60" rx="12" fill="#d9822b" opacity=".9"/><rect x="108" y="40" width="80" height="60" rx="12" fill="#2f6fe4" opacity=".9"/><text class="ar" x="52" y="77" text-anchor="middle" style="font-size:16px;font-weight:700;fill:#fff">دفع</text><text class="en" x="52" y="77" text-anchor="middle" style="font-size:16px;font-weight:700;fill:#fff">Push</text><text class="fr" x="52" y="77" text-anchor="middle" style="font-size:16px;font-weight:700;fill:#fff">Poussée</text><text class="es" x="52" y="77" text-anchor="middle" style="font-size:16px;font-weight:700;fill:#fff">Empuje</text><text class="de" x="52" y="77" text-anchor="middle" style="font-size:16px;font-weight:700;fill:#fff">Drücken</text><text class="ar" x="148" y="77" text-anchor="middle" style="font-size:16px;font-weight:700;fill:#fff">سحب</text><text class="en" x="148" y="77" text-anchor="middle" style="font-size:16px;font-weight:700;fill:#fff">Pull</text><text class="fr" x="148" y="77" text-anchor="middle" style="font-size:16px;font-weight:700;fill:#fff">Tirage</text><text class="es" x="148" y="77" text-anchor="middle" style="font-size:16px;font-weight:700;fill:#fff">Tracción</text><text class="de" x="148" y="77" text-anchor="middle" style="font-size:16px;font-weight:700;fill:#fff">Ziehen</text><text class="ar" x="100" y="138" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">زوج يوفر الوقت</text><text class="en" x="100" y="138" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">A pair that saves time</text><text class="fr" x="100" y="138" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Une paire qui gagne du temps</text><text class="es" x="100" y="138" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Una pareja que ahorra tiempo</text><text class="de" x="100" y="138" text-anchor="middle" style="font-size:14px;font-weight:700;fill:currentColor">Ein Paar, das Zeit spart</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>كل جلسة ستة قرارات: التمارين، والترتيب، والوزن، والمجموعات، والراحة، وعدد المرات.</li><li>ابدأ بالتمارين متعددة المفاصل، وضع الأهم للهدف أولًا.</li><li>الراحة: 3 إلى 5 دقائق للثقيل، ونحو دقيقتين لحجم العضلات.</li><li>ضع التمارين الصعبة في الجلسات التي تحضرها.</li></ul>
+      <ul class="en"><li>Every session is six decisions: exercises, order, load, sets, rest, and frequency.</li><li>Start with multi-joint exercises, and put the most important for the goal first.</li><li>Rest: 3 to 5 minutes for heavy weights, about 2 minutes for muscle size.</li><li>Put the difficult exercises in the sessions you attend.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">صمم جلستين لمتدربة هدفها كتف أقوى: جلسة معك، وجلسة وحدها. اكتب في كل جلسة خمسة تمارين بالترتيب، مع المجموعات والراحة. ثم اكتب جملة توضح لماذا وضعت كل تمرين صعب في الجلسة التي معك.</span><span class="en">Design two sessions for a client whose goal is a stronger shoulder: one with you and one alone. In each, write five exercises in order, with sets and rest. Then write one sentence on why each difficult exercise is in the session with you.</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>Gentil P, et al. A review of the acute effects and long-term adaptations of single- and multi-joint exercises during resistance training. Sports Med. 2017;47(5):843-855. <a href="https://doi.org/10.1007/s40279-016-0627-5">doi.org/10.1007/s40279-016-0627-5</a></li>
+      <li>Nunes JP, et al. What influence does resistance exercise order have on muscular strength gains and muscle hypertrophy? A systematic review and meta-analysis. Eur J Sport Sci. 2021;21(2):149-157. <a href="https://doi.org/10.1080/17461391.2020.1733672">doi.org/10.1080/17461391.2020.1733672</a></li>
+      <li>Singer A, et al. Give it a rest: a systematic review with Bayesian meta-analysis on the effect of inter-set rest interval duration on muscle hypertrophy. Front Sports Act Living. 2024;6:1429789. <a href="https://doi.org/10.3389/fspor.2024.1429789">doi.org/10.3389/fspor.2024.1429789</a></li>
+      <li>American College of Sports Medicine. Position stand: progression models in resistance training for healthy adults. Med Sci Sports Exerc. 2009;41(3):687-708. <a href="https://doi.org/10.1249/MSS.0b013e3181915670">doi.org/10.1249/MSS.0b013e3181915670</a></li>
+      <li>Coleman M, et al. Supervision during resistance training positively influences muscular adaptations in resistance-trained individuals. J Sports Sci. 2023;41(12):1207-1217. <a href="https://doi.org/10.1080/02640414.2023.2261090">doi.org/10.1080/02640414.2023.2261090</a></li>
+      <li>Mazzetti SA, et al. The influence of direct supervision of resistance training on strength performance. Med Sci Sports Exerc. 2000;32(6):1175-84. <a href="https://doi.org/10.1097/00005768-200006000-00023">doi.org/10.1097/00005768-200006000-00023</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="rt-p5.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="rt-p7.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي ←</span><span class="en">Next lesson →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-rt-p6.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c}${c==='#0a1a7a'?'':';paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px'}">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-Math.min(shift,h*16/9-w)}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+/* row of boxes: [big, small, colour, delay] */
+const BXS=(y,h,s1,s2,...r)=>{const n=r.length,w=(146-(n-1)*4)/n;return r.map(([a,b,c,d],i)=>BOX(7+i*(w+4),y,w,h,c,d,TX(a,7+i*(w+4)+w/2,y+h*(b?.46:.6),s1,c,'middle',800)+(b?TX(b,7+i*(w+4)+w/2,y+h*.8,s2,'#fff','middle',700):''))).join('')};
+/* numbered list at the left: [text, colour, delay] */
+const NL=(y,g,s,...r)=>r.map(([t,c,d],i)=>RING(9,y+i*g,c,d,s*.78)+LB(i+1,9,y+i*g+s*.36,c,d,s,'middle')+LB(t,17,y+i*g+s*.38,'#fff',d,s)).join('');
+const PLAN='rt-p1/2plan',SQ='rt-p9/1stand',ROW='rt-p12/1row',CURL='rt-p13/1bar',BOX1='rt-p6/1box',LAT='rt-p11/5lat',REST='ep-p5/5rest',WATCH='ta-p5/3watch',DEAD='rt-p10/3stand',BEN='rt-p11/1bench',LEG='m3-p11/1squat',COACH='rt-p8/4cue',SQC='ep-p9/6squat',PRESS='rt-p9/3press',MACH='rt-p11/6mach',INC='rt-p11/3incline',EXT='rt-p10/8ext';
+const SIX=k=>IM(PLAN)+SV([['Exercises',LI],['Order',YE],['Load',OR],['Sets and reps',CO],['Rest',BL],['Sessions a week',GR]].slice(0,k+1).map(([t,c],i)=>RING(8,13+i*11.4,c,i<k?0:.3,4.3)+LB(i+1,8,15+i*11.4,c,i<k?0:.3,5.4,'middle')+LB(t,15,15.2+i*11.4,'#fff',i<k?0:.3,6)).join(''));
+const PAIR2=(t,a,b,c,d,ta,tb)=>SV(MID(t,13,7.4)+PIC('q1',a,14,27,ta,c,.4,58,48,17)+PIC('q2',b,88,27,tb,d,1.4,58,48,17));
+window.LESSON={
+id:'rt-p6',
+scenes:[
+ {dur:3.5,cap:L2("كل جلسة مقاومة هي ستة قرارات.","Every resistance session is six decisions."),art:l=>IM(PLAN)+SV(LB('6',4,50,LI,1.4,34)+LB('decisions',4,65,'#fff',1.8,9))},
+ {dur:1.9,cap:L2("أي تمارين؟","Which exercises?"),art:l=>SIX(0)},
+ {dur:1.6,cap:L2("وبأي ترتيب؟","In what order?"),art:l=>SIX(1)},
+ {dur:1.7,cap:L2("وبأي وزن؟","With what load?"),art:l=>SIX(2)},
+ {dur:2.5,cap:L2("وكم مجموعة وتكرارًا؟","How many sets and repetitions?"),art:l=>SIX(3)},
+ {dur:1.6,cap:L2("وكم راحة؟","How much rest?"),art:l=>SIX(4)},
+ {dur:2.2,cap:L2("وكم مرة في الأسبوع؟","And how many times a week?"),art:l=>SIX(5)},
+ {dur:3.8,cap:L2("غير قرارًا واحدًا، فتتغير الجلسة كلها.","Change one decision, and the whole session changes."),art:l=>IM(PLAN)+SV(LB('Change one',4,40,YE,.2,9.4)+LB('All changes',4,56,LI,1.8,9.4))},
+ {dur:5.9,cap:L2("في هذا الدرس نتعلم الاختيار، والترتيب، والراحة. والوزن في الدرس القادم.","In this lesson we learn choice, order, and rest. Load comes in the next lesson."),art:l=>IM(PLAN)+SV(HD('This lesson',7.4,20,'#fff')+CS(34,['Choice',LI,1.4,6],['Order',YE,2,6],['Rest',BL,2.6,6]))},
+ {dur:5.3,cap:L2("التمرين متعدد المفاصل يحرك أكثر من مفصل، مثل القرفصاء والتجديف.","A multi-joint exercise moves more than one joint, like the squat and the row."),art:l=>PAIR2('Multi-joint',SQ,ROW,LI,LI,'Squat','Row')},
+ {dur:4.7,cap:L2("والتمرين المعزول يحرك مفصلًا واحدًا، مثل ثني الذراع.","And an isolation exercise moves one joint, like the biceps curl."),art:l=>VD(CURL)+SV(LB('Isolation',4,38,OR,.4,11)+LB('One joint',4,54,'#fff',1.8,8.4))},
+ {dur:5.1,cap:L2("ابدأ برنامجك بالأول، لأنه يدرب عضلات أكثر في وقت أقل.","Start your program with the first type, because it trains more muscles in less time."),art:l=>VD(SQ)+SV(LB('Start here',4,32,LI,.4,9.6)+CS(48,['More muscles',GR,2.4,6],['Less time',YE,3.6,6]))},
+ {dur:2.7,cap:L2("هل يجب أن تضيف تمارين الذراع؟","Do you have to add arm exercises?"),art:l=>VD(CURL)+SV(LB('Extra arm',4,40,'#fff',.6,9)+LB('exercises?',4,53,OR,1,9))},
+ {dur:6.6,cap:L2("في مراجعة لثلاث وعشرين دراسة، لم تضف التمارين المعزولة فرقًا واضحًا للذراعين.","In a review of twenty-three studies, isolation exercises did not add a clear difference for the arms."),art:l=>SV(MID('23 studies: arms',16,7.6,YE)+BOX(10,27,64,36,LI,2,TX('Multi-joint',42,49,8.4,LI,'middle',800))+LB('=',80,49,'#fff',4,14,'middle')+BOX(86,27,64,36,OR,3,TX('Multi-joint',118,43,8.4,'#fff','middle',800)+TX('+ isolation',118,54,8,OR,'middle',800))+LB('No clear added difference',80,74,'#fff',4.4,6,'middle'))},
+ {dur:5.0,cap:L2("أضفها إذا كان عندك وقت، أو هدف محدد، أو عضلة متأخرة.","Add them if you have time, a specific goal, or a muscle that is behind."),art:l=>VD(CURL)+SV(HD('Add if',8,20)+CS(34,['You have time',LI,1,5.8],['Specific goal',YE,2,5.8],['Muscle behind',OR,3.2,5.8]))},
+ {dur:2.4,cap:L2("أي تمرين يأتي أولًا؟","Which exercise comes first?"),art:l=>IM(PLAN)+SV(LB('Which is',4,40,'#fff',.2,9.6)+LB('first?',4,54,YE,.8,12))},
+ {dur:3.8,cap:L2("تحليل لإحدى عشرة دراسة أجاب بوضوح.","An analysis of eleven studies gave a clear answer."),art:l=>SV(LB('11',80,46,LI,.6,34,'middle')+LB('studies, clear answer',80,64,'#fff',1.4,8,'middle'))},
+ {dur:3.9,cap:L2("القوة تزيد أكثر في التمرين الذي تبدأ به.","Strength increases more in the exercise you start with."),art:l=>SV(MID('Strength gain',16,8)+LB('First exercise',10,36,LI,.6,6.8)+BAR(10,40,130,9,.88,LI,.8,1)+LB('Last exercise',10,60,'#fff',2,6.8)+BAR(10,64,130,9,.6,BL,2.2,.8)+LB('Illustration, not measured data',150,34,'#fff',2,3.8,'end',600))},
+ {dur:3.3,cap:L2("أما حجم العضلات، فكان متشابهًا في الترتيبين.","But muscle size was similar in both orders."),art:l=>SV(MID('Muscle size',16,8,OR)+LB('First',10,36,LI,.4,6.8)+BAR(10,40,130,9,.7,LI,.6,.8)+LB('Last',10,60,'#fff',1,6.8)+BAR(10,64,130,9,.7,BL,1.2,.8)+LB('Similar',150,36,'#fff',1.8,6.8,'end'))},
+ {dur:4.2,cap:L2("إذن القاعدة ليست: الكبير قبل الصغير دائمًا.","So the rule is not: big always comes before small."),art:l=>SV(LB('Big always first',80,40,'#fff',.8,11,'middle')+NO(80,58,2,2.4))},
+ {dur:3.6,cap:L2("القاعدة: الأهم أولًا.","The rule is: the most important comes first."),art:l=>SV(LB('Most important',80,40,LI,.6,13,'middle')+LB('first',80,58,LI,1.4,13,'middle'))},
+ {dur:3.2,cap:L2("هدفك قرفصاء أقوى؟ ابدأ بها.","Is your goal a stronger squat? Start with it."),art:l=>VD(SQ)+SV(LB('Goal: squat',4,38,'#fff',.4,8.6)+LB('Squat first',4,54,LI,2,9.4))},
+ {dur:3.8,cap:L2("هدفك كتف متأخرة؟ يمكن أن تبدأ بها.","Is your goal a shoulder that is behind? You can start with it."),art:l=>VD(LAT)+SV(LB('Goal: shoulder',4,38,'#fff',.4,7.2)+LB('Shoulder first',4,54,LI,2.2,7.2))},
+ {dur:4.9,cap:L2("والتمارين السريعة والثقيلة تأتي دائمًا والمتدرب نشيط.","And fast or heavy exercises always come while your client is fresh."),art:l=>IM(BOX1)+SV(CS(26,['Fast',BL,.6,6.6],['Heavy',CO,1.2,6.6])+LB('While fresh',4,64,LI,2.6,9))},
+ {dur:4.0,cap:L2("الراحة جزء من التمرين، وليست وقتًا ضائعًا.","Rest is part of the exercise, not wasted time."),art:l=>IM(REST)+SV(LB('Rest',4,38,BL,.1,13)+LB('is part of',4,52,'#fff',.8,7.6)+LB('the exercise',4,62,'#fff',1.1,7.6))},
+ {dur:3.0,cap:L2("للأوزان الثقيلة: ثلاث إلى خمس دقائق.","For heavy weights: three to five minutes."),art:l=>IM(WATCH)+SV(LB('Heavy weights',4,34,CO,.3,7.4)+LB('3–5',4,54,'#fff',1.6,19)+LB('minutes',4,66,'#fff',2,8))},
+ {dur:5.3,cap:L2("لحجم العضلات: أكثر من دقيقة، ودقيقتان مناسبتان لمعظم التمارين.","For muscle size: more than one minute, and two minutes suits most exercises."),art:l=>IM(WATCH)+SV(LB('Muscle size',4,34,OR,.3,8)+LB('1 min +',4,50,'#fff',1.4,12)+LB('2 min suits most',4,64,YE,3,6.6))},
+ {dur:3.7,cap:L2("للتحمل العضلي: أقل من تسعين ثانية.","For muscular endurance: less than ninety seconds."),art:l=>IM(WATCH)+SV(LB('Endurance',4,34,GR,.3,8.6)+LB('under 90 s',4,51,'#fff',1.6,10))},
+ {dur:3.5,cap:L2("هل تقصير الراحة يبني عضلات أكثر؟ لا.","Does shorter rest build more muscle? No."),art:l=>IM(WATCH)+SV(LB('Shorter rest,',4,34,'#fff',.4,7.4)+LB('more muscle?',4,45,'#fff',1.2,7.4)+NO(12,61,2.4,1.8)+LB('No',23,64.5,CO,2.4,10))},
+ {dur:4.2,cap:L2("الراحة القصيرة جدًا تجعلك تؤدي تكرارات أقل في المجموعة التالية.","Very short rest makes you do fewer repetitions in the next set."),art:l=>SV(MID('Very short rest',16,8)+[['Set 1',10],['Set 2',7],['Set 3',5]].map(([t,n],r)=>LB(t,10,36+r*16,'#fff',.8+r*.9,7)+Array.from({length:10},(_,i)=>F(.9+r*.9,`<circle cx="${46+i*10.6}" cy="${33.5+r*16}" r="4" style="fill:${i<n?YE:'none'};stroke:${i<n?YE:'rgba(255,255,255,.3)'};stroke-width:.8"/>`)).join('')).join('')+LB('Example',150,77,'#fff',2.4,4.2,'end',600))},
+ {dur:4.7,cap:L2("تريد توفير الوقت؟ اجمع بين تمرين دفع وتمرين سحب.","Want to save time? Pair a push exercise with a pull exercise."),art:l=>PAIR2('Save time: pair them',BEN,ROW,OR,BL,'Push','Pull')},
+ {dur:3.5,cap:L2("هل وجودك يصنع فرقًا؟ نعم.","Does your presence make a difference? Yes."),art:l=>IM(COACH)+SV(LB('Coach present?',4,38,'#fff',.4,7.4)+LB('Yes',4,56,GR,2,15))},
+ {dur:3.9,cap:L2("في تجربة من ثمانية أسابيع، نفذت مجموعتان نفس البرنامج.","In an eight-week trial, two groups did the same program."),art:l=>SV(MID('8 weeks, same program',18,7.6,'#fff')+BXS(28,36,9,7,['With coach','Group 1',GR,1.6],['Alone','Group 2',BL,2.2]))},
+ {dur:5.0,cap:L2("المجموعة التي معها إشراف زادت أكثر في القرفصاء وفي حجم بعض العضلات.","The supervised group gained more in the squat, and in the size of some muscles."),art:l=>IM(SQC)+SV(LB('Supervised',4,34,GR,.3,9)+CS(48,['Better squat',LI,1.4,5.8],['Some muscles bigger',OR,3,5.4]))},
+ {dur:6.2,cap:L2("وفي تجربة أقدم، رفع المتدربون مع المدرب أوزانًا أكبر، فزادت قوتهم أكثر.","And in an older trial, people with a trainer lifted heavier weights, so their strength increased more."),art:l=>IM(BEN)+SV(LB('With a trainer',4,32,GR,1.4,7.4)+LB('Heavier weights',4,48,'#fff',3,6.8)+LB('More strength',4,62,LI,4.6,7.6))},
+ {dur:3.9,cap:L2("لذلك ضع التمارين الصعبة في الجلسات التي تحضرها.","So put the difficult exercises in the sessions you attend."),art:l=>VD(DEAD)+SV(LB('With you',4,36,GR,2,9.4)+LB('Difficult',4,52,'#fff',.8,8.4)+LB('exercises',4,63,'#fff',1,8.4))},
+ {dur:6.1,cap:L2("ومع نفسه، أعطه أجهزة، ووزن جسم، وتمارين يتقنها.","And when they train alone, give them machines, body weight, and exercises they have mastered."),art:l=>VD(MACH)+SV(HD('Alone',8.4,20,BL)+CS(34,['Machines',LI,1.6,5.8],['Body weight',YE,2.4,5.8],['Mastered exercises',GR,3.2,5.4]))},
+],
+quiz:[
+{q:L2("أي تمرين متعدد المفاصل؟","Which exercise is multi-joint?"),o:[L2("ثني الذراع","Biceps curl"),L2("تمديد الساق","Leg extension"),L2("التجديف","Row"),L2("الرفرفة الجانبية","Lateral raise")],a:2,w:L2("التجديف يحرك الكتف والمرفق معًا.","The row moves the shoulder and the elbow together.")},
+{q:L2("هدف المتدرب قرفصاء أقوى. أين تضع القرفصاء في الجلسة؟","A client wants a stronger squat. Where do you put the squat in the session?"),o:[L2("في البداية بعد الإحماء","At the start, after the warm-up"),L2("في آخر الجلسة","At the end"),L2("بعد ثلاثة تمارين للساق","After three leg exercises"),L2("لا فرق أبدًا للقوة","It never matters for strength")],a:0,w:L2("القوة تزيد أكثر في التمرين الذي تبدأ به.","Strength increases more in the exercise you do first.")},
+{q:L2("ماذا وجد تحليل 11 دراسة عن الترتيب وحجم العضلات؟","What did an analysis of 11 studies find about order and muscle size?"),o:[L2("الكبير أولًا يضاعف الحجم","Big first doubles size"),L2("الصغير أولًا يمنع النمو","Small first stops growth"),L2("الترتيب يصغر العضلة","Order shrinks muscle"),L2("متشابه في الترتيبين","Similar in both orders")],a:3,w:L2("الترتيب يؤثر في القوة، وليس في الحجم بوضوح.","Order affects strength, but not clearly size.")},
+{q:L2("كم ترتاح بين مجموعات ثقيلة للقوة؟","How long do you rest between heavy strength sets?"),o:[L2("20 ثانية","20 seconds"),L2("3 إلى 5 دقائق","3 to 5 minutes"),L2("30 ثانية","30 seconds"),L2("20 دقيقة","20 minutes")],a:1,w:L2("الراحة الطويلة تحافظ على الوزن والتكرارات في المجموعة التالية.","Long rest keeps the weight and repetitions up in the next set.")},
+{q:L2("متدربة عندها 40 دقيقة فقط. كيف توفر الوقت دون تقصير الراحة لنفس العضلة؟","A client has only 40 minutes. How do you save time without shortening rest for the same muscle?"),o:[L2("ألغي الإحماء","Skip the warm-up"),L2("أجعلها ترفع أسرع","Make her lift faster"),L2("أجمع ضغط الصدر مع التجديف","Pair the chest press with the row"),L2("ألغي كل تمارين السحب","Drop all pull exercises")],a:2,w:L2("عضلات الدفع ترتاح أثناء السحب، والعكس.","The push muscles rest while you pull, and the other way round.")},
+{q:L2("هل تبني الراحة الأقصر عضلات أكثر؟","Does shorter rest build more muscle?"),o:[L2("لا، وقد تقلل تكرارات المجموعة التالية","No, and it may lower the reps in the next set"),L2("نعم، دائمًا","Yes, always"),L2("نعم، للنساء فقط","Yes, only for women"),L2("نعم، إذا كانت 10 ثوانٍ","Yes, if it is 10 seconds")],a:0,w:L2("أكثر من دقيقة قد يعطي ميزة صغيرة لحجم العضلات.","More than one minute may give a small advantage for muscle size.")},
+{q:L2("أي تمرين تتركه للمتدرب ليؤديه وحده؟","Which exercise do you leave for the client to do alone?"),o:[L2("رفعة ميتة يتعلمها لأول مرة","A deadlift learned for the first time"),L2("ضغط الساق الذي يتقنه منذ أسابيع","A leg press mastered for weeks"),L2("ضغط بنش بأقصى وزن","A maximum bench press"),L2("تمرين جديد لم يره","A new exercise they have never seen")],a:1,w:L2("الأجهزة والتمارين المتقنة أنسب عندما لا تكون موجودًا.","Machines and mastered exercises suit sessions without you.")},
+{q:L2("ما الترتيب المناسب لجلسة: ثني ذراع، قفز على صندوق، قرفصاء؟","What is a suitable order for: biceps curl, box jump, squat?"),o:[L2("ثني ذراع ثم قرفصاء ثم قفز","Curl, squat, jump"),L2("قرفصاء ثم ثني ذراع ثم قفز","Squat, curl, jump"),L2("ثني ذراع ثم قفز ثم قرفصاء","Curl, jump, squat"),L2("قفز ثم قرفصاء ثم ثني ذراع","Jump, squat, curl")],a:3,w:L2("السريع أولًا والمتدرب نشيط، ثم متعدد المفاصل، ثم المعزول.","Fast first while fresh, then multi-joint, then isolation.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("متعدد المفاصل","Multi-joint"),c:0},{t:L2("معزول","Isolation"),c:1},{t:L2("الأولوية","Priority"),c:2},{t:L2("الراحة بين المجموعات","Rest interval"),c:3},{t:L2("الإشراف المباشر","Direct supervision"),c:4}],right:[L2("يحرك أكثر من مفصل، مثل القرفصاء","Moves more than one joint, like the squat"),L2("يحرك مفصلًا واحدًا، مثل ثني الذراع","Moves one joint, like the biceps curl"),L2("الأهم للهدف يأتي أولًا","The most important for the goal comes first"),L2("الوقت بين مجموعة والتي بعدها","The time between one set and the next"),L2("المدرب حاضر ويراقب ويصحح","The coach is there, watching and correcting")],order:[2, 4, 1, 0, 3],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("ما القرارات الستة؟","What are the six decisions?"),b:L2("التمارين، والترتيب، والوزن، والمجموعات والتكرارات، والراحة، وعدد المرات.","Exercises, order, load, sets and reps, rest, and frequency.")},{f:L2("متى تضيف تمرينًا معزولًا؟","When do you add an isolation exercise?"),b:L2("عند وجود وقت، أو هدف محدد، أو عضلة متأخرة.","With spare time, a specific goal, or a muscle that is behind.")},{f:L2("ما قاعدة الترتيب؟","What is the rule for order?"),b:L2("الأهم أولًا.","The most important first.")},{f:L2("كم الراحة لحجم العضلات؟","How much rest for muscle size?"),b:L2("أكثر من دقيقة، ودقيقتان مناسبتان غالبًا.","More than one minute, and two minutes usually suits.")},{f:L2("كيف توفر الوقت؟","How do you save time?"),b:L2("اجمع تمرين دفع مع تمرين سحب","Pair a push with a pull")},{f:L2("ماذا يضيف الإشراف؟","What does supervision add?"),b:L2("أوزان أكبر، وزيادة أكبر في القوة.","Heavier weights and larger strength gains.")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>
