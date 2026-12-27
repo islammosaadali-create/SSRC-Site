@@ -43,6 +43,8 @@ COURSE = {
         "Read food labels, food groups and supplement claims critically, and support safe weight loss or muscle gain",
         "Set and progress the training dose for strength, muscle size, power and endurance, and explain when each adaptation appears",
         "Monitor external and internal load with simple questions, and plan breaks, maintenance and a safe return",
+        "Coach 31 resistance exercises: muscles, setup, movement, breathing, common mistakes, and an easier and a harder version",
+        "Apply the seven training principles to write a complete resistance program, and adjust it for older clients and common health conditions",
     ],
     "modules": [
         {"title": "Professional practice", "lessons": [
@@ -125,6 +127,24 @@ COURSE = {
             L("ta-l8", page="pft/ta-p8.html", minutes=10, title="Bones and tendons"),
             L("ta-l9", page="pft/ta-p9.html", minutes=10, title="Aerobic training adaptations"),
             L("ta-l10", page="pft/ta-p10.html", minutes=10, title="Stopping, maintaining and monitoring"),
+        ]},
+        {"title": "Resistance training", "lessons": [
+            L("rt-l1", page="pft/rt-p1.html", minutes=10, title="What is resistance training?"),
+            L("rt-l2", page="pft/rt-p2.html", minutes=10, title="Principle 1: progressive overload"),
+            L("rt-l3", page="pft/rt-p3.html", minutes=10, title="Principle 2: specificity"),
+            L("rt-l4", page="pft/rt-p4.html", minutes=10, title="Principles 3 and 4: recovery and individuality"),
+            L("rt-l5", page="pft/rt-p5.html", minutes=10, title="Principles 5 to 7: variation, reversibility and balance"),
+            L("rt-l6", page="pft/rt-p6.html", minutes=10, title="Planning the session and exercise order"),
+            L("rt-l7", page="pft/rt-p7.html", minutes=10, title="Finding the right load"),
+            L("rt-l8", page="pft/rt-p8.html", minutes=10, title="Technique for every exercise"),
+            L("rt-l9", page="pft/rt-p9.html", minutes=12, title="Lower body 1: squat, leg press and lunge"),
+            L("rt-l10", page="pft/rt-p10.html", minutes=12, title="Lower body 2: hinge, hamstrings, glutes and calves"),
+            L("rt-l11", page="pft/rt-p11.html", minutes=12, title="Pushing: chest and shoulders"),
+            L("rt-l12", page="pft/rt-p12.html", minutes=12, title="Pulling: the back"),
+            L("rt-l13", page="pft/rt-p13.html", minutes=12, title="Arms, core and loaded carries"),
+            L("rt-l14", page="pft/rt-p14.html", minutes=10, title="Advanced techniques: when and why"),
+            L("rt-l15", page="pft/rt-p15.html", minutes=10, title="Warm-up and mobility"),
+            L("rt-l16", page="pft/rt-p16.html", minutes=10, title="Build a complete program"),
         ]},
     ],
 }
