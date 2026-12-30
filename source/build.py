@@ -13,8 +13,10 @@ BY = {s["slug"]: s for s in STUDIES}
 # Each language has pages_<code>.py (interface text and long pages) and, except English,
 # studies_<code>.py (the translated study summaries).
 LANGS = ["en", "ar", "fr", "de"]
-PRE = {l: "" if l == "en" else f"{l}/" for l in LANGS}
-P = {l: importlib.import_module(f"pages_{l}") for l in LANGS}
+# Spanish has the sport needs tool only, not the whole site (see PAGES below).
+ALL_LANGS = LANGS + ["es"]
+PRE = {l: "" if l == "en" else f"{l}/" for l in ALL_LANGS}
+P = {l: importlib.import_module(f"pages_{l}") for l in ALL_LANGS}
 
 class Studies:
     def __init__(self, lang):
@@ -60,6 +62,7 @@ def en_text(s, lang):
 # (the course pages are in English only).
 ALL_PAGES = {"index.html", "research.html", "topics.html", "ai-in-sport.html", "about.html", "legal.html", "sport-needs.html"}
 ALL_PAGES |= {f"topics/{k}.html" for k in CATEGORIES} | {f"studies/{s['slug']}.html" for s in STUDIES}
+PAGES = {l: ALL_PAGES for l in LANGS} | {"es": {"sport-needs.html"}}
 
 LOGO = """<svg viewBox="0 0 40 40" aria-hidden="true" class="mark"><rect width="40" height="40" rx="10" fill="currentColor"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="var(--logo-ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>"""
 
@@ -81,16 +84,21 @@ def page(path, title, desc, body, active="", head="", *, lang="en"):
     lr = "../" * path.count("/")           # this language's root, for links
     r = lr + "../" * pre.count("/")        # site root, for shared files
     shared = path in ALL_PAGES
-    nav = "".join(f'<a href="{lr if lang == "en" or h in ALL_PAGES else r}{h}"{" aria-current=page" if h == active else ""}{"" if lang == "en" or h in ALL_PAGES else " hreflang=en"}>{t}</a>' for h, t in U["nav"])
+    here = lambda h: lang == "en" or h.split("#")[0] in PAGES[lang]   # else the link opens the English page
+    home = lr if here("index.html") else r
+    nav = "".join(f'<a href="{lr if here(h) else r}{h}"{" aria-current=page" if h == active else ""}{"" if here(h) else " hreflang=en"}>{t}</a>' for h, t in U["nav"])
+    langs = [o for o in ALL_LANGS if o in LANGS or path in PAGES[o]]
+    topics = getattr(L, "TOPICS", None) or {k: v["name"] for k, v in cats(lang).items()}
+    signup = f"{lr}index.html#newsletter" if here("index.html") else "#newsletter"
     opts = ""
-    for o in LANGS:
+    for o in langs:
         href = r + PRE[o] + (path if shared or o == "en" else "index.html")
         cur = ' aria-current="true"' if o == lang else ""
         opts += f'<a href="{href}" hreflang="{o}" lang="{o}"{cur}><b>{P[o].CODE}</b>{P[o].NAME}</a>'
     switch = f'<details class="langs"><summary title="{U["lang_menu"]}" aria-label="{U["lang_menu"]}: {L.NAME}">{GLOBE}<span>{L.CODE}</span></summary><div class="langlist">{opts}</div></details>'
     alts = ""
     if shared:
-        alts = "".join(f'<link rel="alternate" hreflang="{o}" href="{r}{PRE[o]}{path}">\n' for o in LANGS)
+        alts = "".join(f'<link rel="alternate" hreflang="{o}" href="{r}{PRE[o]}{path}">\n' for o in langs)
         alts += f'<link rel="alternate" hreflang="x-default" href="{r}{path}">\n'
     return f"""<!DOCTYPE html>
 <html lang="{U['html_lang']}" dir="{U['dir']}">
@@ -108,18 +116,18 @@ def page(path, title, desc, body, active="", head="", *, lang="en"):
 {head}</head>
 <body>
 <header class="top"><div class="wrap bar">
-<a class="brand" href="{lr}index.html">{LOGO}<span><b>SSRC</b><small>{U['tagline']}</small></span></a>
+<a class="brand" href="{home}index.html">{LOGO}<span><b>SSRC</b><small>{U['tagline']}</small></span></a>
 {switch}
-<nav class="nav scroll">{nav}<a class="cta" href="{lr}index.html#newsletter">{U['subscribe']}</a></nav>
+<nav class="nav scroll">{nav}<a class="cta" href="{signup}">{U['subscribe']}</a></nav>
 </div></header>
 <main>
 {body}
 </main>
 <footer class="foot"><div class="wrap fgrid">
-<div><a class="brand" href="{lr}index.html">{LOGO}<span><b>SSRC</b><small>{U['tagline']}</small></span></a>
+<div><a class="brand" href="{home}index.html">{LOGO}<span><b>SSRC</b><small>{U['tagline']}</small></span></a>
 <p>{U['foot_about']}</p></div>
-<div><h4>{U['foot_explore']}</h4>{"".join(f'<a href="{lr}topics/{k}.html">{E(v["name"])}</a>' for k, v in cats(lang).items())}</div>
-<div><h4>SSRC</h4>{"".join(f'<a href="{lr}{h}">{t}</a>' for h, t in U['foot_links'])}</div>
+<div><h4>{U['foot_explore']}</h4>{"".join(f'<a href="{home}topics/{k}.html">{E(v)}</a>' for k, v in topics.items())}</div>
+<div><h4>SSRC</h4>{"".join(f'<a href="{home}{h}">{t}</a>' for h, t in U['foot_links'])}</div>
 </div><div class="wrap fine">{U['fine']}</div></footer>
 <script src="{r}app.js"></script>
 </body>
@@ -418,11 +426,12 @@ for lang in LANGS:
     write(pre + "ai-in-sport.html", build_ai(lang))
     write(pre + "about.html", build_about(lang))
     write(pre + "legal.html", build_legal(lang))
-    write(pre + "sport-needs.html", build_sport_needs(lang))
     for k in CATEGORIES:
         write(f"{pre}topics/{k}.html", build_topic(k, cats(lang)[k], lang))
     for s in STUDIES:
         write(f"{pre}studies/{s['slug']}.html", build_study(s, lang))
+for lang in ALL_LANGS:
+    write(PRE[lang] + "sport-needs.html", build_sport_needs(lang))
 # The course pages are English only (the lessons themselves are bilingual).
 write("course.html", build_course())
 write("course-access.html", build_access())
@@ -435,4 +444,4 @@ for i, l in enumerate(LESSONS):
 here = os.path.dirname(__file__)
 for f in ("styles.css", "app.js", "sport-needs.css", "sport-needs.js", "_headers"):
     shutil.copy(os.path.join(here, f), os.path.join(OUT, f))
-print("pages:", len(LANGS) * (7 + len(CATEGORIES) + len(STUDIES)) + 3 + len(LESSONS))
+print("pages:", len(LANGS) * (6 + len(CATEGORIES) + len(STUDIES)) + len(ALL_LANGS) + 3 + len(LESSONS))

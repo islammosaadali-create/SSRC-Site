@@ -15,11 +15,11 @@
   window.sportNeeds = (root, D) => {
     const { ui: U, components: C, sports: S, refs: R, lang } = D;
     const $ = s => root.querySelector(s);
-    const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-    // French and German write 18,6 % where English writes 18.6%.
-    const num = v => esc(lang === "fr" || lang === "de" ? v.replace(/(\d)\.(\d)/g, "$1,$2").replace(/(\d)%/g, "$1\u00a0%") : v);
+    const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/(\d) %/g, "$1\u00a0%");
+    // French, German and Spanish write 18,6 % where English writes 18.6%.
+    const num = v => esc(["fr", "de", "es"].includes(lang) ? v.replace(/(\d)\.(\d)/g, "$1,$2").replace(/(\d)%/g, "$1\u00a0%") : v);
     const sep = lang === "fr" ? "\u00a0: " : ": ";
-    const line = s => lang === "fr" ? s.line[0].toLowerCase() + s.line.slice(1) : s.line;   // no capital after a colon in French
+    const line = s => lang === "fr" || lang === "es" ? s.line[0].toLowerCase() + s.line.slice(1) : s.line;   // no capital after a colon in French or Spanish
     let cur = 0, cmp = "", order = [];
 
     const cite = k => {
