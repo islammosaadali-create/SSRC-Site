@@ -10,7 +10,7 @@ UI = {
     "dir": "ltr",
     "fonts": "https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&family=Inter:wght@400;500;600&display=swap",
     "tagline": "Sports Science &amp; Research Center",
-    "nav": [("index.html", "Home"), ("research.html", "Latest research"), ("topics.html", "Topics"),
+    "nav": [("index.html", "Home"), ("research.html", "Latest research"), ("topics.html", "Topics"), ("sport-needs.html", "Sport needs"),
             ("ai-in-sport.html", "AI in sport"), ("course.html", "Course"), ("about.html", "About")],
     "subscribe": "Subscribe",
     "lang_menu": "Language",

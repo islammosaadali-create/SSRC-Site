@@ -1,0 +1,4620 @@
+{
+ "ui": {
+  "page_title": {
+   "en": "Sport needs analysis for coaches | SSRC",
+   "ar": "احتياجات الرياضات للمدربين | SSRC",
+   "fr": "Besoins par sport pour les préparateurs physiques | SSRC",
+   "de": "Sportprofile für Athletiktrainer | SSRC",
+   "es": "Perfil por deporte para preparadores físicos | SSRC"
+  },
+  "page_desc": {
+   "en": "Pick a sport and see what the athlete needs: fitness components, movement patterns with exercises, injuries, prevention and tests, with a link to every source.",
+   "ar": "اختر الرياضة وشاهد ما يحتاجه الرياضي: عناصر اللياقة والأنماط الحركية وتمارينها والإصابات والوقاية والاختبارات، مع رابط لكل مصدر.",
+   "fr": "Choisissez un sport et voyez ce dont l'athlète a besoin : qualités physiques, mouvements et exercices, blessures, prévention et tests, avec un lien vers chaque source.",
+   "de": "Wählen Sie eine Sportart und sehen Sie, was der Athlet braucht: Fitnesskomponenten, Bewegungsmuster mit Übungen, Verletzungen, Prävention und Tests, mit Link zu jeder Quelle.",
+   "es": "Elija un deporte y vea lo que necesita el deportista: cualidades físicas, patrones de movimiento con ejercicios, lesiones, prevención y tests, con enlace a cada fuente."
+  },
+  "h1": {
+   "en": "Sport needs analysis",
+   "ar": "احتياجات الرياضة",
+   "fr": "Besoins par sport",
+   "de": "Sportprofile",
+   "es": "Perfil por deporte"
+  },
+  "lead": {
+   "en": "Pick a sport to see what the athlete needs: fitness components, movement patterns with exercises, player differences, injuries and tests.",
+   "ar": "اختر الرياضة لترى ما يحتاجه الرياضي: عناصر اللياقة، والأنماط الحركية وتمارينها، والفرق بين اللاعبين، والإصابات، والاختبارات.",
+   "fr": "Choisissez un sport pour voir ce dont l'athlète a besoin : qualités physiques, mouvements et exercices, différences entre joueurs, blessures et tests.",
+   "de": "Wählen Sie eine Sportart und sehen Sie, was der Athlet braucht: Fitnesskomponenten, Bewegungsmuster mit Übungen, Unterschiede zwischen Spielern, Verletzungen und Tests.",
+   "es": "Elija un deporte para ver lo que necesita el deportista: cualidades físicas, patrones de movimiento con ejercicios, diferencias entre jugadores, lesiones y tests."
+  },
+  "pick": {
+   "en": "Choose a sport",
+   "ar": "اختر الرياضة",
+   "fr": "Choisir un sport",
+   "de": "Sportart wählen",
+   "es": "Elegir un deporte"
+  },
+  "noscript": {
+   "en": "This tool needs JavaScript. Please turn it on in your browser.",
+   "ar": "تحتاج هذه الأداة إلى JavaScript. فعّله في متصفحك من فضلك.",
+   "fr": "Cet outil a besoin de JavaScript. Veuillez l'activer dans votre navigateur.",
+   "de": "Dieses Werkzeug benötigt JavaScript. Bitte aktivieren Sie es in Ihrem Browser.",
+   "es": "Esta herramienta necesita JavaScript. Actívelo en su navegador."
+  },
+  "copy": {
+   "en": "Copy summary",
+   "ar": "انسخ الملخص",
+   "fr": "Copier le résumé",
+   "de": "Zusammenfassung kopieren",
+   "es": "Copiar resumen"
+  },
+  "copied": {
+   "en": "Copied",
+   "ar": "تم النسخ",
+   "fr": "Copié",
+   "de": "Kopiert",
+   "es": "Copiado"
+  },
+  "copy_failed": {
+   "en": "Copy failed",
+   "ar": "لم يتم النسخ",
+   "fr": "Échec de la copie",
+   "de": "Kopieren fehlgeschlagen",
+   "es": "No se pudo copiar"
+  },
+  "fitness": {
+   "en": "Fitness components by priority",
+   "ar": "عناصر اللياقة حسب الأولوية",
+   "fr": "Qualités physiques par priorité",
+   "de": "Fitnesskomponenten nach Priorität",
+   "es": "Cualidades físicas por prioridad"
+  },
+  "fitness_note": {
+   "en": "The score out of 5 is an SSRC coaching judgement based on the sources, not a measured value. Orange marks top priority.",
+   "ar": "الدرجة من 5 تقدير تدريبي من SSRC مبني على المصادر، وليست رقمًا مقاسًا. اللون البرتقالي يعني أولوية قصوى.",
+   "fr": "La note sur 5 est une appréciation de SSRC fondée sur les sources, pas une valeur mesurée. L'orange signale la priorité maximale.",
+   "de": "Die Bewertung von 1 bis 5 ist eine Einschätzung von SSRC auf Grundlage der Quellen, kein Messwert. Orange markiert die höchste Priorität.",
+   "es": "La puntuación sobre 5 es una valoración de SSRC basada en las fuentes, no un valor medido. El naranja marca la prioridad máxima."
+  },
+  "compare": {
+   "en": "Compare with",
+   "ar": "قارن مع",
+   "fr": "Comparer avec",
+   "de": "Vergleichen mit",
+   "es": "Comparar con"
+  },
+  "no_compare": {
+   "en": "No comparison",
+   "ar": "بدون مقارنة",
+   "fr": "Aucune comparaison",
+   "de": "Kein Vergleich",
+   "es": "Sin comparación"
+  },
+  "grey": {
+   "en": "Grey bar",
+   "ar": "الشريط الرمادي",
+   "fr": "Barre grise",
+   "de": "Grauer Balken",
+   "es": "Barra gris"
+  },
+  "energy": {
+   "en": "Energy systems",
+   "ar": "أنظمة الطاقة",
+   "fr": "Systèmes énergétiques",
+   "de": "Energiesysteme",
+   "es": "Sistemas energéticos"
+  },
+  "aerobic": {
+   "en": "Aerobic",
+   "ar": "هوائي",
+   "fr": "Aérobie",
+   "de": "Aerob",
+   "es": "Aeróbico"
+  },
+  "lactic": {
+   "en": "Lactic",
+   "ar": "لاكتيكي",
+   "fr": "Lactique",
+   "de": "Laktazid",
+   "es": "Láctico"
+  },
+  "phosphagen": {
+   "en": "Phosphagen",
+   "ar": "فوسفاتي",
+   "fr": "Phosphagènes",
+   "de": "Phosphate",
+   "es": "Fosfágenos"
+  },
+  "movements": {
+   "en": "Movement patterns and their exercises",
+   "ar": "الأنماط الحركية وتمارينها",
+   "fr": "Mouvements et exercices associés",
+   "de": "Bewegungsmuster und passende Übungen",
+   "es": "Patrones de movimiento y sus ejercicios"
+  },
+  "movements_note": {
+   "en": "Exercises are SSRC suggestions. Choose what fits the athlete’s level and age.",
+   "ar": "التمارين اقتراحات من SSRC. اختر منها ما يناسب مستوى اللاعب وعمره.",
+   "fr": "Les exercices sont des suggestions de SSRC. Choisissez ce qui convient au niveau et à l'âge de l'athlète.",
+   "de": "Die Übungen sind Vorschläge von SSRC. Wählen Sie, was zu Niveau und Alter des Athleten passt.",
+   "es": "Los ejercicios son sugerencias de SSRC. Elija los adecuados al nivel y la edad del deportista."
+  },
+  "in_sport": {
+   "en": "In the sport",
+   "ar": "في الرياضة",
+   "fr": "Dans le sport",
+   "de": "Im Sport",
+   "es": "En el deporte"
+  },
+  "in_gym": {
+   "en": "In the gym",
+   "ar": "في الجيم",
+   "fr": "En salle",
+   "de": "Im Kraftraum",
+   "es": "En el gimnasio"
+  },
+  "injuries": {
+   "en": "Common injuries",
+   "ar": "الإصابات الشائعة",
+   "fr": "Blessures fréquentes",
+   "de": "Häufige Verletzungen",
+   "es": "Lesiones frecuentes"
+  },
+  "prevention": {
+   "en": "Prevention",
+   "ar": "الوقاية",
+   "fr": "Prévention",
+   "de": "Prävention",
+   "es": "Prevención"
+  },
+  "programme": {
+   "en": "What this means for your programme",
+   "ar": "ماذا يعني هذا لبرنامجك",
+   "fr": "Ce que cela change pour votre programme",
+   "de": "Was das für Ihr Programm bedeutet",
+   "es": "Qué significa para su programa"
+  },
+  "tests": {
+   "en": "Suggested tests",
+   "ar": "اختبارات مقترحة",
+   "fr": "Tests proposés",
+   "de": "Empfohlene Tests",
+   "es": "Tests sugeridos"
+  },
+  "caution": {
+   "en": "Before you rely on this",
+   "ar": "قبل أن تعتمد عليها",
+   "fr": "Avant de vous y fier",
+   "de": "Bevor Sie sich darauf verlassen",
+   "es": "Antes de basarse en esto"
+  },
+  "caution_text": {
+   "en": "Most figures come from high-level adult athletes, so do not apply them unchanged to youth or beginners. This page supports the coach; it does not replace assessing the athlete, or a doctor when there is an injury.",
+   "ar": "معظم الأرقام لرياضيين كبار في مستوى عالٍ، فلا تطبقها كما هي على الناشئين أو المبتدئين. الصفحة تساعد المدرب ولا تغني عن تقييم اللاعب نفسه، ولا عن الطبيب عند الإصابة.",
+   "fr": "La plupart des chiffres viennent d'athlètes adultes de haut niveau ; ne les appliquez pas tels quels aux jeunes ou aux débutants. Cette page aide l'entraîneur ; elle ne remplace ni l'évaluation de l'athlète, ni un médecin en cas de blessure.",
+   "de": "Die meisten Zahlen stammen von erwachsenen Athleten auf hohem Niveau; übertragen Sie sie nicht unverändert auf Jugendliche oder Anfänger. Diese Seite unterstützt den Trainer; sie ersetzt weder die Beurteilung des Athleten noch bei einer Verletzung den Arzt.",
+   "es": "La mayoría de las cifras proceden de deportistas adultos de alto nivel; no las aplique sin cambios a jóvenes o principiantes. Esta página ayuda al entrenador; no sustituye la evaluación del deportista ni al médico en caso de lesión."
+  },
+  "sources": {
+   "en": "Sources",
+   "ar": "المصادر",
+   "fr": "Sources",
+   "de": "Quellen",
+   "es": "Fuentes"
+  },
+  "sources_note": {
+   "en": "Studies were found through PubMed. Each entry says whether the full paper or only the abstract was read.",
+   "ar": "الدراسات من قاعدة PubMed. كُتب أمام كل دراسة هل قُرئت كاملة أم الملخص فقط.",
+   "fr": "Les études ont été trouvées via PubMed. Chaque entrée précise si l'article complet ou seulement le résumé a été lu.",
+   "de": "Die Studien wurden über PubMed gefunden. Bei jedem Eintrag steht, ob der ganze Artikel oder nur das Abstract gelesen wurde.",
+   "es": "Los estudios se encontraron en PubMed. Cada entrada indica si se leyó el artículo completo o solo el resumen."
+  },
+  "source": {
+   "en": "Source",
+   "ar": "مصدر",
+   "fr": "Source",
+   "de": "Quelle",
+   "es": "Fuente"
+  },
+  "read_full": {
+   "en": "Read in full",
+   "ar": "قُرئت كاملة",
+   "fr": "Lu en entier",
+   "de": "Vollständig gelesen",
+   "es": "Leído completo"
+  },
+  "read_abstract": {
+   "en": "Abstract only (not read in full)",
+   "ar": "قُرئ الملخص فقط",
+   "fr": "Résumé seulement (article non lu en entier)",
+   "de": "Nur Abstract (nicht vollständig gelesen)",
+   "es": "Solo el resumen (no leído completo)"
+  },
+  "sum_title": {
+   "en": "Sport needs",
+   "ar": "احتياجات الرياضة",
+   "fr": "Besoins du sport",
+   "de": "Sportprofil",
+   "es": "Perfil del deporte"
+  },
+  "sum_fitness": {
+   "en": "Fitness components (SSRC judgement out of 5)",
+   "ar": "عناصر اللياقة (تقدير SSRC من 5)",
+   "fr": "Qualités physiques (appréciation SSRC sur 5)",
+   "de": "Fitnesskomponenten (Einschätzung von SSRC, 1 bis 5)",
+   "es": "Cualidades físicas (valoración de SSRC sobre 5)"
+  },
+  "sum_movements": {
+   "en": "Movement patterns",
+   "ar": "الأنماط الحركية",
+   "fr": "Mouvements",
+   "de": "Bewegungsmuster",
+   "es": "Patrones de movimiento"
+  },
+  "sum_programme": {
+   "en": "Programme",
+   "ar": "البرنامج",
+   "fr": "Programme",
+   "de": "Programm",
+   "es": "Programa"
+  },
+  "sum_tests": {
+   "en": "Tests",
+   "ar": "الاختبارات",
+   "fr": "Tests",
+   "de": "Tests",
+   "es": "Tests"
+  }
+ },
+ "components": {
+  "aer": {
+   "en": "Aerobic endurance",
+   "ar": "التحمل الهوائي",
+   "fr": "Endurance aérobie",
+   "de": "Aerobe Ausdauer",
+   "es": "Resistencia aeróbica"
+  },
+  "rsa": {
+   "en": "Repeated high-intensity effort",
+   "ar": "تكرار المجهود العالي",
+   "fr": "Répétition d'efforts intenses",
+   "de": "Wiederholte hochintensive Belastung",
+   "es": "Repetición de esfuerzos intensos"
+  },
+  "spd": {
+   "en": "Speed and acceleration",
+   "ar": "السرعة والتسارع",
+   "fr": "Vitesse et accélération",
+   "de": "Schnelligkeit und Beschleunigung",
+   "es": "Velocidad y aceleración"
+  },
+  "cod": {
+   "en": "Change of direction and braking",
+   "ar": "تغيير الاتجاه والفرملة",
+   "fr": "Changement de direction et freinage",
+   "de": "Richtungswechsel und Abbremsen",
+   "es": "Cambio de dirección y frenada"
+  },
+  "str": {
+   "en": "Lower-body maximal strength",
+   "ar": "القوة القصوى للرجلين",
+   "fr": "Force maximale du bas du corps",
+   "de": "Maximalkraft der Beine",
+   "es": "Fuerza máxima del tren inferior"
+  },
+  "pow": {
+   "en": "Explosive power and jumping",
+   "ar": "القدرة الانفجارية والوثب",
+   "fr": "Puissance explosive et détente",
+   "de": "Explosivkraft und Sprungkraft",
+   "es": "Potencia explosiva y salto"
+  },
+  "upp": {
+   "en": "Upper-body strength and power",
+   "ar": "قوة وقدرة الجزء العلوي",
+   "fr": "Force et puissance du haut du corps",
+   "de": "Kraft und Schnellkraft des Oberkörpers",
+   "es": "Fuerza y potencia del tren superior"
+  },
+  "trk": {
+   "en": "Trunk strength",
+   "ar": "قوة الجذع",
+   "fr": "Force du tronc",
+   "de": "Rumpfkraft",
+   "es": "Fuerza del tronco"
+  },
+  "mob": {
+   "en": "Mobility and range of motion",
+   "ar": "المرونة والمدى الحركي",
+   "fr": "Mobilité et amplitude",
+   "de": "Beweglichkeit",
+   "es": "Movilidad y rango de movimiento"
+  },
+  "bal": {
+   "en": "Balance and landing control",
+   "ar": "الاتزان والتحكم في الهبوط",
+   "fr": "Équilibre et contrôle de la réception",
+   "de": "Gleichgewicht und Landekontrolle",
+   "es": "Equilibrio y control del aterrizaje"
+  }
+ },
+ "sports": [
+  {
+   "id": "football",
+   "name": {
+    "en": "Football",
+    "ar": "كرة القدم",
+    "fr": "Football",
+    "de": "Fußball",
+    "es": "Fútbol"
+   },
+   "line": {
+    "en": "About ten kilometres a match, but goals come from one short powerful action",
+    "ar": "عشرة كيلومترات تقريبًا في المباراة، لكن الأهداف تأتي من حركة قوية قصيرة",
+    "fr": "Environ dix kilomètres par match, mais les buts naissent d'une action brève et puissante",
+    "de": "Rund zehn Kilometer pro Spiel, doch Tore entstehen aus einer kurzen, kraftvollen Aktion",
+    "es": "Unos diez kilómetros por partido, pero los goles nacen de una acción corta y potente"
+   },
+   "who": {
+    "en": "Figures are for adult professional players",
+    "ar": "الأرقام للاعبين محترفين كبار",
+    "fr": "Les chiffres concernent des joueurs professionnels adultes",
+    "de": "Die Zahlen gelten für erwachsene Profis",
+    "es": "Las cifras corresponden a jugadores profesionales adultos"
+   },
+   "numbers": [
+    {
+     "value": "10",
+     "text": {
+      "en": "km or so in 90 minutes",
+      "ar": "كم تقريبًا في 90 دقيقة",
+      "fr": "km environ en 90 minutes",
+      "de": "km ungefähr in 90 Minuten",
+      "es": "km aproximadamente en 90 minutos"
+     },
+     "ref": "stolen"
+    },
+    {
+     "value": "80–90%",
+     "text": {
+      "en": "of maximum heart rate on average",
+      "ar": "من أقصى نبض في المتوسط",
+      "fr": "de la fréquence cardiaque maximale en moyenne",
+      "de": "der maximalen Herzfrequenz im Durchschnitt",
+      "es": "de la frecuencia cardiaca máxima de media"
+     },
+     "ref": "stolen"
+    },
+    {
+     "value": "153–295",
+     "text": {
+      "en": "m of sprinting per match in men, 223–307 in women",
+      "ar": "متر سبرنت في المباراة للرجال، و223–307 للسيدات",
+      "fr": "m de sprint par match chez les hommes, 223–307 chez les femmes",
+      "de": "m Sprint pro Spiel bei Männern, 223–307 bei Frauen",
+      "es": "m de esprint por partido en hombres, 223–307 en mujeres"
+     },
+     "ref": "gualtieri"
+    },
+    {
+     "value": "83%",
+     "text": {
+      "en": "of goals came after a powerful action by the scorer or assister",
+      "ar": "من الأهداف سبقتها حركة قوية من الهدّاف أو صانع الهدف",
+      "fr": "des buts suivent une action puissante du buteur ou du passeur",
+      "de": "der Tore folgten auf eine kraftvolle Aktion des Torschützen oder Vorlagengebers",
+      "es": "de los goles llegaron tras una acción potente del goleador o del asistente"
+     },
+     "ref": "faude"
+    }
+   ],
+   "energy": {
+    "en": "Long aerobic work broken up by short bursts. The aerobic system carries the match and helps recovery between sprints; the phosphagen system fuels the decisive moments. [stolen]",
+    "ar": "مجهود هوائي طويل تتخلله انفجارات قصيرة. النظام الهوائي يحمل المباراة ويساعد على الاستشفاء بين السبرنتات، والنظام الفوسفاتي يغذي اللحظات الحاسمة. [stolen]",
+    "fr": "Un long effort aérobie entrecoupé de brèves explosions. Le système aérobie porte le match et aide à récupérer entre les sprints ; le système des phosphagènes alimente les moments décisifs. [stolen]",
+    "de": "Lange aerobe Arbeit mit kurzen Explosionen. Das aerobe System trägt das Spiel und hilft bei der Erholung zwischen Sprints; das Phosphatsystem liefert die Energie für die entscheidenden Momente. [stolen]",
+    "es": "Trabajo aeróbico largo con explosiones cortas. El sistema aeróbico sostiene el partido y ayuda a recuperarse entre esprints; el sistema de fosfágenos alimenta los momentos decisivos. [stolen]"
+   },
+   "fitness": {
+    "aer": {
+     "score": 5,
+     "why": {
+      "en": "Covers 90 minutes and speeds recovery between sprints",
+      "ar": "يغطي 90 دقيقة ويسرّع الاستشفاء بين السبرنتات",
+      "fr": "Tient 90 minutes et accélère la récupération entre les sprints",
+      "de": "Trägt über 90 Minuten und beschleunigt die Erholung zwischen Sprints",
+      "es": "Cubre los 90 minutos y acelera la recuperación entre esprints"
+     }
+    },
+    "rsa": {
+     "score": 5,
+     "why": {
+      "en": "Sprints and pressing repeated to the final whistle",
+      "ar": "سبرنتات وضغط متكرر حتى آخر المباراة",
+      "fr": "Sprints et pressing répétés jusqu'au coup de sifflet final",
+      "de": "Sprints und Pressing bis zum Schlusspfiff",
+      "es": "Esprints y presión repetidos hasta el pitido final"
+     }
+    },
+    "spd": {
+     "score": 5,
+     "why": {
+      "en": "The straight sprint is the scorer's most common action before a goal",
+      "ar": "السبرنت المستقيم أكثر حركة تسبق الهدف عند الهدّاف",
+      "fr": "Le sprint en ligne droite est l'action la plus fréquente du buteur avant un but",
+      "de": "Der gerade Sprint ist die häufigste Aktion des Torschützen vor einem Tor",
+      "es": "El esprint en línea recta es la acción más frecuente del goleador antes del gol"
+     }
+    },
+    "cod": {
+     "score": 4,
+     "why": {
+      "en": "Turning, pressing and one-on-one duels",
+      "ar": "دوران وضغط ومواجهات فردية",
+      "fr": "Demi-tours, pressing et duels",
+      "de": "Drehen, Pressing und Zweikämpfe",
+      "es": "Giros, presión y duelos individuales"
+     }
+    },
+    "str": {
+     "score": 4,
+     "why": {
+      "en": "Base for speed, duels and hamstring protection",
+      "ar": "أساس للسرعة والالتحام وحماية الخلفية",
+      "fr": "Base de la vitesse, des duels et de la protection des ischio-jambiers",
+      "de": "Basis für Schnelligkeit, Zweikämpfe und den Schutz der hinteren Oberschenkel",
+      "es": "Base de la velocidad, los duelos y la protección de los isquiotibiales"
+     }
+    },
+    "pow": {
+     "score": 4,
+     "why": {
+      "en": "Headers, shooting and take-off",
+      "ar": "وثب للرأسيات وتسديد وانطلاق",
+      "fr": "Jeu de tête, frappe et impulsion",
+      "de": "Kopfbälle, Schuss und Absprung",
+      "es": "Remates de cabeza, disparo e impulso"
+     }
+    },
+    "upp": {
+     "score": 2,
+     "why": {
+      "en": "For contact and shielding the ball",
+      "ar": "للالتحام وحماية الكرة",
+      "fr": "Pour le contact et la protection du ballon",
+      "de": "Für Körperkontakt und das Abschirmen des Balls",
+      "es": "Para el contacto y la protección del balón"
+     }
+    },
+    "trk": {
+     "score": 3,
+     "why": {
+      "en": "Transfers force in shooting and contact",
+      "ar": "ينقل القوة في التسديد والالتحام",
+      "fr": "Transmet la force dans la frappe et le contact",
+      "de": "Überträgt Kraft bei Schuss und Körperkontakt",
+      "es": "Transmite la fuerza en el disparo y el contacto"
+     }
+    },
+    "mob": {
+     "score": 3,
+     "why": {
+      "en": "Hips, groin and ankles",
+      "ar": "الفخذ والضامة والكاحل",
+      "fr": "Hanches, adducteurs et chevilles",
+      "de": "Hüfte, Leiste und Sprunggelenk",
+      "es": "Cadera, ingle y tobillos"
+     }
+    },
+    "bal": {
+     "score": 3,
+     "why": {
+      "en": "Landing and single-leg stance when kicking",
+      "ar": "هبوط ووقوف على رجل واحدة عند الركل",
+      "fr": "Réception et appui sur une jambe lors de la frappe",
+      "de": "Landung und Einbeinstand beim Schuss",
+      "es": "Aterrizaje y apoyo a una pierna al golpear"
+     }
+    }
+   },
+   "movements": [
+    {
+     "name": {
+      "en": "Sprinting and accelerating",
+      "ar": "جري سريع وتسارع",
+      "fr": "Sprinter et accélérer",
+      "de": "Sprinten und beschleunigen",
+      "es": "Esprintar y acelerar"
+     },
+     "sport": {
+      "en": "45% of goals: the scorer sprinted straight beforehand [faude]",
+      "ar": "45% من أهداف الهدّافين سبقها سبرنت مستقيم [faude]",
+      "fr": "45 % des buts : le buteur a sprinté en ligne droite juste avant [faude]",
+      "de": "45 % der Tore: Der Torschütze sprintete kurz davor geradeaus [faude]",
+      "es": "45 % de los goles: el goleador esprintó en línea recta justo antes [faude]"
+     },
+     "gym": {
+      "en": "10–30 m sprints, hip thrust, Nordic curl",
+      "ar": "سبرنت 10–30 م، هيب ثرست، نوردك",
+      "fr": "Sprints de 10–30 m, hip thrust, Nordic curl",
+      "de": "Sprints über 10–30 m, Hip Thrust, Nordic Curl",
+      "es": "Esprints de 10–30 m, hip thrust, curl nórdico"
+     }
+    },
+    {
+     "name": {
+      "en": "Braking and turning",
+      "ar": "فرملة ودوران",
+      "fr": "Freiner et se retourner",
+      "de": "Abbremsen und drehen",
+      "es": "Frenar y girar"
+     },
+     "sport": {
+      "en": "Pressing, dribbling, defensive recovery",
+      "ar": "ضغط ومراوغة وارتداد دفاعي",
+      "fr": "Pressing, dribble, repli défensif",
+      "de": "Pressing, Dribbling, Rückwärtsbewegung",
+      "es": "Presión, regate, repliegue defensivo"
+     },
+     "gym": {
+      "en": "Bulgarian split squat, lateral lunge, deceleration drills",
+      "ar": "سكوات بلغاري، لانج جانبي، تدريبات توقف",
+      "fr": "Squat bulgare, fente latérale, exercices de décélération",
+      "de": "Bulgarische Kniebeuge, seitlicher Ausfallschritt, Bremsübungen",
+      "es": "Sentadilla búlgara, zancada lateral, ejercicios de frenada"
+     }
+    },
+    {
+     "name": {
+      "en": "Kicking and passing",
+      "ar": "ركل وتمرير",
+      "fr": "Frapper et passer",
+      "de": "Schießen und passen",
+      "es": "Golpear y pasar"
+     },
+     "sport": {
+      "en": "Fast hip flexion over a stable standing leg",
+      "ar": "ثني الفخذ بقوة مع ثبات رجل الارتكاز",
+      "fr": "Flexion rapide de la hanche sur une jambe d'appui stable",
+      "de": "Schnelle Hüftbeugung über stabilem Standbein",
+      "es": "Flexión rápida de cadera sobre una pierna de apoyo estable"
+     },
+     "gym": {
+      "en": "Copenhagen plank, cable hip flexion, single-leg RDL",
+      "ar": "كوبنهاجن للضامة، ثني فخذ بالكابل، RDL برجل واحدة",
+      "fr": "Planche Copenhagen, flexion de hanche à la poulie, RDL sur une jambe",
+      "de": "Copenhagen Plank, Hüftbeugen am Kabelzug, einbeiniges RDL",
+      "es": "Plancha Copenhague, flexión de cadera en polea, peso muerto rumano a una pierna"
+     }
+    },
+    {
+     "name": {
+      "en": "Jumping and heading",
+      "ar": "وثب ورأسيات",
+      "fr": "Sauter et jouer de la tête",
+      "de": "Springen und köpfen",
+      "es": "Saltar y cabecear"
+     },
+     "sport": {
+      "en": "16% of goals: the scorer jumped beforehand [faude]",
+      "ar": "16% من أهداف الهدّافين سبقتها وثبة [faude]",
+      "fr": "16 % des buts : le buteur a sauté juste avant [faude]",
+      "de": "16 % der Tore: Der Torschütze sprang kurz davor [faude]",
+      "es": "16 % de los goles: el goleador saltó justo antes [faude]"
+     },
+     "gym": {
+      "en": "Squat, vertical jumps, landing drills",
+      "ar": "سكوات، وثب عمودي، تدريب هبوط",
+      "fr": "Squat, sauts verticaux, travail de réception",
+      "de": "Kniebeuge, Vertikalsprünge, Landetraining",
+      "es": "Sentadilla, saltos verticales, ejercicios de aterrizaje"
+     }
+    },
+    {
+     "name": {
+      "en": "Contact and shielding",
+      "ar": "التحام وثبات",
+      "fr": "Contact et protection du ballon",
+      "de": "Körperkontakt und Abschirmen",
+      "es": "Contacto y protección del balón"
+     },
+     "sport": {
+      "en": "Shoulder to shoulder, protecting the ball",
+      "ar": "كتف بكتف وحماية الكرة",
+      "fr": "Épaule contre épaule, protéger le ballon",
+      "de": "Schulter an Schulter, den Ball schützen",
+      "es": "Hombro con hombro, protegiendo el balón"
+     },
+     "gym": {
+      "en": "Pallof press, farmer's carry, row",
+      "ar": "بالوف برس، حمل المزارع، تجديف",
+      "fr": "Pallof press, marche du fermier, rowing",
+      "de": "Pallof Press, Farmer's Carry, Rudern",
+      "es": "Press Pallof, paseo del granjero, remo"
+     }
+    }
+   ],
+   "roles_heading": {
+    "en": "Differences by position",
+    "ar": "الفرق حسب المركز",
+    "fr": "Différences selon le poste",
+    "de": "Unterschiede nach Position",
+    "es": "Diferencias según la posición"
+   },
+   "roles": [
+    {
+     "name": {
+      "en": "Winger",
+      "ar": "الجناح",
+      "fr": "Ailier",
+      "de": "Flügelspieler",
+      "es": "Extremo"
+     },
+     "text": {
+      "en": "More peak high-speed distance than centre-backs, holding midfielders and strikers [thoseby]. Prioritise top speed and repeating it.",
+      "ar": "أعلى مسافة بسرعة عالية مقارنة بقلب الدفاع والارتكاز والمهاجم [thoseby]. ركّز على السرعة القصوى وتكرارها.",
+      "fr": "Plus de distance à haute vitesse dans les pics de jeu que les défenseurs centraux, les milieux défensifs et les attaquants [thoseby]. Priorité à la vitesse maximale et à sa répétition.",
+      "de": "Mehr Strecke mit hohem Tempo in Spitzenphasen als Innenverteidiger, defensive Mittelfeldspieler und Stürmer [thoseby]. Priorität: Höchsttempo und seine Wiederholung.",
+      "es": "Más distancia a alta velocidad en los picos que centrales, mediocentros defensivos y delanteros [thoseby]. Priorice la velocidad máxima y su repetición."
+     }
+    },
+    {
+     "name": {
+      "en": "Attacking midfielder",
+      "ar": "الوسط الهجومي",
+      "fr": "Milieu offensif",
+      "de": "Offensiver Mittelfeldspieler",
+      "es": "Mediapunta"
+     },
+     "text": {
+      "en": "Highest peak total distance [thoseby]. Prioritise endurance.",
+      "ar": "أكبر مسافة كلية في ذروة اللعب [thoseby]. ركّز على التحمل.",
+      "fr": "La plus grande distance totale dans les pics de jeu [thoseby]. Priorité à l'endurance.",
+      "de": "Größte Gesamtstrecke in Spitzenphasen [thoseby]. Priorität: Ausdauer.",
+      "es": "La mayor distancia total en los picos [thoseby]. Priorice la resistencia."
+     }
+    },
+    {
+     "name": {
+      "en": "Striker",
+      "ar": "المهاجم",
+      "fr": "Attaquant",
+      "de": "Stürmer",
+      "es": "Delantero"
+     },
+     "text": {
+      "en": "Peak output falls in the second half [thoseby]. Train repeated sprints under fatigue.",
+      "ar": "ذروة مجهوده تنخفض في الشوط الثاني [thoseby]. درّبه على تكرار السبرنت وهو متعب.",
+      "fr": "Ses pics d'effort baissent en seconde période [thoseby]. Travaillez les sprints répétés sous fatigue.",
+      "de": "Die Spitzenleistung sinkt in der zweiten Halbzeit [thoseby]. Trainieren Sie wiederholte Sprints unter Ermüdung.",
+      "es": "El rendimiento pico baja en la segunda parte [thoseby]. Entrene esprints repetidos con fatiga."
+     }
+    },
+    {
+     "name": {
+      "en": "Centre-back",
+      "ar": "قلب الدفاع",
+      "fr": "Défenseur central",
+      "de": "Innenverteidiger",
+      "es": "Central"
+     },
+     "text": {
+      "en": "Less high-speed running than wingers [thoseby], more duels and headers. Prioritise strength and jumping.",
+      "ar": "مسافات أقل بسرعة عالية من الجناح [thoseby]، مع التحامات وكرات رأسية. ركّز على القوة والوثب.",
+      "fr": "Moins de course à haute vitesse que les ailiers [thoseby], plus de duels et de têtes. Priorité à la force et à la détente.",
+      "de": "Weniger Läufe mit hohem Tempo als Flügelspieler [thoseby], mehr Zweikämpfe und Kopfbälle. Priorität: Kraft und Sprungkraft.",
+      "es": "Menos carrera a alta velocidad que los extremos [thoseby], más duelos y juego de cabeza. Priorice la fuerza y el salto."
+     }
+    }
+   ],
+   "injury_numbers": [
+    {
+     "value": "36",
+     "text": {
+      "en": "injuries per 1000 h in matches, against 3.7 in training",
+      "ar": "إصابة لكل 1000 ساعة في المباريات، مقابل 3.7 في التدريب",
+      "fr": "blessures pour 1000 h en match, contre 3,7 à l'entraînement",
+      "de": "Verletzungen pro 1000 Std. im Spiel, gegenüber 3,7 im Training",
+      "es": "lesiones por 1000 h en partido, frente a 3,7 en entrenamiento"
+     },
+     "ref": "lopez"
+    },
+    {
+     "value": "24%",
+     "text": {
+      "en": "share of injuries that are hamstrings, up from 12%",
+      "ar": "نصيب العضلة الخلفية من الإصابات، بعد أن كان 12%",
+      "fr": "part des blessures touchant les ischio-jambiers, contre 12 % auparavant",
+      "de": "Anteil der Verletzungen an der hinteren Oberschenkelmuskulatur, früher 12 %",
+      "es": "de las lesiones son de isquiotibiales, frente al 12 % anterior"
+     },
+     "ref": "ekstrand"
+    }
+   ],
+   "injuries": {
+    "en": "Most injuries are in the lower limb, mainly muscle and tendon. [lopez]",
+    "ar": "معظم الإصابات في الرجلين، وأكثرها عضلات وأوتار. [lopez]",
+    "fr": "La plupart des blessures touchent les membres inférieurs, surtout muscles et tendons. [lopez]",
+    "de": "Die meisten Verletzungen betreffen die Beine, vor allem Muskeln und Sehnen. [lopez]",
+    "es": "La mayoría de las lesiones afectan a las piernas, sobre todo a músculos y tendones. [lopez]"
+   },
+   "prevention": [
+    {
+     "en": "FIFA 11+ warm-up: 39% fewer injuries across four pooled trials, in recreational and sub-elite players. [thorborg]",
+     "ar": "إحماء FIFA 11+: إصابات أقل بنسبة 39% في مراجعة لأربع تجارب، على لاعبين هواة وشبه محترفين. [thorborg]",
+     "fr": "Échauffement FIFA 11+ : 39 % de blessures en moins sur quatre essais regroupés, chez des joueurs loisir et de niveau intermédiaire. [thorborg]",
+     "de": "Aufwärmprogramm FIFA 11+: 39 % weniger Verletzungen in vier zusammengefassten Studien mit Freizeitspielern und Spielern unterhalb des Spitzenniveaus. [thorborg]",
+     "es": "Calentamiento FIFA 11+: 39 % menos lesiones en cuatro ensayos agrupados, con jugadores recreativos y de nivel inferior a la élite. [thorborg]"
+    },
+    {
+     "en": "Nordic curls: one review found about half the hamstring injuries [vandyk]; a stricter re-analysis called the evidence inconclusive [impel]. We suggest it because it is simple, with no promised result.",
+     "ar": "تمرين نوردك للخلفية: مراجعة وجدت إصابات أقل بنحو النصف [vandyk]، ومراجعة أخرى أدق رأت أن الدليل غير حاسم [impel]. نرشحه لأنه بسيط، بدون وعد بالنتيجة.",
+     "fr": "Nordic curl : une revue trouve environ deux fois moins de blessures aux ischio-jambiers [vandyk] ; une réanalyse plus stricte juge les preuves non concluantes [impel]. Nous le proposons car il est simple, sans promettre de résultat.",
+     "de": "Nordic Curls: Eine Übersicht fand etwa halb so viele Verletzungen der hinteren Oberschenkel [vandyk]; eine strengere Neuauswertung nannte die Belege nicht schlüssig [impel]. Wir empfehlen die Übung, weil sie einfach ist, ohne ein Ergebnis zu versprechen.",
+     "es": "Curl nórdico: una revisión encontró cerca de la mitad de lesiones de isquiotibiales [vandyk]; un reanálisis más estricto consideró la evidencia no concluyente [impel]. Lo sugerimos porque es sencillo, sin prometer un resultado."
+    }
+   ],
+   "programme": [
+    {
+     "en": "Include real fast running every week. Tight small-sided games are not enough: the review points to more than 225 m² per player for high-speed running and 300 m² for sprinting. [gualtieri]",
+     "ar": "جري سريع فعلي كل أسبوع. الألعاب المصغرة على مساحة ضيقة لا تكفي: المراجعة تشير إلى أكثر من 225 م² لكل لاعب للجري السريع و300 م² للسبرنت. [gualtieri]",
+     "fr": "Prévoyez de vraies courses rapides chaque semaine. Les jeux réduits sur petit espace ne suffisent pas : la revue indique plus de 225 m² par joueur pour la course à haute vitesse et 300 m² pour le sprint. [gualtieri]",
+     "de": "Planen Sie jede Woche echte schnelle Läufe ein. Kleine Spielformen auf engem Raum genügen nicht: Die Übersicht nennt mehr als 225 m² pro Spieler für schnelle Läufe und 300 m² für Sprints. [gualtieri]",
+     "es": "Incluya carrera realmente rápida cada semana. Los juegos en espacios reducidos no bastan: la revisión señala más de 225 m² por jugador para la carrera a alta velocidad y 300 m² para el esprint. [gualtieri]"
+    },
+    {
+     "en": "Two lower-body strength sessions a week, away from match day.",
+     "ar": "حصتان قوة أسبوعيًا للرجلين، بعيدًا عن يوم المباراة.",
+     "fr": "Deux séances de force du bas du corps par semaine, loin du jour de match.",
+     "de": "Zwei Krafteinheiten für die Beine pro Woche, mit Abstand zum Spieltag.",
+     "es": "Dos sesiones semanales de fuerza de piernas, lejos del día de partido."
+    },
+    {
+     "en": "A fixed preventive warm-up before every session.",
+     "ar": "إحماء وقائي ثابت قبل كل حصة.",
+     "fr": "Un échauffement préventif fixe avant chaque séance.",
+     "de": "Ein festes vorbeugendes Aufwärmen vor jeder Einheit.",
+     "es": "Un calentamiento preventivo fijo antes de cada sesión."
+    }
+   ],
+   "tests": [
+    {
+     "name": "Yo-Yo IR1",
+     "measures": {
+      "en": "Intermittent endurance",
+      "ar": "التحمل المتقطع",
+      "fr": "Endurance intermittente",
+      "de": "Intermittierende Ausdauer",
+      "es": "Resistencia intermitente"
+     }
+    },
+    {
+     "name": "10 / 30 m",
+     "measures": {
+      "en": "Acceleration and speed",
+      "ar": "التسارع والسرعة",
+      "fr": "Accélération et vitesse",
+      "de": "Beschleunigung und Schnelligkeit",
+      "es": "Aceleración y velocidad"
+     }
+    },
+    {
+     "name": "CMJ",
+     "measures": {
+      "en": "Leg power",
+      "ar": "قدرة الرجلين",
+      "fr": "Puissance des jambes",
+      "de": "Schnellkraft der Beine",
+      "es": "Potencia de piernas"
+     }
+    },
+    {
+     "name": "505",
+     "measures": {
+      "en": "Change of direction",
+      "ar": "تغيير الاتجاه",
+      "fr": "Changement de direction",
+      "de": "Richtungswechsel",
+      "es": "Cambio de dirección"
+     }
+    },
+    {
+     "name": "Nordic / Adductor squeeze",
+     "measures": {
+      "en": "Hamstring and groin strength",
+      "ar": "قوة الخلفية والضامة",
+      "fr": "Force des ischio-jambiers et des adducteurs",
+      "de": "Kraft der hinteren Oberschenkel und Adduktoren",
+      "es": "Fuerza de isquiotibiales e ingle"
+     }
+    }
+   ]
+  },
+  {
+   "id": "basketball",
+   "name": {
+    "en": "Basketball",
+    "ar": "كرة السلة",
+    "fr": "Basket-ball",
+    "de": "Basketball",
+    "es": "Baloncesto"
+   },
+   "line": {
+    "en": "The movement changes about every two and a half seconds, and most sprints are under five metres",
+    "ar": "حركة تتغير كل ثانيتين ونصف تقريبًا، ومعظم السبرنتات أقل من خمسة أمتار",
+    "fr": "Le mouvement change toutes les deux secondes et demie environ, et la plupart des sprints font moins de cinq mètres",
+    "de": "Die Bewegung wechselt etwa alle zweieinhalb Sekunden, und die meisten Sprints sind kürzer als fünf Meter",
+    "es": "El movimiento cambia cada dos segundos y medio aproximadamente, y la mayoría de los esprints no llegan a cinco metros"
+   },
+   "who": {
+    "en": "Figures come from men and women at different levels, some of them under-19",
+    "ar": "الأرقام من دراسات على لاعبين ولاعبات في مستويات مختلفة، وبعضها لناشئين تحت 19 سنة",
+    "fr": "Les chiffres viennent d'hommes et de femmes de niveaux différents, dont certains de moins de 19 ans",
+    "de": "Die Zahlen stammen von Männern und Frauen verschiedener Niveaus, einige davon unter 19",
+    "es": "Las cifras proceden de hombres y mujeres de distintos niveles, algunos sub-19"
+   },
+   "numbers": [
+    {
+     "value": "5–6",
+     "text": {
+      "en": "km of live play in a 40-minute game",
+      "ar": "كم أثناء اللعب الفعلي في مباراة 40 دقيقة",
+      "fr": "km de jeu effectif dans un match de 40 minutes",
+      "de": "km in der reinen Spielzeit eines 40-Minuten-Spiels",
+      "es": "km de juego real en un partido de 40 minutos"
+     },
+     "ref": "stojb"
+    },
+    {
+     "value": "85%+",
+     "text": {
+      "en": "of maximum heart rate on average",
+      "ar": "من أقصى نبض في المتوسط",
+      "fr": "de la fréquence cardiaque maximale en moyenne",
+      "de": "der maximalen Herzfrequenz im Durchschnitt",
+      "es": "de la frecuencia cardiaca máxima de media"
+     },
+     "ref": "stojb"
+    },
+    {
+     "value": "2.56",
+     "text": {
+      "en": "seconds between changes of activity (elite women)",
+      "ar": "ثانية بين كل تغيير حركة وآخر (سيدات نخبة)",
+      "fr": "secondes entre deux changements d'activité (femmes, élite)",
+      "de": "Sekunden zwischen zwei Bewegungswechseln (Frauen, Elite)",
+      "es": "segundos entre cambios de actividad (mujeres de élite)"
+     },
+     "ref": "conte"
+    },
+    {
+     "value": "56.8%",
+     "text": {
+      "en": "of sprints were 1–5 m long (elite women)",
+      "ar": "من السبرنتات طولها 1–5 أمتار (سيدات نخبة)",
+      "fr": "des sprints mesuraient 1–5 m (femmes, élite)",
+      "de": "der Sprints waren 1–5 m lang (Frauen, Elite)",
+      "es": "de los esprints fueron de 1–5 m (mujeres de élite)"
+     },
+     "ref": "conte"
+    }
+   ],
+   "energy": {
+    "en": "Average intensity sits above the lactate threshold [stojb], with lactate near 5.5 mmol/L in elite under-19s [abdel]. Players need a strong phosphagen system to explode and a good aerobic one to repeat it.",
+    "ar": "شدة أعلى من عتبة اللاكتات في المتوسط [stojb]، ولاكتات حوالي 5.5 ملّي مول عند ناشئين نخبة [abdel]. اللاعب يحتاج نظامًا فوسفاتيًا قويًا للانفجار، وهوائيًا جيدًا ليكرره.",
+    "fr": "L'intensité moyenne dépasse le seuil lactique [stojb], avec un lactate proche de 5,5 mmol/L chez des moins de 19 ans d'élite [abdel]. Il faut un bon système des phosphagènes pour exploser et une bonne base aérobie pour répéter.",
+    "de": "Die mittlere Intensität liegt über der Laktatschwelle [stojb], mit Laktat um 5,5 mmol/L bei Elite-Spielern unter 19 [abdel]. Spieler brauchen ein starkes Phosphatsystem für die Explosion und ein gutes aerobes System für die Wiederholung.",
+    "es": "La intensidad media supera el umbral de lactato [stojb], con lactato cercano a 5,5 mmol/L en sub-19 de élite [abdel]. El jugador necesita un sistema de fosfágenos potente para explotar y uno aeróbico bueno para repetir."
+   },
+   "fitness": {
+    "aer": {
+     "score": 4,
+     "why": {
+      "en": "Fast recovery during stoppages and substitutions",
+      "ar": "استشفاء سريع في التوقفات والتبديلات",
+      "fr": "Récupération rapide pendant les arrêts et les remplacements",
+      "de": "Schnelle Erholung in Unterbrechungen und Auswechslungen",
+      "es": "Recuperación rápida en las pausas y los cambios"
+     }
+    },
+    "rsa": {
+     "score": 5,
+     "why": {
+      "en": "Repeated intensity that drops in the last quarter",
+      "ar": "شدة متكررة، وتنخفض في الربع الأخير",
+      "fr": "Intensité répétée, en baisse au dernier quart-temps",
+      "de": "Wiederholte Intensität, die im letzten Viertel sinkt",
+      "es": "Intensidad repetida que baja en el último cuarto"
+     }
+    },
+    "spd": {
+     "score": 4,
+     "why": {
+      "en": "Acceleration over the first 5 m matters more than top speed",
+      "ar": "التسارع في أول 5 أمتار أهم من السرعة القصوى",
+      "fr": "Accélérer sur les 5 premiers mètres compte plus que la vitesse maximale",
+      "de": "Beschleunigung auf den ersten 5 m zählt mehr als das Höchsttempo",
+      "es": "La aceleración en los primeros 5 m importa más que la velocidad máxima"
+     }
+    },
+    "cod": {
+     "score": 5,
+     "why": {
+      "en": "Only about half of sprints are in a straight line",
+      "ar": "نحو نصف السبرنتات فقط في خط مستقيم",
+      "fr": "La moitié environ des sprints seulement sont en ligne droite",
+      "de": "Nur etwa die Hälfte der Sprints verläuft geradeaus",
+      "es": "Solo cerca de la mitad de los esprints van en línea recta"
+     }
+    },
+    "str": {
+     "score": 4,
+     "why": {
+      "en": "Base for jumping, braking and post play",
+      "ar": "أساس للوثب والفرملة واللعب تحت السلة",
+      "fr": "Base du saut, du freinage et du jeu intérieur",
+      "de": "Basis für Springen, Bremsen und das Spiel am Korb",
+      "es": "Base del salto, la frenada y el juego al poste"
+     }
+    },
+    "pow": {
+     "score": 5,
+     "why": {
+      "en": "Rebounds, blocks and shooting",
+      "ar": "ريباوند وبلوك وتسديد",
+      "fr": "Rebonds, contres et tirs",
+      "de": "Rebounds, Blocks und Würfe",
+      "es": "Rebotes, tapones y tiros"
+     }
+    },
+    "upp": {
+     "score": 3,
+     "why": {
+      "en": "Contact, passing and holding position",
+      "ar": "التحام وتمرير وتثبيت المكان",
+      "fr": "Contact, passes et tenue de position",
+      "de": "Körperkontakt, Passen und Position halten",
+      "es": "Contacto, pase y mantener la posición"
+     }
+    },
+    "trk": {
+     "score": 3,
+     "why": {
+      "en": "Stability in the air and in contact",
+      "ar": "ثبات في الهواء وتحت الضغط",
+      "fr": "Stabilité en l'air et au contact",
+      "de": "Stabilität in der Luft und im Kontakt",
+      "es": "Estabilidad en el aire y en el contacto"
+     }
+    },
+    "mob": {
+     "score": 3,
+     "why": {
+      "en": "Ankle and hip bend for the defensive stance",
+      "ar": "ثني الكاحل والفخذ لوضع الدفاع",
+      "fr": "Flexion des chevilles et des hanches pour la position défensive",
+      "de": "Beugung von Sprunggelenk und Hüfte für die Verteidigungsstellung",
+      "es": "Flexión de tobillo y cadera para la posición defensiva"
+     }
+    },
+    "bal": {
+     "score": 5,
+     "why": {
+      "en": "Ankle sprain is a leading injury",
+      "ar": "التواء الكاحل من أبرز الإصابات",
+      "fr": "L'entorse de cheville est l'une des principales blessures",
+      "de": "Umknicken im Sprunggelenk ist eine der häufigsten Verletzungen",
+      "es": "El esguince de tobillo es una de las lesiones principales"
+     }
+    }
+   },
+   "movements": [
+    {
+     "name": {
+      "en": "Jumping and landing",
+      "ar": "وثب وهبوط",
+      "fr": "Sauter et se réceptionner",
+      "de": "Springen und landen",
+      "es": "Saltar y aterrizar"
+     },
+     "sport": {
+      "en": "Rebounds, blocks and shots, often in traffic",
+      "ar": "ريباوند وبلوك وتسديد، غالبًا وسط زحام",
+      "fr": "Rebonds, contres et tirs, souvent dans le trafic",
+      "de": "Rebounds, Blocks und Würfe, oft im Gedränge",
+      "es": "Rebotes, tapones y tiros, a menudo entre rivales"
+     },
+     "gym": {
+      "en": "Squat, trap-bar deadlift, box drop landings",
+      "ar": "سكوات، تراب بار ديدليفت، هبوط من صندوق",
+      "fr": "Squat, soulevé de terre à la trap bar, réceptions depuis un caisson",
+      "de": "Kniebeuge, Kreuzheben mit Trap Bar, Landungen vom Kasten",
+      "es": "Sentadilla, peso muerto con barra hexagonal, aterrizajes desde cajón"
+     }
+    },
+    {
+     "name": {
+      "en": "Defensive shuffle",
+      "ar": "تحرك جانبي دفاعي",
+      "fr": "Déplacement défensif latéral",
+      "de": "Seitliches Verteidigen",
+      "es": "Desplazamiento defensivo"
+     },
+     "sport": {
+      "en": "Low stance with quick lateral steps",
+      "ar": "وضع منخفض وخطوات جانبية سريعة",
+      "fr": "Position basse et pas latéraux rapides",
+      "de": "Tiefe Stellung mit schnellen Seitschritten",
+      "es": "Posición baja con pasos laterales rápidos"
+     },
+     "gym": {
+      "en": "Lateral lunge, band walks, 5 m shuffles",
+      "ar": "لانج جانبي، مشي بالباند، شفل 5 م",
+      "fr": "Fente latérale, marche avec élastique, pas chassés sur 5 m",
+      "de": "Seitlicher Ausfallschritt, Gehen mit Band, Sidesteps über 5 m",
+      "es": "Zancada lateral, pasos con banda, desplazamientos de 5 m"
+     }
+    },
+    {
+     "name": {
+      "en": "Short starts and stops",
+      "ar": "انطلاق وفرملة قصيرة",
+      "fr": "Départs et arrêts courts",
+      "de": "Kurze Starts und Stopps",
+      "es": "Arranques y paradas cortos"
+     },
+     "sport": {
+      "en": "48.3% of sprints were linear; the rest curved or changed direction [conte]",
+      "ar": "48.3% من السبرنتات خطية والباقي بانحناء أو تغيير اتجاه [conte]",
+      "fr": "48,3 % des sprints étaient linéaires ; les autres étaient courbes ou avec changement de direction [conte]",
+      "de": "48,3 % der Sprints waren geradlinig; der Rest verlief im Bogen oder mit Richtungswechsel [conte]",
+      "es": "El 48,3 % de los esprints fueron lineales; el resto, curvos o con cambio de dirección [conte]"
+     },
+     "gym": {
+      "en": "Sled push, split squat, deceleration drills",
+      "ar": "دفع زلاجة، سكوات بلغاري، تدريبات توقف",
+      "fr": "Poussée de traîneau, squat bulgare, exercices de décélération",
+      "de": "Schlittenschieben, bulgarische Kniebeuge, Bremsübungen",
+      "es": "Empuje de trineo, sentadilla búlgara, ejercicios de frenada"
+     }
+    },
+    {
+     "name": {
+      "en": "Pushing and contact",
+      "ar": "دفع والتحام",
+      "fr": "Pousser et encaisser le contact",
+      "de": "Drücken und Körperkontakt",
+      "es": "Empuje y contacto"
+     },
+     "sport": {
+      "en": "Post-ups and boxing out",
+      "ar": "بوست أب وبوكس أوت",
+      "fr": "Poste bas et écran de rebond",
+      "de": "Post-ups und Ausboxen",
+      "es": "Juego al poste y bloqueo de rebote"
+     },
+     "gym": {
+      "en": "Bench press, row, loaded carries",
+      "ar": "بنش برس، تجديف، حمل أثقال",
+      "fr": "Développé couché, rowing, portés lestés",
+      "de": "Bankdrücken, Rudern, Tragen von Lasten",
+      "es": "Press de banca, remo, paseos con carga"
+     }
+    },
+    {
+     "name": {
+      "en": "Pivoting",
+      "ar": "دوران وارتكاز",
+      "fr": "Pivoter",
+      "de": "Sternschritt und Drehen",
+      "es": "Pivotar"
+     },
+     "sport": {
+      "en": "Quick turn over one leg",
+      "ar": "دوران سريع على رجل واحدة",
+      "fr": "Rotation rapide sur une jambe",
+      "de": "Schnelle Drehung über einem Bein",
+      "es": "Giro rápido sobre una pierna"
+     },
+     "gym": {
+      "en": "Single-leg RDL, rotational med-ball throw",
+      "ar": "RDL برجل واحدة، رمي كرة طبية دوراني",
+      "fr": "RDL sur une jambe, lancer de médecine-ball en rotation",
+      "de": "Einbeiniges RDL, Medizinballwurf mit Rotation",
+      "es": "Peso muerto rumano a una pierna, lanzamiento rotacional de balón medicinal"
+     }
+    }
+   ],
+   "roles_heading": {
+    "en": "Differences by position",
+    "ar": "الفرق حسب المركز",
+    "fr": "Différences selon le poste",
+    "de": "Unterschiede nach Position",
+    "es": "Diferencias según la posición"
+   },
+   "roles": [
+    {
+     "name": {
+      "en": "Guard",
+      "ar": "الجارد",
+      "fr": "Arrière / meneur",
+      "de": "Guard",
+      "es": "Base"
+     },
+     "text": {
+      "en": "More sprinting and shuffling, less standing [stojb]; holds the ball 11.9% of live time [ferioli]. Prioritise acceleration and change of direction.",
+      "ar": "سبرنت وتحرك جانبي أكثر ووقوف أقل [stojb]، والكرة معه 11.9% من وقت اللعب [ferioli]. ركّز على التسارع وتغيير الاتجاه.",
+      "fr": "Plus de sprints et de pas chassés, moins de temps debout [stojb] ; a le ballon 11,9 % du temps de jeu effectif [ferioli]. Priorité à l'accélération et au changement de direction.",
+      "de": "Mehr Sprints und Sidesteps, weniger Stehen [stojb]; hat den Ball 11,9 % der reinen Spielzeit [ferioli]. Priorität: Beschleunigung und Richtungswechsel.",
+      "es": "Más esprints y desplazamientos laterales, menos tiempo parado [stojb]; tiene el balón el 11,9 % del tiempo de juego [ferioli]. Priorice la aceleración y el cambio de dirección."
+     }
+    },
+    {
+     "name": {
+      "en": "Forward",
+      "ar": "الفورورد",
+      "fr": "Ailier",
+      "de": "Forward",
+      "es": "Alero"
+     },
+     "text": {
+      "en": "A blend of both roles. Balance speed, strength and jumping.",
+      "ar": "خليط من المركزين. وازن بين السرعة والقوة والوثب.",
+      "fr": "Un mélange des deux rôles. Équilibrez vitesse, force et détente.",
+      "de": "Eine Mischung beider Rollen. Schnelligkeit, Kraft und Sprungkraft ausgewogen trainieren.",
+      "es": "Una mezcla de ambos roles. Equilibre velocidad, fuerza y salto."
+     }
+    },
+    {
+     "name": {
+      "en": "Centre",
+      "ar": "السنتر",
+      "fr": "Pivot",
+      "de": "Center",
+      "es": "Pívot"
+     },
+     "text": {
+      "en": "Studies disagree: elite juniors spent less time at high intensity [abdel], while professionals showed the opposite [ferioli]. Prioritise strength and repeated jumping.",
+      "ar": "الدراسات تختلف: ناشئون نخبة قضوا وقتًا أقل في الشدة العالية [abdel]، ومحترفون أظهروا العكس [ferioli]. ركّز على القوة والوثب المتكرر.",
+      "fr": "Les études divergent : des jeunes d'élite passaient moins de temps à haute intensité [abdel], des professionnels montraient l'inverse [ferioli]. Priorité à la force et aux sauts répétés.",
+      "de": "Die Studien widersprechen sich: Elite-Junioren verbrachten weniger Zeit mit hoher Intensität [abdel], bei Profis war es umgekehrt [ferioli]. Priorität: Kraft und wiederholtes Springen.",
+      "es": "Los estudios discrepan: los júniors de élite pasaron menos tiempo a alta intensidad [abdel], mientras que los profesionales mostraron lo contrario [ferioli]. Priorice la fuerza y el salto repetido."
+     }
+    }
+   ],
+   "injury_numbers": [
+    {
+     "value": "2.5",
+     "text": {
+      "en": "ankle sprains per 1000 exposures in games, against 0.8 in training",
+      "ar": "التواء كاحل لكل 1000 مشاركة في المباريات، مقابل 0.8 في التدريب",
+      "fr": "entorses de cheville pour 1000 expositions en match, contre 0,8 à l'entraînement",
+      "de": "Sprunggelenksverstauchungen pro 1000 Einsätze im Spiel, gegenüber 0,8 im Training",
+      "es": "esguinces de tobillo por 1000 exposiciones en partido, frente a 0,8 en entrenamiento"
+     },
+     "ref": "stoji"
+    },
+    {
+     "value": "3.3×",
+     "text": {
+      "en": "ACL injury rate in women compared with men",
+      "ar": "معدل الرباط الصليبي عند السيدات مقارنة بالرجال",
+      "fr": "taux de lésion du LCA chez les femmes par rapport aux hommes",
+      "de": "Rate der Kreuzbandverletzungen bei Frauen im Vergleich zu Männern",
+      "es": "tasa de lesión del LCA en mujeres respecto a hombres"
+     },
+     "ref": "stoji"
+    }
+   ],
+   "injuries": {
+    "en": "Ankle and knee come first; landing and braking are the key protective skills.",
+    "ar": "الكاحل والركبة هما الأولوية، والهبوط والفرملة أهم مهارتين وقائيتين.",
+    "fr": "Cheville et genou d'abord ; réception et freinage sont les compétences protectrices clés.",
+    "de": "Sprunggelenk und Knie zuerst; Landen und Bremsen sind die wichtigsten Schutzfertigkeiten.",
+    "es": "Primero el tobillo y la rodilla; aterrizar y frenar son las habilidades protectoras clave."
+   },
+   "prevention": [
+    {
+     "en": "Neuromuscular prevention programmes lowered the odds of lower-limb injury (OR 0.69) and ankle sprain (OR 0.45). [taylor]",
+     "ar": "برامج الوقاية العصبية العضلية خفّضت احتمال إصابات الرجلين (OR 0.69) والتواء الكاحل (OR 0.45). [taylor]",
+     "fr": "Les programmes de prévention neuromusculaire ont réduit la probabilité de blessure des membres inférieurs (OR 0,69) et d'entorse de cheville (OR 0,45). [taylor]",
+     "de": "Neuromuskuläre Präventionsprogramme senkten die Chance auf Beinverletzungen (OR 0,69) und Sprunggelenksverstauchungen (OR 0,45). [taylor]",
+     "es": "Los programas neuromusculares de prevención redujeron las probabilidades de lesión de piernas (OR 0,69) y de esguince de tobillo (OR 0,45). [taylor]"
+    },
+    {
+     "en": "The same review did not show an effect on ACL injury in basketball. [taylor]",
+     "ar": "نفس المراجعة لم تثبت تأثيرًا على الرباط الصليبي في كرة السلة. [taylor]",
+     "fr": "La même revue n'a pas montré d'effet sur le LCA au basket. [taylor]",
+     "de": "Dieselbe Übersicht zeigte im Basketball keinen Effekt auf Kreuzbandverletzungen. [taylor]",
+     "es": "La misma revisión no mostró efecto sobre las lesiones del LCA en baloncesto. [taylor]"
+    },
+    {
+     "en": "Balance training reduces ankle sprains in general (RR 0.59). [wang]",
+     "ar": "تدريب الاتزان يقلل التواء الكاحل عمومًا (RR 0.59). [wang]",
+     "fr": "Le travail d'équilibre réduit les entorses de cheville en général (RR 0,59). [wang]",
+     "de": "Gleichgewichtstraining verringert Sprunggelenksverstauchungen allgemein (RR 0,59). [wang]",
+     "es": "El entrenamiento de equilibrio reduce los esguinces de tobillo en general (RR 0,59). [wang]"
+    }
+   ],
+   "programme": [
+    {
+     "en": "Train acceleration and braking over 3–10 m rather than long sprints.",
+     "ar": "درّب التسارع والفرملة على 3–10 أمتار بدل السبرنت الطويل.",
+     "fr": "Travaillez l'accélération et le freinage sur 3–10 m plutôt que les longs sprints.",
+     "de": "Trainieren Sie Beschleunigen und Bremsen über 3–10 m statt langer Sprints.",
+     "es": "Entrene la aceleración y la frenada en 3–10 m en lugar de esprints largos."
+    },
+    {
+     "en": "Count weekly jumps before adding plyometrics.",
+     "ar": "احسب عدد الوثبات في الأسبوع قبل إضافة بليومتركس.",
+     "fr": "Comptez les sauts de la semaine avant d'ajouter de la pliométrie.",
+     "de": "Zählen Sie die Sprünge der Woche, bevor Sie Plyometrie ergänzen.",
+     "es": "Cuente los saltos semanales antes de añadir pliometría."
+    },
+    {
+     "en": "Ankle and balance work in every warm-up.",
+     "ar": "كاحل واتزان في كل إحماء.",
+     "fr": "Cheville et équilibre dans chaque échauffement.",
+     "de": "Sprunggelenk und Gleichgewicht in jedes Aufwärmen.",
+     "es": "Trabajo de tobillo y equilibrio en cada calentamiento."
+    }
+   ],
+   "tests": [
+    {
+     "name": "CMJ + reach",
+     "measures": {
+      "en": "Vertical jump",
+      "ar": "الوثب العمودي",
+      "fr": "Détente verticale",
+      "de": "Vertikalsprung",
+      "es": "Salto vertical"
+     }
+    },
+    {
+     "name": "5 / 10 m",
+     "measures": {
+      "en": "Acceleration",
+      "ar": "التسارع",
+      "fr": "Accélération",
+      "de": "Beschleunigung",
+      "es": "Aceleración"
+     }
+    },
+    {
+     "name": "Lane agility",
+     "measures": {
+      "en": "Court agility",
+      "ar": "الرشاقة الخاصة بالملعب",
+      "fr": "Agilité sur le terrain",
+      "de": "Agilität auf dem Feld",
+      "es": "Agilidad en pista"
+     }
+    },
+    {
+     "name": "Yo-Yo IR1",
+     "measures": {
+      "en": "Intermittent endurance",
+      "ar": "التحمل المتقطع",
+      "fr": "Endurance intermittente",
+      "de": "Intermittierende Ausdauer",
+      "es": "Resistencia intermitente"
+     }
+    },
+    {
+     "name": "Y-Balance",
+     "measures": {
+      "en": "Balance and side-to-side difference",
+      "ar": "الاتزان والفرق بين الرجلين",
+      "fr": "Équilibre et différence entre les côtés",
+      "de": "Gleichgewicht und Seitenunterschied",
+      "es": "Equilibrio y diferencia entre lados"
+     }
+    }
+   ]
+  },
+  {
+   "id": "handball",
+   "name": {
+    "en": "Handball",
+    "ar": "كرة اليد",
+    "fr": "Handball",
+    "de": "Handball",
+    "es": "Balonmano"
+   },
+   "line": {
+    "en": "More than half the time is walking or standing; the rest is jumping, throwing and contact at full force",
+    "ar": "أكثر من نصف الوقت مشي ووقوف، والباقي وثب ورمي والتحام بأقصى قوة",
+    "fr": "Plus de la moitié du temps en marche ou à l'arrêt ; le reste, ce sont des sauts, des tirs et des contacts à pleine force",
+    "de": "Mehr als die Hälfte der Zeit wird gegangen oder gestanden; der Rest ist Springen, Werfen und Körperkontakt mit voller Kraft",
+    "es": "Más de la mitad del tiempo se camina o se está parado; el resto es salto, lanzamiento y contacto a plena fuerza"
+   },
+   "who": {
+    "en": "Figures are for elite players in official matches",
+    "ar": "الأرقام للاعبين نخبة في مباريات رسمية",
+    "fr": "Les chiffres concernent des joueurs d'élite en match officiel",
+    "de": "Die Zahlen gelten für Elitespieler in offiziellen Spielen",
+    "es": "Las cifras corresponden a jugadores de élite en partidos oficiales"
+   },
+   "numbers": [
+    {
+     "value": "3.7",
+     "text": {
+      "en": "km per match on average, with wide variation",
+      "ar": "كم في المباراة في المتوسط، مع تفاوت كبير",
+      "fr": "km par match en moyenne, avec de grands écarts",
+      "de": "km pro Spiel im Durchschnitt, mit großer Streuung",
+      "es": "km por partido de media, con mucha variación"
+     },
+     "ref": "garcia"
+    },
+    {
+     "value": "70–90%",
+     "text": {
+      "en": "of maximum heart rate on average",
+      "ar": "من أقصى نبض في المتوسط",
+      "fr": "de la fréquence cardiaque maximale en moyenne",
+      "de": "der maximalen Herzfrequenz im Durchschnitt",
+      "es": "de la frecuencia cardiaca máxima de media"
+     },
+     "ref": "garcia"
+    },
+    {
+     "value": "3.9",
+     "text": {
+      "en": "high-intensity actions a minute, roughly",
+      "ar": "حركة عالية الشدة في الدقيقة تقريبًا",
+      "fr": "actions à haute intensité par minute environ",
+      "de": "hochintensive Aktionen pro Minute, ungefähr",
+      "es": "acciones de alta intensidad por minuto, aproximadamente"
+     },
+     "ref": "garcia"
+    },
+    {
+     "value": "<5%",
+     "text": {
+      "en": "of the time is sprinting",
+      "ar": "من الوقت سبرنت",
+      "fr": "du temps en sprint",
+      "de": "der Zeit wird gesprintet",
+      "es": "del tiempo es esprint"
+     },
+     "ref": "garcia"
+    }
+   ],
+   "energy": {
+    "en": "Intermittent work: low intensity can fill up to 70% of the match, broken by many repeated hard actions [karcher]. Power first, then the ability to repeat it.",
+    "ar": "مجهود متقطع: قد يصل الوقت منخفض الشدة إلى 70% من المباراة، تتخلله حركات قوية متكررة [karcher]. القدرة أولًا، ثم القدرة على تكرارها.",
+    "fr": "Effort intermittent : la basse intensité peut occuper jusqu'à 70 % du match, coupée par de nombreuses actions intenses [karcher]. La puissance d'abord, puis la capacité à la répéter.",
+    "de": "Intermittierende Arbeit: Niedrige Intensität kann bis zu 70 % des Spiels ausmachen, unterbrochen von vielen harten Aktionen [karcher]. Erst die Schnellkraft, dann die Fähigkeit, sie zu wiederholen.",
+    "es": "Trabajo intermitente: la baja intensidad puede ocupar hasta el 70 % del partido, interrumpida por muchas acciones duras repetidas [karcher]. Primero la potencia, después la capacidad de repetirla."
+   },
+   "fitness": {
+    "aer": {
+     "score": 4,
+     "why": {
+      "en": "Keeps hard actions sharp for 60 minutes",
+      "ar": "يحافظ على جودة الحركات القوية 60 دقيقة",
+      "fr": "Garde les actions intenses efficaces pendant 60 minutes",
+      "de": "Hält harte Aktionen 60 Minuten lang wirksam",
+      "es": "Mantiene la calidad de las acciones duras durante 60 minutos"
+     }
+    },
+    "rsa": {
+     "score": 5,
+     "why": {
+      "en": "Several hard actions every minute",
+      "ar": "حركات قوية متكررة في كل دقيقة",
+      "fr": "Plusieurs actions intenses chaque minute",
+      "de": "Mehrere harte Aktionen pro Minute",
+      "es": "Varias acciones duras cada minuto"
+     }
+    },
+    "spd": {
+     "score": 4,
+     "why": {
+      "en": "Fast breaks, especially for wings",
+      "ar": "الهجمة المرتدة، خاصة للأجنحة",
+      "fr": "Contre-attaques, surtout pour les ailiers",
+      "de": "Tempogegenstöße, vor allem für Außenspieler",
+      "es": "Contraataques, sobre todo para los extremos"
+     }
+    },
+    "cod": {
+     "score": 5,
+     "why": {
+      "en": "Over 100 hard accelerations a match in every position",
+      "ar": "أكثر من 100 تسارع قوي في المباراة في كل المراكز",
+      "fr": "Plus de 100 fortes accélérations par match à tous les postes",
+      "de": "Über 100 starke Beschleunigungen pro Spiel auf jeder Position",
+      "es": "Más de 100 aceleraciones fuertes por partido en todas las posiciones"
+     }
+    },
+    "str": {
+     "score": 4,
+     "why": {
+      "en": "Base for jumping, contact and throwing",
+      "ar": "أساس للوثب والالتحام والرمي",
+      "fr": "Base du saut, du contact et du tir",
+      "de": "Basis für Springen, Körperkontakt und Werfen",
+      "es": "Base del salto, el contacto y el lanzamiento"
+     }
+    },
+    "pow": {
+     "score": 4,
+     "why": {
+      "en": "Jump shots and blocking",
+      "ar": "التصويب بالوثب والبلوك",
+      "fr": "Tir en suspension et contre",
+      "de": "Sprungwurf und Block",
+      "es": "Lanzamiento en salto y blocaje"
+     }
+    },
+    "upp": {
+     "score": 5,
+     "why": {
+      "en": "Throwing speed and wrestling with defenders",
+      "ar": "سرعة الرمي والصراع مع المدافع",
+      "fr": "Vitesse de tir et lutte avec le défenseur",
+      "de": "Wurfgeschwindigkeit und Ringen mit dem Verteidiger",
+      "es": "Velocidad de lanzamiento y lucha con los defensores"
+     }
+    },
+    "trk": {
+     "score": 4,
+     "why": {
+      "en": "Carries force from legs to arm",
+      "ar": "ينقل القوة من الرجلين إلى الذراع",
+      "fr": "Transmet la force des jambes au bras",
+      "de": "Überträgt Kraft von den Beinen auf den Arm",
+      "es": "Lleva la fuerza de las piernas al brazo"
+     }
+    },
+    "mob": {
+     "score": 4,
+     "why": {
+      "en": "Shoulder rotation and upper-back mobility",
+      "ar": "دوران الكتف ومرونة الظهر العلوي",
+      "fr": "Rotation de l'épaule et mobilité du haut du dos",
+      "de": "Schulterrotation und Beweglichkeit des oberen Rückens",
+      "es": "Rotación de hombro y movilidad de la espalda alta"
+     }
+    },
+    "bal": {
+     "score": 4,
+     "why": {
+      "en": "Landing after contact in the air",
+      "ar": "هبوط بعد التحام في الهواء",
+      "fr": "Réception après un contact en l'air",
+      "de": "Landen nach Kontakt in der Luft",
+      "es": "Aterrizar tras un contacto en el aire"
+     }
+    }
+   },
+   "movements": [
+    {
+     "name": {
+      "en": "Overhead throwing",
+      "ar": "رمي من فوق الرأس",
+      "fr": "Tir au-dessus de la tête",
+      "de": "Überkopfwurf",
+      "es": "Lanzamiento por encima de la cabeza"
+     },
+     "sport": {
+      "en": "Backs throw about 10 times a match [garcia]",
+      "ar": "الظهير يرمي نحو 10 مرات في المباراة [garcia]",
+      "fr": "Les arrières tirent environ 10 fois par match [garcia]",
+      "de": "Rückraumspieler werfen etwa 10-mal pro Spiel [garcia]",
+      "es": "La primera línea lanza unas 10 veces por partido [garcia]"
+     },
+     "gym": {
+      "en": "Bench press, pullover, med-ball throws, shoulder external rotation",
+      "ar": "بنش برس، بول أوفر، رمي كرة طبية، دوران خارجي للكتف",
+      "fr": "Développé couché, pull-over, lancers de médecine-ball, rotation externe d'épaule",
+      "de": "Bankdrücken, Pullover, Medizinballwürfe, Außenrotation der Schulter",
+      "es": "Press de banca, pullover, lanzamientos de balón medicinal, rotación externa de hombro"
+     }
+    },
+    {
+     "name": {
+      "en": "Jumping and landing",
+      "ar": "وثب وهبوط",
+      "fr": "Sauter et se réceptionner",
+      "de": "Springen und landen",
+      "es": "Saltar y aterrizar"
+     },
+     "sport": {
+      "en": "Jump shots and blocks, often off one leg",
+      "ar": "تصويب بالوثب وبلوك، غالبًا بارتقاء برجل واحدة",
+      "fr": "Tirs en suspension et contres, souvent sur un appui",
+      "de": "Sprungwürfe und Blocks, oft einbeinig abgesprungen",
+      "es": "Lanzamientos en salto y blocajes, a menudo con impulso a una pierna"
+     },
+     "gym": {
+      "en": "Squat, step-up, single-leg landings",
+      "ar": "سكوات، ستيب أب، هبوط برجل واحدة",
+      "fr": "Squat, step-up, réceptions sur une jambe",
+      "de": "Kniebeuge, Step-up, einbeinige Landungen",
+      "es": "Sentadilla, subida al cajón, aterrizajes a una pierna"
+     }
+    },
+    {
+     "name": {
+      "en": "Stopping and cutting",
+      "ar": "توقف وتغيير اتجاه",
+      "fr": "S'arrêter et changer d'appui",
+      "de": "Stoppen und Richtung wechseln",
+      "es": "Parar y cambiar de dirección"
+     },
+     "sport": {
+      "en": "Feints and bursts between defenders",
+      "ar": "خداع وانطلاق بين المدافعين",
+      "fr": "Feintes et débordements entre les défenseurs",
+      "de": "Täuschungen und Durchbrüche zwischen Verteidigern",
+      "es": "Fintas y arrancadas entre defensores"
+     },
+     "gym": {
+      "en": "Split squat, lateral lunge, deceleration drills",
+      "ar": "سكوات بلغاري، لانج جانبي، تدريبات توقف",
+      "fr": "Squat bulgare, fente latérale, exercices de décélération",
+      "de": "Bulgarische Kniebeuge, seitlicher Ausfallschritt, Bremsübungen",
+      "es": "Sentadilla búlgara, zancada lateral, ejercicios de frenada"
+     }
+    },
+    {
+     "name": {
+      "en": "Pushing, pulling, wrestling",
+      "ar": "دفع وشد وصراع",
+      "fr": "Pousser, tirer, lutter",
+      "de": "Drücken, ziehen, ringen",
+      "es": "Empujar, tirar, luchar"
+     },
+     "sport": {
+      "en": "Defending and pivot play",
+      "ar": "الدفاع ولاعب الدائرة",
+      "fr": "Défense et jeu de pivot",
+      "de": "Verteidigung und Kreisläuferspiel",
+      "es": "Defensa y juego de pivote"
+     },
+     "gym": {
+      "en": "Row, pull-up, sled push, carries",
+      "ar": "تجديف، عقلة، دفع زلاجة، حمل أثقال",
+      "fr": "Rowing, traction, poussée de traîneau, portés",
+      "de": "Rudern, Klimmzug, Schlittenschieben, Tragen",
+      "es": "Remo, dominadas, empuje de trineo, paseos con carga"
+     }
+    },
+    {
+     "name": {
+      "en": "Trunk rotation",
+      "ar": "دوران الجذع",
+      "fr": "Rotation du tronc",
+      "de": "Rumpfrotation",
+      "es": "Rotación del tronco"
+     },
+     "sport": {
+      "en": "Shooting and fast passing",
+      "ar": "التصويب والتمرير السريع",
+      "fr": "Tirs et passes rapides",
+      "de": "Würfe und schnelle Pässe",
+      "es": "Lanzamientos y pases rápidos"
+     },
+     "gym": {
+      "en": "Cable woodchop, landmine rotation",
+      "ar": "كابل وود تشوب، لاندماين روتيشن",
+      "fr": "Woodchop à la poulie, rotation landmine",
+      "de": "Woodchop am Kabelzug, Landmine-Rotation",
+      "es": "Leñador en polea, rotación landmine"
+     }
+    }
+   ],
+   "roles_heading": {
+    "en": "Differences by position",
+    "ar": "الفرق حسب المركز",
+    "fr": "Différences selon le poste",
+    "de": "Unterschiede nach Position",
+    "es": "Diferencias según la posición"
+   },
+   "roles": [
+    {
+     "name": {
+      "en": "Wing",
+      "ar": "الجناح",
+      "fr": "Ailier",
+      "de": "Außenspieler",
+      "es": "Extremo"
+     },
+     "text": {
+      "en": "Most fast running and fast breaks (6.7 a match) [garcia]. Prioritise repeated sprinting.",
+      "ar": "أكثر مسافة سريعة وأكثر هجمات مرتدة (6.7 في المباراة) [garcia]. ركّز على السبرنت المتكرر.",
+      "fr": "Le plus de courses rapides et de contre-attaques (6,7 par match) [garcia]. Priorité aux sprints répétés.",
+      "de": "Die meisten schnellen Läufe und Tempogegenstöße (6,7 pro Spiel) [garcia]. Priorität: wiederholte Sprints.",
+      "es": "La mayor carrera rápida y más contraataques (6,7 por partido) [garcia]. Priorice los esprints repetidos."
+     }
+    },
+    {
+     "name": {
+      "en": "Back",
+      "ar": "الظهير",
+      "fr": "Arrière",
+      "de": "Rückraumspieler",
+      "es": "Primera línea"
+     },
+     "text": {
+      "en": "Most throws (9.9) with many jumps and stops [garcia]. Prioritise throwing power and shoulder care.",
+      "ar": "أكثر رمي (9.9) مع وثب وتوقف كثير [garcia]. ركّز على قدرة الرمي وحماية الكتف.",
+      "fr": "Le plus de tirs (9,9), avec beaucoup de sauts et d'arrêts [garcia]. Priorité à la puissance de tir et à la protection de l'épaule.",
+      "de": "Die meisten Würfe (9,9), dazu viele Sprünge und Stopps [garcia]. Priorität: Wurfkraft und Schulterschutz.",
+      "es": "Más lanzamientos (9,9), con muchos saltos y paradas [garcia]. Priorice la potencia de lanzamiento y el cuidado del hombro."
+     }
+    },
+    {
+     "name": {
+      "en": "Pivot",
+      "ar": "لاعب الدائرة",
+      "fr": "Pivot",
+      "de": "Kreisläufer",
+      "es": "Pivote"
+     },
+     "text": {
+      "en": "By far the most body contact [garcia]. Prioritise maximal strength and trunk.",
+      "ar": "أكثر التحام بدني بفارق كبير [garcia]. ركّز على القوة القصوى والجذع.",
+      "fr": "De loin le plus de contacts [garcia]. Priorité à la force maximale et au tronc.",
+      "de": "Mit Abstand der meiste Körperkontakt [garcia]. Priorität: Maximalkraft und Rumpf.",
+      "es": "Con diferencia, el mayor contacto corporal [garcia]. Priorice la fuerza máxima y el tronco."
+     }
+    },
+    {
+     "name": {
+      "en": "Goalkeeper",
+      "ar": "حارس المرمى",
+      "fr": "Gardien de but",
+      "de": "Torwart",
+      "es": "Portero"
+     },
+     "text": {
+      "en": "No figures collected in this version. In practice: reaction, hip mobility and explosive side steps.",
+      "ar": "لم نجمع أرقامًا له في هذه النسخة. عمليًا: رد فعل ومرونة فخذ وخطوات جانبية انفجارية.",
+      "fr": "Aucun chiffre recueilli dans cette version. En pratique : réaction, mobilité des hanches et pas latéraux explosifs.",
+      "de": "In dieser Version keine Zahlen erhoben. In der Praxis: Reaktion, Hüftbeweglichkeit und explosive Seitschritte.",
+      "es": "No se recogieron cifras en esta versión. En la práctica: reacción, movilidad de cadera y pasos laterales explosivos."
+     }
+    }
+   ],
+   "injury_numbers": [
+    {
+     "value": "41%",
+     "text": {
+      "en": "lower odds of lower-limb injury with prevention programmes",
+      "ar": "احتمال أقل لإصابات الرجلين مع برامج الوقاية",
+      "fr": "de probabilité en moins de blessure des membres inférieurs avec les programmes de prévention",
+      "de": "geringere Chance auf Beinverletzungen mit Präventionsprogrammen",
+      "es": "menos probabilidades de lesión de piernas con programas de prevención"
+     },
+     "ref": "naderi"
+    },
+    {
+     "value": "28%",
+     "text": {
+      "en": "lower risk of shoulder problems with the OSTRC programme",
+      "ar": "خطر أقل لمشاكل الكتف مع برنامج OSTRC",
+      "fr": "de risque en moins de problèmes d'épaule avec le programme OSTRC",
+      "de": "geringeres Risiko für Schulterprobleme mit dem OSTRC-Programm",
+      "es": "menos riesgo de problemas de hombro con el programa OSTRC"
+     },
+     "ref": "anders"
+    }
+   ],
+   "injuries": {
+    "en": "Most often injured: thigh, knee, ankle and shoulder, mainly in competition. [vila]",
+    "ar": "أكثر المناطق إصابة: الفخذ والركبة والكاحل والكتف، ومعظمها في المباريات. [vila]",
+    "fr": "Zones les plus touchées : cuisse, genou, cheville et épaule, surtout en compétition. [vila]",
+    "de": "Am häufigsten verletzt: Oberschenkel, Knie, Sprunggelenk und Schulter, vor allem im Wettkampf. [vila]",
+    "es": "Lo que más se lesiona: muslo, rodilla, tobillo y hombro, sobre todo en competición. [vila]"
+   },
+   "prevention": [
+    {
+     "en": "The OSTRC shoulder programme, three times a week inside the warm-up. [anders]",
+     "ar": "برنامج OSTRC للكتف ثلاث مرات أسبوعيًا داخل الإحماء. [anders]",
+     "fr": "Le programme d'épaule OSTRC, trois fois par semaine pendant l'échauffement. [anders]",
+     "de": "Das OSTRC-Schulterprogramm, dreimal pro Woche im Aufwärmen. [anders]",
+     "es": "El programa de hombro OSTRC, tres veces por semana dentro del calentamiento. [anders]"
+    },
+    {
+     "en": "Exercise-based prevention lowered the odds of shoulder (OR 0.60), knee (0.53) and ankle (0.57) injury. [naderi]",
+     "ar": "برامج التمارين الوقائية خفّضت احتمال إصابات الكتف (OR 0.60) والركبة (0.53) والكاحل (0.57). [naderi]",
+     "fr": "La prévention par l'exercice a réduit la probabilité de blessure de l'épaule (OR 0,60), du genou (0,53) et de la cheville (0,57). [naderi]",
+     "de": "Übungsbasierte Prävention senkte die Chance auf Verletzungen von Schulter (OR 0,60), Knie (0,53) und Sprunggelenk (0,57). [naderi]",
+     "es": "La prevención basada en ejercicio redujo las probabilidades de lesión de hombro (OR 0,60), rodilla (0,53) y tobillo (0,57). [naderi]"
+    }
+   ],
+   "programme": [
+    {
+     "en": "Resistance training raises throwing speed, most reliably with compound barbell lifts. [hadji]",
+     "ar": "تدريب المقاومة يزيد سرعة الرمي، وأثبت النتائج مع التمارين المركبة بالبار. [hadji]",
+     "fr": "La musculation augmente la vitesse de tir, le plus nettement avec les exercices polyarticulaires à la barre. [hadji]",
+     "de": "Krafttraining erhöht die Wurfgeschwindigkeit, am zuverlässigsten mit Mehrgelenksübungen an der Langhantel. [hadji]",
+     "es": "El entrenamiento de fuerza aumenta la velocidad de lanzamiento, de forma más fiable con ejercicios multiarticulares con barra. [hadji]"
+    },
+    {
+     "en": "Count weekly throws and build the load gradually.",
+     "ar": "احسب عدد الرميات الأسبوعي، وزد الحمل تدريجيًا.",
+     "fr": "Comptez les tirs de la semaine et augmentez la charge progressivement.",
+     "de": "Zählen Sie die Würfe pro Woche und steigern Sie die Belastung schrittweise.",
+     "es": "Cuente los lanzamientos semanales y aumente la carga de forma gradual."
+    },
+    {
+     "en": "Do not build fitness on long slow running alone. Use intermittent work with stops.",
+     "ar": "لا تبنِ اللياقة على جري طويل بطيء فقط. استخدم مجهودًا متقطعًا بتوقفات.",
+     "fr": "Ne bâtissez pas la condition physique sur la seule course longue et lente. Utilisez un travail intermittent avec des arrêts.",
+     "de": "Bauen Sie die Fitness nicht nur auf langen, langsamen Läufen auf. Nutzen Sie intermittierende Arbeit mit Stopps.",
+     "es": "No base la condición física solo en carrera larga y lenta. Use trabajo intermitente con paradas."
+    }
+   ],
+   "tests": [
+    {
+     "name": "Throwing speed",
+     "measures": {
+      "en": "Radar throwing speed",
+      "ar": "سرعة الرمي بالرادار",
+      "fr": "Vitesse de tir au radar",
+      "de": "Wurfgeschwindigkeit mit Radar",
+      "es": "Velocidad de lanzamiento con radar"
+     }
+    },
+    {
+     "name": "CMJ",
+     "measures": {
+      "en": "Leg power",
+      "ar": "قدرة الرجلين",
+      "fr": "Puissance des jambes",
+      "de": "Schnellkraft der Beine",
+      "es": "Potencia de piernas"
+     }
+    },
+    {
+     "name": "10 / 20 m",
+     "measures": {
+      "en": "Acceleration",
+      "ar": "التسارع",
+      "fr": "Accélération",
+      "de": "Beschleunigung",
+      "es": "Aceleración"
+     }
+    },
+    {
+     "name": "1RM bench / squat",
+     "measures": {
+      "en": "Maximal strength",
+      "ar": "القوة القصوى",
+      "fr": "Force maximale",
+      "de": "Maximalkraft",
+      "es": "Fuerza máxima"
+     }
+    },
+    {
+     "name": "ER:IR shoulder",
+     "measures": {
+      "en": "Shoulder rotation strength balance",
+      "ar": "توازن قوة دوران الكتف",
+      "fr": "Équilibre des forces de rotation de l'épaule",
+      "de": "Kraftverhältnis der Schulterrotatoren",
+      "es": "Equilibrio de fuerza en la rotación del hombro"
+     }
+    },
+    {
+     "name": "Yo-Yo IR1",
+     "measures": {
+      "en": "Intermittent endurance",
+      "ar": "التحمل المتقطع",
+      "fr": "Endurance intermittente",
+      "de": "Intermittierende Ausdauer",
+      "es": "Resistencia intermitente"
+     }
+    }
+   ]
+  },
+  {
+   "id": "volleyball",
+   "name": {
+    "en": "Volleyball",
+    "ar": "الكرة الطائرة",
+    "fr": "Volley-ball",
+    "de": "Volleyball",
+    "es": "Voleibol"
+   },
+   "line": {
+    "en": "A game of repeated jumps: setters jump most, hitters and middles jump highest",
+    "ar": "رياضة وثب متكرر: المُعِدّ يثب أكثر، والضارب والسنتر يثبان أعلى",
+    "fr": "Un jeu de sauts répétés : le passeur saute le plus, attaquants et centraux sautent le plus haut",
+    "de": "Ein Spiel wiederholter Sprünge: Zuspieler springen am häufigsten, Angreifer und Mittelblocker am höchsten",
+    "es": "Un juego de saltos repetidos: los colocadores saltan más veces, los atacantes y centrales saltan más alto"
+   },
+   "who": {
+    "en": "Jump counts come from a pilot study of 7 men, so treat them as estimates",
+    "ar": "عدد الوثبات من دراسة استطلاعية على 7 لاعبين رجال، فاعتبره تقديرًا",
+    "fr": "Le nombre de sauts vient d'une étude pilote sur 7 hommes : considérez-le comme une estimation",
+    "de": "Die Sprungzahlen stammen aus einer Pilotstudie mit 7 Männern und sind als Schätzung zu verstehen",
+    "es": "Los saltos proceden de un estudio piloto con 7 hombres; tómelos como estimaciones"
+   },
+   "numbers": [
+    {
+     "value": "31.7",
+     "text": {
+      "en": "jumps a set for the setter",
+      "ar": "وثبة في الشوط للمُعِدّ",
+      "fr": "sauts par set pour le passeur",
+      "de": "Sprünge pro Satz beim Zuspieler",
+      "es": "saltos por set del colocador"
+     },
+     "ref": "lima"
+    },
+    {
+     "value": "20.7",
+     "text": {
+      "en": "jumps a set for the middle blocker",
+      "ar": "وثبة في الشوط للسنتر",
+      "fr": "sauts par set pour le central",
+      "de": "Sprünge pro Satz beim Mittelblocker",
+      "es": "saltos por set del central"
+     },
+     "ref": "lima"
+    },
+    {
+     "value": "13.3",
+     "text": {
+      "en": "jumps a set for the outside hitter",
+      "ar": "وثبة في الشوط للضارب",
+      "fr": "sauts par set pour le réceptionneur-attaquant",
+      "de": "Sprünge pro Satz beim Außenangreifer",
+      "es": "saltos por set del receptor-atacante"
+     },
+     "ref": "lima"
+    },
+    {
+     "value": "40%",
+     "text": {
+      "en": "of jumps are blocks, roughly",
+      "ar": "من الوثبات للبلوك تقريبًا",
+      "fr": "des sauts sont des contres, environ",
+      "de": "der Sprünge sind Blocks, ungefähr",
+      "es": "de los saltos son bloqueos, aproximadamente"
+     },
+     "ref": "lima"
+    }
+   ],
+   "energy": {
+    "en": "Very short bursts with rest between them. The phosphagen system leads and the aerobic one supports recovery in long matches. This is a general description; we found no measured split we could rely on.",
+    "ar": "انفجارات قصيرة جدًا بينها راحة. النظام الفوسفاتي هو الأساس، والهوائي يدعم الاستشفاء في المباريات الطويلة. هذا وصف عام، ولم نجد نسبًا مقاسة نثق فيها.",
+    "fr": "Des explosions très brèves entrecoupées de repos. Le système des phosphagènes domine et l'aérobie aide à récupérer dans les longs matchs. C'est une description générale ; nous n'avons pas trouvé de répartition mesurée fiable.",
+    "de": "Sehr kurze Explosionen mit Pausen dazwischen. Das Phosphatsystem führt, das aerobe hilft bei der Erholung in langen Spielen. Das ist eine allgemeine Beschreibung; eine verlässlich gemessene Aufteilung haben wir nicht gefunden.",
+    "es": "Explosiones muy cortas con descanso entre ellas. Domina el sistema de fosfágenos y el aeróbico apoya la recuperación en partidos largos. Es una descripción general; no encontramos un reparto medido fiable."
+   },
+   "fitness": {
+    "aer": {
+     "score": 2,
+     "why": {
+      "en": "A good base is enough for recovery in long matches",
+      "ar": "يكفي مستوى جيد للاستشفاء في المباريات الطويلة",
+      "fr": "Une bonne base suffit pour récupérer dans les longs matchs",
+      "de": "Eine gute Basis genügt für die Erholung in langen Spielen",
+      "es": "Una buena base basta para recuperarse en partidos largos"
+     }
+    },
+    "rsa": {
+     "score": 3,
+     "why": {
+      "en": "Jumping just as well in the fifth set",
+      "ar": "تكرار الوثب بنفس الجودة حتى الشوط الخامس",
+      "fr": "Sauter aussi bien au cinquième set",
+      "de": "Im fünften Satz noch genauso gut springen",
+      "es": "Saltar igual de bien en el quinto set"
+     }
+    },
+    "spd": {
+     "score": 3,
+     "why": {
+      "en": "Approach steps and reaction over short distances",
+      "ar": "خطوات اقتراب ورد فعل على مسافة قصيرة",
+      "fr": "Pas d'élan et réaction sur de courtes distances",
+      "de": "Anlaufschritte und Reaktion auf kurzer Strecke",
+      "es": "Pasos de aproximación y reacción en distancias cortas"
+     }
+    },
+    "cod": {
+     "score": 3,
+     "why": {
+      "en": "Lateral moves to block, drops to defend",
+      "ar": "تحرك جانبي للبلوك وارتداد للدفاع",
+      "fr": "Déplacements latéraux au contre, replis en défense",
+      "de": "Seitwärts zum Block, zurück zur Abwehr",
+      "es": "Desplazamiento lateral para bloquear, retroceso para defender"
+     }
+    },
+    "str": {
+     "score": 4,
+     "why": {
+      "en": "Base for jumping and knee protection",
+      "ar": "أساس الوثب وحماية الركبة",
+      "fr": "Base du saut et protection du genou",
+      "de": "Basis für Springen und Knieschutz",
+      "es": "Base del salto y la protección de la rodilla"
+     }
+    },
+    "pow": {
+     "score": 5,
+     "why": {
+      "en": "The key quality for spiking, blocking and serving",
+      "ar": "أهم عنصر في الضرب والبلوك والإرسال",
+      "fr": "La qualité clé pour attaquer, contrer et servir",
+      "de": "Die wichtigste Eigenschaft für Angriff, Block und Aufschlag",
+      "es": "La cualidad clave para rematar, bloquear y sacar"
+     }
+    },
+    "upp": {
+     "score": 4,
+     "why": {
+      "en": "Spike and serve speed, firm blocks",
+      "ar": "سرعة الضربة والإرسال وقوة البلوك",
+      "fr": "Vitesse d'attaque et de service, contres solides",
+      "de": "Schlag- und Aufschlaggeschwindigkeit, stabiler Block",
+      "es": "Velocidad de remate y saque, bloqueo firme"
+     }
+    },
+    "trk": {
+     "score": 3,
+     "why": {
+      "en": "Transfers force to the arm in the air",
+      "ar": "ينقل القوة في الهواء للذراع",
+      "fr": "Transmet la force au bras en l'air",
+      "de": "Überträgt in der Luft Kraft auf den Arm",
+      "es": "Transmite la fuerza al brazo en el aire"
+     }
+    },
+    "mob": {
+     "score": 4,
+     "why": {
+      "en": "Overhead shoulder, ankle and hip",
+      "ar": "الكتف فوق الرأس والكاحل والفخذ",
+      "fr": "Épaule au-dessus de la tête, cheville et hanche",
+      "de": "Schulter über Kopf, Sprunggelenk und Hüfte",
+      "es": "Hombro por encima de la cabeza, tobillo y cadera"
+     }
+    },
+    "bal": {
+     "score": 5,
+     "why": {
+      "en": "Every jump ends in a landing, the risky moment",
+      "ar": "كل وثبة تنتهي بهبوط، والهبوط لحظة الخطر",
+      "fr": "Chaque saut finit par une réception, le moment à risque",
+      "de": "Jeder Sprung endet mit einer Landung, dem riskanten Moment",
+      "es": "Cada salto acaba en un aterrizaje, el momento de riesgo"
+     }
+    }
+   },
+   "movements": [
+    {
+     "name": {
+      "en": "Vertical jump",
+      "ar": "وثب عمودي",
+      "fr": "Détente verticale",
+      "de": "Vertikalsprung",
+      "es": "Salto vertical"
+     },
+     "sport": {
+      "en": "Most jumps are submaximal; attacks and blocks reach about 67–78% of max [lima]",
+      "ar": "معظم الوثبات أقل من الأقصى؛ الهجوم والبلوك نحو 67–78% منه [lima]",
+      "fr": "La plupart des sauts sont sous-maximaux ; attaques et contres atteignent environ 67–78 % du maximum [lima]",
+      "de": "Die meisten Sprünge sind submaximal; Angriff und Block erreichen etwa 67–78 % des Maximums [lima]",
+      "es": "La mayoría de los saltos son submáximos; ataque y bloqueo alcanzan cerca del 67–78 % del máximo [lima]"
+     },
+     "gym": {
+      "en": "Squat, hang clean, light loaded jumps",
+      "ar": "سكوات، هانج كلين، وثب بحمل خفيف",
+      "fr": "Squat, hang clean, sauts légèrement lestés",
+      "de": "Kniebeuge, Hang Clean, Sprünge mit leichter Last",
+      "es": "Sentadilla, cargada colgante, saltos con carga ligera"
+     }
+    },
+    {
+     "name": {
+      "en": "Landing",
+      "ar": "هبوط",
+      "fr": "Se réceptionner",
+      "de": "Landen",
+      "es": "Aterrizar"
+     },
+     "sport": {
+      "en": "On two legs or one after a spike",
+      "ar": "على رجلين أو رجل واحدة بعد الضرب",
+      "fr": "Sur deux jambes, ou une seule après une attaque",
+      "de": "Auf zwei Beinen oder nach dem Angriff auf einem",
+      "es": "Con dos piernas, o con una tras el remate"
+     },
+     "gym": {
+      "en": "Box drop landings, split squat",
+      "ar": "هبوط من صندوق، سكوات بلغاري",
+      "fr": "Réceptions depuis un caisson, squat bulgare",
+      "de": "Landungen vom Kasten, bulgarische Kniebeuge",
+      "es": "Aterrizajes desde cajón, sentadilla búlgara"
+     }
+    },
+    {
+     "name": {
+      "en": "Overhead hitting",
+      "ar": "ضرب من فوق الرأس",
+      "fr": "Frappe au-dessus de la tête",
+      "de": "Überkopfschlag",
+      "es": "Golpeo por encima de la cabeza"
+     },
+     "sport": {
+      "en": "The arm accelerates, then brakes",
+      "ar": "تسارع ثم فرملة للذراع",
+      "fr": "Le bras accélère, puis freine",
+      "de": "Der Arm beschleunigt und bremst dann ab",
+      "es": "El brazo acelera y después frena"
+     },
+     "gym": {
+      "en": "Pullover, external rotation, med-ball throws",
+      "ar": "بول أوفر، دوران خارجي، رمي كرة طبية",
+      "fr": "Pull-over, rotation externe, lancers de médecine-ball",
+      "de": "Pullover, Außenrotation, Medizinballwürfe",
+      "es": "Pullover, rotación externa, lanzamientos de balón medicinal"
+     }
+    },
+    {
+     "name": {
+      "en": "Lateral movement",
+      "ar": "تحرك جانبي",
+      "fr": "Déplacement latéral",
+      "de": "Seitliche Bewegung",
+      "es": "Movimiento lateral"
+     },
+     "sport": {
+      "en": "Blocking steps along the net",
+      "ar": "خطوات البلوك على الشبكة",
+      "fr": "Pas de contre le long du filet",
+      "de": "Blockschritte am Netz entlang",
+      "es": "Pasos de bloqueo a lo largo de la red"
+     },
+     "gym": {
+      "en": "Lateral lunge, shuffle into jump",
+      "ar": "لانج جانبي، شفل ثم وثب",
+      "fr": "Fente latérale, pas chassés puis saut",
+      "de": "Seitlicher Ausfallschritt, Sidestep mit Sprung",
+      "es": "Zancada lateral, desplazamiento lateral con salto"
+     }
+    },
+    {
+     "name": {
+      "en": "Low defensive stance",
+      "ar": "وضع منخفض للاستقبال",
+      "fr": "Position défensive basse",
+      "de": "Tiefe Abwehrstellung",
+      "es": "Posición defensiva baja"
+     },
+     "sport": {
+      "en": "Passing, digging and diving",
+      "ar": "استقبال ودفاع وغطس",
+      "fr": "Réception, défense et plongeon",
+      "de": "Annahme, Abwehr und Hechten",
+      "es": "Recepción, defensa y planchas"
+     },
+     "gym": {
+      "en": "Goblet squat, Cossack squat, plank",
+      "ar": "جوبلت سكوات، كوساك، بلانك",
+      "fr": "Goblet squat, Cossack squat, planche",
+      "de": "Goblet Squat, Cossack Squat, Unterarmstütz",
+      "es": "Sentadilla goblet, sentadilla cosaca, plancha"
+     }
+    }
+   ],
+   "roles_heading": {
+    "en": "Differences by position",
+    "ar": "الفرق حسب المركز",
+    "fr": "Différences selon le poste",
+    "de": "Unterschiede nach Position",
+    "es": "Diferencias según la posición"
+   },
+   "roles": [
+    {
+     "name": {
+      "en": "Setter",
+      "ar": "المُعِدّ",
+      "fr": "Passeur",
+      "de": "Zuspieler",
+      "es": "Colocador"
+     },
+     "text": {
+      "en": "Most jumps, at lower height (about 45 cm) [lima]. Prioritise jump endurance and ankles.",
+      "ar": "أكثر وثبات بارتفاع أقل (نحو 45 سم) [lima]. ركّز على تحمل الوثب والكاحل.",
+      "fr": "Le plus de sauts, mais moins hauts (environ 45 cm) [lima]. Priorité à l'endurance de saut et aux chevilles.",
+      "de": "Die meisten Sprünge, aber niedriger (etwa 45 cm) [lima]. Priorität: Sprungausdauer und Sprunggelenke.",
+      "es": "Más saltos, a menor altura (unos 45 cm) [lima]. Priorice la resistencia de salto y los tobillos."
+     }
+    },
+    {
+     "name": {
+      "en": "Middle blocker",
+      "ar": "السنتر",
+      "fr": "Central",
+      "de": "Mittelblocker",
+      "es": "Central"
+     },
+     "text": {
+      "en": "Many high jumps [rebelo] and the highest injury rate of all positions [bere]. Watch the jump count.",
+      "ar": "وثبات عالية كثيرة [rebelo]، وأعلى معدل إصابات بين المراكز [bere]. راقب عدد وثباته.",
+      "fr": "Beaucoup de sauts hauts [rebelo] et le taux de blessure le plus élevé de tous les postes [bere]. Surveillez le nombre de sauts.",
+      "de": "Viele hohe Sprünge [rebelo] und die höchste Verletzungsrate aller Positionen [bere]. Behalten Sie die Sprungzahl im Blick.",
+      "es": "Muchos saltos altos [rebelo] y la tasa de lesión más alta de todas las posiciones [bere]. Vigile el número de saltos."
+     }
+    },
+    {
+     "name": {
+      "en": "Outside / opposite",
+      "ar": "الضارب",
+      "fr": "Réceptionneur-attaquant / pointu",
+      "de": "Außenangreifer / Diagonalangreifer",
+      "es": "Receptor-atacante / opuesto"
+     },
+     "text": {
+      "en": "High jumps (about 58 cm for outside hitters) [lima] plus repeated hitting. Prioritise power, shoulder and landing.",
+      "ar": "وثبات عالية (نحو 58 سم للضارب) [lima] مع ضرب متكرر. ركّز على القدرة والكتف والهبوط.",
+      "fr": "Sauts hauts (environ 58 cm pour le réceptionneur-attaquant) [lima] et frappes répétées. Priorité à la puissance, à l'épaule et à la réception.",
+      "de": "Hohe Sprünge (etwa 58 cm beim Außenangreifer) [lima] und wiederholtes Schlagen. Priorität: Schnellkraft, Schulter und Landung.",
+      "es": "Saltos altos (unos 58 cm en receptores-atacantes) [lima] y golpeo repetido. Priorice la potencia, el hombro y el aterrizaje."
+     }
+    },
+    {
+     "name": {
+      "en": "Libero",
+      "ar": "الليبرو",
+      "fr": "Libéro",
+      "de": "Libero",
+      "es": "Líbero"
+     },
+     "text": {
+      "en": "Lowest injury rate [bere]. Prioritise reaction and low movement.",
+      "ar": "أقل معدل إصابات [bere]. ركّز على رد الفعل والتحرك المنخفض.",
+      "fr": "Le taux de blessure le plus bas [bere]. Priorité à la réaction et aux déplacements bas.",
+      "de": "Die niedrigste Verletzungsrate [bere]. Priorität: Reaktion und tiefe Bewegungen.",
+      "es": "La tasa de lesión más baja [bere]. Priorice la reacción y el movimiento en posición baja."
+     }
+    }
+   ],
+   "injury_numbers": [
+    {
+     "value": "3.8",
+     "text": {
+      "en": "time-loss injuries per 1000 match hours",
+      "ar": "إصابة تسبب غيابًا لكل 1000 ساعة مباراة",
+      "fr": "blessures avec arrêt pour 1000 heures de match",
+      "de": "Verletzungen mit Ausfallzeit pro 1000 Spielstunden",
+      "es": "lesiones con baja por 1000 horas de partido"
+     },
+     "ref": "bere"
+    },
+    {
+     "value": "25.9%",
+     "text": {
+      "en": "of them at the ankle, then the knee at 15.2%",
+      "ar": "منها في الكاحل، ثم الركبة 15.2%",
+      "fr": "d'entre elles à la cheville, puis 15,2 % au genou",
+      "de": "davon am Sprunggelenk, gefolgt vom Knie mit 15,2 %",
+      "es": "de ellas en el tobillo, seguido de la rodilla con un 15,2 %"
+     },
+     "ref": "bere"
+    }
+   ],
+   "injuries": {
+    "en": "ACL injuries are mostly non-contact, on landing from a spike. [sassi]",
+    "ar": "إصابات الرباط الصليبي معظمها بدون التحام، عند الهبوط من الضرب. [sassi]",
+    "fr": "Les lésions du LCA surviennent surtout sans contact, à la réception d'une attaque. [sassi]",
+    "de": "Kreuzbandverletzungen entstehen meist ohne Kontakt, bei der Landung nach dem Angriff. [sassi]",
+    "es": "Las lesiones del LCA son en su mayoría sin contacto, al aterrizar tras un remate. [sassi]"
+   },
+   "prevention": [
+    {
+     "en": "Preventive measures cut ankle injuries from 0.9 to 0.5 per 1000 hours. [kilic]",
+     "ar": "إجراءات الوقاية خفّضت إصابات الكاحل من 0.9 إلى 0.5 لكل 1000 ساعة. [kilic]",
+     "fr": "Les mesures de prévention ont fait passer les blessures de cheville de 0,9 à 0,5 pour 1000 heures. [kilic]",
+     "de": "Präventionsmaßnahmen senkten Sprunggelenksverletzungen von 0,9 auf 0,5 pro 1000 Stunden. [kilic]",
+     "es": "Las medidas preventivas redujeron las lesiones de tobillo de 0,9 a 0,5 por 1000 horas. [kilic]"
+    },
+    {
+     "en": "Teach two-footed landings with a steady knee whenever the ball allows.",
+     "ar": "علّم الهبوط على رجلين بركبة ثابتة كلما سمحت الكرة.",
+     "fr": "Enseignez la réception sur deux pieds, genou stable, dès que le ballon le permet.",
+     "de": "Lehren Sie die beidbeinige Landung mit stabilem Knie, wann immer der Ball es zulässt.",
+     "es": "Enseñe a aterrizar con los dos pies y la rodilla estable siempre que el balón lo permita."
+    }
+   ],
+   "programme": [
+    {
+     "en": "Plyometrics raise jump height, and two sessions a week or fewer worked about as well as more. [ramirez]",
+     "ar": "البليومتركس يزيد الوثب، وحصتان أو أقل في الأسبوع أعطتا نتيجة قريبة من الأكثر. [ramirez]",
+     "fr": "La pliométrie augmente la détente, et deux séances par semaine ou moins ont été presque aussi efficaces que davantage. [ramirez]",
+     "de": "Plyometrie erhöht die Sprunghöhe, und zwei Einheiten pro Woche oder weniger wirkten etwa so gut wie mehr. [ramirez]",
+     "es": "La pliometría aumenta la altura de salto, y dos sesiones por semana o menos funcionaron casi igual que más. [ramirez]"
+    },
+    {
+     "en": "Count practice jumps first, then decide what to add in the gym.",
+     "ar": "عُدّ وثبات التمرين أولًا، ثم قرر كم تضيف في الجيم.",
+     "fr": "Comptez d'abord les sauts à l'entraînement, puis décidez quoi ajouter en salle.",
+     "de": "Zählen Sie zuerst die Sprünge im Training und entscheiden Sie dann, was im Kraftraum dazukommt.",
+     "es": "Cuente primero los saltos del entrenamiento y decida después qué añadir en el gimnasio."
+    },
+    {
+     "en": "Keep leg strength work all season, even at low volume.",
+     "ar": "قوة الرجلين طوال الموسم، حتى بحجم قليل.",
+     "fr": "Gardez la force des jambes toute la saison, même à faible volume.",
+     "de": "Erhalten Sie die Beinkraft die ganze Saison, auch mit wenig Umfang.",
+     "es": "Mantenga el trabajo de fuerza de piernas toda la temporada, aunque sea con poco volumen."
+    }
+   ],
+   "tests": [
+    {
+     "name": "CMJ + reach",
+     "measures": {
+      "en": "Jump and maximum reach",
+      "ar": "الوثب وأقصى وصول",
+      "fr": "Détente et hauteur maximale atteinte",
+      "de": "Sprung und maximale Reichhöhe",
+      "es": "Salto y alcance máximo"
+     }
+    },
+    {
+     "name": "Approach jump",
+     "measures": {
+      "en": "Spike approach jump",
+      "ar": "وثب الضرب بالاقتراب",
+      "fr": "Saut d'attaque avec élan",
+      "de": "Angriffssprung mit Anlauf",
+      "es": "Salto de remate con carrera"
+     }
+    },
+    {
+     "name": "Repeated jumps",
+     "measures": {
+      "en": "Jump endurance",
+      "ar": "تحمل الوثب",
+      "fr": "Endurance de saut",
+      "de": "Sprungausdauer",
+      "es": "Resistencia de salto"
+     }
+    },
+    {
+     "name": "1RM squat",
+     "measures": {
+      "en": "Leg strength",
+      "ar": "قوة الرجلين",
+      "fr": "Force des jambes",
+      "de": "Beinkraft",
+      "es": "Fuerza de piernas"
+     }
+    },
+    {
+     "name": "Shoulder ER:IR + ROM",
+     "measures": {
+      "en": "Shoulder strength and range",
+      "ar": "قوة ومدى الكتف",
+      "fr": "Force et amplitude de l'épaule",
+      "de": "Kraft und Beweglichkeit der Schulter",
+      "es": "Fuerza y rango del hombro"
+     }
+    }
+   ]
+  },
+  {
+   "id": "swimming",
+   "name": {
+    "en": "Swimming",
+    "ar": "السباحة",
+    "fr": "Natation",
+    "de": "Schwimmen",
+    "es": "Natación"
+   },
+   "line": {
+    "en": "In the 100 m freestyle all three energy systems share the work, and clean swimming decides most of the time",
+    "ar": "في سباق 100 متر حرة تتقاسم أنظمة الطاقة الثلاثة المجهود، والسباحة بين الجدارين تحسم معظم الزمن",
+    "fr": "Sur 100 m nage libre, les trois systèmes énergétiques se partagent l'effort, et la nage entre les murs décide de l'essentiel du temps",
+    "de": "Über 100 m Freistil teilen sich alle drei Energiesysteme die Arbeit, und das reine Schwimmen entscheidet über den größten Teil der Zeit",
+    "es": "En 100 m libre los tres sistemas energéticos se reparten el trabajo, y el nado limpio decide la mayor parte del tiempo"
+   },
+   "who": {
+    "en": "The energy split is for a 100 m front crawl of about 64 s; ratings assume short and middle distances",
+    "ar": "نِسَب الطاقة لسباحة 100 م حرة في نحو 64 ثانية، والتقييم مبني على السباقات القصيرة والمتوسطة",
+    "fr": "La répartition énergétique concerne un 100 m crawl d'environ 64 s ; les notes supposent des distances courtes et moyennes",
+    "de": "Die Energieverteilung gilt für 100 m Kraul in etwa 64 s; die Bewertungen gehen von kurzen und mittleren Strecken aus",
+    "es": "El reparto energético es de 100 m crol en unos 64 s; las puntuaciones suponen distancias cortas y medias"
+   },
+   "numbers": [
+    {
+     "value": "43%",
+     "text": {
+      "en": "aerobic energy in 100 m front crawl",
+      "ar": "طاقة هوائية في 100 م حرة",
+      "fr": "d'énergie aérobie sur 100 m crawl",
+      "de": "aerobe Energie über 100 m Kraul",
+      "es": "energía aeróbica en 100 m crol"
+     },
+     "ref": "ribeiro"
+    },
+    {
+     "value": "33%",
+     "text": {
+      "en": "anaerobic lactic",
+      "ar": "لاهوائية لاكتيكية",
+      "fr": "anaérobie lactique",
+      "de": "anaerob laktazid",
+      "es": "anaeróbica láctica"
+     },
+     "ref": "ribeiro"
+    },
+    {
+     "value": "24%",
+     "text": {
+      "en": "anaerobic alactic",
+      "ar": "لاهوائية فوسفاتية",
+      "fr": "anaérobie alactique",
+      "de": "anaerob alaktazid",
+      "es": "anaeróbica aláctica"
+     },
+     "ref": "ribeiro"
+    },
+    {
+     "value": "0.87",
+     "text": {
+      "en": "shoulder injuries per 1000 exposures, the most injured site",
+      "ar": "إصابة كتف لكل 1000 مشاركة، وهو أكثر مكان إصابة",
+      "fr": "blessures d'épaule pour 1000 expositions, la zone la plus touchée",
+      "de": "Schulterverletzungen pro 1000 Einsätze, die am häufigsten verletzte Stelle",
+      "es": "lesiones de hombro por 1000 exposiciones, la zona más lesionada"
+     },
+     "ref": "nimb"
+    }
+   ],
+   "energy_split": [
+    43.4,
+    33.1,
+    23.5
+   ],
+   "energy": {
+    "en": "The split shifts with distance: the longer the race, the larger the aerobic share. The measured figures here are for 100 m front crawl. [ribeiro]",
+    "ar": "التوزيع يتغير مع المسافة: كلما طال السباق زاد نصيب النظام الهوائي. الأرقام المقاسة هنا لسباق 100 م حرة. [ribeiro]",
+    "fr": "La répartition change avec la distance : plus la course est longue, plus la part aérobie augmente. Les valeurs mesurées ici concernent le 100 m crawl. [ribeiro]",
+    "de": "Die Aufteilung ändert sich mit der Strecke: Je länger das Rennen, desto größer der aerobe Anteil. Die gemessenen Werte gelten hier für 100 m Kraul. [ribeiro]",
+    "es": "El reparto cambia con la distancia: cuanto más larga es la prueba, mayor es la parte aeróbica. Las cifras medidas aquí son de 100 m crol. [ribeiro]"
+   },
+   "fitness": {
+    "aer": {
+     "score": 5,
+     "why": {
+      "en": "A large share even at 100 m, rising with distance",
+      "ar": "نصيب كبير حتى في 100 م، ويزيد مع المسافة",
+      "fr": "Une grande part dès 100 m, qui augmente avec la distance",
+      "de": "Schon über 100 m ein großer Anteil, der mit der Strecke steigt",
+      "es": "Una parte grande incluso en 100 m, que crece con la distancia"
+     }
+    },
+    "rsa": {
+     "score": 3,
+     "why": {
+      "en": "Heats and finals on the same day",
+      "ar": "جولات وتصفيات ونهائي في يوم واحد",
+      "fr": "Séries et finales le même jour",
+      "de": "Vorläufe und Finale am selben Tag",
+      "es": "Series y finales el mismo día"
+     }
+    },
+    "spd": {
+     "score": 2,
+     "why": {
+      "en": "Speed here is in the water and trained there",
+      "ar": "السرعة هنا في الماء، وتُدرَّب في الماء",
+      "fr": "Ici la vitesse se joue et se travaille dans l'eau",
+      "de": "Schnelligkeit entsteht hier im Wasser und wird dort trainiert",
+      "es": "Aquí la velocidad está en el agua y se entrena allí"
+     }
+    },
+    "cod": {
+     "score": 1,
+     "why": {
+      "en": "Not needed in the land sense",
+      "ar": "غير مطلوب بمعناه الأرضي",
+      "fr": "Inutile au sens terrestre",
+      "de": "Im Sinne des Landsports nicht nötig",
+      "es": "No hace falta en el sentido de los deportes de tierra"
+     }
+    },
+    "str": {
+     "score": 4,
+     "why": {
+      "en": "Starts and pushing off the wall",
+      "ar": "البدء والدفع من الجدار",
+      "fr": "Départs et poussée au mur",
+      "de": "Start und Abstoß von der Wand",
+      "es": "Salidas e impulso en la pared"
+     }
+    },
+    "pow": {
+     "score": 4,
+     "why": {
+      "en": "Jump power goes with a better start",
+      "ar": "قدرة الوثب مرتبطة بجودة البدء",
+      "fr": "La puissance de saut va de pair avec un meilleur départ",
+      "de": "Sprungkraft geht mit einem besseren Start einher",
+      "es": "La potencia de salto se asocia a una mejor salida"
+     }
+    },
+    "upp": {
+     "score": 5,
+     "why": {
+      "en": "The pull is the main source of propulsion",
+      "ar": "الشد في الماء هو مصدر الدفع الرئيسي",
+      "fr": "La traction est la principale source de propulsion",
+      "de": "Der Armzug ist die wichtigste Antriebsquelle",
+      "es": "La brazada es la principal fuente de propulsión"
+     }
+    },
+    "trk": {
+     "score": 4,
+     "why": {
+      "en": "Holds body line, links arms and legs",
+      "ar": "ثبات الجسم ونقل القوة بين الذراع والرجل",
+      "fr": "Tient l'alignement, relie bras et jambes",
+      "de": "Hält die Körperlinie, verbindet Arme und Beine",
+      "es": "Mantiene la línea del cuerpo, une brazos y piernas"
+     }
+    },
+    "mob": {
+     "score": 5,
+     "why": {
+      "en": "Shoulder, upper back and ankle",
+      "ar": "الكتف والظهر العلوي والكاحل",
+      "fr": "Épaule, haut du dos et cheville",
+      "de": "Schulter, oberer Rücken und Sprunggelenk",
+      "es": "Hombro, espalda alta y tobillo"
+     }
+    },
+    "bal": {
+     "score": 1,
+     "why": {
+      "en": "No repeated landings",
+      "ar": "لا يوجد هبوط متكرر",
+      "fr": "Pas de réceptions répétées",
+      "de": "Keine wiederholten Landungen",
+      "es": "Sin aterrizajes repetidos"
+     }
+    }
+   },
+   "movements": [
+    {
+     "name": {
+      "en": "Overhead pull",
+      "ar": "شد من فوق الرأس",
+      "fr": "Traction au-dessus de la tête",
+      "de": "Zug von über Kopf",
+      "es": "Tracción por encima de la cabeza"
+     },
+     "sport": {
+      "en": "The stroke in freestyle, butterfly and backstroke",
+      "ar": "حركة الشد في الحرة والفراشة والظهر",
+      "fr": "Le mouvement de bras en crawl, papillon et dos",
+      "de": "Der Armzug bei Kraul, Schmetterling und Rücken",
+      "es": "La brazada en crol, mariposa y espalda"
+     },
+     "gym": {
+      "en": "Pull-up, lat pulldown, straight-arm pulldown",
+      "ar": "عقلة، سحب أمامي، سحب بذراع مستقيمة",
+      "fr": "Traction, tirage vertical, tirage bras tendus",
+      "de": "Klimmzug, Latzug, Latzug mit gestreckten Armen",
+      "es": "Dominadas, jalón al pecho, jalón con brazos rectos"
+     }
+    },
+    {
+     "name": {
+      "en": "Explosive leg push",
+      "ar": "دفع انفجاري بالرجلين",
+      "fr": "Poussée explosive des jambes",
+      "de": "Explosiver Beinabstoß",
+      "es": "Empuje explosivo de piernas"
+     },
+     "sport": {
+      "en": "Starts and turns",
+      "ar": "البدء والدوران",
+      "fr": "Départs et virages",
+      "de": "Starts und Wenden",
+      "es": "Salidas y virajes"
+     },
+     "gym": {
+      "en": "Squat, static-start jumps, trap-bar deadlift",
+      "ar": "سكوات، وثب من الثبات، تراب بار",
+      "fr": "Squat, sauts départ arrêté, soulevé de terre à la trap bar",
+      "de": "Kniebeuge, Sprünge aus dem Stand, Kreuzheben mit Trap Bar",
+      "es": "Sentadilla, saltos desde parado, peso muerto con barra hexagonal"
+     }
+    },
+    {
+     "name": {
+      "en": "Long-axis rotation",
+      "ar": "دوران الجسم حول المحور",
+      "fr": "Rotation autour du grand axe",
+      "de": "Rotation um die Längsachse",
+      "es": "Rotación sobre el eje longitudinal"
+     },
+     "sport": {
+      "en": "Breathing and stroke length",
+      "ar": "التنفس وطول الضربة",
+      "fr": "Respiration et amplitude de nage",
+      "de": "Atmung und Zuglänge",
+      "es": "Respiración y longitud de brazada"
+     },
+     "gym": {
+      "en": "Dead bug, rotational med-ball throw",
+      "ar": "ديد بَج، رمي كرة طبية دوراني",
+      "fr": "Dead bug, lancer de médecine-ball en rotation",
+      "de": "Dead Bug, Medizinballwurf mit Rotation",
+      "es": "Dead bug, lanzamiento rotacional de balón medicinal"
+     }
+    },
+    {
+     "name": {
+      "en": "Holding a long body line",
+      "ar": "ثبات الجذع في وضع ممدود",
+      "fr": "Tenir un corps allongé",
+      "de": "Eine lange Körperlinie halten",
+      "es": "Mantener el cuerpo alargado"
+     },
+     "sport": {
+      "en": "Streamline under water",
+      "ar": "الانسياب تحت الماء",
+      "fr": "Coulée sous l'eau",
+      "de": "Gleiten unter Wasser",
+      "es": "Deslizamiento bajo el agua"
+     },
+     "gym": {
+      "en": "Hollow hold, long-lever plank",
+      "ar": "هولو هولد، بلانك بذراع ممدودة",
+      "fr": "Hollow hold, planche à grand levier",
+      "de": "Hollow Hold, Unterarmstütz mit langem Hebel",
+      "es": "Hollow hold, plancha de palanca larga"
+     }
+    },
+    {
+     "name": {
+      "en": "Kicking from the hip",
+      "ar": "ركل من الفخذ",
+      "fr": "Battement depuis la hanche",
+      "de": "Beinschlag aus der Hüfte",
+      "es": "Patada desde la cadera"
+     },
+     "sport": {
+      "en": "Flutter and dolphin kick",
+      "ar": "ضربات مستقيمة وركلة الدولفين",
+      "fr": "Battements et ondulations",
+      "de": "Kraul- und Delfinbeinschlag",
+      "es": "Patada de crol y de delfín"
+     },
+     "gym": {
+      "en": "Glute bridge, back extension, ankle mobility",
+      "ar": "جسر أرداف، تمديد ظهر، مرونة كاحل",
+      "fr": "Pont fessier, extension du dos, mobilité de cheville",
+      "de": "Glute Bridge, Rückenstrecken, Beweglichkeit des Sprunggelenks",
+      "es": "Puente de glúteos, extensión de espalda, movilidad de tobillo"
+     }
+    }
+   ],
+   "roles_heading": {
+    "en": "Differences by event",
+    "ar": "الفرق حسب السباق",
+    "fr": "Différences selon l'épreuve",
+    "de": "Unterschiede nach Strecke und Lage",
+    "es": "Diferencias según la prueba"
+   },
+   "roles": [
+    {
+     "name": {
+      "en": "50 and 100 m",
+      "ar": "50 م و100 م",
+      "fr": "50 et 100 m",
+      "de": "50 und 100 m",
+      "es": "50 y 100 m"
+     },
+     "text": {
+      "en": "The start matters most here [widmer]. Prioritise power, maximal strength and jumping.",
+      "ar": "البدء مؤثر أكثر هنا [widmer]. ركّز على القدرة والقوة القصوى والوثب.",
+      "fr": "C'est ici que le départ compte le plus [widmer]. Priorité à la puissance, à la force maximale et à la détente.",
+      "de": "Hier zählt der Start am meisten [widmer]. Priorität: Schnellkraft, Maximalkraft und Sprungkraft.",
+      "es": "Aquí la salida es lo que más cuenta [widmer]. Priorice la potencia, la fuerza máxima y el salto."
+     }
+    },
+    {
+     "name": {
+      "en": "200 and 400 m",
+      "ar": "200 م و400 م",
+      "fr": "200 et 400 m",
+      "de": "200 und 400 m",
+      "es": "200 y 400 m"
+     },
+     "text": {
+      "en": "Turns matter most here [widmer]. Prioritise wall push-off and strength endurance.",
+      "ar": "الدوران مؤثر أكثر هنا [widmer]. ركّز على الدفع من الجدار وتحمل القوة.",
+      "fr": "C'est ici que les virages comptent le plus [widmer]. Priorité à la poussée au mur et à l'endurance de force.",
+      "de": "Hier zählen die Wenden am meisten [widmer]. Priorität: Wandabstoß und Kraftausdauer.",
+      "es": "Aquí los virajes son lo que más cuenta [widmer]. Priorice el impulso en la pared y la resistencia de fuerza."
+     }
+    },
+    {
+     "name": {
+      "en": "800 and 1500 m",
+      "ar": "800 م و1500 م",
+      "fr": "800 et 1500 m",
+      "de": "800 und 1500 m",
+      "es": "800 y 1500 m"
+     },
+     "text": {
+      "en": "Aerobic base and economical technique. Low-volume strength to keep shoulders healthy.",
+      "ar": "الأساس هوائي وتكنيك اقتصادي. قوة بحجم قليل للحفاظ على الكتف.",
+      "fr": "Base aérobie et technique économique. Peu de volume de force, pour garder des épaules saines.",
+      "de": "Aerobe Basis und ökonomische Technik. Krafttraining mit geringem Umfang für gesunde Schultern.",
+      "es": "Base aeróbica y técnica económica. Fuerza con poco volumen para cuidar los hombros."
+     }
+    },
+    {
+     "name": {
+      "en": "Breaststroke and butterfly",
+      "ar": "الصدر والفراشة",
+      "fr": "Brasse et papillon",
+      "de": "Brust und Schmetterling",
+      "es": "Braza y mariposa"
+     },
+     "text": {
+      "en": "Slightly higher injury rates, though the difference was not statistically significant [nimb]. Watch the knee in breaststroke and the shoulder in butterfly.",
+      "ar": "معدل إصابات أعلى قليلًا، لكن الفرق غير مؤكد إحصائيًا [nimb]. راقب الركبة في الصدر والكتف في الفراشة.",
+      "fr": "Taux de blessure un peu plus élevés, mais la différence n'est pas statistiquement significative [nimb]. Surveillez le genou en brasse et l'épaule en papillon.",
+      "de": "Etwas höhere Verletzungsraten, der Unterschied war aber statistisch nicht signifikant [nimb]. Achten Sie beim Brustschwimmen auf das Knie, beim Schmetterling auf die Schulter.",
+      "es": "Tasas de lesión algo mayores, aunque la diferencia no fue estadísticamente significativa [nimb]. Vigile la rodilla en braza y el hombro en mariposa."
+     }
+    }
+   ],
+   "injury_numbers": [
+    {
+     "value": "1.54",
+     "text": {
+      "en": "injuries per 1000 exposures in elite swimmers",
+      "ar": "إصابة لكل 1000 مشاركة عند سباحي نخبة",
+      "fr": "blessures pour 1000 expositions chez des nageurs d'élite",
+      "de": "Verletzungen pro 1000 Einsätze bei Eliteschwimmern",
+      "es": "lesiones por 1000 exposiciones en nadadores de élite"
+     },
+     "ref": "nimb"
+    },
+    {
+     "value": "2.2×",
+     "text": {
+      "en": "injury rate in freestyle sprinters versus distance swimmers",
+      "ar": "معدل إصابة سبّاحي الحرة القصيرة مقارنة بالطويلة",
+      "fr": "taux de blessure des sprinteurs en nage libre par rapport aux nageurs de fond",
+      "de": "Verletzungsrate der Freistilsprinter gegenüber Langstreckenschwimmern",
+      "es": "tasa de lesión en velocistas de crol frente a nadadores de fondo"
+     },
+     "ref": "nimb"
+    }
+   ],
+   "injuries": {
+    "en": "Shoulder first; high training volume raises the risk of overuse injury. The figures come from a look-back questionnaire, so treat them as approximate. [nimb]",
+    "ar": "الكتف أولًا، وحجم التدريب العالي يزيد خطر إصابات الحمل الزائد. الأرقام من استبيان عن الماضي، فاعتبرها تقريبية. [nimb]",
+    "fr": "L'épaule d'abord ; un gros volume d'entraînement augmente le risque de blessure de surcharge. Les chiffres viennent d'un questionnaire rétrospectif : considérez-les comme approximatifs. [nimb]",
+    "de": "Die Schulter zuerst; hoher Trainingsumfang erhöht das Risiko von Überlastungsverletzungen. Die Zahlen stammen aus einer rückblickenden Befragung und sind nur ungefähr. [nimb]",
+    "es": "Primero el hombro; un volumen de entrenamiento alto eleva el riesgo de lesión por sobreuso. Las cifras vienen de un cuestionario retrospectivo; tómelas como aproximadas. [nimb]"
+   },
+   "prevention": [
+    {
+     "en": "No single shoulder risk factor is proven, but sudden load jumps and low posterior-shoulder endurance were linked to injury in the best study. [mckenzie]",
+     "ar": "لا يوجد عامل خطر واحد مؤكد لإصابة الكتف، لكن الزيادة المفاجئة في الحمل وضعف تحمل الكتف الخلفي ارتبطا بها في أفضل دراسة. [mckenzie]",
+     "fr": "Aucun facteur de risque isolé n'est prouvé pour l'épaule, mais dans la meilleure étude les hausses soudaines de charge et une faible endurance de l'arrière de l'épaule étaient liées aux blessures. [mckenzie]",
+     "de": "Kein einzelner Risikofaktor für die Schulter ist bewiesen, doch in der besten Studie hingen plötzliche Belastungssprünge und geringe Ausdauer der hinteren Schulter mit Verletzungen zusammen. [mckenzie]",
+     "es": "Ningún factor de riesgo del hombro está demostrado por sí solo, pero en el mejor estudio los aumentos bruscos de carga y la baja resistencia de la parte posterior del hombro se asociaron a lesión. [mckenzie]"
+    },
+    {
+     "en": "Build weekly distance gradually and add posterior-shoulder work two or three times a week.",
+     "ar": "زِد المسافة الأسبوعية تدريجيًا، وأضف تمارين خلفية للكتف مرتين أو ثلاثًا أسبوعيًا.",
+     "fr": "Augmentez la distance hebdomadaire progressivement et travaillez l'arrière de l'épaule deux ou trois fois par semaine.",
+     "de": "Steigern Sie den Wochenumfang schrittweise und trainieren Sie die hintere Schulter zwei- bis dreimal pro Woche.",
+     "es": "Aumente la distancia semanal de forma gradual y trabaje la parte posterior del hombro dos o tres veces por semana."
+    }
+   ],
+   "programme": [
+    {
+     "en": "Dry-land work gives young swimmers small gains: plyometrics 0.38, resistance 0.29, core 0.20 (effect size). [mou]",
+     "ar": "التدريب الأرضي يحسّن أداء الناشئين بدرجة صغيرة: بليومتركس 0.38، مقاومة 0.29، جذع 0.20 (حجم التأثير). [mou]",
+     "fr": "Le travail à sec apporte de petits gains aux jeunes nageurs : pliométrie 0,38, musculation 0,29, gainage 0,20 (taille d'effet). [mou]",
+     "de": "Landtraining bringt jungen Schwimmern kleine Gewinne: Plyometrie 0,38, Krafttraining 0,29, Rumpf 0,20 (Effektstärke). [mou]",
+     "es": "El trabajo en seco da pequeñas mejoras a los nadadores jóvenes: pliometría 0,38, fuerza 0,29, core 0,20 (tamaño del efecto). [mou]"
+    },
+    {
+     "en": "For starts: jump and power work [muniz], or maximal strength twice a week in under-17s [born].",
+     "ar": "للبدء: تمارين وثب وقدرة [muniz]، أو قوة قصوى مرتين أسبوعيًا للناشئين تحت 17 [born].",
+     "fr": "Pour le départ : sauts et puissance [muniz], ou force maximale deux fois par semaine chez les moins de 17 ans [born].",
+     "de": "Für den Start: Sprung- und Schnellkrafttraining [muniz] oder bei unter 17-Jährigen Maximalkraft zweimal pro Woche [born].",
+     "es": "Para la salida: saltos y potencia [muniz], o fuerza máxima dos veces por semana en sub-17 [born]."
+    },
+    {
+     "en": "For turns: strength and plyometrics. Core work alone gave inconclusive results. [hermo]",
+     "ar": "للدوران: قوة وبليومتركس. نتائج تمارين الجذع وحدها غير حاسمة. [hermo]",
+     "fr": "Pour les virages : force et pliométrie. Le gainage seul a donné des résultats non concluants. [hermo]",
+     "de": "Für die Wende: Kraft und Plyometrie. Rumpftraining allein brachte keine schlüssigen Ergebnisse. [hermo]",
+     "es": "Para el viraje: fuerza y pliometría. El trabajo de core por sí solo dio resultados no concluyentes. [hermo]"
+    }
+   ],
+   "tests": [
+    {
+     "name": "Squat jump",
+     "measures": {
+      "en": "Start power",
+      "ar": "قدرة البدء",
+      "fr": "Puissance au départ",
+      "de": "Schnellkraft beim Start",
+      "es": "Potencia de salida"
+     }
+    },
+    {
+     "name": "Pull-up max",
+     "measures": {
+      "en": "Pulling strength",
+      "ar": "قوة الشد",
+      "fr": "Force de traction",
+      "de": "Zugkraft",
+      "es": "Fuerza de tracción"
+     }
+    },
+    {
+     "name": "15 m start",
+     "measures": {
+      "en": "Start time",
+      "ar": "زمن البدء",
+      "fr": "Temps au départ",
+      "de": "Startzeit",
+      "es": "Tiempo de salida"
+     }
+    },
+    {
+     "name": "Critical speed",
+     "measures": {
+      "en": "Endurance in the water",
+      "ar": "التحمل في الماء",
+      "fr": "Endurance dans l'eau",
+      "de": "Ausdauer im Wasser",
+      "es": "Resistencia en el agua"
+     }
+    },
+    {
+     "name": "Shoulder ROM + ER endurance",
+     "measures": {
+      "en": "Shoulder range and endurance",
+      "ar": "مدى الكتف وتحمله",
+      "fr": "Amplitude et endurance de l'épaule",
+      "de": "Beweglichkeit und Ausdauer der Schulter",
+      "es": "Rango y resistencia del hombro"
+     }
+    }
+   ]
+  },
+  {
+   "id": "taekwondo",
+   "name": {
+    "en": "Taekwondo",
+    "ar": "التايكوندو",
+    "fr": "Taekwondo",
+    "de": "Taekwondo",
+    "es": "Taekwondo"
+   },
+   "line": {
+    "en": "The kick is a phosphagen burst; the aerobic system is what lets you repeat it",
+    "ar": "الركلة انفجار فوسفاتي، والنظام الهوائي هو الذي يجعلك تكررها",
+    "fr": "Le coup de pied est une explosion alactique ; le système aérobie permet de la répéter",
+    "de": "Der Kick ist eine Explosion aus dem Phosphatsystem; das aerobe System macht ihn wiederholbar",
+    "es": "La patada es una explosión de fosfágenos; el sistema aeróbico es lo que permite repetirla"
+   },
+   "who": {
+    "en": "Energy data come from simulated bouts by 10 men, timing data from Tokyo 2020",
+    "ar": "الطاقة من نزال تجريبي على 10 لاعبين رجال، والتوقيت من أولمبياد طوكيو 2020",
+    "fr": "L'énergie vient de combats simulés par 10 hommes, les durées de Tokyo 2020",
+    "de": "Die Energiedaten stammen aus simulierten Kämpfen von 10 Männern, die Zeitdaten aus Tokio 2020",
+    "es": "Los datos de energía proceden de combates simulados de 10 hombres; los de tiempo, de Tokio 2020"
+   },
+   "numbers": [
+    {
+     "value": "3 × 2",
+     "text": {
+      "en": "minute rounds in the simulated bout, 1 minute rest",
+      "ar": "دقيقة في النزال التجريبي، بينها دقيقة راحة",
+      "fr": "rounds de deux minutes dans le combat simulé, 1 minute de repos",
+      "de": "Minuten pro Runde im simulierten Kampf, 1 Minute Pause",
+      "es": "minutos por asalto en el combate simulado, 1 minuto de descanso"
+     },
+     "ref": "campos"
+    },
+    {
+     "value": "66%",
+     "text": {
+      "en": "aerobic energy",
+      "ar": "طاقة هوائية",
+      "fr": "d'énergie aérobie",
+      "de": "aerobe Energie",
+      "es": "energía aeróbica"
+     },
+     "ref": "campos"
+    },
+    {
+     "value": "30%",
+     "text": {
+      "en": "phosphagen energy, which powers the kicks",
+      "ar": "طاقة فوسفاتية، وهي طاقة الركلات",
+      "fr": "d'énergie des phosphagènes, celle des coups de pied",
+      "de": "Energie aus dem Phosphatsystem, das die Kicks antreibt",
+      "es": "energía de fosfágenos, la que impulsa las patadas"
+     },
+     "ref": "campos"
+    },
+    {
+     "value": "1.5",
+     "text": {
+      "en": "seconds of skipping for each second of attack at Tokyo 2020",
+      "ar": "ثانية تحرك مقابل كل ثانية هجوم في طوكيو 2020",
+      "fr": "seconde de déplacement pour chaque seconde d'attaque à Tokyo 2020",
+      "de": "Sekunden Bewegung je Sekunde Angriff in Tokio 2020",
+      "es": "segundos de desplazamiento por cada segundo de ataque en Tokio 2020"
+     },
+     "ref": "apoll"
+    }
+   ],
+   "energy_split": [
+    66,
+    4,
+    30
+   ],
+   "energy": {
+    "en": "Aerobic is largest because it recharges between attacks; phosphagen scores the point; the lactic share was small in the simulated bout. [campos]",
+    "ar": "الهوائي هو الأكبر لأنه يعيد الشحن بين الهجمات، والفوسفاتي يصنع النقطة، واللاكتيكي نصيبه صغير في النزال التجريبي. [campos]",
+    "fr": "L'aérobie domine car il recharge entre les attaques ; les phosphagènes marquent le point ; la part lactique était faible dans le combat simulé. [campos]",
+    "de": "Der aerobe Anteil ist am größten, weil er zwischen den Angriffen auflädt; das Phosphatsystem macht den Punkt; der laktazide Anteil war im simulierten Kampf klein. [campos]",
+    "es": "La parte aeróbica es la mayor porque recarga entre ataques; los fosfágenos marcan el punto; la parte láctica fue pequeña en el combate simulado. [campos]"
+   },
+   "fitness": {
+    "aer": {
+     "score": 4,
+     "why": {
+      "en": "Recovery between attacks and between same-day bouts",
+      "ar": "استشفاء بين الهجمات وبين نزالات اليوم الواحد",
+      "fr": "Récupération entre les attaques et entre les combats du même jour",
+      "de": "Erholung zwischen Angriffen und zwischen Kämpfen am selben Tag",
+      "es": "Recuperación entre ataques y entre combates del mismo día"
+     }
+    },
+    "rsa": {
+     "score": 5,
+     "why": {
+      "en": "Repeated attacks, with more attack time than in the past",
+      "ar": "هجمات متكررة، وزمن الهجوم زاد عن الماضي",
+      "fr": "Attaques répétées, avec plus de temps d'attaque qu'auparavant",
+      "de": "Wiederholte Angriffe, mit mehr Angriffszeit als früher",
+      "es": "Ataques repetidos, con más tiempo de ataque que antes"
+     }
+    },
+    "spd": {
+     "score": 3,
+     "why": {
+      "en": "Fast entries and exits over short distances",
+      "ar": "دخول وخروج سريع على مسافة قصيرة",
+      "fr": "Entrées et sorties rapides sur de courtes distances",
+      "de": "Schnelles Hinein und Heraus auf kurzer Distanz",
+      "es": "Entradas y salidas rápidas en distancias cortas"
+     }
+    },
+    "cod": {
+     "score": 4,
+     "why": {
+      "en": "Switching stance and countering",
+      "ar": "تبديل الوقفة والهجوم المضاد",
+      "fr": "Changer de garde et contrer",
+      "de": "Stellungswechsel und Konter",
+      "es": "Cambio de guardia y contraataque"
+     }
+    },
+    "str": {
+     "score": 4,
+     "why": {
+      "en": "Base for kicking power and a stable standing leg",
+      "ar": "أساس لقدرة الركل وثبات رجل الارتكاز",
+      "fr": "Base de la puissance de frappe et d'un appui stable",
+      "de": "Basis für Kickkraft und ein stabiles Standbein",
+      "es": "Base de la potencia de patada y de una pierna de apoyo estable"
+     }
+    },
+    "pow": {
+     "score": 5,
+     "why": {
+      "en": "Leg power goes with international success [bridge]",
+      "ar": "قدرة الرجلين مرتبطة بالنجاح الدولي [bridge]",
+      "fr": "La puissance des jambes va de pair avec la réussite internationale [bridge]",
+      "de": "Schnellkraft der Beine geht mit internationalem Erfolg einher [bridge]",
+      "es": "La potencia de piernas se asocia al éxito internacional [bridge]"
+     }
+    },
+    "upp": {
+     "score": 2,
+     "why": {
+      "en": "For blocking, punching and the clinch",
+      "ar": "للصد واللكم والالتحام",
+      "fr": "Pour bloquer, frapper du poing et le corps à corps",
+      "de": "Zum Blocken, Schlagen und für den Clinch",
+      "es": "Para bloquear, golpear con el puño y el cuerpo a cuerpo"
+     }
+    },
+    "trk": {
+     "score": 4,
+     "why": {
+      "en": "Trunk and hip-flexor endurance to hold the leg up",
+      "ar": "تحمل الجذع وثنيات الفخذ لرفع الرجل",
+      "fr": "Endurance du tronc et des fléchisseurs de hanche pour tenir la jambe levée",
+      "de": "Ausdauer von Rumpf und Hüftbeugern, um das Bein oben zu halten",
+      "es": "Resistencia del tronco y los flexores de cadera para mantener la pierna arriba"
+     }
+    },
+    "mob": {
+     "score": 5,
+     "why": {
+      "en": "Head kicks need a large hip range [bridge]",
+      "ar": "ركلات الرأس تحتاج مدى كبيرًا في الفخذ [bridge]",
+      "fr": "Les coups de pied à la tête exigent une grande amplitude de hanche [bridge]",
+      "de": "Kopfkicks verlangen eine große Hüftbeweglichkeit [bridge]",
+      "es": "Las patadas a la cabeza exigen un gran rango de cadera [bridge]"
+     }
+    },
+    "bal": {
+     "score": 5,
+     "why": {
+      "en": "Every kick is a single-leg stand",
+      "ar": "كل ركلة وقوف على رجل واحدة",
+      "fr": "Chaque coup de pied est un appui sur une jambe",
+      "de": "Jeder Kick ist ein Einbeinstand",
+      "es": "Cada patada es un apoyo a una pierna"
+     }
+    }
+   },
+   "movements": [
+    {
+     "name": {
+      "en": "Round and straight kicks",
+      "ar": "ركل دائري ومستقيم",
+      "fr": "Coups de pied circulaires et directs",
+      "de": "Rund- und Frontkicks",
+      "es": "Patadas circulares y frontales"
+     },
+     "sport": {
+      "en": "Knee lift, then a fast extension",
+      "ar": "رفع الركبة ثم مد سريع",
+      "fr": "Montée du genou, puis extension rapide",
+      "de": "Knie heben, dann schnell strecken",
+      "es": "Elevar la rodilla y extender rápido"
+     },
+     "gym": {
+      "en": "Cable hip flexion, banded kicks, squat jump",
+      "ar": "ثني فخذ بالكابل، ركل بباند، سكوات جمب",
+      "fr": "Flexion de hanche à la poulie, coups de pied avec élastique, squat sauté",
+      "de": "Hüftbeugen am Kabelzug, Kicks mit Band, Kniebeugensprung",
+      "es": "Flexión de cadera en polea, patadas con banda, sentadilla con salto"
+     }
+    },
+    {
+     "name": {
+      "en": "Single-leg stance",
+      "ar": "ثبات على رجل واحدة",
+      "fr": "Appui sur une jambe",
+      "de": "Einbeinstand",
+      "es": "Apoyo a una pierna"
+     },
+     "sport": {
+      "en": "The standing leg in every kick",
+      "ar": "رجل الارتكاز في كل ركلة",
+      "fr": "La jambe d'appui à chaque coup de pied",
+      "de": "Das Standbein bei jedem Kick",
+      "es": "La pierna de apoyo en cada patada"
+     },
+     "gym": {
+      "en": "Single-leg RDL, assisted pistol squat",
+      "ar": "RDL برجل واحدة، بيستول بمساعدة",
+      "fr": "RDL sur une jambe, pistol squat assisté",
+      "de": "Einbeiniges RDL, unterstützte Pistol Squat",
+      "es": "Peso muerto rumano a una pierna, sentadilla pistol asistida"
+     }
+    },
+    {
+     "name": {
+      "en": "In-and-out footwork",
+      "ar": "دخول وخروج",
+      "fr": "Entrées et sorties",
+      "de": "Hinein und heraus",
+      "es": "Entrar y salir"
+     },
+     "sport": {
+      "en": "Small bounces, sudden bursts",
+      "ar": "وثبات صغيرة وانطلاق مفاجئ",
+      "fr": "Petits rebonds, démarrages soudains",
+      "de": "Kleine Hüpfer, plötzliche Antritte",
+      "es": "Pequeños rebotes, arrancadas repentinas"
+     },
+     "gym": {
+      "en": "Skipping rope, pogo jumps, broad jump",
+      "ar": "نط الحبل، بوجو، وثب أفقي",
+      "fr": "Corde à sauter, sauts pogo, saut en longueur",
+      "de": "Seilspringen, Pogo-Sprünge, Standweitsprung",
+      "es": "Comba, saltos pogo, salto horizontal"
+     }
+    },
+    {
+     "name": {
+      "en": "Hip and trunk rotation",
+      "ar": "دوران الحوض والجذع",
+      "fr": "Rotation des hanches et du tronc",
+      "de": "Hüft- und Rumpfrotation",
+      "es": "Rotación de cadera y tronco"
+     },
+     "sport": {
+      "en": "Spinning and back kicks",
+      "ar": "ركلات الدوران والضربة الخلفية",
+      "fr": "Coups de pied retournés et arrière",
+      "de": "Dreh- und Rückwärtskicks",
+      "es": "Patadas con giro y hacia atrás"
+     },
+     "gym": {
+      "en": "Landmine rotation, med-ball throws",
+      "ar": "لاندماين روتيشن، رمي كرة طبية",
+      "fr": "Rotation landmine, lancers de médecine-ball",
+      "de": "Landmine-Rotation, Medizinballwürfe",
+      "es": "Rotación landmine, lanzamientos de balón medicinal"
+     }
+    },
+    {
+     "name": {
+      "en": "Wide hip range",
+      "ar": "مدى واسع للفخذ",
+      "fr": "Grande amplitude de hanche",
+      "de": "Große Hüftbeweglichkeit",
+      "es": "Gran rango de cadera"
+     },
+     "sport": {
+      "en": "Head kicks and leg checks",
+      "ar": "ركلات الرأس والدفاع بالرجل",
+      "fr": "Coups de pied à la tête et blocages de jambe",
+      "de": "Kopfkicks und Abwehr mit dem Bein",
+      "es": "Patadas a la cabeza y defensas con la pierna"
+     },
+     "gym": {
+      "en": "Cossack squat, Copenhagen plank, active flexibility",
+      "ar": "كوساك، كوبنهاجن، مرونة نشطة",
+      "fr": "Cossack squat, planche Copenhagen, souplesse active",
+      "de": "Cossack Squat, Copenhagen Plank, aktive Beweglichkeit",
+      "es": "Sentadilla cosaca, plancha Copenhague, flexibilidad activa"
+     }
+    }
+   ],
+   "roles_heading": {
+    "en": "Differences by weight and round",
+    "ar": "الفرق حسب الوزن والجولة",
+    "fr": "Différences selon le poids et le round",
+    "de": "Unterschiede nach Gewicht und Runde",
+    "es": "Diferencias según el peso y el asalto"
+   },
+   "roles": [
+    {
+     "name": {
+      "en": "Lighter weights",
+      "ar": "الأوزان الخفيفة",
+      "fr": "Catégories légères",
+      "de": "Leichte Gewichtsklassen",
+      "es": "Pesos ligeros"
+     },
+     "text": {
+      "en": "More and longer attacks at Tokyo 2020 [apoll]. Prioritise repeated attacks.",
+      "ar": "هجوم أكثر وأطول في طوكيو 2020 [apoll]. ركّز على تكرار الهجوم.",
+      "fr": "Attaques plus nombreuses et plus longues à Tokyo 2020 [apoll]. Priorité aux attaques répétées.",
+      "de": "Mehr und längere Angriffe in Tokio 2020 [apoll]. Priorität: wiederholte Angriffe.",
+      "es": "Más ataques y más largos en Tokio 2020 [apoll]. Priorice los ataques repetidos."
+     }
+    },
+    {
+     "name": {
+      "en": "Heavier weights",
+      "ar": "الأوزان الثقيلة",
+      "fr": "Catégories lourdes",
+      "de": "Schwere Gewichtsklassen",
+      "es": "Pesos pesados"
+     },
+     "text": {
+      "en": "More skipping before attacking [apoll]. Prioritise maximal strength and single-kick power.",
+      "ar": "تحرك أكثر قبل الهجوم [apoll]. ركّز على القوة القصوى وقوة الضربة الواحدة.",
+      "fr": "Plus de déplacements avant d'attaquer [apoll]. Priorité à la force maximale et à la puissance d'un seul coup.",
+      "de": "Mehr Bewegung vor dem Angriff [apoll]. Priorität: Maximalkraft und Wucht des einzelnen Kicks.",
+      "es": "Más desplazamiento antes de atacar [apoll]. Priorice la fuerza máxima y la potencia de una sola patada."
+     }
+    },
+    {
+     "name": {
+      "en": "Rounds two and three",
+      "ar": "الجولتان الثانية والثالثة",
+      "fr": "Deuxième et troisième rounds",
+      "de": "Zweite und dritte Runde",
+      "es": "Asaltos dos y tres"
+     },
+     "text": {
+      "en": "Pauses are longer than in round one [apoll]. Train kick quality under fatigue.",
+      "ar": "التوقفات أطول من الجولة الأولى [apoll]. درّب جودة الركل وأنت متعب.",
+      "fr": "Les pauses sont plus longues qu'au premier round [apoll]. Travaillez la qualité du coup de pied sous fatigue.",
+      "de": "Die Pausen sind länger als in Runde eins [apoll]. Trainieren Sie die Kickqualität unter Ermüdung.",
+      "es": "Las pausas son más largas que en el primer asalto [apoll]. Entrene la calidad de la patada con fatiga."
+     }
+    }
+   ],
+   "injury_numbers": [
+    {
+     "value": "24.9",
+     "text": {
+      "en": "injuries per 1000 exposures in competition, against 4.8 in practice",
+      "ar": "إصابة لكل 1000 مشاركة في المنافسات، مقابل 4.8 في التدريب",
+      "fr": "blessures pour 1000 expositions en compétition, contre 4,8 à l'entraînement",
+      "de": "Verletzungen pro 1000 Einsätze im Wettkampf, gegenüber 4,8 im Training",
+      "es": "lesiones por 1000 exposiciones en competición, frente a 4,8 en entrenamiento"
+     },
+     "ref": "son"
+    },
+    {
+     "value": "83%",
+     "text": {
+      "en": "of ankle ligament injuries in one study were non-contact",
+      "ar": "من إصابات أربطة الكاحل في دراسة بدون التحام",
+      "fr": "des lésions ligamentaires de cheville d'une étude étaient sans contact",
+      "de": "der Bandverletzungen am Sprunggelenk in einer Studie entstanden ohne Kontakt",
+      "es": "de las lesiones de ligamentos del tobillo en un estudio fueron sin contacto"
+     },
+     "ref": "willa"
+    }
+   ],
+   "injuries": {
+    "en": "Foot, ankle and knee first, mostly contusions then sprains from direct contact. [blanco] [son]",
+    "ar": "القدم والكاحل والركبة أولًا، وأكثرها كدمات ثم التواءات من الالتحام المباشر. [blanco] [son]",
+    "fr": "Pied, cheville et genou d'abord, surtout des contusions puis des entorses par contact direct. [blanco] [son]",
+    "de": "Fuß, Sprunggelenk und Knie zuerst, meist Prellungen, dann Verstauchungen durch direkten Kontakt. [blanco] [son]",
+    "es": "Primero pie, tobillo y rodilla, sobre todo contusiones y después esguinces por contacto directo. [blanco] [son]"
+   },
+   "prevention": [
+    {
+     "en": "Ankle strength and single-leg stability, as the study's authors advise. [willa]",
+     "ar": "قوة الكاحل والثبات على رجل واحدة، كما يوصي باحثو الدراسة. [willa]",
+     "fr": "Force de la cheville et stabilité sur une jambe, comme le conseillent les auteurs de l'étude. [willa]",
+     "de": "Kraft im Sprunggelenk und einbeinige Stabilität, wie die Studienautoren raten. [willa]",
+     "es": "Fuerza de tobillo y estabilidad a una pierna, como aconsejan los autores del estudio. [willa]"
+    },
+    {
+     "en": "Balance training reduces ankle sprains in general (RR 0.59), more so after a previous sprain (RR 0.49). [wang]",
+     "ar": "تدريب الاتزان يقلل التواء الكاحل عمومًا (RR 0.59)، وأكثر عند من سبقت إصابته (RR 0.49). [wang]",
+     "fr": "Le travail d'équilibre réduit les entorses de cheville en général (RR 0,59), davantage après une première entorse (RR 0,49). [wang]",
+     "de": "Gleichgewichtstraining verringert Sprunggelenksverstauchungen allgemein (RR 0,59), noch stärker nach einer früheren Verstauchung (RR 0,49). [wang]",
+     "es": "El entrenamiento de equilibrio reduce los esguinces de tobillo en general (RR 0,59), más aún tras un esguince previo (RR 0,49). [wang]"
+    },
+    {
+     "en": "Do not push rapid weight cutting. Involve a doctor or dietitian.",
+     "ar": "لا تضغط على إنقاص الوزن السريع. راجع طبيبًا أو أخصائي تغذية.",
+     "fr": "Ne poussez pas à la perte de poids rapide. Faites appel à un médecin ou à un diététicien.",
+     "de": "Drängen Sie nicht auf schnelles Gewichtmachen. Ziehen Sie Arzt oder Ernährungsfachkraft hinzu.",
+     "es": "No fuerce la pérdida rápida de peso. Cuente con un médico o dietista."
+    }
+   ],
+   "programme": [
+    {
+     "en": "Short intervals: a few seconds of all-out attack, then light movement, in two-minute rounds.",
+     "ar": "فترات قصيرة: هجوم أقصى ثوانٍ قليلة ثم تحرك خفيف، على جولات من دقيقتين.",
+     "fr": "Intervalles courts : quelques secondes d'attaque à fond, puis déplacement léger, en rounds de deux minutes.",
+     "de": "Kurze Intervalle: wenige Sekunden voller Angriff, dann leichte Bewegung, in Runden von zwei Minuten.",
+     "es": "Intervalos cortos: unos segundos de ataque máximo y después movimiento suave, en asaltos de dos minutos."
+    },
+    {
+     "en": "Leg strength and power twice a week, with active flexibility after training.",
+     "ar": "قوة وقدرة للرجلين مرتين أسبوعيًا، مع مرونة نشطة بعد الحصة.",
+     "fr": "Force et puissance des jambes deux fois par semaine, avec souplesse active après la séance.",
+     "de": "Kraft und Schnellkraft der Beine zweimal pro Woche, mit aktiver Beweglichkeit nach dem Training.",
+     "es": "Fuerza y potencia de piernas dos veces por semana, con flexibilidad activa después de entrenar."
+    },
+    {
+     "en": "Check the current federation rules: timing and scoring change how a bout looks.",
+     "ar": "راجع قواعد الاتحاد الحالية: التوقيت ونظام النقاط يغيّران شكل النزال.",
+     "fr": "Vérifiez le règlement en vigueur : durée et comptage des points changent la forme du combat.",
+     "de": "Prüfen Sie das aktuelle Regelwerk: Kampfzeit und Wertung verändern den Kampf.",
+     "es": "Consulte el reglamento vigente de la federación: los tiempos y la puntuación cambian el combate."
+    }
+   ],
+   "tests": [
+    {
+     "name": "CMJ / SJ",
+     "measures": {
+      "en": "Leg power",
+      "ar": "قدرة الرجلين",
+      "fr": "Puissance des jambes",
+      "de": "Schnellkraft der Beine",
+      "es": "Potencia de piernas"
+     }
+    },
+    {
+     "name": "Kick frequency 10 s",
+     "measures": {
+      "en": "Kick repetition speed",
+      "ar": "سرعة تكرار الركل",
+      "fr": "Vitesse de répétition des coups de pied",
+      "de": "Wiederholungstempo der Kicks",
+      "es": "Velocidad de repetición de patadas"
+     }
+    },
+    {
+     "name": "20 m shuttle",
+     "measures": {
+      "en": "Aerobic endurance",
+      "ar": "التحمل الهوائي",
+      "fr": "Endurance aérobie",
+      "de": "Aerobe Ausdauer",
+      "es": "Resistencia aeróbica"
+     }
+    },
+    {
+     "name": "Split / active leg raise",
+     "measures": {
+      "en": "Hip range",
+      "ar": "مدى الفخذ",
+      "fr": "Amplitude de hanche",
+      "de": "Hüftbeweglichkeit",
+      "es": "Rango de cadera"
+     }
+    },
+    {
+     "name": "Y-Balance",
+     "measures": {
+      "en": "Single-leg stability",
+      "ar": "الثبات على رجل واحدة",
+      "fr": "Stabilité sur une jambe",
+      "de": "Einbeinige Stabilität",
+      "es": "Estabilidad a una pierna"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tennis",
+   "name": {
+    "en": "Tennis",
+    "ar": "التنس الأرضي",
+    "fr": "Tennis",
+    "de": "Tennis",
+    "es": "Tenis"
+   },
+   "line": {
+    "en": "Short points in a long match: the ball is in play only about a fifth of the time",
+    "ar": "نقاط قصيرة في مباراة طويلة: الكرة في اللعب نحو خُمس الوقت فقط",
+    "fr": "Des points courts dans un long match : la balle n'est en jeu qu'environ un cinquième du temps",
+    "de": "Kurze Punkte in einem langen Match: Der Ball ist nur etwa ein Fünftel der Zeit im Spiel",
+    "es": "Puntos cortos en un partido largo: la bola está en juego solo cerca de una quinta parte del tiempo"
+   },
+   "who": {
+    "en": "Figures are for singles matches between international men unless stated",
+    "ar": "الأرقام لمباريات فردي بين لاعبين دوليين رجال، إلا إذا ذكرنا غير ذلك",
+    "fr": "Les chiffres concernent des simples entre joueurs internationaux masculins, sauf mention contraire",
+    "de": "Die Zahlen gelten für Einzel internationaler Männer, sofern nicht anders angegeben",
+    "es": "Las cifras son de partidos individuales entre hombres internacionales, salvo que se indique otra cosa"
+   },
+   "numbers": [
+    {
+     "value": "5.5",
+     "text": {
+      "en": "seconds per rally in men, 6.4 in women",
+      "ar": "ثانية متوسط التبادل للرجال، و6.4 للسيدات",
+      "fr": "secondes par échange chez les hommes, 6,4 chez les femmes",
+      "de": "Sekunden pro Ballwechsel bei Männern, 6,4 bei Frauen",
+      "es": "segundos por intercambio en hombres, 6,4 en mujeres"
+     },
+     "ref": "pluim"
+    },
+    {
+     "value": "18.6%",
+     "text": {
+      "en": "of match time is actual play",
+      "ar": "من وقت المباراة لعب فعلي",
+      "fr": "du temps de match est du jeu effectif",
+      "de": "der Matchzeit ist reine Spielzeit",
+      "es": "del tiempo de partido es juego real"
+     },
+     "ref": "pluim"
+    },
+    {
+     "value": "2.3",
+     "text": {
+      "en": "km of running in a best-of-five match, 1.25 in women's matches",
+      "ar": "كم جري في مباراة من خمس مجموعات، و1.25 للسيدات",
+      "fr": "km de course dans un match en cinq sets, 1,25 chez les femmes",
+      "de": "km Laufstrecke im Match über fünf Sätze, 1,25 bei Frauen",
+      "es": "km de carrera en un partido a cinco sets, 1,25 en partidos femeninos"
+     },
+     "ref": "pluim"
+    },
+    {
+     "value": "182",
+     "text": {
+      "en": "km/h first serve, 156 in women",
+      "ar": "كم/س سرعة الإرسال الأول، و156 للسيدات",
+      "fr": "km/h au premier service, 156 chez les femmes",
+      "de": "km/h beim ersten Aufschlag, 156 bei Frauen",
+      "es": "km/h en el primer saque, 156 en mujeres"
+     },
+     "ref": "pluim"
+    }
+   ],
+   "energy": {
+    "en": "Bursts of a few seconds with longer rests between them. The phosphagen system drives the stroke and the first step; the aerobic one recharges between points and holds the level in long matches. This is a general description, not a measured split.",
+    "ar": "انفجارات من ثوانٍ قليلة بينها راحة أطول. النظام الفوسفاتي يصنع الضربة والانطلاقة، والهوائي يعيد الشحن بين النقاط ويحافظ على المستوى في المباريات الطويلة. هذا وصف عام، وليس نسبًا مقاسة.",
+    "fr": "Des explosions de quelques secondes avec des repos plus longs. Le système des phosphagènes produit la frappe et le premier pas ; l'aérobie recharge entre les points et maintient le niveau dans les longs matchs. C'est une description générale, pas une répartition mesurée.",
+    "de": "Explosionen von wenigen Sekunden mit längeren Pausen. Das Phosphatsystem treibt Schlag und ersten Schritt an; das aerobe lädt zwischen den Punkten auf und hält das Niveau in langen Matches. Das ist eine allgemeine Beschreibung, keine gemessene Aufteilung.",
+    "es": "Explosiones de unos segundos con descansos más largos. El sistema de fosfágenos impulsa el golpe y el primer paso; el aeróbico recarga entre puntos y mantiene el nivel en partidos largos. Es una descripción general, no un reparto medido."
+   },
+   "fitness": {
+    "aer": {
+     "score": 4,
+     "why": {
+      "en": "Recovery between points and across tournament days",
+      "ar": "استشفاء بين النقاط وفي الأيام المتتالية من البطولة",
+      "fr": "Récupération entre les points et d'un jour de tournoi à l'autre",
+      "de": "Erholung zwischen Punkten und über mehrere Turniertage",
+      "es": "Recuperación entre puntos y entre días de torneo"
+     }
+    },
+    "rsa": {
+     "score": 5,
+     "why": {
+      "en": "Hundreds of short bursts over several hours",
+      "ar": "مئات الانطلاقات القصيرة على مدى ساعات",
+      "fr": "Des centaines de démarrages courts pendant des heures",
+      "de": "Hunderte kurzer Antritte über Stunden",
+      "es": "Cientos de arrancadas cortas durante varias horas"
+     }
+    },
+    "spd": {
+     "score": 4,
+     "why": {
+      "en": "The first two or three steps to the ball",
+      "ar": "أول خطوتين أو ثلاث إلى الكرة",
+      "fr": "Les deux ou trois premiers pas vers la balle",
+      "de": "Die ersten zwei oder drei Schritte zum Ball",
+      "es": "Los dos o tres primeros pasos hacia la bola"
+     }
+    },
+    "cod": {
+     "score": 5,
+     "why": {
+      "en": "Stopping and recovering to the middle after each shot",
+      "ar": "توقف وعودة للمنتصف بعد كل ضربة",
+      "fr": "S'arrêter et revenir au centre après chaque frappe",
+      "de": "Stoppen und nach jedem Schlag zurück zur Mitte",
+      "es": "Parar y volver al centro después de cada golpe"
+     }
+    },
+    "str": {
+     "score": 4,
+     "why": {
+      "en": "Base for braking and for driving the serve",
+      "ar": "أساس للفرملة ولنقل القوة إلى الإرسال",
+      "fr": "Base du freinage et de la poussée au service",
+      "de": "Basis für das Bremsen und den Beinabdruck beim Aufschlag",
+      "es": "Base para frenar y para impulsar el saque"
+     }
+    },
+    "pow": {
+     "score": 4,
+     "why": {
+      "en": "The serve and groundstrokes start with leg drive",
+      "ar": "الإرسال والضربات تبدأ من دفع الرجلين",
+      "fr": "Le service et les coups de fond partent de la poussée des jambes",
+      "de": "Aufschlag und Grundschläge beginnen mit dem Beinabdruck",
+      "es": "El saque y los golpes de fondo empiezan con el impulso de piernas"
+     }
+    },
+    "upp": {
+     "score": 5,
+     "why": {
+      "en": "Serve speed, shoulder and forearm endurance",
+      "ar": "سرعة الإرسال وتحمل الكتف والساعد",
+      "fr": "Vitesse de service, endurance de l'épaule et de l'avant-bras",
+      "de": "Aufschlagtempo, Ausdauer von Schulter und Unterarm",
+      "es": "Velocidad de saque, resistencia de hombro y antebrazo"
+     }
+    },
+    "trk": {
+     "score": 4,
+     "why": {
+      "en": "Fast rotation in every stroke, lower-back protection",
+      "ar": "دوران سريع في كل ضربة وحماية أسفل الظهر",
+      "fr": "Rotation rapide à chaque coup, protection du bas du dos",
+      "de": "Schnelle Rotation bei jedem Schlag, Schutz des unteren Rückens",
+      "es": "Rotación rápida en cada golpe, protección de la zona lumbar"
+     }
+    },
+    "mob": {
+     "score": 4,
+     "why": {
+      "en": "Shoulder internal rotation, hips and upper back",
+      "ar": "دوران الكتف الداخلي والفخذ والظهر العلوي",
+      "fr": "Rotation interne de l'épaule, hanches et haut du dos",
+      "de": "Innenrotation der Schulter, Hüfte und oberer Rücken",
+      "es": "Rotación interna del hombro, cadera y espalda alta"
+     }
+    },
+    "bal": {
+     "score": 3,
+     "why": {
+      "en": "Hitting on the move and landing after the serve",
+      "ar": "ضرب الكرة أثناء الحركة والهبوط بعد الإرسال",
+      "fr": "Frapper en mouvement et se réceptionner après le service",
+      "de": "Schlagen in der Bewegung und Landen nach dem Aufschlag",
+      "es": "Golpear en movimiento y aterrizar tras el saque"
+     }
+    }
+   },
+   "movements": [
+    {
+     "name": {
+      "en": "Serve and overhead",
+      "ar": "إرسال وضرب من فوق الرأس",
+      "fr": "Service et smash",
+      "de": "Aufschlag und Überkopfball",
+      "es": "Saque y remate"
+     },
+     "sport": {
+      "en": "Leg drive, then rotation, then the arm",
+      "ar": "دفع بالرجلين ثم دوران ثم ذراع",
+      "fr": "Poussée des jambes, puis rotation, puis bras",
+      "de": "Beinabdruck, dann Rotation, dann der Arm",
+      "es": "Impulso de piernas, después rotación, después el brazo"
+     },
+     "gym": {
+      "en": "Overhead med-ball throw, pullover, shoulder external rotation",
+      "ar": "رمي كرة طبية فوق الرأس، بول أوفر، دوران خارجي للكتف",
+      "fr": "Lancer de médecine-ball au-dessus de la tête, pull-over, rotation externe d'épaule",
+      "de": "Medizinballwurf über Kopf, Pullover, Außenrotation der Schulter",
+      "es": "Lanzamiento de balón medicinal por encima de la cabeza, pullover, rotación externa de hombro"
+     }
+    },
+    {
+     "name": {
+      "en": "Rotational groundstrokes",
+      "ar": "ضربات أمامية وخلفية بالدوران",
+      "fr": "Coups de fond en rotation",
+      "de": "Grundschläge mit Rotation",
+      "es": "Golpes de fondo con rotación"
+     },
+     "sport": {
+      "en": "Forehand and backhand from open or closed stance",
+      "ar": "فورهاند وباكهاند من وضع مفتوح أو جانبي",
+      "fr": "Coup droit et revers en appuis ouverts ou de profil",
+      "de": "Vorhand und Rückhand aus offener oder geschlossener Stellung",
+      "es": "Derecha y revés en apoyo abierto o cerrado"
+     },
+     "gym": {
+      "en": "Side med-ball throw, cable woodchop, Pallof press",
+      "ar": "رمي كرة طبية جانبي، كابل وود تشوب، بالوف برس",
+      "fr": "Lancer latéral de médecine-ball, woodchop à la poulie, Pallof press",
+      "de": "Seitlicher Medizinballwurf, Woodchop am Kabelzug, Pallof Press",
+      "es": "Lanzamiento lateral de balón medicinal, leñador en polea, press Pallof"
+     }
+    },
+    {
+     "name": {
+      "en": "Lateral movement and recovery",
+      "ar": "حركة جانبية وعودة",
+      "fr": "Déplacement latéral et replacement",
+      "de": "Seitliche Bewegung und Rückkehr",
+      "es": "Movimiento lateral y recuperación"
+     },
+     "sport": {
+      "en": "Shuffle and crossover step, then back to the middle",
+      "ar": "شفل وخطوة متقاطعة ثم رجوع للمنتصف",
+      "fr": "Pas chassés et pas croisés, puis retour au centre",
+      "de": "Sidestep und Kreuzschritt, dann zurück zur Mitte",
+      "es": "Paso lateral y paso cruzado, después vuelta al centro"
+     },
+     "gym": {
+      "en": "Lateral lunge, resisted shuffle, lateral bounds",
+      "ar": "لانج جانبي، شفل بمقاومة، وثب جانبي",
+      "fr": "Fente latérale, pas chassés résistés, bonds latéraux",
+      "de": "Seitlicher Ausfallschritt, Sidestep gegen Widerstand, seitliche Sprünge",
+      "es": "Zancada lateral, desplazamiento lateral resistido, saltos laterales"
+     }
+    },
+    {
+     "name": {
+      "en": "Low braking",
+      "ar": "توقف منخفض وفرملة",
+      "fr": "Freinage en position basse",
+      "de": "Tiefes Abbremsen",
+      "es": "Frenada en posición baja"
+     },
+     "sport": {
+      "en": "Reaching a wide or short ball",
+      "ar": "الوصول لكرة بعيدة أو قصيرة",
+      "fr": "Atteindre une balle excentrée ou courte",
+      "de": "Einen weiten oder kurzen Ball erreichen",
+      "es": "Llegar a una bola abierta o corta"
+     },
+     "gym": {
+      "en": "Split squat, forward lunge, deceleration drills",
+      "ar": "سكوات بلغاري، لانج أمامي، تدريبات توقف",
+      "fr": "Squat bulgare, fente avant, exercices de décélération",
+      "de": "Bulgarische Kniebeuge, Ausfallschritt nach vorn, Bremsübungen",
+      "es": "Sentadilla búlgara, zancada frontal, ejercicios de frenada"
+     }
+    },
+    {
+     "name": {
+      "en": "Split step and reaction",
+      "ar": "سبليت ستيب ورد فعل",
+      "fr": "Reprise d'appuis et réaction",
+      "de": "Split Step und Reaktion",
+      "es": "Split step y reacción"
+     },
+     "sport": {
+      "en": "A small hop before every return",
+      "ar": "وثبة صغيرة قبل كل رد",
+      "fr": "Un petit saut avant chaque retour",
+      "de": "Ein kleiner Hüpfer vor jedem Return",
+      "es": "Un pequeño salto antes de cada resto"
+     },
+     "gym": {
+      "en": "Pogo jumps, hop into a 5 m sprint on a signal",
+      "ar": "بوجو، وثب ثم سبرنت 5 م بإشارة",
+      "fr": "Sauts pogo, saut puis sprint de 5 m au signal",
+      "de": "Pogo-Sprünge, Hüpfer mit 5-m-Sprint auf Signal",
+      "es": "Saltos pogo, saltito y esprint de 5 m a la señal"
+     }
+    }
+   ],
+   "roles_heading": {
+    "en": "Differences by player",
+    "ar": "الفرق حسب اللاعب",
+    "fr": "Différences selon le joueur",
+    "de": "Unterschiede nach Spieler",
+    "es": "Diferencias según el jugador"
+   },
+   "roles": [
+    {
+     "name": {
+      "en": "Men's best-of-five",
+      "ar": "مباريات الرجال من خمس مجموعات",
+      "fr": "Hommes en cinq sets",
+      "de": "Männer über fünf Sätze",
+      "es": "Hombres a cinco sets"
+     },
+     "text": {
+      "en": "About 2.3 km of running per match [pluim]. Prioritise repeated speed and serve endurance.",
+      "ar": "نحو 2.3 كم جري في المباراة [pluim]. ركّز على تكرار السرعة وتحمل الإرسال.",
+      "fr": "Environ 2,3 km de course par match [pluim]. Priorité à la vitesse répétée et à l'endurance au service.",
+      "de": "Etwa 2,3 km Laufstrecke pro Match [pluim]. Priorität: wiederholte Schnelligkeit und Aufschlagausdauer.",
+      "es": "Unos 2,3 km de carrera por partido [pluim]. Priorice la velocidad repetida y la resistencia en el saque."
+     }
+    },
+    {
+     "name": {
+      "en": "Women",
+      "ar": "السيدات",
+      "fr": "Femmes",
+      "de": "Frauen",
+      "es": "Mujeres"
+     },
+     "text": {
+      "en": "Slightly longer rallies (6.4 s) and a slower serve [pluim]. Physical training matters just as much.",
+      "ar": "تبادل أطول قليلًا (6.4 ثانية) وإرسال أبطأ [pluim]. التدريب البدني يناسبهن بنفس القدر.",
+      "fr": "Échanges un peu plus longs (6,4 s) et service moins rapide [pluim]. La préparation physique compte tout autant.",
+      "de": "Etwas längere Ballwechsel (6,4 s) und langsamerer Aufschlag [pluim]. Körperliches Training ist genauso wichtig.",
+      "es": "Intercambios algo más largos (6,4 s) y saque más lento [pluim]. La preparación física importa igual."
+     }
+    },
+    {
+     "name": {
+      "en": "Juniors",
+      "ar": "الناشئون",
+      "fr": "Jeunes",
+      "de": "Jugendliche",
+      "es": "Júniors"
+     },
+     "text": {
+      "en": "Overuse back injuries are common, 24–39% of injuries [amor]. Prioritise the trunk and gradual loading.",
+      "ar": "إصابات الظهر من الحمل الزائد شائعة، بين 24% و39% من الإصابات [amor]. ركّز على الجذع وزيادة الحمل تدريجيًا.",
+      "fr": "Les blessures de surcharge du dos sont fréquentes, 24–39 % des blessures [amor]. Priorité au tronc et à une charge progressive.",
+      "de": "Überlastungen des Rückens sind häufig, 24–39 % der Verletzungen [amor]. Priorität: Rumpf und schrittweise Belastung.",
+      "es": "Las lesiones de espalda por sobreuso son frecuentes, 24–39 % de las lesiones [amor]. Priorice el tronco y la carga gradual."
+     }
+    },
+    {
+     "name": {
+      "en": "Movement style",
+      "ar": "أسلوب الحركة",
+      "fr": "Style de déplacement",
+      "de": "Bewegungsstil",
+      "es": "Estilo de movimiento"
+     },
+     "text": {
+      "en": "An Australian Open analysis found five different change-of-direction styles [giles]. Watch your player before choosing drills.",
+      "ar": "تحليل لبطولة أستراليا المفتوحة وجد خمسة أساليب مختلفة لتغيير الاتجاه [giles]. راقب لاعبك قبل اختيار التمارين.",
+      "fr": "Une analyse de l'Open d'Australie a trouvé cinq styles de changement de direction [giles]. Observez votre joueur avant de choisir les exercices.",
+      "de": "Eine Analyse der Australian Open fand fünf verschiedene Stile des Richtungswechsels [giles]. Beobachten Sie Ihren Spieler, bevor Sie Übungen wählen.",
+      "es": "Un análisis del Open de Australia encontró cinco estilos distintos de cambio de dirección [giles]. Observe a su jugador antes de elegir ejercicios."
+     }
+    }
+   ],
+   "injury_numbers": [
+    {
+     "value": "48–56%",
+     "text": {
+      "en": "of adult injuries are in the lower limb",
+      "ar": "من إصابات الكبار في الرجلين",
+      "fr": "des blessures des adultes touchent les membres inférieurs",
+      "de": "der Verletzungen Erwachsener betreffen die Beine",
+      "es": "de las lesiones en adultos son de las piernas"
+     },
+     "ref": "amor"
+    },
+    {
+     "value": "25–40%",
+     "text": {
+      "en": "of adult injuries are in the upper limb, led by the shoulder",
+      "ar": "من إصابات الكبار في الطرف العلوي، وأهمها الكتف",
+      "fr": "des blessures des adultes touchent les membres supérieurs, surtout l'épaule",
+      "de": "der Verletzungen Erwachsener betreffen den Arm, vor allem die Schulter",
+      "es": "de las lesiones en adultos son del brazo, sobre todo del hombro"
+     },
+     "ref": "amor"
+    }
+   ],
+   "injuries": {
+    "en": "Acute sprains hit the ankle; overuse hits the shoulder in adults and the lower back in juniors. [amor]",
+    "ar": "الالتواء الحاد يصيب الكاحل، والحمل الزائد يصيب الكتف عند الكبار وأسفل الظهر عند الناشئين. [amor]",
+    "fr": "Les entorses aiguës touchent la cheville ; la surcharge touche l'épaule chez l'adulte et le bas du dos chez le jeune. [amor]",
+    "de": "Akute Verstauchungen treffen das Sprunggelenk; Überlastung trifft bei Erwachsenen die Schulter und bei Jugendlichen den unteren Rücken. [amor]",
+    "es": "Los esguinces agudos afectan al tobillo; el sobreuso afecta al hombro en adultos y a la zona lumbar en júniors. [amor]"
+   },
+   "prevention": [
+    {
+     "en": "Sudden load spikes are the strongest modifiable risk factor. Weekly increases of no more than 15% over four weeks went with 21% fewer injuries in professionals. [amor]",
+     "ar": "القفزة المفاجئة في الحمل أقوى عامل خطر يمكن التحكم فيه. زيادة أسبوعية لا تتعدى 15% لمدة 4 أسابيع ارتبطت بإصابات أقل بنسبة 21% عند المحترفين. [amor]",
+     "fr": "Les hausses soudaines de charge sont le facteur de risque modifiable le plus fort. Des hausses hebdomadaires de 15 % au plus pendant quatre semaines ont été associées à 21 % de blessures en moins chez les professionnels. [amor]",
+     "de": "Plötzliche Belastungssprünge sind der stärkste beeinflussbare Risikofaktor. Wöchentliche Steigerungen von höchstens 15 % über vier Wochen gingen bei Profis mit 21 % weniger Verletzungen einher. [amor]",
+     "es": "Los picos bruscos de carga son el factor de riesgo modificable más fuerte. Aumentos semanales de no más del 15 % durante cuatro semanas se asociaron a un 21 % menos de lesiones en profesionales. [amor]"
+    },
+    {
+     "en": "Core work plus eccentric shoulder external rotation went with 26% fewer overuse injuries. [amor]",
+     "ar": "تمارين الجذع والدوران الخارجي للكتف بالطور اللامركزي ارتبطت بإصابات حمل زائد أقل بنسبة 26%. [amor]",
+     "fr": "Le gainage associé à la rotation externe excentrique de l'épaule a été associé à 26 % de blessures de surcharge en moins. [amor]",
+     "de": "Rumpftraining plus exzentrische Außenrotation der Schulter ging mit 26 % weniger Überlastungsverletzungen einher. [amor]",
+     "es": "El trabajo de core con rotación externa excéntrica del hombro se asoció a un 26 % menos de lesiones por sobreuso. [amor]"
+    },
+    {
+     "en": "This evidence is observational, and the authors rate its certainty as low to moderate. [amor]",
+     "ar": "هذه الأدلة من دراسات ملاحظة، وثقة الباحثين فيها منخفضة إلى متوسطة. [amor]",
+     "fr": "Ces preuves viennent d'études d'observation ; les auteurs jugent leur certitude faible à modérée. [amor]",
+     "de": "Diese Belege stammen aus Beobachtungsstudien; die Autoren stufen ihre Sicherheit als niedrig bis mäßig ein. [amor]",
+     "es": "Esta evidencia es observacional, y los autores califican su certeza de baja a moderada. [amor]"
+    }
+   ],
+   "programme": [
+    {
+     "en": "Resistance and mixed training raise serve speed; core training alone showed no clear gain. [deng]",
+     "ar": "تدريب المقاومة والتدريب المتنوع يزيدان سرعة الإرسال، أما تمارين الجذع وحدها فلم تثبت زيادة. [deng]",
+     "fr": "La musculation et l'entraînement mixte augmentent la vitesse de service ; le gainage seul n'a pas montré de gain net. [deng]",
+     "de": "Krafttraining und gemischtes Training erhöhen das Aufschlagtempo; Rumpftraining allein zeigte keinen klaren Gewinn. [deng]",
+     "es": "El entrenamiento de fuerza y el mixto aumentan la velocidad de saque; el de core por sí solo no mostró una mejora clara. [deng]"
+    },
+    {
+     "en": "Plyometrics improve serve speed, sprinting and agility. [dengp]",
+     "ar": "البليومتركس يحسّن سرعة الإرسال والسبرنت والرشاقة. [dengp]",
+     "fr": "La pliométrie améliore la vitesse de service, le sprint et l'agilité. [dengp]",
+     "de": "Plyometrie verbessert Aufschlagtempo, Sprint und Agilität. [dengp]",
+     "es": "La pliometría mejora la velocidad de saque, el esprint y la agilidad. [dengp]"
+    },
+    {
+     "en": "Sprint and jump performance drop over consecutive days of long matches. [gesch] Lighten gym work during tournaments.",
+     "ar": "بعد مباريات طويلة في أيام متتالية ينخفض السبرنت والوثب. [gesch] خفّف حصة الجيم أثناء البطولة.",
+     "fr": "Sprint et détente baissent au fil de longs matchs sur plusieurs jours de suite. [gesch] Allégez la salle pendant les tournois.",
+     "de": "Sprint- und Sprungleistung sinken an aufeinanderfolgenden Tagen mit langen Matches. [gesch] Reduzieren Sie das Krafttraining während Turnieren.",
+     "es": "El esprint y el salto empeoran en días consecutivos de partidos largos. [gesch] Reduzca el trabajo de gimnasio durante los torneos."
+    }
+   ],
+   "tests": [
+    {
+     "name": "Serve speed",
+     "measures": {
+      "en": "Radar serve speed",
+      "ar": "سرعة الإرسال بالرادار",
+      "fr": "Vitesse de service au radar",
+      "de": "Aufschlagtempo mit Radar",
+      "es": "Velocidad de saque con radar"
+     }
+    },
+    {
+     "name": "5 / 10 m",
+     "measures": {
+      "en": "Acceleration",
+      "ar": "التسارع",
+      "fr": "Accélération",
+      "de": "Beschleunigung",
+      "es": "Aceleración"
+     }
+    },
+    {
+     "name": "505",
+     "measures": {
+      "en": "Change of direction",
+      "ar": "تغيير الاتجاه",
+      "fr": "Changement de direction",
+      "de": "Richtungswechsel",
+      "es": "Cambio de dirección"
+     }
+    },
+    {
+     "name": "Med-ball throw",
+     "measures": {
+      "en": "Rotational power",
+      "ar": "قدرة الدوران",
+      "fr": "Puissance en rotation",
+      "de": "Rotationskraft",
+      "es": "Potencia de rotación"
+     }
+    },
+    {
+     "name": "Shoulder ER:IR + ROM",
+     "measures": {
+      "en": "Shoulder strength and range",
+      "ar": "قوة ومدى الكتف",
+      "fr": "Force et amplitude de l'épaule",
+      "de": "Kraft und Beweglichkeit der Schulter",
+      "es": "Fuerza y rango del hombro"
+     }
+    },
+    {
+     "name": "Yo-Yo IR1",
+     "measures": {
+      "en": "Intermittent endurance",
+      "ar": "التحمل المتقطع",
+      "fr": "Endurance intermittente",
+      "de": "Intermittierende Ausdauer",
+      "es": "Resistencia intermitente"
+     }
+    }
+   ]
+  },
+  {
+   "id": "squash",
+   "name": {
+    "en": "Squash",
+    "ar": "الاسكواش",
+    "fr": "Squash",
+    "de": "Squash",
+    "es": "Squash"
+   },
+   "line": {
+    "en": "Near-continuous work at 92% of maximum heart rate, with a lunge and a turn on every ball",
+    "ar": "مجهود شبه متواصل عند 92% من أقصى نبض، مع لانج وتغيير اتجاه في كل كرة",
+    "fr": "Un effort presque continu à 92 % de la fréquence cardiaque maximale, avec une fente et un demi-tour à chaque balle",
+    "de": "Fast durchgehende Belastung bei 92 % der maximalen Herzfrequenz, mit Ausfallschritt und Drehung bei jedem Ball",
+    "es": "Trabajo casi continuo al 92 % de la frecuencia cardiaca máxima, con una zancada y un giro en cada bola"
+   },
+   "who": {
+    "en": "Match figures come from 7 elite players in simulated games published in 2007; the rules have changed since",
+    "ar": "أرقام المباراة من 7 لاعبين نخبة في مباريات تجريبية نُشرت عام 2007، والقواعد تغيّرت بعدها",
+    "fr": "Les chiffres viennent de 7 joueurs d'élite en matchs simulés publiés en 2007 ; les règles ont changé depuis",
+    "de": "Die Spieldaten stammen von 7 Elitespielern in simulierten Spielen, veröffentlicht 2007; die Regeln haben sich seither geändert",
+    "es": "Las cifras de partido proceden de 7 jugadores de élite en juegos simulados publicados en 2007; el reglamento ha cambiado desde entonces"
+   },
+   "numbers": [
+    {
+     "value": "92%",
+     "text": {
+      "en": "of maximum heart rate on average",
+      "ar": "من أقصى نبض في المتوسط",
+      "fr": "de la fréquence cardiaque maximale en moyenne",
+      "de": "der maximalen Herzfrequenz im Durchschnitt",
+      "es": "de la frecuencia cardiaca máxima de media"
+     },
+     "ref": "girard"
+    },
+    {
+     "value": "18.6",
+     "text": {
+      "en": "seconds per rally on average",
+      "ar": "ثانية متوسط التبادل",
+      "fr": "secondes par échange en moyenne",
+      "de": "Sekunden pro Ballwechsel im Durchschnitt",
+      "es": "segundos por intercambio de media"
+     },
+     "ref": "girard"
+    },
+    {
+     "value": "69.7%",
+     "text": {
+      "en": "of the time is actual play",
+      "ar": "من الوقت لعب فعلي",
+      "fr": "du temps est du jeu effectif",
+      "de": "der Zeit ist reine Spielzeit",
+      "es": "del tiempo es juego real"
+     },
+     "ref": "girard"
+    },
+    {
+     "value": "8.3",
+     "text": {
+      "en": "mmol/L blood lactate",
+      "ar": "ملّي مول لاكتات في الدم",
+      "fr": "mmol/L de lactate sanguin",
+      "de": "mmol/L Laktat im Blut",
+      "es": "mmol/L de lactato en sangre"
+     },
+     "ref": "girard"
+    }
+   ],
+   "energy": {
+    "en": "High-intensity aerobic work at about 86% of VO2max, with heavy use of the anaerobic systems. About a third of rallies last more than 21 seconds. [girard]",
+    "ar": "نشاط هوائي عالي الشدة، نحو 86% من أقصى استهلاك للأكسجين، مع اعتماد كبير على الأنظمة اللاهوائية. ثلث التبادلات تقريبًا أطول من 21 ثانية. [girard]",
+    "fr": "Effort aérobie intense à environ 86 % de VO2max, avec forte sollicitation des systèmes anaérobies. Un tiers environ des échanges durent plus de 21 secondes. [girard]",
+    "de": "Hochintensive aerobe Arbeit bei etwa 86 % der VO2max, mit starker Nutzung der anaeroben Systeme. Rund ein Drittel der Ballwechsel dauert länger als 21 Sekunden. [girard]",
+    "es": "Trabajo aeróbico de alta intensidad a cerca del 86 % del VO2max, con gran uso de los sistemas anaeróbicos. Alrededor de un tercio de los intercambios dura más de 21 segundos. [girard]"
+   },
+   "fitness": {
+    "aer": {
+     "score": 5,
+     "why": {
+      "en": "Intensity stays high and rest is short",
+      "ar": "الشدة عالية طوال المباراة والراحة قصيرة",
+      "fr": "L'intensité reste élevée et le repos est court",
+      "de": "Die Intensität bleibt hoch, die Pausen sind kurz",
+      "es": "La intensidad se mantiene alta y el descanso es corto"
+     }
+    },
+    "rsa": {
+     "score": 5,
+     "why": {
+      "en": "Linked to ranking in men [wilk]",
+      "ar": "مرتبط بترتيب اللاعبين الرجال [wilk]",
+      "fr": "Lié au classement chez les hommes [wilk]",
+      "de": "Bei Männern mit der Rangliste verknüpft [wilk]",
+      "es": "Asociada a la clasificación en hombres [wilk]"
+     }
+    },
+    "spd": {
+     "score": 4,
+     "why": {
+      "en": "Bursts from the middle to the corners",
+      "ar": "انطلاق من منتصف الملعب إلى الأركان",
+      "fr": "Démarrages du centre vers les coins",
+      "de": "Antritte aus der Mitte in die Ecken",
+      "es": "Arrancadas del centro a las esquinas"
+     }
+    },
+    "cod": {
+     "score": 5,
+     "why": {
+      "en": "Higher-ranked players change direction faster [jamesc]",
+      "ar": "الأعلى ترتيبًا أسرع في تغيير الاتجاه [jamesc]",
+      "fr": "Les mieux classés changent de direction plus vite [jamesc]",
+      "de": "Besser platzierte Spieler wechseln schneller die Richtung [jamesc]",
+      "es": "Los jugadores mejor clasificados cambian de dirección más rápido [jamesc]"
+     }
+    },
+    "str": {
+     "score": 4,
+     "why": {
+      "en": "Repeated deep lunges and pushing back out",
+      "ar": "لانج عميق متكرر والخروج منه",
+      "fr": "Fentes profondes répétées et relance",
+      "de": "Wiederholte tiefe Ausfallschritte und Herausdrücken",
+      "es": "Zancadas profundas repetidas y empuje para salir"
+     }
+    },
+    "pow": {
+     "score": 3,
+     "why": {
+      "en": "Reactive strength for quick steps more than high jumping",
+      "ar": "قوة ارتدادية للخطوات السريعة أكثر من الوثب العالي",
+      "fr": "Force réactive pour des pas rapides, plus que des sauts hauts",
+      "de": "Reaktivkraft für schnelle Schritte, mehr als hohes Springen",
+      "es": "Fuerza reactiva para pasos rápidos, más que salto alto"
+     }
+    },
+    "upp": {
+     "score": 3,
+     "why": {
+      "en": "Shoulder and forearm endurance, wrist speed",
+      "ar": "تحمل الكتف والساعد وسرعة المعصم",
+      "fr": "Endurance de l'épaule et de l'avant-bras, vitesse du poignet",
+      "de": "Ausdauer von Schulter und Unterarm, Tempo aus dem Handgelenk",
+      "es": "Resistencia de hombro y antebrazo, velocidad de muñeca"
+     }
+    },
+    "trk": {
+     "score": 4,
+     "why": {
+      "en": "Rotation and stability in a low position",
+      "ar": "دوران وثبات في وضع منخفض",
+      "fr": "Rotation et stabilité en position basse",
+      "de": "Rotation und Stabilität in tiefer Position",
+      "es": "Rotación y estabilidad en posición baja"
+     }
+    },
+    "mob": {
+     "score": 4,
+     "why": {
+      "en": "Hips, groin and ankles for the deep lunge",
+      "ar": "الفخذ والضامة والكاحل للانج العميق",
+      "fr": "Hanches, adducteurs et chevilles pour la fente profonde",
+      "de": "Hüfte, Leiste und Sprunggelenk für den tiefen Ausfallschritt",
+      "es": "Cadera, ingle y tobillos para la zancada profunda"
+     }
+    },
+    "bal": {
+     "score": 4,
+     "why": {
+      "en": "Hitting almost entirely off one leg",
+      "ar": "ضرب الكرة على رجل واحدة تقريبًا",
+      "fr": "Frapper presque toujours sur une jambe",
+      "de": "Schlagen fast immer von einem Bein",
+      "es": "Golpear casi siempre sobre una pierna"
+     }
+    }
+   },
+   "movements": [
+    {
+     "name": {
+      "en": "Deep lunge and recovery",
+      "ar": "لانج عميق وعودة",
+      "fr": "Fente profonde et retour",
+      "de": "Tiefer Ausfallschritt und Rückkehr",
+      "es": "Zancada profunda y recuperación"
+     },
+     "sport": {
+      "en": "Lunging and pivoting are the most common injury mechanisms [godson]",
+      "ar": "اللانج والدوران أكثر آليات الإصابة شيوعًا [godson]",
+      "fr": "La fente et le pivot sont les mécanismes de blessure les plus fréquents [godson]",
+      "de": "Ausfallschritt und Drehung sind die häufigsten Verletzungsmechanismen [godson]",
+      "es": "La zancada y el giro son los mecanismos de lesión más frecuentes [godson]"
+     },
+     "gym": {
+      "en": "Forward and lateral lunge, split squat, single-leg RDL",
+      "ar": "لانج أمامي وجانبي، سكوات بلغاري، RDL برجل واحدة",
+      "fr": "Fentes avant et latérale, squat bulgare, RDL sur une jambe",
+      "de": "Ausfallschritt nach vorn und zur Seite, bulgarische Kniebeuge, einbeiniges RDL",
+      "es": "Zancada frontal y lateral, sentadilla búlgara, peso muerto rumano a una pierna"
+     }
+    },
+    {
+     "name": {
+      "en": "Turning from the middle",
+      "ar": "تغيير اتجاه من المنتصف",
+      "fr": "Changer de direction depuis le centre",
+      "de": "Richtungswechsel aus der Mitte",
+      "es": "Cambio de dirección desde el centro"
+     },
+     "sport": {
+      "en": "Moves to all four corners and back",
+      "ar": "حركة إلى الأركان الأربعة والعودة",
+      "fr": "Aller aux quatre coins et revenir",
+      "de": "In alle vier Ecken und zurück",
+      "es": "Hacia las cuatro esquinas y vuelta"
+     },
+     "gym": {
+      "en": "Ghosting, deceleration drills, shuffle into lunge",
+      "ar": "جوستنج، تدريبات توقف، شفل ثم لانج",
+      "fr": "Ghosting, exercices de décélération, pas chassés puis fente",
+      "de": "Ghosting, Bremsübungen, Sidestep in den Ausfallschritt",
+      "es": "Ghosting, ejercicios de frenada, paso lateral con zancada"
+     }
+    },
+    {
+     "name": {
+      "en": "Rotational hitting",
+      "ar": "دوران وضرب",
+      "fr": "Frappe en rotation",
+      "de": "Schlagen mit Rotation",
+      "es": "Golpeo con rotación"
+     },
+     "sport": {
+      "en": "Forehand and backhand from a low position",
+      "ar": "فورهاند وباكهاند من وضع منخفض",
+      "fr": "Coup droit et revers en position basse",
+      "de": "Vorhand und Rückhand aus tiefer Position",
+      "es": "Derecha y revés desde posición baja"
+     },
+     "gym": {
+      "en": "Side med-ball throw, landmine rotation",
+      "ar": "رمي كرة طبية جانبي، لاندماين روتيشن",
+      "fr": "Lancer latéral de médecine-ball, rotation landmine",
+      "de": "Seitlicher Medizinballwurf, Landmine-Rotation",
+      "es": "Lanzamiento lateral de balón medicinal, rotación landmine"
+     }
+    },
+    {
+     "name": {
+      "en": "Quick short steps",
+      "ar": "خطوات قصيرة سريعة",
+      "fr": "Petits pas rapides",
+      "de": "Schnelle kurze Schritte",
+      "es": "Pasos cortos y rápidos"
+     },
+     "sport": {
+      "en": "Adjusting distance before the shot",
+      "ar": "ضبط المسافة قبل الضربة",
+      "fr": "Ajuster la distance avant la frappe",
+      "de": "Den Abstand vor dem Schlag anpassen",
+      "es": "Ajustar la distancia antes del golpe"
+     },
+     "gym": {
+      "en": "Skipping rope, pogo jumps, agility ladder",
+      "ar": "نط الحبل، بوجو، سلم رشاقة",
+      "fr": "Corde à sauter, sauts pogo, échelle d'agilité",
+      "de": "Seilspringen, Pogo-Sprünge, Koordinationsleiter",
+      "es": "Comba, saltos pogo, escalera de agilidad"
+     }
+    },
+    {
+     "name": {
+      "en": "Bending with a stable trunk",
+      "ar": "ثني الجذع مع ثباته",
+      "fr": "Se pencher avec un tronc stable",
+      "de": "Vorbeugen mit stabilem Rumpf",
+      "es": "Inclinarse con el tronco estable"
+     },
+     "sport": {
+      "en": "Low balls close to the wall",
+      "ar": "كرات منخفضة قرب الحائط",
+      "fr": "Balles basses près du mur",
+      "de": "Tiefe Bälle nah an der Wand",
+      "es": "Bolas bajas cerca de la pared"
+     },
+     "gym": {
+      "en": "RDL, bird dog, side plank",
+      "ar": "RDL، بيرد دوج، بلانك جانبي",
+      "fr": "RDL, bird dog, planche latérale",
+      "de": "RDL, Bird Dog, Seitstütz",
+      "es": "Peso muerto rumano, bird dog, plancha lateral"
+     }
+    }
+   ],
+   "roles_heading": {
+    "en": "Differences by player",
+    "ar": "الفرق حسب اللاعب",
+    "fr": "Différences selon le joueur",
+    "de": "Unterschiede nach Spieler",
+    "es": "Diferencias según el jugador"
+   },
+   "roles": [
+    {
+     "name": {
+      "en": "Higher-ranked players",
+      "ar": "المستوى العالي",
+      "fr": "Joueurs les mieux classés",
+      "de": "Besser platzierte Spieler",
+      "es": "Jugadores mejor clasificados"
+     },
+     "text": {
+      "en": "Faster changes of direction and better squash-specific endurance [jamesc]. Train both together.",
+      "ar": "أسرع في تغيير الاتجاه وأفضل في التحمل الخاص باللعبة [jamesc]. ركّز على العنصرين معًا.",
+      "fr": "Changements de direction plus rapides et meilleure endurance spécifique [jamesc]. Travaillez les deux ensemble.",
+      "de": "Schnellere Richtungswechsel und bessere squashspezifische Ausdauer [jamesc]. Trainieren Sie beides zusammen.",
+      "es": "Cambio de dirección más rápido y mejor resistencia específica de squash [jamesc]. Entrene ambas cosas a la vez."
+     }
+    },
+    {
+     "name": {
+      "en": "Men and women",
+      "ar": "الرجال والسيدات",
+      "fr": "Hommes et femmes",
+      "de": "Männer und Frauen",
+      "es": "Hombres y mujeres"
+     },
+     "text": {
+      "en": "Ranking went with repeated sprints and change of direction in men, and with the fastest single sprint in women [wilk].",
+      "ar": "الترتيب ارتبط بتكرار السبرنت وتغيير الاتجاه عند الرجال، وبأسرع سبرنت عند السيدات [wilk].",
+      "fr": "Le classement allait de pair avec les sprints répétés et le changement de direction chez les hommes, et avec le sprint le plus rapide chez les femmes [wilk].",
+      "de": "Die Platzierung hing bei Männern mit wiederholten Sprints und Richtungswechseln zusammen, bei Frauen mit dem schnellsten Einzelsprint [wilk].",
+      "es": "La clasificación se asoció a los esprints repetidos y al cambio de dirección en hombres, y al esprint único más rápido en mujeres [wilk]."
+     }
+    },
+    {
+     "name": {
+      "en": "Amateurs and over-35s",
+      "ar": "الهواة وفوق 35 سنة",
+      "fr": "Amateurs et plus de 35 ans",
+      "de": "Amateure und über 35-Jährige",
+      "es": "Aficionados y mayores de 35"
+     },
+     "text": {
+      "en": "Injury risk is higher at lower standards and after 35 [godson]. Build strength and fitness before playing more.",
+      "ar": "خطر الإصابة أعلى في المستوى الأقل وبعد سن 35 [godson]. ابنِ القوة واللياقة قبل زيادة اللعب.",
+      "fr": "Le risque de blessure est plus élevé à bas niveau et après 35 ans [godson]. Construisez force et condition physique avant de jouer plus.",
+      "de": "Das Verletzungsrisiko ist auf niedrigerem Niveau und ab 35 höher [godson]. Bauen Sie Kraft und Fitness auf, bevor Sie mehr spielen.",
+      "es": "El riesgo de lesión es mayor en niveles bajos y a partir de los 35 [godson]. Desarrolle fuerza y condición física antes de jugar más."
+     }
+    }
+   ],
+   "injury_numbers": [
+    {
+     "value": "76.5%",
+     "text": {
+      "en": "of injuries in English professionals were in the lower limb, mostly ankle and heel (20.8%)",
+      "ar": "من إصابات المحترفين الإنجليز في الرجلين، وأكثرها الكاحل والكعب (20.8%)",
+      "fr": "des blessures de professionnels anglais touchaient les membres inférieurs, surtout cheville et talon (20,8 %)",
+      "de": "der Verletzungen englischer Profis betrafen die Beine, vor allem Sprunggelenk und Ferse (20,8 %)",
+      "es": "de las lesiones de profesionales ingleses fueron de las piernas, sobre todo tobillo y talón (20,8 %)"
+     },
+     "ref": "horsley"
+    },
+    {
+     "value": "6.6",
+     "text": {
+      "en": "injuries per 1000 playing hours in a survey of amateurs and professionals",
+      "ar": "إصابة لكل 1000 ساعة لعب في استبيان للهواة والمحترفين",
+      "fr": "blessures pour 1000 heures de jeu dans une enquête auprès d'amateurs et de professionnels",
+      "de": "Verletzungen pro 1000 Spielstunden in einer Befragung von Amateuren und Profis",
+      "es": "lesiones por 1000 horas de juego en una encuesta a aficionados y profesionales"
+     },
+     "ref": "godson"
+    }
+   ],
+   "injuries": {
+    "en": "Lower-limb soft-tissue injuries are most common. Studies count injuries very differently, so do not rely on any single rate. [mccart]",
+    "ar": "إصابات الأنسجة الرخوة في الرجلين هي الأكثر. الدراسات تختلف كثيرًا في طريقة الحساب، فلا تعتمد على معدل واحد. [mccart]",
+    "fr": "Les lésions des tissus mous des membres inférieurs sont les plus fréquentes. Les études comptent très différemment : ne vous fiez pas à un seul taux. [mccart]",
+    "de": "Weichteilverletzungen der Beine sind am häufigsten. Die Studien zählen sehr unterschiedlich, verlassen Sie sich daher nicht auf eine einzelne Rate. [mccart]",
+    "es": "Las lesiones de tejidos blandos de las piernas son las más frecuentes. Los estudios cuentan de formas muy distintas, así que no se apoye en una sola tasa. [mccart]"
+   },
+   "prevention": [
+    {
+     "en": "Approved protective eyewear for every player. In an Australian survey only 8.9% wore it. [eime]",
+     "ar": "نظارة واقية معتمدة لكل لاعب. في استبيان أسترالي لبسها 8.9% فقط. [eime]",
+     "fr": "Des lunettes de protection homologuées pour chaque joueur. Dans une enquête australienne, 8,9 % seulement en portaient. [eime]",
+     "de": "Zugelassene Schutzbrille für jeden Spieler. In einer australischen Befragung trugen sie nur 8,9 %. [eime]",
+     "es": "Gafas protectoras homologadas para todos los jugadores. En una encuesta australiana solo las usaba el 8,9 %. [eime]"
+    },
+    {
+     "en": "Ankle, calf and groin strength, with gradually loaded lunges. This is a practical suggestion; we found no prevention trial specific to squash.",
+     "ar": "قوة الكاحل والسمانة والضامة، ولانج بحمل متدرج. هذا اقتراح عملي، ولم نجد تجربة وقائية خاصة بالاسكواش.",
+     "fr": "Force de la cheville, du mollet et des adducteurs, avec des fentes à charge progressive. C'est une suggestion pratique ; nous n'avons trouvé aucun essai de prévention propre au squash.",
+     "de": "Kraft für Sprunggelenk, Wade und Leiste, mit schrittweise belasteten Ausfallschritten. Das ist ein praktischer Vorschlag; eine squashspezifische Präventionsstudie haben wir nicht gefunden.",
+     "es": "Fuerza de tobillo, gemelo e ingle, con zancadas de carga gradual. Es una sugerencia práctica; no encontramos ningún ensayo de prevención específico de squash."
+    },
+    {
+     "en": "Watch for heat and signs of heart strain, especially in people returning after a break. [mccart]",
+     "ar": "انتبه للحرارة وعلامات إجهاد القلب، خاصة عند العائدين للعب بعد انقطاع. [mccart]",
+     "fr": "Attention à la chaleur et aux signes de fatigue cardiaque, surtout chez les personnes qui reprennent après une pause. [mccart]",
+     "de": "Achten Sie auf Hitze und Zeichen einer Herzbelastung, besonders bei Wiedereinsteigern nach einer Pause. [mccart]",
+     "es": "Vigile el calor y los signos de sobrecarga cardiaca, sobre todo en quienes vuelven tras una pausa. [mccart]"
+    }
+   ],
+   "programme": [
+    {
+     "en": "Use match-like intervals; we suggest 15–40 s of work with short rest. The researchers recommend ghosting drills that copy current match play. [murray]",
+     "ar": "درّب بفترات تشبه المباراة، نقترح 15–40 ثانية مجهود مع راحة قصيرة. الباحثون يوصون بتمارين جوستنج تحاكي اللعب الحالي. [murray]",
+     "fr": "Utilisez des intervalles proches du match ; nous suggérons 15–40 s d'effort avec un repos court. Les chercheurs recommandent un ghosting qui reproduit le jeu actuel. [murray]",
+     "de": "Nutzen Sie spielnahe Intervalle; wir schlagen 15–40 s Belastung mit kurzer Pause vor. Die Forscher empfehlen Ghosting-Übungen, die das heutige Spiel nachbilden. [murray]",
+     "es": "Use intervalos parecidos al partido; sugerimos 15–40 s de trabajo con descanso corto. Los investigadores recomiendan ejercicios de ghosting que imiten el juego actual. [murray]"
+    },
+    {
+     "en": "Since the rule changes elite men have less time to return shots [murray], so add reaction speed.",
+     "ar": "بعد تغيير القواعد قلّ الوقت المتاح لرد الكرة عند الرجال النخبة [murray]، فأضف سرعة رد الفعل.",
+     "fr": "Depuis les changements de règles, les hommes d'élite ont moins de temps pour renvoyer la balle [murray] : ajoutez la vitesse de réaction.",
+     "de": "Seit den Regeländerungen haben Elitespieler weniger Zeit für den Rückschlag [murray]; ergänzen Sie daher Reaktionsschnelligkeit.",
+     "es": "Desde los cambios de reglas, los hombres de élite tienen menos tiempo para devolver la bola [murray]; añada velocidad de reacción."
+    },
+    {
+     "en": "Two lower-body strength sessions a week, with fewer gym lunges in heavy playing weeks.",
+     "ar": "حصتان قوة أسبوعيًا للرجلين، مع تقليل اللانج في الجيم في أسابيع اللعب الكثير.",
+     "fr": "Deux séances de force du bas du corps par semaine, avec moins de fentes en salle les semaines où l'on joue beaucoup.",
+     "de": "Zwei Krafteinheiten für die Beine pro Woche, mit weniger Ausfallschritten im Kraftraum in spielintensiven Wochen.",
+     "es": "Dos sesiones semanales de fuerza de piernas, con menos zancadas en el gimnasio en semanas de mucho juego."
+    }
+   ],
+   "tests": [
+    {
+     "name": "Squash COD test",
+     "measures": {
+      "en": "Squash-specific change of direction",
+      "ar": "تغيير الاتجاه الخاص بالاسكواش",
+      "fr": "Changement de direction propre au squash",
+      "de": "Squashspezifischer Richtungswechsel",
+      "es": "Cambio de dirección específico de squash"
+     }
+    },
+    {
+     "name": "Repeated sprints",
+     "measures": {
+      "en": "Repeated-sprint ability",
+      "ar": "تكرار السبرنت",
+      "fr": "Capacité à répéter les sprints",
+      "de": "Fähigkeit zu wiederholten Sprints",
+      "es": "Capacidad de repetir esprints"
+     }
+    },
+    {
+     "name": "Squash-specific endurance test",
+     "measures": {
+      "en": "Sport-specific endurance",
+      "ar": "التحمل الخاص باللعبة",
+      "fr": "Endurance spécifique au sport",
+      "de": "Sportartspezifische Ausdauer",
+      "es": "Resistencia específica del deporte"
+     }
+    },
+    {
+     "name": "Drop jump (RSI)",
+     "measures": {
+      "en": "Reactive strength",
+      "ar": "القوة الارتدادية",
+      "fr": "Force réactive",
+      "de": "Reaktivkraft",
+      "es": "Fuerza reactiva"
+     }
+    },
+    {
+     "name": "Y-Balance",
+     "measures": {
+      "en": "Single-leg stability",
+      "ar": "الثبات على رجل واحدة",
+      "fr": "Stabilité sur une jambe",
+      "de": "Einbeinige Stabilität",
+      "es": "Estabilidad a una pierna"
+     }
+    }
+   ]
+  }
+ ],
+ "refs": {
+  "stolen": {
+   "label": "Stølen 2005",
+   "title": "Physiology of soccer: an update",
+   "url": "https://doi.org/10.2165/00007256-200535060-00004",
+   "full": false
+  },
+  "gualtieri": {
+   "label": "Gualtieri 2023",
+   "title": "High-speed running and sprinting in professional adult soccer: Current thresholds definition, match demands and training strategies. A systematic review",
+   "url": "https://doi.org/10.3389/fspor.2023.1116293",
+   "full": false
+  },
+  "faude": {
+   "label": "Faude 2012",
+   "title": "Straight sprinting is the most frequent action in goal situations in professional football",
+   "url": "https://doi.org/10.1080/02640414.2012.665940",
+   "full": false
+  },
+  "thoseby": {
+   "label": "Thoseby 2023",
+   "title": "Positional and temporal differences in peak match running demands of elite football",
+   "url": "https://doi.org/10.5114/biolsport.2023.116006",
+   "full": false
+  },
+  "lopez": {
+   "label": "López-Valenciano 2020",
+   "title": "Epidemiology of injuries in professional football: a systematic review and meta-analysis",
+   "url": "https://doi.org/10.1136/bjsports-2018-099577",
+   "full": false
+  },
+  "ekstrand": {
+   "label": "Ekstrand 2023",
+   "title": "Hamstring injury rates have increased during recent seasons and now constitute 24% of all injuries in men’s professional football: the UEFA Elite Club Injury Study from 2001/02 to 2021/22",
+   "url": "https://doi.org/10.1136/bjsports-2021-105407",
+   "full": false
+  },
+  "vandyk": {
+   "label": "van Dyk 2019",
+   "title": "Including the Nordic hamstring exercise in injury prevention programmes halves the rate of hamstring injuries: a systematic review and meta-analysis of 8459 athletes",
+   "url": "https://doi.org/10.1136/bjsports-2018-100045",
+   "full": false
+  },
+  "impel": {
+   "label": "Impellizzeri 2021",
+   "title": "Why methods matter in a meta-analysis: a reappraisal showed inconclusive injury preventive effect of Nordic hamstring exercise",
+   "url": "https://doi.org/10.1016/j.jclinepi.2021.09.007",
+   "full": false
+  },
+  "thorborg": {
+   "label": "Thorborg 2017",
+   "title": "Effect of specific exercise-based football injury prevention programmes on the overall injury rate in football: a systematic review and meta-analysis of the FIFA 11 and 11+ programmes",
+   "url": "https://doi.org/10.1136/bjsports-2016-097066",
+   "full": false
+  },
+  "stojb": {
+   "label": "Stojanović 2018",
+   "title": "The Activity Demands and Physiological Responses Encountered During Basketball Match-Play: A Systematic Review",
+   "url": "https://doi.org/10.1007/s40279-017-0794-z",
+   "full": false
+  },
+  "abdel": {
+   "label": "Ben Abdelkrim 2007",
+   "title": "Time–motion analysis and physiological data of elite under-19-year-old basketball players during competition",
+   "url": "https://doi.org/10.1136/bjsm.2006.032318",
+   "full": false
+  },
+  "conte": {
+   "label": "Conte 2015",
+   "title": "Time-Motion Analysis of Italian Elite Women's Basketball Games: Individual and Team Analyses",
+   "url": "https://doi.org/10.1519/JSC.0000000000000633",
+   "full": false
+  },
+  "ferioli": {
+   "label": "Ferioli 2020",
+   "title": "Influence of ball possession and playing position on the physical demands encountered during professional basketball games",
+   "url": "https://doi.org/10.5114/biolsport.2020.95638",
+   "full": false
+  },
+  "stoji": {
+   "label": "Stojanović 2023",
+   "title": "The incidence rate of ACL injuries and ankle sprains in basketball players: A systematic review and meta-analysis",
+   "url": "https://doi.org/10.1111/sms.14328",
+   "full": false
+  },
+  "taylor": {
+   "label": "Taylor 2015",
+   "title": "Prevention of Lower Extremity Injuries in Basketball: A Systematic Review and Meta-Analysis",
+   "url": "https://doi.org/10.1177/1941738115593441",
+   "full": false
+  },
+  "garcia": {
+   "label": "García-Sánchez 2023",
+   "title": "Physical Demands during Official Competitions in Elite Handball: A Systematic Review",
+   "url": "https://doi.org/10.3390/ijerph20043353",
+   "full": true
+  },
+  "karcher": {
+   "label": "Karcher 2014",
+   "title": "On-court demands of elite handball, with special reference to playing positions",
+   "url": "https://doi.org/10.1007/s40279-014-0164-z",
+   "full": false
+  },
+  "hadji": {
+   "label": "Hadjisavvas 2024",
+   "title": "Can resistance training improve throwing performance in handball players? A Systematic review and meta-analysis",
+   "url": "https://doi.org/10.1186/s13102-024-00872-y",
+   "full": false
+  },
+  "vila": {
+   "label": "Vila 2022",
+   "title": "The Most Common Handball Injuries: A Systematic Review",
+   "url": "https://doi.org/10.3390/ijerph191710688",
+   "full": false
+  },
+  "naderi": {
+   "label": "Naderi 2024",
+   "title": "Is an Exercise-Based Injury-Prevention Program Effective in Team Handball Players? A Systematic Review and Meta-Analysis",
+   "url": "https://doi.org/10.4085/1062-6050-0680.22",
+   "full": false
+  },
+  "anders": {
+   "label": "Andersson 2017",
+   "title": "Preventing overuse shoulder injuries among throwing athletes: a cluster-randomised controlled trial in 660 elite handball players",
+   "url": "https://doi.org/10.1136/bjsports-2016-096226",
+   "full": false
+  },
+  "lima": {
+   "label": "Lima 2019",
+   "title": "Jump Performance During Official Matches in Elite Volleyball Players: A Pilot Study",
+   "url": "https://doi.org/10.2478/hukin-2018-0080",
+   "full": true
+  },
+  "rebelo": {
+   "label": "Rebelo 2026",
+   "title": "What are the demands of volleyball match-play? A systematic review of the external and internal loads encountered according to playing position, number of sets, and player sex",
+   "url": "https://doi.org/10.1080/02640414.2025.2609028",
+   "full": false
+  },
+  "bere": {
+   "label": "Bere 2015",
+   "title": "Injury risk is low among world-class volleyball players: 4-year data from the FIVB Injury Surveillance System",
+   "url": "https://doi.org/10.1136/bjsports-2015-094959",
+   "full": false
+  },
+  "kilic": {
+   "label": "Kilic 2017",
+   "title": "Incidence, aetiology and prevention of musculoskeletal injuries in volleyball: A systematic review of the literature",
+   "url": "https://doi.org/10.1080/17461391.2017.1306114",
+   "full": false
+  },
+  "sassi": {
+   "label": "Sassi 2025",
+   "title": "Understanding ACL injuries in volleyball: a systematic review of epidemiology and risk factors",
+   "url": "https://doi.org/10.3389/fspor.2025.1675136",
+   "full": false
+  },
+  "ribeiro": {
+   "label": "Ribeiro 2015",
+   "title": "VO2 kinetics and metabolic contributions during full and upper body extreme swimming intensity",
+   "url": "https://doi.org/10.1007/s00421-014-3093-5",
+   "full": false
+  },
+  "widmer": {
+   "label": "Widmer 2026",
+   "title": "Key Contributors to Top-Elite Swimming Performance: Differences Between Junior and Adult Female Freestyle Swimmers",
+   "url": "https://doi.org/10.1123/ijspp.2025-0513",
+   "full": false
+  },
+  "muniz": {
+   "label": "Muniz-Pardos 2022",
+   "title": "Nonspecific Resistance Training and Swimming Performance: Strength or Power? A Systematic Review",
+   "url": "https://doi.org/10.1519/JSC.0000000000003572",
+   "full": false
+  },
+  "hermo": {
+   "label": "Hermosilla 2021",
+   "title": "Effects of Dry-Land Training Programs on Swimming Turn Performance: A Systematic Review",
+   "url": "https://doi.org/10.3390/ijerph18179340",
+   "full": false
+  },
+  "mou": {
+   "label": "Mou 2026",
+   "title": "Dry-land training in developmental competitive swimmers: a systematic review and meta-analysis of comparative effects across three modalities, dose-response patterns, and associations between physical fitness and swimming-specific performance",
+   "url": "https://doi.org/10.1186/s13102-026-01971-8",
+   "full": false
+  },
+  "born": {
+   "label": "Born 2020",
+   "title": "Analysis of Freestyle Swimming Sprint Start Performance After Maximal Strength or Vertical Jump Training in Competitive Female and Male Junior Swimmers",
+   "url": "https://doi.org/10.1519/JSC.0000000000003390",
+   "full": false
+  },
+  "mckenzie": {
+   "label": "McKenzie 2023",
+   "title": "Shoulder pain and injury risk factors in competitive swimmers: A systematic review",
+   "url": "https://doi.org/10.1111/sms.14454",
+   "full": false
+  },
+  "nimb": {
+   "label": "Nimb 2026",
+   "title": "A Retrospective Career-Long and Seasonal Study of Injury Patterns in 196 Elite Swimmers: The Role of Primary Discipline and Competitive Distance",
+   "url": "https://doi.org/10.1111/sms.70256",
+   "full": false
+  },
+  "campos": {
+   "label": "Campos 2012",
+   "title": "Energy demands in taekwondo athletes during combat simulation",
+   "url": "https://doi.org/10.1007/s00421-011-2071-4",
+   "full": false
+  },
+  "apoll": {
+   "label": "Apollaro 2023",
+   "title": "Time-motion analysis of taekwondo matches in the Tokyo 2020 Olympic Games",
+   "url": "https://doi.org/10.23736/S0022-4707.23.14995-4",
+   "full": false
+  },
+  "bridge": {
+   "label": "Bridge 2014",
+   "title": "Physical and physiological profiles of taekwondo athletes",
+   "url": "https://doi.org/10.1007/s40279-014-0159-9",
+   "full": false
+  },
+  "blanco": {
+   "label": "García Blanco 2025",
+   "title": "Epidemiology of Injuries in High-Performance Taekwondo: A Systematic Review",
+   "url": "https://doi.org/10.7759/cureus.93356",
+   "full": false
+  },
+  "son": {
+   "label": "Son 2020",
+   "title": "Injuries in Korean Elite Taekwondo Athletes: A Prospective Study",
+   "url": "https://doi.org/10.3390/ijerph17145143",
+   "full": false
+  },
+  "willa": {
+   "label": "Willauschus 2021",
+   "title": "Foot and Ankle Injuries in Elite Taekwondo Athletes: A 4-Year Descriptive Analysis",
+   "url": "https://doi.org/10.1177/23259671211061112",
+   "full": false
+  },
+  "wang": {
+   "label": "Wang 2023",
+   "title": "Preventive interventions for lateral ankle sprains: A systematic review and meta-analysis",
+   "url": "https://doi.org/10.1177/02692155221137640",
+   "full": false
+  },
+  "ramirez": {
+   "label": "Ramirez-Campillo 2020",
+   "title": "Effects of Plyometric Jump Training on Vertical Jump Height of Volleyball Players: A Systematic Review with Meta-Analysis of Randomized-Controlled Trial",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7429440/",
+   "full": false
+  },
+  "pluim": {
+   "label": "Pluim 2023",
+   "title": "Physical Demands of Tennis Across the Different Court Surfaces, Performance Levels and Sexes: A Systematic Review with Meta-analysis",
+   "url": "https://doi.org/10.1007/s40279-022-01807-8",
+   "full": false
+  },
+  "amor": {
+   "label": "Amor-Salamanca 2025",
+   "title": "Risk Factors and Prevention of Musculoskeletal Injuries in Adolescent and Adult High-Performance Tennis Players: A Systematic Review",
+   "url": "https://doi.org/10.3390/sports13100336",
+   "full": true
+  },
+  "deng": {
+   "label": "Deng 2025",
+   "title": "The effects of strength and conditioning interventions on serve speed in tennis players: a systematic review and meta-analysis",
+   "url": "https://doi.org/10.3389/fphys.2024.1469965",
+   "full": false
+  },
+  "dengp": {
+   "label": "Deng 2022",
+   "title": "Effects of plyometric training on skill and physical performance in healthy tennis players: A systematic review and meta-analysis",
+   "url": "https://doi.org/10.3389/fphys.2022.1024418",
+   "full": false
+  },
+  "giles": {
+   "label": "Giles 2023",
+   "title": "Differentiating movement styles in professional tennis: A machine learning and hierarchical clustering approach",
+   "url": "https://doi.org/10.1080/17461391.2021.2006800",
+   "full": false
+  },
+  "gesch": {
+   "label": "Gescheit 2015",
+   "title": "Consecutive Days of Prolonged Tennis Match Play: Performance, Physical, and Perceptual Responses in Trained Players",
+   "url": "https://doi.org/10.1123/ijspp.2014-0329",
+   "full": false
+  },
+  "girard": {
+   "label": "Girard 2007",
+   "title": "Game Analysis and Energy Requirements of Elite Squash",
+   "url": "https://doi.org/10.1519/R-20306.1",
+   "full": false
+  },
+  "jamesc": {
+   "label": "James 2022",
+   "title": "Physiological and Performance Correlates of Squash Physical Performance",
+   "url": "https://doi.org/10.52082/jssm.2022.82",
+   "full": false
+  },
+  "wilk": {
+   "label": "Wilkinson 2012",
+   "title": "Physiological Correlates of Multiple-Sprint Ability and Performance in International-Standard Squash Players",
+   "url": "https://doi.org/10.1519/JSC.0b013e318220ddbb",
+   "full": false
+  },
+  "horsley": {
+   "label": "Horsley 2020",
+   "title": "The epidemiology of injuries in English professional squash; A retrospective analysis between 2004 and 2015",
+   "url": "https://doi.org/10.1016/j.ptsp.2020.07.009",
+   "full": false
+  },
+  "godson": {
+   "label": "Godson 2026",
+   "title": "Epidemiology of musculoskeletal injury across amateur and professional squash: A cross-sectional survey with regression analysis",
+   "url": "https://doi.org/10.1016/j.injury.2026.114013",
+   "full": false
+  },
+  "mccart": {
+   "label": "McCartney 2026",
+   "title": "Squash Under Strain: A Systematic Review and Meta-Analysis of Injuries and Illnesses in Squash Players",
+   "url": "https://doi.org/10.3390/sports14020079",
+   "full": false
+  },
+  "eime": {
+   "label": "Eime 2002",
+   "title": "Are squash players protecting their eyes?",
+   "url": "https://doi.org/10.1136/ip.8.3.239",
+   "full": false
+  },
+  "murray": {
+   "label": "Murray 2016",
+   "title": "Effects of rule changes on physical demands and shot characteristics of elite-standard men’s squash and implications for training",
+   "url": "https://doi.org/10.1080/02640414.2016.1216155",
+   "full": false
+  }
+ }
+}

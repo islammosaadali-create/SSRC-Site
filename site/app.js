@@ -27,6 +27,14 @@
       ok: "Geschafft. Bitte bestätigen Sie Ihr Abonnement über den Link in Ihrem Posteingang.",
       err: "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut."
     },
+    es: {
+      n: n => n + (n === 1 ? " estudio" : " estudios"),
+      email: "Introduzca un correo electrónico válido.",
+      consent: "Marque la casilla para confirmar que desea recibir el boletín.",
+      soon: "Nuestro boletín semanal llega pronto. Las suscripciones se abrirán aquí en las próximas semanas.",
+      ok: "Listo. Revise su bandeja de entrada para confirmar la suscripción.",
+      err: "Algo ha fallado. Inténtelo de nuevo."
+    },
     en: {
       n: n => n + (n === 1 ? " study" : " studies"),
       email: "Please enter a valid email address.",

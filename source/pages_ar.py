@@ -9,7 +9,7 @@ UI = {
     "dir": "rtl",
     "fonts": "https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap",
     "tagline": "مركز علوم وبحوث الرياضة",
-    "nav": [("index.html", "الرئيسية"), ("research.html", "أحدث الأبحاث"), ("topics.html", "الموضوعات"),
+    "nav": [("index.html", "الرئيسية"), ("research.html", "أحدث الأبحاث"), ("topics.html", "الموضوعات"), ("sport-needs.html", "احتياجات الرياضة"),
             ("ai-in-sport.html", "الذكاء الاصطناعي في الرياضة"), ("course.html", "الدورة"), ("about.html", "من نحن")],
     "subscribe": "اشترك",
     "lang_menu": "اللغة",
