@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Body Measurements | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المبني على العلم · التقييم · الدرس 6</span><span class="en">Science-Based Fitness Trainer · Assessment · Lesson 6</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">قياسات الجسم</span><span class="en">Body Measurements</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2.5 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2.5 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">قياسات الجسم</span><span class="en">Body Measurements</span></h2>
+    <p class="sn-lead"><span class="ar">الميزان وحده لا يكفي، والشريط أداة بسيطة تقول الكثير. في هذا الدرس تستأذن قبل القياس، وتحسب مؤشر كتلة الجسم وتعرف حدوده، ثم تقيس الخصر في الموضع الصحيح وتقارنه بالطول.</span><span class="en">The scale alone is not enough, and a simple tape can tell you a lot. In this lesson you ask permission before measuring, calculate body mass index and know its limits, then measure the waist at the right place and compare it with height.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">استأذن قبل الشريط</span><span class="en">Ask before you use the tape</span></h3></div>
+<ul class="sn-list"><li><span class="d ">✓</span><div><b><span class="ar">الاستئذان (Consent)</span><span class="en">Consent</span></b><small><span class="ar">اسأل قبل كل قياس، ومن حق المتدرب أن يرفض دون سبب</span><span class="en">Ask before every measurement. The client may refuse without giving a reason</span></small></div></li><li><span class="d ">✓</span><div><b><span class="ar">الخصوصية (Privacy)</span><span class="en">Privacy</span></b><small><span class="ar">مكان خاص، وشرح الموضع قبل اللمس، والمتدرب يمسك الشريط إذا أراد</span><span class="en">A private place, an explanation before you touch, and the client can hold the tape</span></small></div></li><li><span class="d ">✗</span><div><b><span class="ar">التعليق على الشكل</span><span class="en">Comments on looks</span></b><small><span class="ar">لا مدح ولا نقد. اقرأ الرقم واكتبه</span><span class="en">No praise and no criticism. Read the number and write it down</span></small></div></li></ul>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">مؤشر كتلة الجسم</span><span class="en">Body mass index</span></h3></div>
+<p style="margin:14px 0"><span class="ar"><b>مؤشر كتلة الجسم</b> (Body Mass Index, BMI) هو الوزن بالكيلوجرام مقسومًا على مربع الطول بالمتر. سلمى: 66 ÷ (1.65 × 1.65) = 24.2. المؤشر سريع ومفيد مع المجموعات الكبيرة، لكنه لا يفرق بين العضلات والدهون، ولا يعرف مكان الدهون.</span><span class="en"><b>Body mass index</b> (BMI) is weight in kilograms divided by height in metres squared. Salma: 66 ÷ (1.65 × 1.65) = 24.2. It is quick and useful with large groups, but it cannot tell muscle from fat, and it does not know where the fat is.</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">الفئة</span><span class="en">Category</span></th><th><span class="ar">الحد العام</span><span class="en">Common limit</span></th><th><span class="ar">أصول شرق أوسطية وآسيوية وأفريقية</span><span class="en">Middle Eastern, Asian and African backgrounds</span></th></tr></thead><tbody><tr><th><span class="ar">زيادة الوزن (Overweight)</span><span class="en">Overweight</span></th><td><span class="ar">25</span><span class="en">25</span></td><td><span class="ar">23</span><span class="en">23</span></td></tr><tr><th><span class="ar">السمنة (Obesity)</span><span class="en">Obesity</span></th><td><span class="ar">30</span><span class="en">30</span></td><td><span class="ar">27.5</span><span class="en">27.5</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar">الحدود من الإرشادات البريطانية NICE NG246. وقد تستخدم جهات أخرى حدودًا مختلفة.</span><span class="en">The limits come from the British guideline NICE NG246. Other organisations may use different limits.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">أين تضع شريط الخصر؟</span><span class="en">Where does the waist tape go?</span></h3></div>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/as-p6/3torso.jpg" alt="" loading="lazy"><span class="pin y" style="left:73.8%;top:51%">1</span><span class="pin g" style="left:73.8%;top:59%">2</span><span class="pin b" style="left:73.8%;top:67%">3</span><figcaption><span class="ar">موضع قياس الخصر من الأمام</span><span class="en">The waist site from the front</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d y">1</span><div><b><span class="ar">آخر ضلع</span><span class="en">Lowest rib</span></b><small><span class="ar">ابحث عنه بأصابعك على الجانب</span><span class="en">Find it with your fingers at the side</span></small></div></li><li><span class="d g">2</span><div><b><span class="ar">منتصف المسافة</span><span class="en">The halfway point</span></b><small><span class="ar">هنا يوضع الشريط، أفقيًا وملامسًا للجلد</span><span class="en">The tape goes here, level and touching the skin</span></small></div></li><li><span class="d b">3</span><div><b><span class="ar">عظم الحرقفة (Iliac Crest)</span><span class="en">Iliac crest</span></b><small><span class="ar">أعلى عظم الحوض من الجانب</span><span class="en">The top of the hip bone at the side</span></small></div></li></ul>
+    </div>
+<p style="margin:14px 0"><span class="ar">توجد بروتوكولات أخرى، والمهم أن يبقى الموضع ثابتًا. في بيانات كندية اختلف قياسان في موضعين بنحو 0.8 سم عند الرجال و2.2 سم عند النساء.</span><span class="en">Other protocols exist. What matters is that the place stays the same. In Canadian data, two sites differed by about 0.8 cm in men and 2.2 cm in women.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">الخصر أقل من نصف الطول</span><span class="en">Waist below half your height</span></h3></div>
+<p style="margin:14px 0"><span class="ar"><b>نسبة الخصر إلى الطول</b> (Waist-to-Height Ratio) هي الخصر مقسومًا على الطول بنفس الوحدة. سلمى: 84 ÷ 165 = 0.51. نصف طولها 82.5 سم، فالوصول إلى 82 سم يضعها تحت النصف.</span><span class="en"><b>Waist-to-height ratio</b> is the waist divided by height in the same unit. Salma: 84 ÷ 165 = 0.51. Half her height is 82.5 cm, so reaching 82 cm puts her below one half.</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">النسبة</span><span class="en">Ratio</span></th><th><span class="ar">المعنى حسب NICE</span><span class="en">Meaning in NICE</span></th></tr></thead><tbody><tr><th><span class="ar">0.40-0.49</span><span class="en">0.40-0.49</span></th><td><span class="ar">لا زيادة في الخطر</span><span class="en">No increased risk</span></td></tr><tr><th><span class="ar">0.50-0.59</span><span class="en">0.50-0.59</span></th><td><span class="ar">خطر أعلى</span><span class="en">Increased risk</span></td></tr><tr><th><span class="ar">0.60+</span><span class="en">0.60+</span></th><td><span class="ar">خطر أعلى بكثير</span><span class="en">High risk</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar">تستخدم NICE هذه الحدود لمن مؤشر كتلته أقل من 35.</span><span class="en">NICE uses these limits for people whose BMI is below 35.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">5</span><h3><span class="ar">الورك وبقية المحيطات</span><span class="en">Hip and other girths</span></h3></div>
+<p style="margin:14px 0"><span class="ar"><b>نسبة الخصر إلى الورك</b> (Waist-to-Hip Ratio, WHR) هي الخصر مقسومًا على محيط الورك عند أعرض جزء. الخطر يزيد من 0.90 عند الرجال و0.85 عند النساء، حسب منظمة الصحة العالمية. أما الذراع والفخذ والساق فتفيد في متابعة التغير.</span><span class="en"><b>Waist-to-hip ratio</b> (WHR) is the waist divided by the hip girth at its widest part. Risk rises from 0.90 in men and 0.85 in women, according to the World Health Organization. Arm, thigh and calf girths help you follow change.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">6</span><h3><span class="ar">بطاقات الاختبارات</span><span class="en">Test cards</span></h3></div>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">مؤشر كتلة الجسم (BMI)</span><span class="en">Body mass index (BMI)</span></th><th><span class="ar">البطاقة</span><span class="en">The card</span></th></tr></thead><tbody><tr><th><span class="ar">الأدوات</span><span class="en">Tools</span></th><td><span class="ar">ميزان ومقياس طول</span><span class="en">A scale and a height measure</span></td></tr><tr><th><span class="ar">الإعداد</span><span class="en">Preparation</span></th><td><span class="ar">دون حذاء، وملابس خفيفة</span><span class="en">No shoes, light clothes</span></td></tr><tr><th><span class="ar">خطأ شائع</span><span class="en">Common mistake</span></th><td><span class="ar">سؤال المتدرب عن طوله بدل قياسه</span><span class="en">Asking for the height instead of measuring it</span></td></tr><tr><th><span class="ar">انتبه</span><span class="en">Take care</span></th><td><span class="ar">لا تستخدمه وحده، ولا مع لاعب كمال الأجسام أو الحامل</span><span class="en">Do not use it alone, or with a bodybuilder or during pregnancy</span></td></tr></tbody></table></div>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">محيط الخصر</span><span class="en">Waist girth</span></th><th><span class="ar">كيف تقيسه؟</span><span class="en">How to measure it</span></th></tr></thead><tbody><tr><th><span class="ar">الإعداد</span><span class="en">Preparation</span></th><td><span class="ar">استئذان، ووقوف مع القدمين متقاربتين، وشريط لا يتمدد</span><span class="en">Permission, standing with feet close together, and a tape that does not stretch</span></td></tr><tr><th><span class="ar">الخطوات</span><span class="en">Steps</span></th><td><span class="ar">الشريط في المنتصف، والقراءة في نهاية زفير هادئ. قس مرتين</span><span class="en">Tape at the halfway point, read at the end of a calm breath out. Measure twice</span></td></tr><tr><th><span class="ar">خطأ شائع</span><span class="en">Common mistake</span></th><td><span class="ar">شد الشريط حتى يترك أثرًا، أو شريط مائل من الخلف</span><span class="en">Pulling the tape until it marks the skin, or a tape that slopes at the back</span></td></tr><tr><th><span class="ar">التسجيل</span><span class="en">Record</span></th><td><span class="ar">أقرب نصف سنتيمتر، ومعه الموضع</span><span class="en">To the nearest half centimetre, with the site</span></td></tr><tr><th><span class="ar">انتبه</span><span class="en">Take care</span></th><td><span class="ar">لا يناسب الحمل. وزيادة محيط الذراع لا تعني عضلات بالضرورة</span><span class="en">Not suitable in pregnancy. A bigger arm does not always mean more muscle</span></td></tr></tbody></table></div>
+<ol class="sn-q" style="grid-template-columns:1fr"><li><div><span class="ar">أرقام سلمى للتعليم فقط. وهذه القياسات تشير إلى الخطر ولا تشخص مرضًا.</span><span class="en">Salma’s numbers are for teaching only. These measurements point to risk and do not diagnose a disease.</span></div></li></ol>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>نصيحة للمدرب:</b> قس خصرك ثلاث مرات في نفس الموضع، ثم مرة عند السرة، ومرة عند أضيق نقطة. اكتب الأرقام الخمسة. ستفهم لماذا نثبت الموضع.</span><span class="en"><b>Coach tip:</b> measure your own waist three times at the same place, then once at the navel and once at the narrowest point. Write the five numbers. You will understand why we keep the place the same.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><rect x="8" y="14" width="184" height="36" rx="10" fill="#e0533a" opacity=".92"/><text class="ar" x="100" y="37" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">استأذن</text><text class="en" x="100" y="37" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Ask first</text><text class="fr" x="100" y="37" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Demander</text><text class="es" x="100" y="37" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Pide permiso</text><text class="de" x="100" y="37" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Erst fragen</text><rect x="8" y="64" width="184" height="36" rx="10" fill="#2f6fe4" opacity=".92"/><text class="ar" x="100" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">نفس الموضع</text><text class="en" x="100" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Same place</text><text class="fr" x="100" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Même endroit</text><text class="es" x="100" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Mismo lugar</text><text class="de" x="100" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Gleiche Stelle</text><rect x="8" y="114" width="184" height="36" rx="10" fill="#1f9d5b" opacity=".92"/><text class="ar" x="100" y="137" text-anchor="middle" style="font-size:12.8px;font-weight:700;fill:#fff">اقسم على الطول</text><text class="en" x="100" y="137" text-anchor="middle" style="font-size:12.8px;font-weight:700;fill:#fff">Divide by height</text><text class="fr" x="100" y="137" text-anchor="middle" style="font-size:12.8px;font-weight:700;fill:#fff">Diviser par la hauteur</text><text class="es" x="100" y="137" text-anchor="middle" style="font-size:12.8px;font-weight:700;fill:#fff">Divide entre la altura</text><text class="de" x="100" y="137" text-anchor="middle" style="font-size:12.8px;font-weight:700;fill:#fff">Durch Größe teilen</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>استأذن أولًا، وقس في مكان خاص، ولا تعلق على الشكل.</li><li>مؤشر كتلة الجسم سريع، لكنه لا يفرق بين العضلات والدهون. لا تستخدمه وحده.</li><li>ضع الشريط في منتصف المسافة بين آخر ضلع وأعلى عظم الحوض، واقرأ في نهاية الزفير.</li><li>الخصر أقل من نصف الطول هدف سهل الفهم. ومن 0.6 يصبح الخطر أعلى بكثير.</li></ul>
+      <ul class="en"><li>Ask first, measure in a private place, and do not comment on looks.</li><li>BMI is quick, but it cannot tell muscle from fat. Do not use it alone.</li><li>Put the tape halfway between the lowest rib and the top of the hip bone, and read at the end of the breath out.</li><li>A waist below half the height is an easy goal to understand. From 0.6 the risk is much higher.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">قس خصر زميل بعد استئذانه في الموضع الصحيح مرتين، وقس طوله. احسب مؤشر كتلة الجسم ونسبة الخصر إلى الطول، واكتب جملتين بلغة بسيطة ومحترمة تشرحان له النتيجة.</span><span class="en">With permission, measure a colleague’s waist twice at the correct place, and measure their height. Calculate BMI and waist-to-height ratio. Write two sentences in simple, respectful language that explain the result.</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>NICE. Overweight and obesity management (NG246): Identifying and assessing overweight, obesity and central adiposity. <a href="https://www.nice.org.uk/guidance/NG246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity">www.nice.org.uk/guidance/NG246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity</a></li>
+      <li>World Health Organization. Waist circumference and waist-hip ratio: report of a WHO expert consultation, Geneva, 8-11 December 2008. <a href="https://who.int/publications/i/item/9789241501491">who.int/publications/i/item/9789241501491</a></li>
+      <li>Ross R, et al. Waist circumference as a vital sign in clinical practice: a Consensus Statement from the IAS and ICCR Working Group on Visceral Obesity. Nat Rev Endocrinol. 2020;16(3):177-189. <a href="https://doi.org/10.1038/s41574-019-0310-7">doi.org/10.1038/s41574-019-0310-7</a></li>
+      <li>Statistics Canada. Health Reports 2012;23(3): comparison of waist circumference measurement protocols. <a href="https://www150.statcan.gc.ca/n1/pub/82-003-x/2012003/article/11707-eng.htm">www150.statcan.gc.ca/n1/pub/82-003-x/2012003/article/11707-eng.htm</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="as-p5.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="../index.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ كل دروس الكورس</span><span class="en">← All course lessons</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-as-p6.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c}${c==='#0a1a7a'?'':';paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px'}">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-Math.min(shift,h*16/9-w)}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+/* row of boxes: [big, small, colour, delay] */
+const BXS=(y,h,s1,s2,...r)=>{const n=r.length,w=(146-(n-1)*4)/n;return r.map(([a,b,c,d],i)=>BOX(7+i*(w+4),y,w,h,c,d,TX(a,7+i*(w+4)+w/2,y+h*(b?.46:.6),s1,c,'middle',800)+(b?TX(b,7+i*(w+4)+w/2,y+h*.8,s2,'#fff','middle',700):''))).join('')};
+/* numbered list at the left: [text, colour, delay] */
+const NL=(y,g,s,...r)=>r.map(([t,c,d],i)=>RING(9,y+i*g,c,d,s*.78)+LB(i+1,9,y+i*g+s*.36,c,d,s,'middle')+LB(t,17,y+i*g+s*.38,'#fff',d,s)).join('');
+/* small whole picture with a frame and a label under it */
+const TI=(file,x,y,t,c,d,w=46)=>{const h=w*9/16;return F(d,`<image href="${MD}${file}.jpg" x="${x}" y="${y}" width="${w}" height="${h}"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="1.5" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+6.6,5.6,c,'middle',800))};
+/* small person icon */
+const PP=(x,y,c,d,s=1)=>F(d,`<circle cx="${x}" cy="${y}" r="${2.6*s}" style="fill:${c}"/><path d="M${x-3.6*s} ${y+13*s}v${-6*s}a${3.6*s} ${3.6*s} 0 0 1 ${7.2*s} 0v${6*s}z" style="fill:${c}"/>`);
+/* round dial with a needle: a = needle angle from straight up */
+const DL=(x,y,t,c,d,a=-40,r=15)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:1"/><path d="M${x} ${y}L${(x+r*.7*Math.sin(a*Math.PI/180)).toFixed(1)} ${(y-r*.7*Math.cos(a*Math.PI/180)).toFixed(1)}" style="fill:none;stroke:${c};stroke-width:2.2;stroke-linecap:round"/><circle cx="${x}" cy="${y}" r="1.8" style="fill:#fff"/>`+TX(t,x,y+r+9,6.4,'#fff','middle',800));
+/* range on a scale: x positions, text above and under */
+const RG=(x1,x2,y,h,c,d,a,b='')=>F(d,`<rect x="${x1}" y="${y}" width="${x2-x1}" height="${h}" rx="2" style="fill:${c}"/>`+TX(a,(x1+x2)/2,y-3,6,c,'middle',800)+(b?TX(b,(x1+x2)/2,y+h+7.5,5.6,'#fff','middle',700):''));
+/* still picture without camera move, so that drawn lines stay on the body */
+const SI=f=>`<image href="${MD}${f}.jpg" x="0" y="0" width="160" height="90"/>`;
+const DL2=(a,b,c,e,d,k='#fff')=>F(d,`<path d="M${a} ${b}L${c} ${e}" style="fill:none;stroke:${k};stroke-width:.9;stroke-dasharray:3 2"/>`);
+/* week row: 7 squares, filled ones in colour */
+const WK=(x,y,on,c,d,w=11)=>Array.from({length:7},(_,i)=>F((d+i*.08).toFixed(2),`<rect x="${x+i*(w+2)}" y="${y}" width="${w}" height="${w}" rx="1.8" style="fill:${on.includes(i)?c:'rgba(255,255,255,.12)'}"/>`)).join('');
+const Z='as-p6/',ZT=Z+'1tape',ZS=Z+'2self',ZR=Z+'3torso',ZV=Z+'4visc',ZU=Z+'6stand',ZA=Z+'7arm',ZASK='as-p2/2greet',ZB='hf-p6/8bodies',ZN='pp-p2/notes';
+/* number line for BMI limits; m = 1 common, 2 lower, 3 lower + Salma */
+const BMIL=m=>{const X=v=>14+(v-18)*132/16,L=(a,b,c,d,g)=>F(d,`<rect x="${X(a)}" y="44" width="${X(b)-X(a)}" height="12" rx="2" style="fill:${c}"/>`)+(g?TI2(g,(X(a)+X(b))/2,c,d):'');const o=m===1?25:23,q=m===1?30:27.5,d=m===3?0:.6;
+return `<rect x="${X(18)}" y="44" width="${X(34)-X(18)}" height="12" rx="2" style="fill:rgba(255,255,255,.16)"/>`+L(o,q,YE,d)+L(q,34,CO,d+(m===3?0:1.6))+F(d,TX('Overweight',(X(o)+X(q))/2,40.5,5,YE,'middle',800)+TX(''+o,X(o),64,7.4,YE,'middle',800))+F(d+(m===3?0:1.6),TX('Obesity',(X(q)+X(34))/2,40.5,5,CO,'middle',800)+TX(''+q,X(q),64,7.4,CO,'middle',800))+(m===3?F(1.4,`<circle cx="${X(24.2)}" cy="50" r="3.4" style="fill:${LI};stroke:#fff;stroke-width:1"/>`+TX('Salma 24.2',X(24.2),74,7,LI,'middle',800)+`<path d="M${X(24.2)} 55V67" style="stroke:${LI};stroke-width:.9"/>`):'')};
+const TI2=()=>'';
+/* waist to height scale; v = pointer */
+const WHT=(d1,d2,ptr)=>{const X=v=>14+(v-.4)*132/.3;return F(0,`<rect x="${X(.4)}" y="42" width="${X(.5)-X(.4)-.8}" height="13" rx="2" style="fill:${GR}"/>`+TX('0.4',X(.4),63,6,'#fff','middle',800))+F(d1,`<rect x="${X(.5)}" y="42" width="${X(.6)-X(.5)-.8}" height="13" rx="2" style="fill:${YE}"/>`+TX('0.5',X(.5),63,6,'#fff','middle',800)+TX('Higher risk',X(.55),50.6,5.6,'#0a1a7a','middle',800))+F(d2,`<rect x="${X(.6)}" y="42" width="${X(.7)-X(.6)}" height="13" rx="2" style="fill:${CO}"/>`+TX('0.6',X(.6),63,6,'#fff','middle',800)+TX('Much higher',X(.65),50.6,5.6,'#0a1a7a','middle',800))+(ptr?F(ptr,`<path d="M${X(.509)} 41l-2.6 -5h5.2z" style="fill:${LI}"/>`+TX('Salma 0.51',X(.509),32.6,6.4,LI,'middle',800)):'')};
+/* waist marks on the torso picture */
+const RIB=d=>F(d,`<path d="M88 46H140" style="stroke:${YE};stroke-width:.9;stroke-dasharray:2.4 1.6"/>`+TX('Lowest rib',86,48,6,YE,'end',800)),
+HIPB=d=>F(d,`<path d="M88 60H140" style="stroke:${BL};stroke-width:.9;stroke-dasharray:2.4 1.6"/>`+TX('Top of hip bone',86,62,6,'#9ecbff','end',800)),
+MIDL=(d,t='Halfway')=>F(d,`<path d="M88 53H140" style="stroke:${LI};stroke-width:2"/>`+TX(t,86,55.4,7.4,LI,'end',800));
+window.LESSON={
+id:'as-p6',
+scenes:[
+ {dur:3.1,cap:L2("قياس الجسم موضوع حساس.","Measuring the body is a sensitive topic."),art:l=>IM(ZT)+SV(LB('Measuring',4,34,'#fff',.2,9)+LB('is sensitive',4,46,YE,1,9.4))},
+ {dur:3.4,cap:L2("اسأل أولًا: هل تحبين أن نقيس اليوم؟","Ask first: would you like us to measure today?"),art:l=>IM(ZASK)+SV(LB('Ask first',4,30,LI,.2,10)+LB('“Would you like us',4,44,'#fff',1.4,6)+LB('to measure today?”',4,52,'#fff',2,6))},
+ {dur:2.5,cap:L2("ومن حقها أن تقول لا.","And she has the right to say no."),art:l=>IM(ZASK)+SV(LB('“No”',4,36,YE,1,13)+LB('is her right',4,49,'#fff',.4,8))},
+ {dur:4.0,cap:L2("اختر مكانًا خاصًا، واشرح أين ستضع الشريط.","Choose a private place, and explain where you will put the tape."),art:l=>IM(ZASK)+SV(TK(38,8,[1,'Private place',.5],[1,'Explain first',1.8]))},
+ {dur:2.2,cap:L2("يمكنها أن تمسك الشريط بنفسها.","She can hold the tape herself."),art:l=>IM(ZS)+SV(LB('She can hold',4,36,LI,.2,8.8)+LB('the tape herself',4,47,'#fff',.9,7.4))},
+ {dur:5.1,cap:L2("ولا تعلق على الشكل. اقرأ الرقم، واكتبه.","And do not comment on how she looks. Read the number, and write it down."),art:l=>IM(ZN)+SV(TK(32,8,[0,'Comments',.6],[1,'Read',2.6],[1,'Write',3.7]))},
+ {dur:3.1,cap:L2("رقم واحد لا يصف إنسانًا.","One number does not describe a person."),art:l=>IM('as-p4/1scale')+SV(LB('One number',4,36,YE,.2,9.4)+LB('is not a person',4,47,'#fff',1.1,7.6))},
+ {dur:4.2,cap:L2("الوزن بالكيلوجرام، مقسوم على مربع الطول بالمتر.","Weight in kilograms, divided by height in meters squared."),art:l=>SV(MID('Body Mass Index (BMI)',15,8.4,LI)+F(.4,TX('Weight (kg)',80,40,10,'#fff','middle',800))+F(1.6,`<path d="M36 46H124" style="stroke:#fff;stroke-width:1"/>`+TX('Height (m) × Height (m)',80,59,8.4,YE,'middle',800)))},
+ {dur:5.3,cap:L2("سلمى ستة وستون كيلوجرامًا، وطولها متر وخمسة وستون.","Salma weighs sixty-six kilograms, and she is one meter sixty-five tall."),art:l=>IM('as-p1/8desk')+SV(LB('Salma',4,26,'#fff',.1,8)+LB('66 kg',4,42,LI,.9,13)+LB('1.65 m',4,58,YE,2.4,13))},
+ {dur:2.9,cap:L2("الناتج: أربعة وعشرون واثنان من عشرة.","The result is twenty-four point two."),art:l=>SV(MID('66 ÷ (1.65 × 1.65)',30,9,'#fff')+F(.8,TX('24.2',80,60,24,LI,'middle',800)))},
+ {dur:3.6,cap:L2("المؤشر سريع، ومفيد مع المجموعات الكبيرة.","This index is quick, and useful with large groups."),art:l=>IM('as-p4/1scale')+SV(TK(38,8.4,[1,'Quick',.4],[1,'Large groups',1.6]))},
+ {dur:3.0,cap:L2("لكنه لا يفرق بين العضلات والدهون.","But it cannot tell muscle from fat."),art:l=>IM(ZB)+SV(LB('Muscle',4,34,CO,.6,9.4)+LB('or fat?',4,46,YE,1.2,9.4)+LB('BMI cannot tell',4,60,'#fff',1.8,7))},
+ {dur:3.1,cap:L2("ولا يعرف أين توجد الدهون.","And it does not know where the fat is."),art:l=>IM(ZV)+SV(LB('Where is',4,38,'#fff',.7,9)+LB('the fat?',4,50,YE,1.1,9.4))},
+ {dur:2.3,cap:L2("لذلك لا نستخدمه وحده.","So we do not use it alone."),art:l=>SV(BXS(26,38,12,6.4,['BMI','not alone',YE,.2],['+','',LI,.9],['Waist','together',LI,1.2]))},
+ {dur:5.3,cap:L2("الحد الشائع لزيادة الوزن خمسة وعشرون، وللسمنة ثلاثون.","The common limit for overweight is twenty-five, and for obesity it is thirty."),art:l=>SV(HD('Common limits',8.4,20,'#fff')+BMIL(1))},
+ {dur:3.5,cap:L2("لكن الخطر الصحي يظهر عند بعض الناس مبكرًا.","But for some people, the health risk appears earlier."),art:l=>SV(HD('Common limits',8.4,20,'#fff')+`<g data-at="opacity|.3:1 1:.55">${BMIL(1)}</g>`+F(1.2,`<path d="M66 72H48m4 -3.4l-4 3.4l4 3.4" style="fill:none;stroke:${LI};stroke-width:1.8"/>`+TX('Risk starts earlier',70,74.6,6.8,LI,'start',800)))},
+ {dur:6.1,cap:L2("الإرشادات البريطانية تستخدم حدودًا أقل لأصول من الشرق الأوسط، وآسيا، وأفريقيا.","British guidelines use lower limits for people of Middle Eastern, Asian, and African backgrounds."),art:l=>SV(MID('Lower limits (UK)',18,8.4,LI)+BXS(30,34,7,6,['Middle East','',YE,2.6],['Asia','',YE,3.8],['Africa','',YE,4.7]))},
+ {dur:4.5,cap:L2("ثلاثة وعشرون لزيادة الوزن، وسبعة وعشرون ونصف للسمنة.","Twenty-three for overweight, and twenty-seven and a half for obesity."),art:l=>SV(HD('Lower limits',8.4,20,LI)+BMIL(2))},
+ {dur:3.8,cap:L2("بهذه الحدود، مؤشر سلمى فوق الحد الأول بقليل.","With these limits, Salma is just above the first one."),art:l=>SV(HD('Lower limits',8.4,20,LI)+BMIL(3))},
+ {dur:4.1,cap:L2("هذا ليس حكمًا عليها. هو سبب لننظر إلى الخصر.","This does not judge her. It is a reason to look at the waist."),art:l=>IM(ZT)+SV(LB('Not a judgment',4,36,'#fff',.2,7.8)+LB('Look at the waist',4,50,LI,2.3,7.4))},
+ {dur:4.1,cap:L2("الخصر يخبرنا عن الدهون حول الأعضاء الداخلية.","The waist tells us about the fat around the internal organs."),art:l=>IM(ZV)+SV(LB('Fat around',4,36,YE,1.4,9)+LB('internal organs',4,48,'#fff',2.2,7.8))},
+ {dur:3.6,cap:L2("ابحث عن آخر ضلع، ثم أعلى عظم الحوض.","Find the lowest rib, then the top of the hip bone."),art:l=>SV(SI(ZR)+RIB(.6)+HIPB(2.2))},
+ {dur:2.6,cap:L2("ضع الشريط في المنتصف بينهما.","Place the tape halfway between them."),art:l=>SV(SI(ZR)+F(0,`<path d="M88 46H140" style="stroke:${YE};stroke-width:.7;stroke-dasharray:2.4 1.6"/><path d="M88 60H140" style="stroke:${BL};stroke-width:.7;stroke-dasharray:2.4 1.6"/>`)+MIDL(.6))},
+ {dur:3.5,cap:L2("أفقي، وملامس للجلد، دون ضغط.","Level, touching the skin, without pressing."),art:l=>IM(ZT)+SV(TK(32,8,[1,'Level',.1],[1,'On the skin',.8],[0,'Pressing',2]))},
+ {dur:4.4,cap:L2("اطلب منها أن تتنفس بهدوء، واقرأ في نهاية الزفير.","Ask her to breathe calmly, and read at the end of the breath out."),art:l=>IM(ZT)+SV(LB('Breathe calmly',4,34,'#fff',.4,7.8)+LB('Read here:',4,50,'#fff',1.8,7)+LB('end of breath out',4,61,LI,2.4,7))},
+ {dur:3.5,cap:L2("ليس عند السرة، وليس عند أضيق نقطة.","Not at the navel, and not at the narrowest point."),art:l=>IM(ZR)+SV(TK(40,8,[0,'Navel',.3],[0,'Narrowest point',1.4]))},
+ {dur:2.9,cap:L2("فالمكان المختلف يعطي رقمًا مختلفًا.","Because a different place gives a different number."),art:l=>IM(ZR)+SV(LB('Different place',4,38,'#fff',.4,8)+LB('Different number',4,51,CO,1.4,8))},
+ {dur:2.5,cap:L2("كيف نفهم رقم الخصر؟","How do we understand the waist number?"),art:l=>IM(ZT)+SV(LB('What does',4,38,'#fff',.2,9)+LB('it mean?',4,50,LI,.7,10))},
+ {dur:4.2,cap:L2("قاعدة سهلة: الخصر أقل من نصف الطول.","An easy rule: keep your waist below half your height."),art:l=>SV(MID('An easy rule',16,7.6,'#fff')+BXS(26,40,8.8,7,['Waist','',LI,1.5],['<','','#fff',2.4],['½ height','',YE,2.8]))},
+ {dur:4.9,cap:L2("سلمى خصرها أربعة وثمانون، وطولها مئة وخمسة وستون.","Salma's waist is eighty-four, and her height is one hundred and sixty-five."),art:l=>IM(ZT)+SV(LB('Waist',4,24,'#fff',.4,7.4)+LB('84 cm',4,39,LI,1,13)+LB('Height',4,54,'#fff',2.2,7.4)+LB('165 cm',4,69,YE,2.8,13))},
+ {dur:3.1,cap:L2("النسبة: واحد وخمسون من مئة.","The ratio is zero point five one."),art:l=>SV(MID('84 ÷ 165',30,10,'#fff')+F(.9,TX('0.51',80,60,24,LI,'middle',800)))},
+ {dur:5.5,cap:L2("فوق النصف بقليل. الخطر الصحي هنا أعلى، وليس مؤكدًا.","Just above one half. The health risk here is higher, but it is not certain."),art:l=>SV(WHT(.2,99,.8)+F(4.2,TX('Not certain',80,76,7,'#fff','middle',800)))},
+ {dur:3.4,cap:L2("ومن ستة أعشار، يكون أعلى بكثير.","From zero point six, it is much higher."),art:l=>SV(WHT(0,.6,.01))},
+ {dur:4.2,cap:L2("هدفها الأول إذن بسيط: سنتيمتران أقل.","So her first goal is simple: two centimeters less."),art:l=>SV(MID('First goal',20,8.4,'#fff')+BXS(28,38,14,6.6,['84 cm','Today',YE,.4],['82 cm','Goal',LI,1.8]))},
+ {dur:5.4,cap:L2("قد تحتاج إلى محيطات أخرى: الورك، والذراع، والفخذ، والساق.","You may need other measurements: the hip, the arm, the thigh, and the calf."),art:l=>SV(SI(ZU)+ST(28,['Hip',LI,2,9],['Arm',YE,2.7,9],['Thigh',OR,3.3,9],['Calf',BL,4,9]))},
+ {dur:4.5,cap:L2("هي مفيدة لمتابعة التغير، عند من يريد زيادة العضلات مثلًا.","They help you follow change, for example in someone who wants more muscle."),art:l=>IM(ZA)+SV(LB('Follow change',4,36,LI,.5,8.4)+LB('More muscle?',4,49,'#fff',2.9,8))},
+ {dur:4.9,cap:L2("قس مرتين. وإذا كان الفرق كبيرًا، قس مرة ثالثة.","Measure twice. If the difference is large, measure a third time."),art:l=>IM(ZA)+SV(LB('Measure twice',4,34,LI,.2,8.6)+LB('Big difference?',4,48,'#fff',1.6,7.2)+LB('A third time',4,59,YE,3,8.2))},
+ {dur:5.4,cap:L2("واكتب الموضع بدقة: منتصف العضد، والذراع مرتاحة.","And write the exact place: the middle of the upper arm, with the arm relaxed."),art:l=>IM(ZA)+SV(LB('Write the place',4,30,'#fff',.4,7.6)+LB('Middle of the arm',4,44,LI,2,7)+LB('Arm relaxed',4,56,YE,3.6,8))},
+ {dur:3.4,cap:L2("وتستطيع أن تحسب نسبة الخصر إلى الورك.","You can also calculate the waist-to-hip ratio."),art:l=>SV(MID('Waist-to-hip ratio',18,8.4,LI)+BXS(28,38,13,6.4,['Waist','',LI,.8],['÷','','#fff',1.3],['Hip','',YE,1.5]))},
+ {dur:6.4,cap:L2("الخطر يزيد من تسعة أعشار عند الرجال، ومن خمسة وثمانين من مئة عند النساء.","The risk rises from zero point nine in men, and from zero point eight five in women."),art:l=>SV(MID('Risk rises from',18,8.4,'#fff')+BXS(28,40,16,7.4,['0.90','Men',BL,1],['0.85','Women',YE,3]))},
+],
+quiz:[
+{q:L2("قالت المتدربة: لا أريد القياس اليوم. ماذا تفعل؟","The client says: I do not want to be measured today. What do you do?"),o:[L2("تطلب منها السبب مكتوبًا","Ask for the reason in writing"),L2("تقيس بسرعة","Measure quickly"),L2("تحترم قرارها وتكمل بشيء آخر","Respect her decision and go on with something else"),L2("تلغي اشتراكها","Cancel her membership")],a:2,w:L2("من حقها أن ترفض، وهناك طرق أخرى لمتابعة التقدم.","She has the right to refuse, and there are other ways to follow progress.")},
+{q:L2("متدرب وزنه 80 كجم وطوله 2 متر. ما مؤشر كتلة جسمه؟","A client weighs 80 kg and is 2 metres tall. What is the BMI?"),o:[L2("20","20"),L2("40","40"),L2("25","25"),L2("160","160")],a:0,w:L2("80 ÷ (2 × 2) = 20. نقسم على مربع الطول.","80 ÷ (2 × 2) = 20. We divide by height squared.")},
+{q:L2("لماذا قد يخدع مؤشر كتلة الجسم مع لاعب كمال أجسام؟","Why can BMI be misleading with a bodybuilder?"),o:[L2("لأن طوله يتغير","Because the height changes"),L2("لأن الميزان لا يعمل","Because the scale does not work"),L2("لأنه يشرب ماءً أكثر","Because of drinking more water"),L2("لأنه لا يفرق بين العضلات والدهون","Because it cannot tell muscle from fat")],a:3,w:L2("العضلات تزيد الوزن، فيرتفع المؤشر دون زيادة في الدهون.","Muscle adds weight, so the index rises without more fat.")},
+{q:L2("أين تضع الشريط لقياس الخصر؟","Where do you place the tape to measure the waist?"),o:[L2("عند السرة دائمًا","Always at the navel"),L2("بين آخر ضلع وأعلى عظم الحوض","Halfway between the lowest rib and the top of the hip bone"),L2("عند أضيق نقطة","At the narrowest point"),L2("فوق الحزام","Over the belt")],a:1,w:L2("موضعان عظميان ثابتان يجعلان القياس قابلًا للتكرار.","Two fixed bony points make the measurement repeatable.")},
+{q:L2("متى تقرأ الرقم على شريط الخصر؟","When do you read the number on the waist tape?"),o:[L2("في نهاية زفير هادئ","At the end of a calm breath out"),L2("بعد شهيق عميق","After a deep breath in"),L2("أثناء شد البطن","While pulling in the belly"),L2("بعد الجري","After a run")],a:0,w:L2("الشهيق وشد البطن يغيران الرقم. الزفير الهادئ أكثر ثباتًا.","Breathing in or pulling in the belly changes the number. A calm breath out is more stable.")},
+{q:L2("طول متدرب 180 سم وخصره 99 سم. ماذا تقول النسبة؟","A client is 180 cm tall with a 99 cm waist. What does the ratio say?"),o:[L2("0.45، لا زيادة في الخطر","0.45, no increased risk"),L2("0.65، خطر أعلى بكثير","0.65, much higher risk"),L2("0.55، خطر أعلى","0.55, higher risk"),L2("لا يمكن حسابها","It cannot be calculated")],a:2,w:L2("99 ÷ 180 = 0.55. هدفه الأول أن يصبح الخصر أقل من 90 سم.","99 ÷ 180 = 0.55. A useful goal is a waist below 90 cm.")},
+{q:L2("أي حد لزيادة الوزن تستخدمه الإرشادات البريطانية لشخص من أصول شرق أوسطية؟","Which overweight limit does the British guideline use for a person of Middle Eastern background?"),o:[L2("27.5","27.5"),L2("30","30"),L2("20","20"),L2("23","23")],a:3,w:L2("لأن الخطر الصحي قد يظهر مبكرًا. و27.5 هو حد السمنة في نفس الإرشادات.","Because the health risk can appear earlier. 27.5 is the obesity limit in the same guideline.")},
+{q:L2("زاد محيط ذراع المتدرب 0.3 سم في أسبوع. ما أفضل تفسير؟","A client’s arm girth went up 0.3 cm in one week. What is the best explanation?"),o:[L2("عضلات جديدة بالتأكيد","Certainly new muscle"),L2("قد يكون خطأ في القياس","It may be measurement error"),L2("مرض","An illness"),L2("البرنامج فاشل","The program failed")],a:1,w:L2("التغيرات الصغيرة قد تأتي من موضع الشريط أو شده. أعد القياس بعد أسابيع.","Small changes can come from the place or tightness of the tape. Measure again after some weeks.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("مؤشر كتلة الجسم (BMI)","BMI"),c:0},{t:L2("نسبة الخصر إلى الطول (Waist-to-height ratio)","Waist-to-height ratio"),c:1},{t:L2("نسبة الخصر إلى الورك (Waist-to-hip ratio)","Waist-to-hip ratio"),c:2},{t:L2("عظم الحرقفة (Iliac crest)","Iliac crest"),c:3},{t:L2("الاستئذان (Consent)","Consent"),c:4}],right:[L2("الوزن ÷ مربع الطول","Weight ÷ height squared"),L2("الهدف: أقل من 0.5","The goal: below 0.5"),L2("0.90 للرجال و0.85 للنساء","0.90 for men and 0.85 for women"),L2("أعلى عظم الحوض من الجانب","Top of the hip bone at the side"),L2("سؤال قبل كل قياس","A question before every measurement")],order:[2, 4, 1, 0, 3],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("كيف تحسب مؤشر كتلة الجسم؟","How do you calculate BMI?"),b:L2("الوزن بالكيلوجرام على مربع الطول بالمتر.","Weight in kilograms over height in metres squared.")},{f:L2("ما الذي لا يراه مؤشر كتلة الجسم؟","What can BMI not see?"),b:L2("الفرق بين العضلات والدهون، ومكان الدهون.","The difference between muscle and fat, and where the fat is.")},{f:L2("أين يقاس الخصر؟","Where is the waist measured?"),b:L2("في المنتصف بين آخر ضلع وأعلى عظم الحوض.","Halfway between the lowest rib and the top of the hip bone.")},{f:L2("ما القاعدة السهلة للخصر؟","What is the easy waist rule?"),b:L2("أقل من نصف الطول.","Below half your height.")},{f:L2("ماذا تفعل إذا اختلف القياسان كثيرًا؟","What do you do if two measurements differ a lot?"),b:L2("أقيس مرة ثالثة، وأتأكد من الموضع.","Measure a third time and check the place.")},{f:L2("كيف يجب أن يكون الشريط؟","How should the tape sit?"),b:L2("أفقيًا، وملامسًا للجلد، دون ضغط.","Level, touching the skin, without pressing.")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>

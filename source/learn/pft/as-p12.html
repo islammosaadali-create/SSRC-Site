@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From Numbers to a Plan | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المبني على العلم · التقييم · الدرس 12</span><span class="en">Science-Based Fitness Trainer · Assessment · Lesson 12</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">من الأرقام إلى الخطة</span><span class="en">From Numbers to a Plan</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 3 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 3 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">من الأرقام إلى الخطة</span><span class="en">From Numbers to a Plan</span></h2>
+    <p class="sn-lead"><span class="ar">القياس لا ينتهي عند الرقم. في هذا الدرس الأخير تقارن المتدرب بنفسه، وتعرض النتائج بلغة تشجعه، وتحول كل رقم مهم إلى قرار تدريبي، ثم تعيد القياس بعد ثمانية أسابيع وتميز التغير الحقيقي من خطأ القياس.</span><span class="en">Measuring does not end with the number. In this last lesson you compare clients with themselves, share results in encouraging words, turn every important number into a training decision, then retest after eight weeks and tell real change from measurement error.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">قارنه بنفسه</span><span class="en">Compare them with themselves</span></h3></div>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/as-p12/1two.jpg" alt="" loading="lazy"><span class="pin y" style="left:61.5%;top:8%">1</span><span class="pin g" style="left:80%;top:5%">2</span><figcaption><span class="ar">سلمى قبل شهرين، وسلمى اليوم</span><span class="en">Salma two months ago, and Salma today</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d y">1</span><div><b><span class="ar">البداية (Baseline)</span><span class="en">Baseline</span></b><small><span class="ar">نستخدم جداول <b>المعايير</b> (Norms) مرة واحدة هنا، لنعرف من أين نبدأ</span><span class="en">We use the tables of <b>norms</b> once here, to know where to start</span></small></div></li><li><span class="d g">2</span><div><b><span class="ar">بعد ذلك (Self-Comparison)</span><span class="en">After that</span></b><small><span class="ar">نقارن بآخر رقم للمتدرب نفسه، بنفس الاختبار ونفس الظروف</span><span class="en">We compare with the client’s own last number, with the same test and conditions</span></small></div></li></ul>
+    </div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">رجال ونساء</span><span class="en">Men and women</span></h3></div>
+<p style="margin:14px 0"><span class="ar">متوسط القوة والكتلة العضلية أعلى عند الرجال، لذلك لكل جنس جدول منفصل. لكن بين المنحنيين <b>تداخل</b> (Overlap): نساء كثيرات أقوى من رجال كثيرين.</span><span class="en">On average, men have more strength and muscle mass, so each sex has a separate table. But the two curves <b>overlap</b>: many women are stronger than many men.</span></p>
+<div class="sn-cards"><div class="sn-card" style="--c:#ffd23f"><b><span class="ar">الدورة الشهرية (Menstrual Cycle)</span><span class="en">The menstrual cycle</span></b><small><span class="ar">أثرها على الأداء في المتوسط صغير جدًا، وجودة الدراسات منخفضة. ولا يوجد دليل كافٍ لبرنامج ثابت حسب مراحلها. اسأل المتدربة كيف تشعر، وعدل حسب إجابتها</span><span class="en">Its average effect on performance is very small, and study quality is low. There is not enough evidence for a fixed program by phase. Ask the client how she feels and adjust</span></small></div></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">كيف تعرض النتائج؟</span><span class="en">How do you share the results?</span></h3></div>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">الخطوة</span><span class="en">The step</span></th><th><span class="ar">مثال</span><span class="en">Example</span></th></tr></thead><tbody><tr><th><span class="ar">1. شيء جيد</span><span class="en">1. Something good</span></th><td><span class="ar">«ضغطك طبيعي، وتوازنك ممتاز»</span><span class="en">“Your blood pressure is normal, and your balance is excellent”</span></td></tr><tr><th><span class="ar">2. شيء واحد نعمل عليه</span><span class="en">2. One thing to work on</span></th><td><span class="ar">«ساقاك وقلبك يحتاجان إلى تدريب أكثر»</span><span class="en">“Your legs and your heart need more training”</span></td></tr><tr><th><span class="ar">3. هدفه هو</span><span class="en">3. Their own goal</span></th><td><span class="ar">«حتى تلعبي مع أطفالك دون تعب»</span><span class="en">“So you can play with your children without getting tired”</span></td></tr><tr><th><span class="ar">4. رأيه</span><span class="en">4. Their opinion</span></th><td><span class="ar">«ما رأيك؟ بأي شيء تحبين أن نبدأ؟»</span><span class="en">“What do you think? What would you like to start with?”</span></td></tr></tbody></table></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">ملف سلمى</span><span class="en">Salma’s file</span></h3></div>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">القياس</span><span class="en">Measurement</span></th><th><span class="ar">البداية</span><span class="en">First test</span></th><th><span class="ar">المعنى</span><span class="en">Meaning</span></th></tr></thead><tbody><tr><th><span class="ar">استبيان PAR-Q+ والأعراض</span><span class="en">PAR-Q+ and symptoms</span></th><td><span class="ar">كلها لا</span><span class="en">All no</span></td><td><span class="ar">تبدأ بشدة خفيفة أو متوسطة</span><span class="en">Starts at light or moderate intensity</span></td></tr><tr><th><span class="ar">ضغط الدم</span><span class="en">Blood pressure</span></th><td><span class="ar">118/76</span><span class="en">118/76</span></td><td><span class="ar">طبيعي</span><span class="en">Normal</span></td></tr><tr><th><span class="ar">الخصر ÷ الطول</span><span class="en">Waist ÷ height</span></th><td><span class="ar">0.51</span><span class="en">0.51</span></td><td><span class="ar">فوق النصف بقليل</span><span class="en">Just above one half</span></td></tr><tr><th><span class="ar">نبض اختبار الخطوة</span><span class="en">Step test heart rate</span></th><td><span class="ar">114</span><span class="en">114</span></td><td><span class="ar">متوسط لعمرها</span><span class="en">Average for her age</span></td></tr><tr><th><span class="ar">الضغط على الركبتين</span><span class="en">Push-ups on the knees</span></th><td><span class="ar">9</span><span class="en">9</span></td><td><span class="ar">مقبول لعمرها</span><span class="en">Fair for her age</span></td></tr><tr><th><span class="ar">الركبة نحو الحائط</span><span class="en">Knee to wall</span></th><td><span class="ar">6 سم</span><span class="en">6 cm</span></td><td><span class="ar">نتابعه مع القرفصاء</span><span class="en">We follow it with the squat</span></td></tr></tbody></table></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">5</span><h3><span class="ar">كل رقم يصبح قرارًا</span><span class="en">Every number becomes a decision</span></h3></div>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">الرقم</span><span class="en">The number</span></th><th><span class="ar"><b>القرار التدريبي</b> (Training Decision)</span><span class="en">Training decision</span></th></tr></thead><tbody><tr><th><span class="ar">نبض 114</span><span class="en">Heart rate 114</span></th><td><span class="ar">مشي سريع 3 أيام في الأسبوع</span><span class="en">Brisk walking 3 days a week</span></td></tr><tr><th><span class="ar">9 تكرارات ضغط</span><span class="en">9 push-ups</span></th><td><span class="ar">تدريب مقاومة لكل الجسم، يومان</span><span class="en">Whole-body resistance training, 2 days</span></td></tr><tr><th><span class="ar">كاحل 6 سم</span><span class="en">Ankle 6 cm</span></th><td><span class="ar">إطالة ربلة الساق، وقرفصاء على صندوق</span><span class="en">Calf stretch, and squats to a box</span></td></tr><tr><th><span class="ar">خصر 0.51</span><span class="en">Waist 0.51</span></th><td><span class="ar">نشاط أكثر، وعادات طعام بسيطة، دون حمية قاسية</span><span class="en">More activity and simple eating habits, no harsh diet</span></td></tr></tbody></table></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">6</span><h3><span class="ar">بعد ثمانية أسابيع</span><span class="en">After eight weeks</span></h3></div>
+<p style="margin:14px 0"><span class="ar"><b>إعادة القياس</b> (Retest) تكون بنفس الاختبارات ونفس الظروف. السؤال: هل التغير أكبر من خطأ القياس المعتاد؟</span><span class="en">A <b>retest</b> uses the same tests and the same conditions. The question is: is the change bigger than the usual measurement error?</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">القياس</span><span class="en">Measurement</span></th><th><span class="ar">البداية</span><span class="en">First test</span></th><th><span class="ar">بعد 8 أسابيع</span><span class="en">After 8 weeks</span></th><th><span class="ar">هل تغير؟</span><span class="en">Did it change?</span></th></tr></thead><tbody><tr><th><span class="ar">نبض اختبار الخطوة</span><span class="en">Step test heart rate</span></th><td><span class="ar">114</span><span class="en">114</span></td><td><span class="ar">104</span><span class="en">104</span></td><td><span class="ar">التغير أوضح</span><span class="en">The change is clearer</span></td></tr><tr><th><span class="ar">الضغط على الركبتين</span><span class="en">Push-ups on the knees</span></th><td><span class="ar">9</span><span class="en">9</span></td><td><span class="ar">14</span><span class="en">14</span></td><td><span class="ar">التغير أوضح</span><span class="en">The change is clearer</span></td></tr><tr><th><span class="ar">الخصر</span><span class="en">Waist (cm)</span></th><td><span class="ar">84</span><span class="en">84</span></td><td><span class="ar">82</span><span class="en">82</span></td><td><span class="ar">وصلت إلى هدفها الأول</span><span class="en">She reached her first goal</span></td></tr><tr><th><span class="ar">الركبة نحو الحائط</span><span class="en">Knee to wall (cm)</span></th><td><span class="ar">6</span><span class="en">6</span></td><td><span class="ar">7</span><span class="en">7</span></td><td><span class="ar">لا نعرف: قد يكون خطأ قياس</span><span class="en">We do not know: it may be measurement error</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar">للمدرب: وصل خطأ إعادة اختبار الخطوة إلى نحو 7.7% في إحدى الدراسات، وتغير سلمى 8.8%، فهو أكبر من ذلك بقليل. وخطأ اختبار الكاحل نحو 1.6 إلى 1.9 سم، وتغيرها 1 سم فقط.</span><span class="en">For the coach: in one study, step test error on repeat reached about 7.7%. Salma’s change is 8.8%, a little more than that. The ankle test error is about 1.6 to 1.9 cm, and her change is only 1 cm.</span></p>
+<ol class="sn-q" style="grid-template-columns:1fr"><li><div><span class="ar">سلمى شخصية تعليمية، وأرقامها مثال وليست نتائج دراسة. وتغير متدربك قد يكون أسرع أو أبطأ.</span><span class="en">Salma is a teaching character. Her numbers are an example, not study results. Your client may change faster or more slowly.</span></div></li></ol>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>نصيحة للمدرب:</b> اكتب بعد كل تقييم صفحة واحدة فقط: ثلاثة أرقام، وثلاثة قرارات، وموعد إعادة القياس. إذا لم تجد قرارًا لرقم، فاسأل نفسك: هل كنا نحتاج إلى قياسه؟</span><span class="en"><b>Coach tip:</b> after every assessment, write only one page: three numbers, three decisions and the retest date. If a number has no decision, ask yourself: did we need to measure it?</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><rect x="8" y="14" width="184" height="36" rx="10" fill="#e0533a" opacity=".92"/><text class="ar" x="100" y="37" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">3 أرقام</text><text class="en" x="100" y="37" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">3 numbers</text><text class="fr" x="100" y="37" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">3 chiffres</text><text class="es" x="100" y="37" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">3 números</text><text class="de" x="100" y="37" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">3 Zahlen</text><rect x="8" y="64" width="184" height="36" rx="10" fill="#2f6fe4" opacity=".92"/><text class="ar" x="100" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">3 قرارات</text><text class="en" x="100" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">3 decisions</text><text class="fr" x="100" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">3 décisions</text><text class="es" x="100" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">3 decisiones</text><text class="de" x="100" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">3 Entscheidungen</text><rect x="8" y="114" width="184" height="36" rx="10" fill="#1f9d5b" opacity=".92"/><text class="ar" x="100" y="137" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">موعد القياس</text><text class="en" x="100" y="137" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Retest date</text><text class="fr" x="100" y="137" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Date du test</text><text class="es" x="100" y="137" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Fecha de la prueba</text><text class="de" x="100" y="137" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Testtermin</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>قارن المتدرب بنفسه. الجدول يستخدم مرة واحدة في البداية.</li><li>ابدأ بشيء جيد، ثم شيء واحد نعمل عليه، ثم اربطه بهدفه.</li><li>كل رقم مهم يتحول إلى قرار. والرقم بلا قرار لا فائدة منه.</li><li>أعد القياس بنفس الظروف، ولا تحتفل بتغير أصغر من خطأ القياس.</li></ul>
+      <ul class="en"><li>Compare clients with themselves. Use the table once, at the start.</li><li>Start with something good, then one thing to work on, then connect it to their goal.</li><li>Every important number becomes a decision. A number without a decision has no use.</li><li>Retest in the same conditions, and do not celebrate a change smaller than the measurement error.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">أجر تقييمًا كاملًا لشخص واحد في ستين دقيقة: فحص صحي، ونبض وضغط، وخصر، وثلاثة اختبارات تناسب هدفه. ثم اكتب صفحة واحدة: ثلاثة أرقام، وثلاثة قرارات، وموعد إعادة القياس.</span><span class="en">Do a complete assessment of one person in sixty minutes: health screening, heart rate and blood pressure, waist, and three tests that fit their goal. Then write one page: three numbers, three decisions and the retest date.</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>McNulty KL, et al. The effects of menstrual cycle phase on exercise performance. Sports Med. 2020;50(10):1813-27. <a href="https://doi.org/10.1007/s40279-020-01319-3">doi.org/10.1007/s40279-020-01319-3</a></li>
+      <li>Colenso-Semple LM, et al. Current evidence shows no influence of women's menstrual cycle phase on acute strength performance or adaptations to resistance exercise training. Front Sports Act Living. 2023;5:1054542. <a href="https://doi.org/10.3389/fspor.2023.1054542">doi.org/10.3389/fspor.2023.1054542</a></li>
+      <li>Bennett H, et al. Validity of Submaximal Step Tests to Estimate Maximal Oxygen Uptake in Healthy Adults. Sports Med. 2016;46(5):737-50. <a href="https://doi.org/10.1007/s40279-015-0445-1">doi.org/10.1007/s40279-015-0445-1</a></li>
+      <li>Powden CJ, et al. Reliability and minimal detectable change of the weight-bearing lunge test: A systematic review. Man Ther. 2015;20(4):524-32. <a href="https://doi.org/10.1016/j.math.2015.01.004">doi.org/10.1016/j.math.2015.01.004</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="as-p11.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="../index.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ كل دروس الكورس</span><span class="en">← All course lessons</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-as-p12.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c}${c==='#0a1a7a'?'':';paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px'}">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-Math.min(shift,h*16/9-w)}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+/* row of boxes: [big, small, colour, delay] */
+const BXS=(y,h,s1,s2,...r)=>{const n=r.length,w=(146-(n-1)*4)/n;return r.map(([a,b,c,d],i)=>BOX(7+i*(w+4),y,w,h,c,d,TX(a,7+i*(w+4)+w/2,y+h*(b?.46:.6),s1,c,'middle',800)+(b?TX(b,7+i*(w+4)+w/2,y+h*.8,s2,'#fff','middle',700):''))).join('')};
+/* numbered list at the left: [text, colour, delay] */
+const NL=(y,g,s,...r)=>r.map(([t,c,d],i)=>RING(9,y+i*g,c,d,s*.78)+LB(i+1,9,y+i*g+s*.36,c,d,s,'middle')+LB(t,17,y+i*g+s*.38,'#fff',d,s)).join('');
+/* small whole picture with a frame and a label under it */
+const TI=(file,x,y,t,c,d,w=46)=>{const h=w*9/16;return F(d,`<image href="${MD}${file}.jpg" x="${x}" y="${y}" width="${w}" height="${h}"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="1.5" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+6.6,5.6,c,'middle',800))};
+/* small person icon */
+const PP=(x,y,c,d,s=1)=>F(d,`<circle cx="${x}" cy="${y}" r="${2.6*s}" style="fill:${c}"/><path d="M${x-3.6*s} ${y+13*s}v${-6*s}a${3.6*s} ${3.6*s} 0 0 1 ${7.2*s} 0v${6*s}z" style="fill:${c}"/>`);
+/* round dial with a needle: a = needle angle from straight up */
+const DL=(x,y,t,c,d,a=-40,r=15)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:1"/><path d="M${x} ${y}L${(x+r*.7*Math.sin(a*Math.PI/180)).toFixed(1)} ${(y-r*.7*Math.cos(a*Math.PI/180)).toFixed(1)}" style="fill:none;stroke:${c};stroke-width:2.2;stroke-linecap:round"/><circle cx="${x}" cy="${y}" r="1.8" style="fill:#fff"/>`+TX(t,x,y+r+9,6.4,'#fff','middle',800));
+/* range on a scale: x positions, text above and under */
+const RG=(x1,x2,y,h,c,d,a,b='')=>F(d,`<rect x="${x1}" y="${y}" width="${x2-x1}" height="${h}" rx="2" style="fill:${c}"/>`+TX(a,(x1+x2)/2,y-3,6,c,'middle',800)+(b?TX(b,(x1+x2)/2,y+h+7.5,5.6,'#fff','middle',700):''));
+/* still picture without camera move, so that drawn lines stay on the body */
+const SI=f=>`<image href="${MD}${f}.jpg" x="0" y="0" width="160" height="90"/>`;
+const DL2=(a,b,c,e,d,k='#fff')=>F(d,`<path d="M${a} ${b}L${c} ${e}" style="fill:none;stroke:${k};stroke-width:.9;stroke-dasharray:3 2"/>`);
+/* week row: 7 squares, filled ones in colour */
+const WK=(x,y,on,c,d,w=11)=>Array.from({length:7},(_,i)=>F((d+i*.08).toFixed(2),`<rect x="${x+i*(w+2)}" y="${y}" width="${w}" height="${w}" rx="1.8" style="fill:${on.includes(i)?c:'rgba(255,255,255,.12)'}"/>`)).join('');
+const Z='as-p12/',ZTW=Z+'1two',ZSH=Z+'3share',ZWK=Z+'4walk',ZBX=Z+'5row',ZPL=Z+'6play',ZMP='as-p1/1map',ZAN='as-p10/4ankle',ZKN='as-p9/1knees',ZCF='fx-p9/12calfb',ZN='pp-p2/notes',ZBP='as-p1/6bp',ZGR='as-p2/2greet';
+/* Salma's file: rows appear one after another; k = newest row */
+const PRO=(k,d)=>`<rect x="6" y="6" width="148" height="70" rx="4" style="fill:rgba(255,255,255,.07);stroke:rgba(255,255,255,.35);stroke-width:.7"/>`+TX('Salma’s file',12,16.4,7.4,LI,'start',800)+[['Health screening','Green path',GR],['Blood pressure','118 / 76',GR],['Waist','84 cm',YE],['Step test heart rate','114, average',YE],['Push-ups on knees','9, fair',YE],['Ankle','A little limited',OR]].map(([a,b,c],i)=>i>k?'':F(i===k?d:0,TX(a,12,27+i*9,6.2,'#fff','start',i===k?800:600)+TX(b,148,27+i*9,6.2,c,'end',800)+`<path d="M12 ${29.6+i*9}H148" style="stroke:rgba(255,255,255,.14);stroke-width:.5"/>`)).join('');
+/* first test and retest */
+const CHG=(t,a,b,c,d1,d2,u)=>MID(t,16,8.4,'#fff')+BXS(26,42,16,7,[a,'First test',BL,d1],[b,'After 8 weeks',c,d2])+F(d2,`<path d="M76 47h8m-3 -3l3 3l-3 3" style="fill:none;stroke:#fff;stroke-width:1.6"/>`);
+/* two overlapping curves */
+const BELL=(m,c,d)=>F(d,`<path d="M${m-44} 68C${m-22} 68 ${m-17} 26 ${m} 26C${m+17} 26 ${m+22} 68 ${m+44} 68Z" style="fill:${c};fill-opacity:.32;stroke:${c};stroke-width:1.4"/>`);
+/* number leads to decision */
+const DEC=(a,c,f,t1,t2,d)=>IM(f)+SV(LB(a,4,30,c,.4,10)+F(d-.4,`<path d="M10 36v9m-3 -3l3 3l3 -3" style="fill:none;stroke:#fff;stroke-width:1.4"/>`)+LB(t1,4,57,LI,d,7.8)+(t2?LB(t2,4,67,'#fff',d+.8,7):''));
+window.LESSON={
+id:'as-p12',
+scenes:[
+ {dur:2.8,cap:L2("لديك الآن أرقام كثيرة.","Now you have a lot of numbers."),art:l=>SV([['118/76',30,24,9,GR],['24.2',84,20,8,BL],['84 cm',130,30,9,YE],['0.51',48,46,10,OR],['114',98,48,13,CO],['9',140,58,14,LI],['6 cm',26,68,9,'#fff'],['66 kg',74,70,8,YE]].map(([t,x,y,s,c],i)=>F(.1+i*.12,TX(t,x,y,s,c,'middle',800))).join(''))},
+ {dur:3.8,cap:L2("الجداول تخبرك أين تقف سلمى بين الناس.","The tables tell you where Salma stands among other people."),art:l=>SV(MID('Among other people',18,8,'#fff')+Array.from({length:9},(_,i)=>`<g transform="translate(${16+i*16} 44)" style="fill:${i===4?LI:'rgba(201,209,245,.45)'}"><circle cx="0" cy="-7" r="4"/><rect x="-5" y="-1" width="10" height="18" rx="4.5"/></g>`).join('')+F(1.6,TX('Salma',80,71,7.4,LI,'middle',800)))},
+ {dur:3.0,cap:L2("لكنها لا تخبرك إن كانت تتحسن.","But they do not tell you if she is getting better."),art:l=>IM(ZTW)+SV(LB('Is she',4,38,'#fff',.8,9.4)+LB('improving?',4,51,YE,1.2,9.4))},
+ {dur:5.3,cap:L2("أهم مقارنة هي سلمى اليوم، مع سلمى قبل شهرين.","The most important comparison is Salma today, with Salma two months ago."),art:l=>SV(SI(ZTW)+LB('Salma',4,34,'#fff',.4,9)+LB('and Salma',4,46,LI,2,9)+F(3.2,TX('2 months ago',97,7,5,YE,'middle',800))+F(1.6,TX('Today',129,6,5,LI,'middle',800)))},
+ {dur:3.0,cap:L2("استخدم الجدول مرة، في البداية.","Use the table once, at the beginning."),art:l=>SV(BXS(28,40,11,7,['Table','once, at the start',YE,.3]))},
+ {dur:3.5,cap:L2("واستخدم رقمها السابق في كل مرة بعدها.","And use her last number every time after that."),art:l=>SV(BXS(28,40,9.6,6.4,['Table','once, at the start',YE,0],['Last number','every time after',LI,.6]))},
+ {dur:4.3,cap:L2("متوسط القوة والكتلة العضلية أعلى عند الرجال.","On average, men have more strength and more muscle mass."),art:l=>SV(MID('Average strength',14,8,'#fff')+BELL(60,YE,.2)+BELL(100,BL,1.2)+F(.4,TX('Women',42,76,6,YE,'middle',800))+F(1.4,TX('Men',118,76,6,BL,'middle',800)))},
+ {dur:3.1,cap:L2("لذلك لكل جنس جدول منفصل.","That is why each sex has a separate table."),art:l=>SV(BXS(28,40,12,7,['Women','own table',YE,.4],['Men','own table',BL,1]))},
+ {dur:4.8,cap:L2("لكن المنحنيين متداخلان. نساء كثيرات أقوى من رجال كثيرين.","But the two curves overlap. Many women are stronger than many men."),art:l=>SV(MID('Overlap',14,9,LI)+BELL(60,YE,0)+BELL(100,BL,0)+F(1,`<path d="M56 68C70 66 74 48 80 42C86 48 90 66 104 68Z" style="fill:${LI};fill-opacity:.8"/>`)+TX('Women',42,76,6,YE,'middle',800)+TX('Men',118,76,6,BL,'middle',800))},
+ {dur:2.5,cap:L2("وماذا عن الدورة الشهرية؟","And what about the menstrual cycle?"),art:l=>IM(ZGR)+SV(LB('Menstrual',4,38,YE,.8,9.4)+LB('cycle?',4,51,YE,1.1,9.4))},
+ {dur:6.3,cap:L2("في المتوسط، أثرها على الأداء صغير جدًا، وجودة الدراسات منخفضة.","On average, its effect on performance is very small, and the quality of the studies is low."),art:l=>SV(BXS(28,40,10,6.6,['Very small','average effect',YE,1.4],['Low quality','of the studies',OR,3.6]))},
+ {dur:4.4,cap:L2("لا يوجد دليل كاف لبرنامج ثابت حسب مراحلها.","There is not enough evidence for a fixed program based on its phases."),art:l=>SV(MID('Fixed program by phase?',24,8.4,'#fff')+BXS(34,32,11,7,['Not enough evidence','',CO,.8]))},
+ {dur:3.6,cap:L2("اسأل المتدربة كيف تشعر، وعدل حسب إجابتها.","Ask her how she feels, and adjust to her answer."),art:l=>IM(ZGR)+SV(TK(40,8.8,[1,'Ask her',.2],[1,'Adjust',1.7]))},
+ {dur:2.8,cap:L2("لا تقرأ عليها عشرين رقمًا.","Do not read twenty numbers to her."),art:l=>IM(ZSH)+SV(NO(9,36,.4,1.2)+LB('20 numbers',18,40,CO,.8,8.2))},
+ {dur:5.4,cap:L2("ابدأ بشيء جيد: ضغطك طبيعي، وتوازنك ممتاز.","Start with something good: your blood pressure is normal, and your balance is excellent."),art:l=>IM(ZSH)+SV(LB('1. Good news',4,28,GR,.4,8.4)+TK(44,6.4,[1,'Blood pressure',1.9],[1,'Balance',3.6]))},
+ {dur:4.9,cap:L2("ثم شيء واحد نعمل عليه: ساقاك وقلبك يحتاجان إلى تدريب أكثر.","Then one thing to work on: your legs and your heart need more training."),art:l=>IM(ZSH)+SV(LB('2. One thing',4,28,YE,.3,8.4)+LB('Legs and heart',4,44,'#fff',2,7.2))},
+ {dur:5.3,cap:L2("ثم اربطه بهدفها: حتى تلعبي مع أطفالك دون تعب.","Then connect it to her goal: so you can play with your children without getting tired."),art:l=>IM(ZPL)+SV(LB('3. Her goal',4,28,LI,.8,8.8)+LB('Play with',4,44,'#fff',2,8)+LB('her children',4,55,'#fff',2.4,8))},
+ {dur:3.3,cap:L2("لا تستخدم كلمة ضعيف، أو سيئ.","Do not use the words weak or bad."),art:l=>IM(ZSH)+SV(TK(38,9.4,[0,'Weak',.9],[0,'Bad',1.7]))},
+ {dur:4.1,cap:L2("واسألها: ما رأيك؟ بأي شيء تحبين أن نبدأ؟","And ask her: what do you think? What would you like to start with?"),art:l=>IM(ZSH)+SV(LB('“What do',4,34,LI,1,8)+LB('you think?”',4,45,LI,1.3,8)+LB('Her choice',4,61,'#fff',2.6,8))},
+ {dur:2.2,cap:L2("هذا ملف سلمى.","This is Salma's file."),art:l=>SV(PRO(-1,0)+F(.4,`<path d="M12 27H148M12 36H148M12 45H148M12 54H148M12 63H148M12 72H148" style="stroke:rgba(255,255,255,.2);stroke-width:.5"/>`))},
+ {dur:5.2,cap:L2("الفحص الصحي: لا مرض، ولا أعراض. المسار الأخضر.","Health screening: no disease, and no symptoms. The green path."),art:l=>SV(PRO(0,.4))},
+ {dur:4.2,cap:L2("الضغط مئة وثمانية عشر على ستة وسبعين.","Blood pressure: one hundred and eighteen over seventy-six."),art:l=>SV(PRO(1,.4))},
+ {dur:3.0,cap:L2("الخصر أربعة وثمانون سنتيمترًا.","Waist: eighty-four centimeters."),art:l=>SV(PRO(2,.3))},
+ {dur:5.1,cap:L2("نبضها بعد اختبار الخطوة مئة وأربعة عشر. متوسط.","Her heart rate after the step test: one hundred and fourteen. Average."),art:l=>SV(PRO(3,.6))},
+ {dur:3.8,cap:L2("الضغط على الركبتين تسع مرات. مقبول.","Push-ups on her knees: nine. Fair."),art:l=>SV(PRO(4,.4))},
+ {dur:2.9,cap:L2("وكاحلها محدود قليلًا.","And her ankle is a little limited."),art:l=>SV(PRO(5,.4))},
+ {dur:6.3,cap:L2("ما القراران المهمان؟ نحسن القلب، ونبني القوة.","What are the two important decisions? We improve her heart fitness, and we build strength."),art:l=>SV(MID('2 decisions',17,9,'#fff')+BXS(28,40,9.6,7,['Heart fitness','',CO,2.6],['Strength','',LI,4]))},
+ {dur:3.3,cap:L2("كل رقم مهم يتحول إلى قرار.","Every important number becomes a decision."),art:l=>SV(BXS(28,40,11,7,['Number','',YE,.3],['Decision','',LI,1.4])+F(1,`<path d="M76 48h8m-3 -3l3 3l-3 3" style="fill:none;stroke:#fff;stroke-width:1.6"/>`))},
+ {dur:4.7,cap:L2("نبض الاستشفاء متوسط: مشي سريع، ثلاث مرات في الأسبوع.","An average recovery heart rate: brisk walking, three times a week."),art:l=>VD(ZWK)+SV(LB('114',4,30,CO,.4,12)+F(1.8,`<path d="M10 36v9m-3 -3l3 3l3 -3" style="fill:none;stroke:#fff;stroke-width:1.4"/>`)+LB('Brisk walking',4,57,LI,2.2,8)+LB('3 days a week',4,67,'#fff',3,7))},
+ {dur:4.6,cap:L2("تسع مرات ضغط: يومان لتدريب المقاومة لكل الجسم.","Nine push-ups: two days of resistance training for the whole body."),art:l=>DEC('9',YE,'hf-p1/2squat','Whole body','2 days a week',1.8)},
+ {dur:4.5,cap:L2("الكاحل محدود: إطالة لربلة الساق، وقرفصاء على صندوق.","A limited ankle: a calf stretch, and squats to a box."),art:l=>SV(PIC('g1',ZCF,12,24,'Calf stretch',LI,1.2,66,48,14)+PIC('g2',ZBX,82,20,'Box squat',YE,2.4,66,48,14))},
+ {dur:5.4,cap:L2("والخصر: نشاط أكثر، وعادات طعام بسيطة، دون حمية قاسية.","And the waist: more activity, and simple eating habits, without a harsh diet."),art:l=>IM('pp-p2/food')+SV(LB('Waist',4,20,YE,.3,9)+TK(35,7.4,[1,'More activity',1],[1,'Simple habits',2.2],[0,'Harsh diet',3.8]))},
+ {dur:4.1,cap:L2("رقم بلا قرار، هو رقم بلا فائدة.","A number without a decision is a number without a use."),art:l=>SV(BXS(28,40,10,7,['No decision','',CO,.3],['No use','for the number',OR,1.6]))},
+ {dur:4.8,cap:L2("بعد ثمانية أسابيع، نعيد نفس الاختبارات، في نفس الظروف.","After eight weeks, we repeat the same tests, in the same conditions."),art:l=>IM('as-p4/2same')+SV(LB('8 weeks later',4,30,YE,.2,8)+TK(46,6.8,[1,'Same tests',1.6],[1,'Same conditions',2.8]))},
+ {dur:4.1,cap:L2("النبض: من مئة وأربعة عشر إلى مئة وأربعة.","Heart rate: from one hundred and fourteen to one hundred and four."),art:l=>SV(CHG('Step test heart rate','114','104',LI,.6,2))},
+ {dur:3.1,cap:L2("الضغط: من تسع إلى أربع عشرة.","Push-ups: from nine to fourteen."),art:l=>SV(CHG('Push-ups on knees','9','14',LI,.4,1.2))},
+ {dur:3.4,cap:L2("الخصر: من أربعة وثمانين إلى اثنين وثمانين.","Waist: from eighty-four to eighty-two."),art:l=>SV(CHG('Waist, cm','84','82',LI,.4,1.4))},
+ {dur:3.5,cap:L2("الكاحل: من ستة إلى سبعة سنتيمترات.","Ankle: from six to seven centimeters."),art:l=>SV(CHG('Ankle to the wall, cm','6','7',OR,.3,1))},
+ {dur:5.7,cap:L2("هل تحسن الكاحل؟ لا نعرف. سنتيمتر واحد قد يكون خطأ قياس.","Did her ankle improve? We do not know. One centimeter may be a measurement error."),art:l=>IM(ZAN)+SV(LB('+1 cm',4,34,OR,.3,12)+LB('Better?',4,47,'#fff',.8,8)+LB('We do not know',4,62,CO,1.8,7.2))},
+ {dur:3.3,cap:L2("أما الضغط والنبض، فالتغير فيهما أوضح.","For push-ups and heart rate, the change is clearer."),art:l=>SV(MID('Clearer change',16,8.4,LI)+BXS(26,42,12,7,['+5','push-ups',LI,.4],['−10','beats a minute',GR,1.2]))},
+ {dur:6.2,cap:L2("وأهم نتيجة: لعبت مع أطفالها نصف ساعة، ولم تتعب.","And the most important result: she played with her children for half an hour, and did not get tired."),art:l=>IM(ZPL)+SV(LB('30 minutes',4,34,LI,2.4,9.4)+LB('Not tired',4,48,'#fff',3.6,9))},
+ {dur:4.1,cap:L2("نهاية الموديول. ثلاث أفكار تبقى معك.","This is the end of the module. Three ideas stay with you."),art:l=>SV(MID('3 ideas',50,18,LI))},
+ {dur:2.9,cap:L2("الأمان قبل الأرقام.","Safety comes before numbers."),art:l=>IM(ZBP)+SV(LB('1',4,34,LI,.1,16)+LB('Safety first',4,50,'#fff',.4,8.6))},
+ {dur:2.9,cap:L2("قس بنفس الطريقة كل مرة.","Measure the same way every time."),art:l=>IM('as-p4/2same')+SV(LB('2',4,34,LI,.1,16)+LB('Same way',4,50,'#fff',.5,8.6)+LB('every time',4,61,'#fff',1,8.6))},
+ {dur:4.0,cap:L2("ولا تقس شيئًا لن يغير قرارك.","And do not measure anything that will not change your decision."),art:l=>IM(ZN)+SV(LB('3',4,34,LI,.1,16)+LB('Measure what',4,50,'#fff',.6,7.4)+LB('changes a decision',4,60,'#fff',1.4,5.8))},
+ {dur:4.0,cap:L2("تذكر الخريطة؟ كان الطريق مستحيلًا دون نقطة بداية.","Remember the map? There was no route without a starting point."),art:l=>IM(ZMP)+SV(LB('No route',4,38,'#fff',1.8,9.4)+LB('without a start',4,50,YE,2.6,7.4))},
+ {dur:2.0,cap:L2("الآن تعرف كيف تجدها.","Now you know how to find it."),art:l=>IM(ZMP)+SV(LB('Start here',4,44,LI,.6,10.4)+OK(9,56,1.2,1.1))},
+ {dur:4.5,cap:L2("قابل متدربك القادم، واسأله أولًا: ما الذي جعلك تأتي اليوم؟","Meet your next client, and ask first: what made you come today?"),art:l=>IM(ZGR)+SV(LB('Ask first:',4,30,LI,1.4,9)+LB('“What made you',4,45,'#fff',2.6,6.8)+LB('come today?”',4,54,'#fff',3.2,6.8))},
+],
+quiz:[
+{q:L2("ما أهم مقارنة عند متابعة متدرب؟","What is the most important comparison when you follow a client?"),o:[L2("مع أقوى شخص في الصالة","With the strongest person in the gym"),L2("مع المدرب","With the coach"),L2("مع نفسه في القياس السابق","With their own last measurement"),L2("مع صور قديمة على الإنترنت","With old pictures online")],a:2,w:L2("الجدول يحدد نقطة البداية، أما التقدم فتقيسه من رقمه السابق.","The table shows the starting point. Progress is measured from their last number.")},
+{q:L2("كيف تتعامل مع الدورة الشهرية في البرنامج؟","How do you handle the menstrual cycle in the program?"),o:[L2("أسأل المتدربة كيف تشعر، وأعدل حسب إجابتها","Ask the client how she feels, and adjust to her answer"),L2("برنامج ثابت لكل مرحلة لجميع النساء","One fixed program per phase for all women"),L2("منع التدريب أسبوعًا كل شهر","No training for one week each month"),L2("تجاهل كلامها","Ignore what she says")],a:0,w:L2("الأثر في المتوسط صغير جدًا، والأدلة لا تكفي لبرنامج ثابت، والشعور يختلف من سيدة إلى أخرى.","The average effect is very small, evidence does not support a fixed program, and women feel different things.")},
+{q:L2("بأي جملة تبدأ عرض النتائج؟","Which sentence do you use to start sharing results?"),o:[L2("لياقتك سيئة","Your fitness is bad"),L2("هذه عشرون رقمًا، اقرئيها","Here are twenty numbers, read them"),L2("أنت أقل من المتوسط","You are below average"),L2("ضغطك طبيعي، وهذه بداية جيدة","Your blood pressure is normal, and that is a good start")],a:3,w:L2("شيء جيد وصادق أولًا، ثم شيء واحد نعمل عليه.","Something good and honest first, then one thing to work on.")},
+{q:L2("متدرب وقف من الكرسي 7 مرات، وهو أقل من المتوسط لعمره. ما القرار؟","A client did 7 chair stands, below average for his age. What is the decision?"),o:[L2("كتابة الرقم فقط","Only write the number"),L2("تدريب قوة الساقين مرتين في الأسبوع","Leg strength training twice a week"),L2("منعه من الوقوف","Stop him from standing"),L2("قياس قبضة اليد كل يوم","Measure grip every day")],a:1,w:L2("الرقم يصبح مفيدًا عندما يغير البرنامج.","A number becomes useful when it changes the program.")},
+{q:L2("زاد اختبار الكاحل من 8 إلى 9 سم، وخطأ القياس نحو 1.6 إلى 1.9 سم. ماذا تقول؟","The ankle test went from 8 to 9 cm, and the measurement error is about 1.6 to 1.9 cm. What do you say?"),o:[L2("لا نعرف بعد، ونعيد القياس لاحقًا","We do not know yet, and we will measure again later"),L2("تحسن مؤكد","A certain improvement"),L2("تراجع مؤكد","A certain decline"),L2("الاختبار ممنوع","The test is not allowed")],a:0,w:L2("التغير أصغر من خطأ القياس المعتاد.","The change is smaller than the usual measurement error.")},
+{q:L2("أي رقم لا تحتاج إلى قياسه؟","Which number do you not need to measure?"),o:[L2("رقم يخص سلامة المتدرب","A number about the client’s safety"),L2("رقم يشبه هدفه","A number that looks like their goal"),L2("رقم لن يغير أي قرار","A number that will not change any decision"),L2("رقم ستعيده بعد شهرين","A number you will repeat in two months")],a:2,w:L2("كل قياس يأخذ وقتًا، فاختر ما يفيد البرنامج.","Every measurement takes time, so choose what helps the program.")},
+{q:L2("لماذا يوجد جدول منفصل لكل جنس في القوة؟","Why is there a separate strength table for each sex?"),o:[L2("لأن كل الرجال أقوى من كل النساء","Because every man is stronger than every woman"),L2("لأن المتوسطات مختلفة، رغم التداخل","Because the averages differ, even with overlap"),L2("لأن النساء لا يتدربن على القوة","Because women do not train strength"),L2("لأن الأجهزة مختلفة","Because the machines are different")],a:1,w:L2("المتوسط لا يخبرك عن شخص بعينه.","An average does not tell you about one person.")},
+{q:L2("في الاختبار الأول كان الحذاء رياضيًا والوقت صباحًا. ماذا تفعل في الإعادة؟","The first test was done in the morning in sports shoes. What do you do for the retest?"),o:[L2("أي وقت مناسب، وأي حذاء","Any time and any shoes"),L2("مساءً وحافيًا","In the evening, barefoot"),L2("بعد تمرين شاق","After hard training"),L2("صباحًا، وبنفس نوع الحذاء","In the morning, with the same kind of shoes")],a:3,w:L2("نفس الظروف تجعل الفرق من المتدرب، وليس من الاختبار.","With the same conditions, the difference comes from the client, not from the test.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("نقطة البداية (Baseline)","The baseline"),c:0},{t:L2("المعايير (Norms)","Norms"),c:1},{t:L2("إعادة القياس (Retest)","Retest"),c:2},{t:L2("القرار التدريبي (Training decision)","A training decision"),c:3},{t:L2("التداخل (Overlap)","Overlap of curves"),c:4}],right:[L2("أول قياس قبل البرنامج","The first measurement before the program"),L2("أرقام أشخاص آخرين للمقارنة","Other people’s numbers for comparison"),L2("نفس الاختبار بعد أسابيع","The same test some weeks later"),L2("ما ستفعله بسبب الرقم","What you will do because of the number"),L2("جزء مشترك بين مجموعتين","A part shared by two groups")],order:[2, 4, 1, 0, 3],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("متى تستخدم جدول المعايير؟","When do you use a table of norms?"),b:L2("مرة في البداية. وبعدها أقارن المتدرب بنفسه.","Once at the start. After that, compare clients with themselves.")},{f:L2("ما ترتيب عرض النتائج؟","In what order do you share results?"),b:L2("شيء جيد، ثم شيء واحد نعمل عليه، ثم الهدف، ثم رأيه.","Something good, one thing to work on, the goal, then their opinion.")},{f:L2("ماذا تكتب في صفحة التقييم؟","What goes on the assessment page?"),b:L2("ثلاثة أرقام، وثلاثة قرارات، وموعد إعادة القياس.","Three numbers, three decisions and the retest date.")},{f:L2("متى تعيد القياس هنا؟","When do we retest here?"),b:L2("بعد ثمانية أسابيع، بنفس الظروف.","After eight weeks, in the same conditions.")},{f:L2("متى يكون التغير حقيقيًا غالبًا؟","When is a change probably real?"),b:L2("عندما يكون أكبر من خطأ القياس المعتاد.","When it is bigger than the usual measurement error.")},{f:L2("ما الكلمتان اللتان لا نستخدمهما؟","Which two words do we avoid?"),b:L2("«ضعيف» و«سيئ».","“Weak” and “bad”.")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>
