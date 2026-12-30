@@ -9,7 +9,7 @@ UI = {
     "dir": "ltr",
     "fonts": "https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&family=Inter:wght@400;500;600&display=swap",
     "tagline": "Zentrum für Sportwissenschaft und Forschung",
-    "nav": [("index.html", "Start"), ("research.html", "Neueste Forschung"), ("topics.html", "Themen"),
+    "nav": [("index.html", "Start"), ("research.html", "Neueste Forschung"), ("topics.html", "Themen"), ("sport-needs.html", "Sportprofile"),
             ("ai-in-sport.html", "KI im Sport"), ("course.html", "Kurs"), ("about.html", "Über uns")],
     "subscribe": "Abonnieren",
     "lang_menu": "Sprache",

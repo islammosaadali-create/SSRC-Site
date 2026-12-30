@@ -58,7 +58,7 @@ def en_text(s, lang):
 # Pages that exist in every language, as paths relative to the language root. The language
 # menu links to the matching page, or to that language's home page if there is none
 # (the course pages are in English only).
-ALL_PAGES = {"index.html", "research.html", "topics.html", "ai-in-sport.html", "about.html", "legal.html"}
+ALL_PAGES = {"index.html", "research.html", "topics.html", "ai-in-sport.html", "about.html", "legal.html", "sport-needs.html"}
 ALL_PAGES |= {f"topics/{k}.html" for k in CATEGORIES} | {f"studies/{s['slug']}.html" for s in STUDIES}
 
 LOGO = """<svg viewBox="0 0 40 40" aria-hidden="true" class="mark"><rect width="40" height="40" rx="10" fill="currentColor"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="var(--logo-ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>"""
@@ -290,6 +290,41 @@ def build_legal(lang="en"):
     T = P[lang].T
     return page("legal.html", T["legal_title"], T["legal_desc"], P[lang].LEGAL, lang=lang)
 
+# ---------- Sport needs tool ----------
+# sport_needs.json holds the text in every language; each page gets only its own language.
+with open(os.path.join(os.path.dirname(__file__), "sport_needs.json"), encoding="utf-8") as f:
+    SPORT_NEEDS = json.load(f)
+
+def in_lang(x, lang, where="sport_needs.json"):
+    if isinstance(x, list):
+        return [in_lang(v, lang, f"{where}[{i}]") for i, v in enumerate(x)]
+    if not isinstance(x, dict):
+        return x
+    if "en" in x:                          # one text, written in every language
+        if not x.get(lang):
+            sys.exit(f"{P[lang].NAME} translation missing in {where}")
+        return x[lang]
+    return {k: in_lang(v, lang, f"{where}.{k}") for k, v in x.items()}
+
+def sport_needs_data(lang):
+    return {"lang": lang, **in_lang(SPORT_NEEDS, lang)}
+
+def build_sport_needs(lang="en"):
+    D = sport_needs_data(lang)
+    U = D["ui"]
+    r = "../" * PRE[lang].count("/")
+    data = json.dumps(D, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    body = f"""<div class="sn" id="sn">
+<section class="sn-hero"><div class="wrap"><h1>{E(U['h1'])}</h1><p class="lead">{E(U['lead'])}</p>
+<div class="sn-pick" role="group" aria-label="{E(U['pick'])}"></div><noscript><p>{E(U['noscript'])}</p></noscript></div></section>
+<div class="sn-out"></div>
+</div>
+<script type="application/json" id="sn-data">{data}</script>
+<script src="{r}sport-needs.js"></script>
+{newsletter(lang)}"""
+    return page("sport-needs.html", U["page_title"], U["page_desc"], body, "sport-needs.html",
+                f'<link rel="stylesheet" href="{r}sport-needs.css">\n', lang=lang)
+
 # ---------- Paid course ----------
 LESSONS = [l for m in COURSE["modules"] for l in m["lessons"]]
 NOINDEX = '<meta name="robots" content="noindex">\n'
@@ -383,6 +418,7 @@ for lang in LANGS:
     write(pre + "ai-in-sport.html", build_ai(lang))
     write(pre + "about.html", build_about(lang))
     write(pre + "legal.html", build_legal(lang))
+    write(pre + "sport-needs.html", build_sport_needs(lang))
     for k in CATEGORIES:
         write(f"{pre}topics/{k}.html", build_topic(k, cats(lang)[k], lang))
     for s in STUDIES:
@@ -397,6 +433,6 @@ for i, l in enumerate(LESSONS):
         continue
     write(f"learn/{l['slug']}.html", build_lesson(i, l))
 here = os.path.dirname(__file__)
-for f in ("styles.css", "app.js", "_headers"):
+for f in ("styles.css", "app.js", "sport-needs.css", "sport-needs.js", "_headers"):
     shutil.copy(os.path.join(here, f), os.path.join(OUT, f))
-print("pages:", len(LANGS) * (6 + len(CATEGORIES) + len(STUDIES)) + 3 + len(LESSONS))
+print("pages:", len(LANGS) * (7 + len(CATEGORIES) + len(STUDIES)) + 3 + len(LESSONS))
