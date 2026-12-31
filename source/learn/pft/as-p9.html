@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strength and Endurance Tests | SSRC course</title>
+<meta name="claude:search" content="A bilingual Arabic and English online course lesson from an evidence-based fitness course. Learners watch an animated motion-graphics explainer with professional voice-over and captions, read short notes with cited studies, then take a quiz, a matching activity, flashcards and a hands-on activity. Bold blue and coral sport-science styling, like an e-learning module or MOOC lesson.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Cairo:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/lesson.css">
+</head>
+<body>
+<div class="band">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M6 24h7l3-9 5 15 4-12 2 6h7" fill="none" stroke="#1638d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>SSRC</a>
+    <span class="crumb"><a href="../index.html" style="color:inherit"><span class="ar">مدرب اللياقة المبني على العلم · التقييم · الدرس 9</span><span class="en">Science-Based Fitness Trainer · Assessment · Lesson 9</span></a></span>
+    <div class="lang" role="group" aria-label="Language"><button data-l="ar" lang="ar" aria-pressed="true">العربية</button><button data-l="en" lang="en" aria-pressed="false" title="English">EN</button><button data-l="fr" lang="fr" aria-pressed="false" title="Français">FR</button><button data-l="es" lang="es" aria-pressed="false" title="Español">ES</button><button data-l="de" lang="de" aria-pressed="false" title="Deutsch">DE</button></div>
+  </div>
+  <div class="wrap hero" id="top">
+    <h1><span class="ar">اختبارات القوة والتحمل</span><span class="en">Strength and Endurance Tests</span></h1>
+    <div class="facts">
+      <span class="ar"><b>فيديو موشن جرافيك</b> 2.5 دقيقة، بالإنجليزي مع ترجمة عربية</span><span class="en"><b>Motion-graphics video</b> 2.5 minutes</span>
+      <span class="ar"><b>قراءة</b> 8 دقائق</span><span class="en"><b>Reading</b> 8 minutes</span>
+      <span class="ar"><b>تقييم</b> كويز، توصيل، بطاقات، مهمة تطبيقية</span><span class="en"><b>Assessment</b> quiz, matching, flashcards, practical task</span>
+    </div>
+    <div class="player">
+      <div class="stage" id="stage" aria-live="polite"></div>
+      <div class="ctrl">
+        <button class="main" id="play" aria-label="Play"><span class="ar">▶ تشغيل</span><span class="en">▶ Play</span></button>
+        <div class="dots" id="dots"></div>
+        <span class="time" id="time">0:00</span>
+        <button id="voice" aria-pressed="true" title="Voice-over"><span class="ar">🔊 الصوت</span><span class="en">🔊 Sound</span></button>
+        <span class="time" id="vnote" hidden><span class="ar">لا يوجد صوت على هذا الجهاز</span><span class="en">No voice available on this device</span></span>
+      </div>
+    </div>
+    <div class="prog" id="prog"></div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap narrow">
+    <style>.cap{line-height:1.6!important}.cap span{white-space:nowrap}
+    .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .on .kb{animation:kb8 14s ease-in-out infinite alternate}@keyframes kb8{from{transform:scale(1)}to{transform:scale(1.04)}}
+    .sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+    .sv .f{opacity:0;transition:opacity .7s}.on .sv .f{opacity:1}</style>
+    <h2><span class="ar">اختبارات القوة والتحمل</span><span class="en">Strength and Endurance Tests</span></h2>
+    <p class="sn-lead"><span class="ar">القوة والتحمل سؤالان مختلفان، ولكل منهما اختبار. في هذا الدرس تنفذ اختبار الضغط، والوقوف من الكرسي، وقبضة اليد، وتعرف كم تثق في أقصى تكرار واحد، ثم تقارن النتائج بجداول حسب العمر.</span><span class="en">Strength and endurance are two different questions, and each has its own test. In this lesson you run the push-up test, the chair stand and the handgrip test, learn how much to trust a one-repetition maximum, and compare results with tables by age.</span></p>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">1</span><h3><span class="ar">سؤالان مختلفان</span><span class="en">Two different questions</span></h3></div>
+<p style="margin:14px 0"><span class="ar"><b>القوة العضلية</b> (Muscular Strength): أثقل شيء ترفعه مرة واحدة. <b>التحمل العضلي</b> (Muscular Endurance): كم مرة تكرر حركة أخف. اختر الاختبار الذي يشبه هدف المتدرب.</span><span class="en"><b>Muscular strength</b> is the heaviest thing you can lift once. <b>Muscular endurance</b> is how many times you can repeat a lighter movement. Choose the test that looks like the client’s goal.</span></p>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">2</span><h3><span class="ar">اختبار الضغط</span><span class="en">The push-up test</span></h3></div>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/as-p9/1knees.jpg" alt="" loading="lazy"><span class="pin g" style="left:52%;top:84%">1</span><span class="pin y" style="left:63%;top:55%">2</span><span class="pin b" style="left:84%;top:83%">3</span><figcaption><span class="ar">وضعية الركبتين في هذا البروتوكول</span><span class="en">The knee position in this protocol</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d g">1</span><div><b><span class="ar">اليدان</span><span class="en">Hands</span></b><small><span class="ar">تحت الكتفين مباشرة</span><span class="en">Directly under the shoulders</span></small></div></li><li><span class="d y">2</span><div><b><span class="ar">الجذع</span><span class="en">Trunk</span></b><small><span class="ar">خط واحد من الكتف إلى الركبة، دون هبوط الحوض</span><span class="en">One line from shoulder to knee, with no sagging hips</span></small></div></li><li><span class="d b">3</span><div><b><span class="ar">نقطة الارتكاز</span><span class="en">Support point</span></b><small><span class="ar">الركبتان هنا للسيدات، وأصابع القدم للرجال</span><span class="en">Knees here for women, toes for men</span></small></div></li></ul>
+    </div>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">بطاقة الاختبار</span><span class="en">Test card</span></th><th><span class="ar">اختبار الضغط (Push-Up Test)</span><span class="en">Push-up test</span></th></tr></thead><tbody><tr><th><span class="ar">الخطوات</span><span class="en">Steps</span></th><td><span class="ar">انزل حتى يقترب الصدر من الأرض، ثم افرد المرفقين. العد متصل دون راحة</span><span class="en">Lower until the chest is near the floor, then straighten the elbows. Count without rest</span></td></tr><tr><th><span class="ar">متى تتوقف؟</span><span class="en">When to stop</span></th><td><span class="ar">عندما يختل الشكل مرتين متتاليتين</span><span class="en">When the form breaks twice in a row</span></td></tr><tr><th><span class="ar">خطأ شائع</span><span class="en">Common mistake</span></th><td><span class="ar">هبوط الحوض: قل «شد بطنك وأليتك». ونصف المدى لا يُحسب</span><span class="en">Sagging hips: say “tighten your belly and glutes”. Half range does not count</span></td></tr><tr><th><span class="ar">التسجيل</span><span class="en">Record</span></th><td><span class="ar">التكرارات الصحيحة، والوضعية</span><span class="en">Correct repetitions and the position used</span></td></tr><tr><th><span class="ar">انتبه</span><span class="en">Take care</span></th><td><span class="ar">ألم الكتف أو المعصم يعني اختيار اختبار آخر</span><span class="en">Shoulder or wrist pain means choosing another test</span></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar">عدد التكرارات حسب العمر، من CSEP-PATH 2019. الرجال على أصابع القدم، والسيدات على الركبتين. السيدة التي تستطيع الضغط الكامل يمكن أن تستخدمه، لكن دون مقارنة بهذا الجدول.</span><span class="en">Repetitions by age, from CSEP-PATH 2019. Men are on their toes and women on their knees. A woman who can do full push-ups may use them, but without comparing with this table.</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">رجال</span><span class="en">Men</span></th><th><span class="ar">ممتاز</span><span class="en">Excellent</span></th><th><span class="ar">جيد جدًا</span><span class="en">Very good</span></th><th><span class="ar">جيد</span><span class="en">Good</span></th><th><span class="ar">مقبول</span><span class="en">Fair</span></th><th><span class="ar">يحتاج إلى تحسين</span><span class="en">Needs improvement</span></th></tr></thead><tbody><tr><th><bdi dir="ltr">20-29</bdi></th><td><bdi dir="ltr">36+</bdi></td><td><bdi dir="ltr">29-35</bdi></td><td><bdi dir="ltr">22-28</bdi></td><td><bdi dir="ltr">17-21</bdi></td><td><bdi dir="ltr">0-16</bdi></td></tr><tr><th><bdi dir="ltr">30-39</bdi></th><td><bdi dir="ltr">30+</bdi></td><td><bdi dir="ltr">22-29</bdi></td><td><bdi dir="ltr">17-21</bdi></td><td><bdi dir="ltr">12-16</bdi></td><td><bdi dir="ltr">0-11</bdi></td></tr><tr><th><bdi dir="ltr">40-49</bdi></th><td><bdi dir="ltr">25+</bdi></td><td><bdi dir="ltr">17-24</bdi></td><td><bdi dir="ltr">13-16</bdi></td><td><bdi dir="ltr">10-12</bdi></td><td><bdi dir="ltr">0-9</bdi></td></tr><tr><th><bdi dir="ltr">50-59</bdi></th><td><bdi dir="ltr">21+</bdi></td><td><bdi dir="ltr">13-20</bdi></td><td><bdi dir="ltr">10-12</bdi></td><td><bdi dir="ltr">7-9</bdi></td><td><bdi dir="ltr">0-6</bdi></td></tr><tr><th><bdi dir="ltr">60-69</bdi></th><td><bdi dir="ltr">18+</bdi></td><td><bdi dir="ltr">11-17</bdi></td><td><bdi dir="ltr">8-10</bdi></td><td><bdi dir="ltr">5-7</bdi></td><td><bdi dir="ltr">0-4</bdi></td></tr></tbody></table></div>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">سيدات</span><span class="en">Women</span></th><th><span class="ar">ممتاز</span><span class="en">Excellent</span></th><th><span class="ar">جيد جدًا</span><span class="en">Very good</span></th><th><span class="ar">جيد</span><span class="en">Good</span></th><th><span class="ar">مقبول</span><span class="en">Fair</span></th><th><span class="ar">يحتاج إلى تحسين</span><span class="en">Needs improvement</span></th></tr></thead><tbody><tr><th><bdi dir="ltr">20-29</bdi></th><td><bdi dir="ltr">30+</bdi></td><td><bdi dir="ltr">21-29</bdi></td><td><bdi dir="ltr">15-20</bdi></td><td><bdi dir="ltr">10-14</bdi></td><td><bdi dir="ltr">0-9</bdi></td></tr><tr><th><bdi dir="ltr">30-39</bdi></th><td><bdi dir="ltr">27+</bdi></td><td><bdi dir="ltr">20-26</bdi></td><td><bdi dir="ltr">13-19</bdi></td><td><bdi dir="ltr">8-12</bdi></td><td><bdi dir="ltr">0-7</bdi></td></tr><tr><th><bdi dir="ltr">40-49</bdi></th><td><bdi dir="ltr">24+</bdi></td><td><bdi dir="ltr">15-23</bdi></td><td><bdi dir="ltr">11-14</bdi></td><td><bdi dir="ltr">5-10</bdi></td><td><bdi dir="ltr">0-4</bdi></td></tr><tr><th><bdi dir="ltr">50-59</bdi></th><td><bdi dir="ltr">21+</bdi></td><td><bdi dir="ltr">11-20</bdi></td><td><bdi dir="ltr">7-10</bdi></td><td><bdi dir="ltr">2-6</bdi></td><td><bdi dir="ltr">0-1</bdi></td></tr><tr><th><bdi dir="ltr">60-69</bdi></th><td><bdi dir="ltr">17+</bdi></td><td><bdi dir="ltr">12-16</bdi></td><td><bdi dir="ltr">5-11</bdi></td><td><bdi dir="ltr">2-4</bdi></td><td><bdi dir="ltr">0-1</bdi></td></tr></tbody></table></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">3</span><h3><span class="ar">الوقوف من الكرسي 30 ثانية</span><span class="en">The 30-second chair stand</span></h3></div>
+<p style="margin:14px 0"><span class="ar">صُمم هذا الاختبار (30-Second Chair Stand) لكبار السن، ويقيس قوة وتحمل الساقين.</span><span class="en">This test was designed for older adults and measures the strength and endurance of the legs.</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">بطاقة الاختبار</span><span class="en">Test card</span></th><th><span class="ar">الوقوف من الكرسي</span><span class="en">Chair stand</span></th></tr></thead><tbody><tr><th><span class="ar">الإعداد</span><span class="en">Preparation</span></th><td><span class="ar">كرسي ثابت بلا ذراعين، ارتفاعه 43 سم، على حائط. الذراعان على الصدر</span><span class="en">A firm chair without arms, 43 cm high, against a wall. Arms on the chest</span></td></tr><tr><th><span class="ar">الخطوات</span><span class="en">Steps</span></th><td><span class="ar">وقوف كامل ثم جلوس، أكبر عدد في 30 ثانية</span><span class="en">Stand fully, then sit, as many times as possible in 30 seconds</span></td></tr><tr><th><span class="ar">التسجيل</span><span class="en">Record</span></th><td><span class="ar">إذا كان في أكثر من نصف الطريق عند النهاية، تُحسب. واستخدام اليدين يعني صفرًا</span><span class="en">More than halfway up at the end counts as one. Using the hands means zero</span></td></tr><tr><th><span class="ar">خطأ شائع</span><span class="en">Common mistake</span></th><td><span class="ar">وقوف غير كامل: «افرد ركبتيك». أو سقوط على الكرسي: «انزل ببطء»</span><span class="en">Not standing fully: “straighten your knees”. Dropping onto the chair: “sit slowly”</span></td></tr><tr><th><span class="ar">الدقة</span><span class="en">Accuracy</span></th><td><span class="ar">ثبات جيد: 0.84 للرجال، و0.92 للسيدات</span><span class="en">Good reliability: 0.84 in men and 0.92 in women</span></td></tr><tr><th><span class="ar">انتبه</span><span class="en">Take care</span></th><td><span class="ar">قف بجواره، وتوقف مع الدوخة أو الألم</span><span class="en">Stand next to them, and stop with dizziness or pain</span></td></tr></tbody></table></div>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">أقل من المتوسط (CDC STEADI)</span><span class="en">Below average (CDC STEADI)</span></th><th><span class="ar">الرجال: أقل من</span><span class="en">Men: fewer than</span></th><th><span class="ar">السيدات: أقل من</span><span class="en">Women: fewer than</span></th></tr></thead><tbody><tr><th><bdi dir="ltr">60-64</bdi></th><td><bdi dir="ltr">14</bdi></td><td><bdi dir="ltr">12</bdi></td></tr><tr><th><bdi dir="ltr">65-69</bdi></th><td><bdi dir="ltr">12</bdi></td><td><bdi dir="ltr">11</bdi></td></tr><tr><th><bdi dir="ltr">70-74</bdi></th><td><bdi dir="ltr">12</bdi></td><td><bdi dir="ltr">10</bdi></td></tr><tr><th><bdi dir="ltr">75-79</bdi></th><td><bdi dir="ltr">11</bdi></td><td><bdi dir="ltr">10</bdi></td></tr><tr><th><bdi dir="ltr">80-84</bdi></th><td><bdi dir="ltr">10</bdi></td><td><bdi dir="ltr">9</bdi></td></tr><tr><th><bdi dir="ltr">85-89</bdi></th><td><bdi dir="ltr">8</bdi></td><td><bdi dir="ltr">8</bdi></td></tr><tr><th><bdi dir="ltr">90-94</bdi></th><td><bdi dir="ltr">7</bdi></td><td><bdi dir="ltr">4</bdi></td></tr></tbody></table></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">4</span><h3><span class="ar">قبضة اليد</span><span class="en">Handgrip strength</span></h3></div>
+<div class="sn-grid">
+      <figure class="sn-fig"><img src="media/as-p9/3grip.jpg" alt="" loading="lazy"><span class="pin g" style="left:54%;top:28%">1</span><span class="pin y" style="left:88%;top:62%">2</span><figcaption><span class="ar">الوضعية: المرفق 90 درجة</span><span class="en">Position: elbow at 90 degrees</span></figcaption></figure>
+      <ul class="sn-list"><li><span class="d g">1</span><div><b><span class="ar">جهاز القبضة (Dynamometer)</span><span class="en">Dynamometer</span></b><small><span class="ar">اضبط المقبض على حجم اليد، واكتب المقاس</span><span class="en">Set the handle to the size of the hand and write the setting</span></small></div></li><li><span class="d y">2</span><div><b><span class="ar">المرفق</span><span class="en">Elbow</span></b><small><span class="ar">مثني 90 درجة، والمتدرب جالس، ولا يحبس النفس</span><span class="en">Bent 90 degrees, client seated, no holding the breath</span></small></div></li></ul>
+    </div>
+<p style="margin:14px 0"><span class="ar">ثلاث محاولات لكل يد، وسجل الأعلى بالكيلوجرام. القيم التالية عالمية: الوسيط، ثم النطاق الأوسط من المئين 20 إلى 80.</span><span class="en">Three tries for each hand. Record the highest in kilograms. The next values are worldwide: the median, then the middle range from the 20th to the 80th percentile.</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">العمر</span><span class="en">Age</span></th><th><span class="ar">رجال: الوسيط</span><span class="en">Men: median</span></th><th><span class="ar">رجال: 20 إلى 80</span><span class="en">Men: 20th to 80th</span></th><th><span class="ar">سيدات: الوسيط</span><span class="en">Women: median</span></th><th><span class="ar">سيدات: 20 إلى 80</span><span class="en">Women: 20th to 80th</span></th></tr></thead><tbody><tr><th><bdi dir="ltr">20-24</bdi></th><td><bdi dir="ltr">48.0</bdi></td><td><bdi dir="ltr">40.5-56.0</bdi></td><td><bdi dir="ltr">28.6</bdi></td><td><bdi dir="ltr">24.0-33.6</bdi></td></tr><tr><th><bdi dir="ltr">30-34</bdi></th><td><bdi dir="ltr">49.7</bdi></td><td><bdi dir="ltr">42.2-57.4</bdi></td><td><bdi dir="ltr">29.7</bdi></td><td><bdi dir="ltr">24.4-35.2</bdi></td></tr><tr><th><bdi dir="ltr">40-44</bdi></th><td><bdi dir="ltr">48.8</bdi></td><td><bdi dir="ltr">40.4-57.1</bdi></td><td><bdi dir="ltr">29.4</bdi></td><td><bdi dir="ltr">23.7-35.2</bdi></td></tr><tr><th><bdi dir="ltr">50-54</bdi></th><td><bdi dir="ltr">46.2</bdi></td><td><bdi dir="ltr">37.4-54.8</bdi></td><td><bdi dir="ltr">28.2</bdi></td><td><bdi dir="ltr">22.4-34.0</bdi></td></tr><tr><th><bdi dir="ltr">60-64</bdi></th><td><bdi dir="ltr">42.4</bdi></td><td><bdi dir="ltr">33.6-51.1</bdi></td><td><bdi dir="ltr">26.2</bdi></td><td><bdi dir="ltr">20.6-31.8</bdi></td></tr><tr><th><bdi dir="ltr">70-74</bdi></th><td><bdi dir="ltr">37.7</bdi></td><td><bdi dir="ltr">29.3-46.3</bdi></td><td><bdi dir="ltr">23.6</bdi></td><td><bdi dir="ltr">18.3-28.9</bdi></td></tr><tr><th><bdi dir="ltr">80-84</bdi></th><td><bdi dir="ltr">32.3</bdi></td><td><bdi dir="ltr">24.5-40.5</bdi></td><td><bdi dir="ltr">20.4</bdi></td><td><bdi dir="ltr">15.5-25.3</bdi></td></tr></tbody></table></div>
+<div class="sn-cards"><div class="sn-card" style="--c:#ffd23f"><b><span class="ar">ارتباط، وليس سببًا (Association)</span><span class="en">A link, not a cause</span></b><small><span class="ar">في دراسة على نحو 140 ألف شخص من 17 دولة، ارتبط كل 5 كجم أقل في القبضة بخطر وفاة أعلى بنسبة 16%. القبضة مرآة للصحة العامة</span><span class="en">In a study of about 140,000 people in 17 countries, every 5 kg less grip strength was linked to a 16% higher risk of death. Grip is a mirror of general health</span></small></div></div>
+</div>
+<div class="sn-sec">
+    <div class="sn-h"><span class="n">5</span><h3><span class="ar">كم تثق في أقصى تكرار واحد؟</span><span class="en">How much can you trust a 1RM?</span></h3></div>
+<p style="margin:14px 0"><span class="ar"><b>أقصى تكرار واحد</b> (One-Repetition Maximum, 1RM) هو أثقل وزن ترفعه مرة واحدة. عند إعادة الاختبار يختلف الرقم عادة بنحو 4%. من يرفع 100 كجم اليوم قد يرفع 96 أو 104 غدًا. ومع المبتدئ يكفي تقديره من خمس تكرارات، أو متابعة الأوزان في سجل التدريب.</span><span class="en">The <b>one-repetition maximum</b> (1RM) is the heaviest weight you can lift once. When the test is repeated, the number usually varies by about 4%. Someone who lifts 100 kg today may lift 96 or 104 tomorrow. With a beginner, estimate it from five repetitions or follow the weights in the training log.</span></p>
+<div class="scroll" style="margin-top:16px"><table class="sn-table"><thead><tr><th><span class="ar">تقدير أقصى تكرار واحد</span><span class="en">Estimated 1RM</span></th><th><span class="ar">الحساب</span><span class="en">Calculation</span></th></tr></thead><tbody><tr><th><span class="ar">معادلة بريزكي (Brzycki)</span><span class="en">Brzycki equation</span></th><td><bdi dir="ltr">W × 36 ÷ (37 - R)</bdi></td></tr><tr><th><span class="ar">مثال: 80 كجم × 5 تكرارات</span><span class="en">Example: 80 kg × 5 repetitions</span></th><td><bdi dir="ltr">80 × 36 ÷ (37 - 5) = 90</bdi></td></tr></tbody></table></div>
+<p style="margin:14px 0"><span class="ar">W الوزن، وR عدد التكرارات حتى لا يستطيع تكرارًا آخر بشكل صحيح. التقدير أدق مع أقل من 10 تكرارات، في دراسة على ضغط البنش عند سيدات. أما الضغط والوقوف من الكرسي وقبضة اليد فليس لها معادلة: النتيجة هي العدد أو أعلى قراءة.</span><span class="en">W is the weight and R is the number of repetitions until no other correct one is possible. In a study of the bench press in women, the estimate was better with fewer than 10 repetitions. The push-up, chair stand and handgrip tests have no equation: the result is the count or the highest reading.</span></p>
+<ol class="sn-q" style="grid-template-columns:1fr"><li><div><span class="ar">أرقام سلمى وإبراهيم للتعليم فقط. والأرقام المرجعية تساعدك على البدء، ولا تحكم على الشخص.</span><span class="en">The numbers for Salma and Ibrahim are for teaching only. Reference values help you start, and they do not judge a person.</span></div></li></ol>
+</div>
+    <div class="sn-tip"><p><span class="ar"><b>نصيحة للمدرب:</b> أجر اختبار الكرسي لأحد كبار السن في عائلتك، بعد التأكد من عدم وجود أعراض. قف بجواره. اكتب الرقم، وقارنه بالجدول، ثم قل له جملة تشجعه.</span><span class="en"><b>Coach tip:</b> do the chair test with an older person in your family, after you check that they have no symptoms. Stand next to them. Write the number, compare it with the table, then say one encouraging sentence.</span></p><svg viewBox="0 0 200 165" role="img" style="color:var(--ink)"><rect x="8" y="14" width="184" height="36" rx="10" fill="#e0533a" opacity=".92"/><text class="ar" x="100" y="37" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">نفس الوضعية</text><text class="en" x="100" y="37" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Same position</text><text class="fr" x="100" y="37" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Même position</text><text class="es" x="100" y="37" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Misma posición</text><text class="de" x="100" y="37" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Gleiche Position</text><rect x="8" y="64" width="184" height="36" rx="10" fill="#2f6fe4" opacity=".92"/><text class="ar" x="100" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">شكل صحيح فقط</text><text class="en" x="100" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Good form only</text><text class="fr" x="100" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Forme correcte</text><text class="es" x="100" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Solo buena forma</text><text class="de" x="100" y="87" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#fff">Nur saubere Form</text><rect x="8" y="114" width="184" height="36" rx="10" fill="#1f9d5b" opacity=".92"/><text class="ar" x="100" y="137" text-anchor="middle" style="font-size:12.8px;font-weight:700;fill:#fff">قارن بالعمر</text><text class="en" x="100" y="137" text-anchor="middle" style="font-size:12.8px;font-weight:700;fill:#fff">Compare by age</text><text class="fr" x="100" y="137" text-anchor="middle" style="font-size:12.8px;font-weight:700;fill:#fff">Comparer par âge</text><text class="es" x="100" y="137" text-anchor="middle" style="font-size:12.8px;font-weight:700;fill:#fff">Compara por edad</text><text class="de" x="100" y="137" text-anchor="middle" style="font-size:12.8px;font-weight:700;fill:#fff">Nach Alter vergleichen</text></svg></div>
+    <div class="key">
+      <h3><span class="ar">خلاصة الدرس</span><span class="en">Key takeaways</span></h3>
+      <ul class="ar"><li>اختبار الضغط يقيس التحمل العضلي، وليس القوة القصوى.</li><li>في اختبار الكرسي، استخدام اليدين يعني صفرًا، وهذه معلومة مهمة.</li><li>قوة القبضة مرتبطة بالصحة العامة، لكنها ليست السبب.</li><li>أقصى تكرار واحد يختلف عادة بنحو 4% بين محاولتين، ولا يحتاجه المبتدئ في أول يوم.</li></ul>
+      <ul class="en"><li>The push-up test measures muscular endurance, not maximum strength.</li><li>In the chair test, using the hands means zero, and that is important information.</li><li>Grip strength is linked to general health, but it is not the cause.</li><li>A 1RM usually varies by about 4% between two tests, and a beginner does not need it on day one.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="assess">
+  <div class="wrap narrow">
+    <h2><span class="ar">اختبر فهمك</span><span class="en">Check your understanding</span></h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" id="p-quiz" role="tabpanel">
+      <div id="quiz"></div>
+      <div class="score"><b id="qscore">0/8</b><span id="qmsg"></span><button class="btn ghost" id="qreset"><span class="ar">أعد الاختبار</span><span class="en">Retake quiz</span></button></div>
+    </div>
+    <div class="panel" id="p-match" role="tabpanel" hidden>
+      <p id="mprompt"></p>
+      <div class="match"><div id="mleft"></div><div id="mright"></div></div>
+      <p class="note" id="mmsg"></p>
+    </div>
+    <div class="panel" id="p-cards" role="tabpanel" hidden>
+      <p><span class="ar">حاول تتذكر الإجابة، ثم اضغط على البطاقة لتقلبها.</span><span class="en">Try to recall the answer, then tap the card to flip it.</span></p>
+      <div class="cards" id="cards"></div>
+    </div>
+    <div class="panel" id="p-act" role="tabpanel" hidden>
+      <h3><span class="ar">مهمة تطبيقية</span><span class="en">Practical task</span></h3>
+      <p><span class="ar">سيدة عمرها 71 سنة أدت ثماني مرات في اختبار الكرسي، ورجل عمره 34 سنة أدى 18 تكرارًا في اختبار الضغط. حدد فئة كل منهما من الجداول. ثم اكتب لكل واحد أول هدف بسيط لمدة ثمانية أسابيع.</span><span class="en">A 71-year-old woman did eight chair stands, and a 34-year-old man did 18 push-ups. Find the category of each one in the tables. Then write one simple first goal for each for the next eight weeks.</span></p>
+      <textarea id="task" aria-label="Your answer"></textarea>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <h2><span class="ar">المصادر</span><span class="en">Sources</span></h2>
+    <ol class="src">
+      <li>ACE. Push-up Assessment Protocol, with norms from CSEP-PATH, 3rd ed. 2019. <a href="https://contentcdn.eacefitness.com/assets/certification/ace-answers/forms/pt/36_Push-up_Assessment_Protocol.pdf">contentcdn.eacefitness.com/assets/certification/ace-answers/forms/pt/36_Push-up_Assessment_Protocol.pdf</a></li>
+      <li>Centers for Disease Control and Prevention. STEADI Assessment: 30-Second Chair Stand. <a href="https://stacks.cdc.gov/view/cdc/157303/cdc_157303_DS1.pdf">stacks.cdc.gov/view/cdc/157303/cdc_157303_DS1.pdf</a></li>
+      <li>Jones CJ, et al. A 30-s chair-stand test as a measure of lower body strength in community-residing older adults. Res Q Exerc Sport. 1999;70(2):113-9. <a href="https://doi.org/10.1080/02701367.1999.10608028">doi.org/10.1080/02701367.1999.10608028</a></li>
+      <li>Leong DP, et al. Prognostic value of grip strength: findings from the Prospective Urban Rural Epidemiology (PURE) study. Lancet. 2015;386(9990):266-73. <a href="https://doi.org/10.1016/S0140-6736(14)62000-6">doi.org/10.1016/S0140-6736(14)62000-6</a></li>
+      <li>Tomkinson GR, et al. International norms for adult handgrip strength: A systematic review of data on 2.4 million adults aged 20 to 100+ years from 69 countries and regions. J Sport Health Sci. 2025;14:101014. <a href="https://doi.org/10.1016/j.jshs.2024.101014">doi.org/10.1016/j.jshs.2024.101014</a></li>
+      <li>Grgic J, et al. Test-Retest Reliability of the One-Repetition Maximum (1RM) Strength Assessment: a Systematic Review. Sports Med Open. 2020;6(1):31. <a href="https://doi.org/10.1186/s40798-020-00260-z">doi.org/10.1186/s40798-020-00260-z</a></li>
+      <li>Mayhew JL, et al. Accuracy of prediction equations for determining one repetition maximum bench press in women before and after resistance training. J Strength Cond Res. 2008;22(5):1570-7. <a href="https://doi.org/10.1519/JSC.0b013e31817b02ad">doi.org/10.1519/JSC.0b013e31817b02ad</a></li>
+    </ol>
+    <div class="lnav">
+      <a class="btn" href="as-p8.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">→ الدرس السابق</span><span class="en">← Previous lesson</span></a><a class="btn" href="as-p10.html" style="display:inline-flex;align-items:center;text-decoration:none"><span class="ar">الدرس التالي ←</span><span class="en">Next lesson →</span></a>
+    </div>
+    <p class="note" style="margin-top:20px"><span class="ar">الموشن جرافيك والتعليق الصوتي من إنتاج الذكاء الاصطناعي مع مراجعة علمية. هذا المحتوى تعليمي وليس نصيحة طبية.</span><span class="en">Motion graphics and voice-over are AI-produced and scientifically reviewed. Educational content, not medical advice.</span></p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 SSRC, Sports Science &amp; Research Center · Alberta, Canada</div></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/tr.js"></script>
+<script src="assets/tr-as-p9.js"></script>
+<script src="assets/kit.js"></script>
+<script>
+const {L2}=SSRC;
+const LI='#c6f432',CO='#ff7a59',BL='#4da3ff',GR='#3ddc84',OR='#ff9f1c';
+/* ---- tiny keyframe animator: data-r (rotate), data-t (translate), data-s (flip), data-at (attributes), data-o (opacity), data-orb (orbit), data-arc + data-k (live angle) ---- */
+const KF=s=>{let loop=0;const k=[];s.trim().split(/\s+/).forEach(p=>{if(p[0]=='@'){loop=+p.slice(1);return}const[t,v]=p.split(':');k.push([+t,v.split(',').map(Number)])});return{k,loop}};
+const AT=(o,t)=>{if(o.loop)t%=o.loop;const k=o.k;if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<=k[i][0]){const[a,A]=k[i-1],[b,B]=k[i];let u=(t-a)/(b-a);u=u*u*(3-2*u);return A.map((x,j)=>x+(B[j]-x)*u)}return k[k.length-1][1]};
+const PK=(e,a)=>e['_'+a]||(e['_'+a]=(()=>{const s=e.getAttribute('data-'+a),i=s.indexOf('|');return{h:i<0?[]:s.slice(0,i).split(','),f:KF(s.slice(i+1))}})());
+(function(){let sc=null,t0=0;function fr(now){const s=document.querySelector('.stage .scene.on');if(s!==sc){sc=s;t0=now}
+ if(s){const t=window.__T!=null?window.__T:(now-t0)/1000,V={};
+  s.querySelectorAll('[data-r]').forEach(e=>{const p=PK(e,'r'),a=AT(p.f,t)[0];e.setAttribute('transform',`rotate(${a} ${p.h[0]} ${p.h[1]})`);if(e.dataset.n){const[k,o,m]=e.dataset.n.split(',');V[k]=+o+ +m*a}});
+  s.querySelectorAll('[data-t]').forEach(e=>{const v=AT(PK(e,'t').f,t);e.setAttribute('transform',`translate(${v[0]} ${v[1]})`)});
+  s.querySelectorAll('[data-s]').forEach(e=>{const p=PK(e,'s'),k=AT(p.f,t)[0],c=+p.h[1],y=p.h[0]=='y';e.setAttribute('transform',y?`translate(0 ${c}) scale(1 ${k}) translate(0 ${-c})`:`translate(${c} 0) scale(${k} 1) translate(${-c} 0)`);e.querySelectorAll('.fp').forEach(x=>x.style.opacity=k>=0?1:0);e.querySelectorAll('.fn').forEach(x=>x.style.opacity=k<0?1:0)});
+  s.querySelectorAll('[data-at]').forEach(e=>{const p=PK(e,'at'),v=AT(p.f,t);p.h.forEach((n,j)=>e.setAttribute(n,v[j]))});
+  s.querySelectorAll('[data-o]').forEach(e=>{e.style.opacity=AT(PK(e,'o').f,t)[0]});
+  s.querySelectorAll('[data-orb]').forEach(e=>{const[cx,cy,rx,ry,per,del=0,ph=0]=e.dataset.orb.split(',').map(Number);const th=ph+2*Math.PI*Math.max(0,t-del)/per,x=cx+rx*Math.cos(th),y=cy+ry*Math.sin(th);if(e.tagName=='line'){e.setAttribute('x2',x);e.setAttribute('y2',y)}else{e.setAttribute('cx',x);e.setAttribute('cy',y)}});
+  s.querySelectorAll('[data-arc]').forEach(e=>{const[cx,cy,r,d0,k,sg]=e.dataset.arc.split(',');const v=V[k];if(v==null)return;const R=Math.PI/180,a0=+d0*R,a1=(+d0+ +sg*v)*R,X=a=>+cx+ +r*Math.cos(a),Y=a=>+cy+ +r*Math.sin(a);e.setAttribute('d',`M${cx} ${cy}L${X(a0)} ${Y(a0)}A${r} ${r} 0 ${v>180?1:0} ${sg>0?1:0} ${X(a1)} ${Y(a1)}Z`)});
+  s.querySelectorAll('[data-k]').forEach(e=>{const v=V[e.dataset.k];if(v!=null)e.textContent=Math.round(v)+'°'});}
+ requestAnimationFrame(fr)}requestAnimationFrame(fr)})();
+/* ---- drawing helpers (viewBox 160 x 90, art kept above y 78 for the caption) ---- */
+const SV=inner=>`<svg class="sv" viewBox="0 0 160 90">${inner}</svg>`;
+const TX=(t,x,y,s=4,c='#fff',a='start',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font:${w} ${s}px Archivo,Inter,sans-serif;fill:${c}${c==='#0a1a7a'?'':';paint-order:stroke;stroke:rgba(10,26,122,.7);stroke-width:.9px'}">${t}</text>`;
+const F=(d,inner)=>`<g class="f" style="transition-delay:${d}s">${inner}</g>`;
+const CW=t=>[...t].reduce((a,c)=>a+(/[iljtfrI.,:;'()\s]/.test(c)?.34:/[mwMW%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.575),0);
+const CH=(t,x,y,c,d,s=4.2)=>{const w=CW(t)*s+6.4;return F(d,`<rect x="${x}" y="${y-s*1.3}" width="${w}" height="${s*1.9}" rx="1.4" style="fill:rgba(255,255,255,.13)"/><rect x="${x}" y="${y-s*1.3}" width="1.2" height="${s*1.9}" style="fill:${c}"/><text x="${x+3.6}" y="${y}" style="font:600 ${s}px Inter,sans-serif;fill:#fff">${t}</text>`)};
+const ARW=(x1,y1,x2,y2,c,w=1.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.6;return `<path d="M${x1} ${y1}L${x2} ${y2}M${x2-h*Math.cos(a-.5)} ${y2-h*Math.sin(a-.5)}L${x2} ${y2}L${x2-h*Math.cos(a+.5)} ${y2-h*Math.sin(a+.5)}" style="fill:none;stroke:${c};stroke-width:${w}"/>`};
+const NUM=(k,x,y,a)=>`<text data-k="${k}" x="${x}" y="${y}" text-anchor="${a}" style="font:800 6px Archivo,sans-serif;fill:${LI}">180°</text>`;
+/* ---- AI motion-graphics clips with live SVG labels on top ---- */
+const MD='media/';
+const VD=n=>`<video class="bgv" src="${MD}${n}.mp4" poster="${MD}${n}.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>`;
+const IM=n=>`<img class="bgv kb" src="${MD}${n}.jpg" alt="" aria-hidden="true">`;
+const LN=(x1,y1,x2,y2,c,d)=>F(d,`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:${c};stroke-width:.5"/><circle cx="${x2}" cy="${y2}" r="1.1" style="fill:${c};stroke:#0a1a7a;stroke-width:.3"/>`);
+const LB=(t,x,y,c,d,s=5,a='start',w=800)=>F(d,TX(t,x,y,s,c,a,w));
+const DIM=(id,h,d=0)=>F(d,`<mask id="${id}"><rect width="160" height="90" fill="#fff"/>${h.map(([x,y,rx,ry])=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#000"/>`).join('')}</mask><rect width="160" height="90" mask="url(#${id})" style="fill:rgba(4,8,40,.66)"/>`);
+const BAND=(y,h)=>`<rect x="0" y="${y}" width="160" height="${h}" style="fill:rgba(4,8,40,.5)"/>`;
+/* play only the clip of the scene on screen */
+(function(){let last=null;setInterval(()=>{const s=document.querySelector('.stage .scene.on');if(s===last)return;last=s;
+ document.querySelectorAll('.stage video').forEach(v=>{if(!s||!s.contains(v))v.pause()});
+ if(s)s.querySelectorAll('video').forEach(v=>{try{v.currentTime=0}catch(e){}v.play().catch(()=>{})})},150)})();
+const YE='#ffd23f';
+const RING=(x,y,c,d,r=4)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:rgba(198,244,50,.12);stroke:${c};stroke-width:.8"/>`);
+/* line drawn from left to right: d = path, len = its length, k = "time:offset ..." keyframes */
+const DRAW=(d,len,c,k,w=1.1)=>`<path d="${d}" stroke-dasharray="${len}" data-at="stroke-dashoffset|${k}" style="fill:none;stroke:${c};stroke-width:${w}"/>`;
+const AX=(x,y,w,h)=>`<path d="M${x} ${y}V${y+h}H${x+w}" style="fill:none;stroke:rgba(255,255,255,.45);stroke-width:.5"/>`;
+/* row with a rising bar: name, y, colour, delay */
+const UP=(t,y,c,d)=>F(d,TX(t,4,y,4.2,'#fff','start',700)+`<rect x="4" y="${y+2.4}" width="56" height="2.6" rx="1.3" style="fill:rgba(255,255,255,.16)"/><rect x="4" y="${y+2.4}" height="2.6" rx="1.3" width="14" data-at="width|0:14 ${d+.2}:14 ${d+2}:46" style="fill:${c}"/>`+ARW(64.5,y+5,64.5,y-2.6,c,1));
+const HEART=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 6C-7 1 -9 -2 -9 -5A4.6 4.6 0 0 1 0 -6.6A4.6 4.6 0 0 1 9 -5C9 -2 7 1 0 6Z" style="fill:${c}"/></g>`;
+/* glowing area over a picture */
+const GL=(x,y,rx,ry,c,d,rot=0)=>F(d,`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" style="fill:${c};fill-opacity:.2;stroke:${c};stroke-width:.8"/>`);
+/* dots that travel along a path without stopping */
+const FLOW=(p,c,dur,n=5,r=1.1,d=0)=>F(d,Array.from({length:n},(_,i)=>`<circle r="${r}" style="fill:${c};stroke:#fff;stroke-width:.25"><animateMotion path="${p}" dur="${dur}s" begin="${-i*dur/n}s" repeatCount="indefinite"/></circle>`).join(''));
+const HD=(t,s=6.4,y=17,c=LI)=>TX(t,4,y,s,c,'start',800);
+const SUB=(t,y=24.5,d=.6,s=4)=>LB(t,4,y,'#fff',d,s,'start',600);
+const MID=(t,y=15,s=7,c=LI)=>TX(t,80,y,s,c,'middle',800);
+/* curve drawn between two moments */
+const CUR=(p,len,c,t0,t1,w=1.6)=>DRAW(p,len,c,`0:${len} ${t0}:${len} ${t1}:0`,w);
+/* horizontal bar that fills up to a share v (0-1) */
+const BAR=(x,y,w,h,v,c,d,t=1.6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" style="fill:rgba(255,255,255,.15)"/><rect x="${x}" y="${y}" height="${h}" rx="${h/2}" width="0" data-at="width|0:0 ${d}:0 ${d+t}:${w*v}" style="fill:${c}"/>`;
+const BOX=(x,y,w,h,c,d,inner='')=>F(d,`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:.7"/>`+inner);
+const NO=(x,y,d,s=1,c=CO)=>F(d,`<path d="M${x-3*s} ${y-3*s}L${x+3*s} ${y+3*s}M${x+3*s} ${y-3*s}L${x-3*s} ${y+3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+const OK=(x,y,d,s=1,c=GR)=>F(d,`<path d="M${x-3*s} ${y}L${x-.8*s} ${y+2.6*s}L${x+3.4*s} ${y-3*s}" style="stroke:${c};stroke-width:${1.5*s};fill:none"/>`);
+/* trace of heart beats that runs across the screen */
+const ECG=(y,c,w=1)=>`<path d="M0 ${y}${Array.from({length:5},()=>`h12l2 -3l2 3h3l1.5 3l3 -20l3 24l1.5 -7h4l3 -5l3 5h4`).join('')}" style="fill:none;stroke:${c};stroke-width:${w}" stroke-dasharray="330" data-at="stroke-dashoffset|0:330 4:0 @5"/>`;
+const PIC=(id,file,x,shift,t,c,d,w=46,h=42,y=20)=>F(d,`<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/></clipPath><image href="${(n=>`${MD}${n}.jpg`)(file)}" x="${x-Math.min(shift,h*16/9-w)}" y="${y}" width="${h*16/9}" height="${h}" clip-path="url(#${id})"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+10,6,c,'middle',800));
+/* stacked text lines and stacked chips at the left: [text, colour, delay, size] */
+const ST=(y,...r)=>r.map(([t,c,d,s=8],i)=>{if(i)y+=s*1.4;return LB(t,4,y,c,d,s)}).join('');
+const CS=(y,...r)=>r.map(([t,c,d,s=5.6],i)=>CH(t,4,y+i*14,c,d,s)).join('');
+/* list with a tick or a cross */
+const TK=(y,s,...r)=>r.map(([ok,t,d],i)=>(ok?OK:NO)(8,y+i*15-s*.35,d,.85)+LB(t,15,y+i*15,'#fff',d,s)).join('');
+/* row of boxes: [big, small, colour, delay] */
+const BXS=(y,h,s1,s2,...r)=>{const n=r.length,w=(146-(n-1)*4)/n;return r.map(([a,b,c,d],i)=>BOX(7+i*(w+4),y,w,h,c,d,TX(a,7+i*(w+4)+w/2,y+h*(b?.46:.6),s1,c,'middle',800)+(b?TX(b,7+i*(w+4)+w/2,y+h*.8,s2,'#fff','middle',700):''))).join('')};
+/* numbered list at the left: [text, colour, delay] */
+const NL=(y,g,s,...r)=>r.map(([t,c,d],i)=>RING(9,y+i*g,c,d,s*.78)+LB(i+1,9,y+i*g+s*.36,c,d,s,'middle')+LB(t,17,y+i*g+s*.38,'#fff',d,s)).join('');
+/* small whole picture with a frame and a label under it */
+const TI=(file,x,y,t,c,d,w=46)=>{const h=w*9/16;return F(d,`<image href="${MD}${file}.jpg" x="${x}" y="${y}" width="${w}" height="${h}"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="1.5" style="fill:none;stroke:${c};stroke-width:.8"/>`+TX(t,x+w/2,y+h+6.6,5.6,c,'middle',800))};
+/* small person icon */
+const PP=(x,y,c,d,s=1)=>F(d,`<circle cx="${x}" cy="${y}" r="${2.6*s}" style="fill:${c}"/><path d="M${x-3.6*s} ${y+13*s}v${-6*s}a${3.6*s} ${3.6*s} 0 0 1 ${7.2*s} 0v${6*s}z" style="fill:${c}"/>`);
+/* round dial with a needle: a = needle angle from straight up */
+const DL=(x,y,t,c,d,a=-40,r=15)=>F(d,`<circle cx="${x}" cy="${y}" r="${r}" style="fill:${c};fill-opacity:.16;stroke:${c};stroke-width:1"/><path d="M${x} ${y}L${(x+r*.7*Math.sin(a*Math.PI/180)).toFixed(1)} ${(y-r*.7*Math.cos(a*Math.PI/180)).toFixed(1)}" style="fill:none;stroke:${c};stroke-width:2.2;stroke-linecap:round"/><circle cx="${x}" cy="${y}" r="1.8" style="fill:#fff"/>`+TX(t,x,y+r+9,6.4,'#fff','middle',800));
+/* range on a scale: x positions, text above and under */
+const RG=(x1,x2,y,h,c,d,a,b='')=>F(d,`<rect x="${x1}" y="${y}" width="${x2-x1}" height="${h}" rx="2" style="fill:${c}"/>`+TX(a,(x1+x2)/2,y-3,6,c,'middle',800)+(b?TX(b,(x1+x2)/2,y+h+7.5,5.6,'#fff','middle',700):''));
+/* still picture without camera move, so that drawn lines stay on the body */
+const SI=f=>`<image href="${MD}${f}.jpg" x="0" y="0" width="160" height="90"/>`;
+const DL2=(a,b,c,e,d,k='#fff')=>F(d,`<path d="M${a} ${b}L${c} ${e}" style="fill:none;stroke:${k};stroke-width:.9;stroke-dasharray:3 2"/>`);
+/* week row: 7 squares, filled ones in colour */
+const WK=(x,y,on,c,d,w=11)=>Array.from({length:7},(_,i)=>F((d+i*.08).toFixed(2),`<rect x="${x+i*(w+2)}" y="${y}" width="${w}" height="${w}" rx="1.8" style="fill:${on.includes(i)?c:'rgba(255,255,255,.12)'}"/>`)).join('');
+const Z='as-p9/',ZK=Z+'1knees',ZCH=Z+'2chair',ZG=Z+'3grip',ZTO='hf-p6/2pushup',ZSD='hf-p4/1chair',ZMX='rt-p7/1max',ZBE='rt-p11/1bench',ZLG='rt-p2/2log',ZST='rt-p11/4stand';
+/* fitness bands for push-ups, women aged 30 to 39 */
+const BND=(d)=>{const N=[['0–7',CO,'Needs work'],['8–12',YE,'Fair'],['13–19',GR,'Good'],['20+',LI,'Higher']];return N.map(([n,c,t],i)=>F(.2,`<rect x="${8+i*36.6}" y="40" width="34.4" height="16" rx="2.6" style="fill:${c};fill-opacity:${i===1?.95:.3}"/>`+TX(n,25.2+i*36.6,50.8,8,i===1?'#0a1a7a':'#fff','middle',800)+TX(t,25.2+i*36.6,65,5.6,i===1?YE:'#cfd6ff','middle',700))).join('')+F(d,`<path d="M61.8 38l-3 -5.6h6z" style="fill:${LI}"/>`+TX('Salma: 9',61.8,29,8,LI,'middle',800))};
+/* repeat of a maximum lift */
+const REP=(k,d)=>`<path d="M20 56H140" style="stroke:rgba(255,255,255,.6);stroke-width:1"/>`+F(0,`<rect x="50" y="46" width="60" height="20" rx="3" style="fill:#c9d1f5;fill-opacity:.25;stroke:#c9d1f5;stroke-width:.6"/>`)+F(d[0],`<circle cx="80" cy="56" r="3.4" style="fill:${LI};stroke:#fff;stroke-width:.8"/>`+TX('100 kg',80,41,9,LI,'middle',800))+(k?F(d[1],`<circle cx="50" cy="56" r="3" style="fill:${YE};stroke:#fff;stroke-width:.8"/>`+TX('96',50,41,9,YE,'middle',800))+F(d[2],`<circle cx="110" cy="56" r="3" style="fill:${YE};stroke:#fff;stroke-width:.8"/>`+TX('104',110,41,9,YE,'middle',800)):'');
+window.LESSON={
+id:'as-p9',
+scenes:[
+ {dur:4.4,cap:L2("القوة: ما أثقل شيء تستطيع أن ترفعه مرة واحدة؟","Strength: what is the heaviest thing you can lift once?"),art:l=>IM(ZMX)+SV(LB('Strength',4,36,LI,.2,11)+LB('Heaviest, once',4,49,'#fff',1.4,7.4))},
+ {dur:4.6,cap:L2("والتحمل: كم مرة تستطيع أن تكرر حركة أخف؟","Endurance: how many times can you repeat a lighter movement?"),art:l=>VD(ZTO)+SV(LB('Endurance',4,28,YE,.2,9.4)+LB('How many times?',4,39,'#fff',1.4,6.4))},
+ {dur:3.4,cap:L2("سؤالان مختلفان، واختباران مختلفان.","Two different questions, and two different tests."),art:l=>SV(BXS(28,40,11,7,['Strength','Heaviest?',LI,.3],['Endurance','How many?',YE,1.3]))},
+ {dur:4.4,cap:L2("اختبار الضغط يقيس التحمل، وليس القوة القصوى.","The push-up test measures endurance, not maximum strength."),art:l=>VD(ZTO)+SV(LB('Push-up test',4,20,'#fff',.2,8)+TK(32,6.2,[1,'Endurance',1.4],[0,'Max strength',2.4]))},
+ {dur:3.5,cap:L2("فاختر الاختبار الذي يشبه هدف المتدرب.","So choose the test that looks like the client's goal."),art:l=>SV(BXS(28,40,11,7,['Goal','of the client',YE,1.6],['Test','that looks like it',LI,.4]))},
+ {dur:3.7,cap:L2("اليدان تحت الكتفين، والجسم خط واحد.","Hands under the shoulders, and the body in one line."),art:l=>SV(SI(ZK)+LB('Hands under',4,16,LI,.2,7.4)+LB('shoulders',4,25,LI,.4,7.4)+LB('Body in one line',4,39,YE,1.5,6.4)+F(1.7,`<path d="M77 40L142 72" style="stroke:${YE};stroke-width:1.2;stroke-dasharray:3 2"/>`)+F(.6,`<path d="M83 44V74" style="stroke:${LI};stroke-width:1.2;stroke-dasharray:3 2"/>`))},
+ {dur:4.7,cap:L2("الرجال على أصابع القدم، والسيدات على الركبتين في هذا البروتوكول.","In this protocol, men are on their toes, and women are on their knees."),art:l=>SV(PIC('w1',ZTO,12,25,'Men: toes',BL,1.4,66,46,16)+PIC('w2',ZK,82,16,'Women: knees',YE,3,66,46,16))},
+ {dur:4.9,cap:L2("انزل حتى يقترب الصدر من الأرض، ثم افرد المرفقين.","Go down until the chest is near the floor, then straighten the elbows."),art:l=>VD(ZK)+SV(LB('Chest down',4,20,LI,.4,8.4)+LB('Elbows straight',4,32,YE,2.6,7))},
+ {dur:3.1,cap:L2("العد مستمر، دون راحة.","The count is continuous, without rest."),art:l=>VD(ZK)+SV(TK(20,7.6,[1,'Keep going',.2],[0,'Rest',1.4]))},
+ {dur:3.6,cap:L2("يتوقف العد عندما يفقد الشكل الصحيح مرتين متتاليتين.","The count ends when the form breaks twice in a row."),art:l=>IM(ZK)+SV(LB('Bad form',4,18,CO,1,9)+LB('2 in a row: stop',4,30,'#fff',2,6.4))},
+ {dur:5.0,cap:L2("سلمى أدت تسع مرات. هذا مقبول لعمرها، ويمكن أن يتحسن.","Salma did nine. This is fair for her age, and it can improve."),art:l=>SV(MID('Women, 30 to 39',15,7.4,'#fff')+BND(.6)+F(3,`<path d="M66 73h26m-4 -3.4l4 3.4l-4 3.4" style="fill:none;stroke:${LI};stroke-width:1.8"/>`))},
+ {dur:4.3,cap:L2("استخدم نفس الوضعية في كل مرة، حتى تكون المقارنة عادلة.","Use the same position every time, so the comparison is fair."),art:l=>IM(ZK)+SV(LB('Same position',4,20,LI,.4,7.8)+LB('Fair comparison',4,31,'#fff',2,6.6))},
+ {dur:4.1,cap:L2("كرسي بلا ذراعين، ارتفاعه نحو ثلاثة وأربعين سنتيمترًا.","A chair without arms, about forty-three centimeters high."),art:l=>SV(SI(ZCH)+LB('No arms',4,32,'#fff',.4,8.4)+LB('43 cm',4,49,LI,1.8,14)+F(1.8,`<path d="M112 57V82M109.4 57h5.2M109.4 82h5.2" style="fill:none;stroke:${LI};stroke-width:1.2"/>`))},
+ {dur:3.2,cap:L2("ضعه بجوار حائط حتى لا ينزلق.","Put it against a wall, so it does not slide."),art:l=>IM(ZCH)+SV(LB('Against a wall',4,38,LI,.4,8)+NO(8,52,1.8,1)+LB('Sliding',16,55,CO,1.8,8))},
+ {dur:2.7,cap:L2("الذراعان متقاطعتان على الصدر.","The arms are crossed over the chest."),art:l=>SV(SI(ZCH)+LB('Arms crossed',4,42,LI,.4,8.6)+RING(120,27,LI,.8,11))},
+ {dur:5.1,cap:L2("قف كاملًا، ثم اجلس. كم مرة في ثلاثين ثانية؟","Stand up fully, then sit down. How many times in thirty seconds?"),art:l=>VD(ZSD)+SV(LB('Stand fully',4,30,LI,.3,8.4)+LB('Sit down',4,42,'#fff',1.2,8.4)+LB('30 s',4,62,YE,3,15))},
+ {dur:5.5,cap:L2("إذا احتاج إلى يديه، فالنتيجة صفر. وهذه معلومة مهمة.","If he needs his hands, the score is zero. And this is important information."),art:l=>IM(ZCH)+SV(LB('Uses hands',4,34,'#fff',.4,8.8)+LB('Score: 0',4,49,CO,1.6,11))},
+ {dur:2.1,cap:L2("الحاج إبراهيم أدى تسع مرات.","Ibrahim did nine."),art:l=>IM(ZCH)+SV(LB('Ibrahim',4,36,'#fff',.1,9)+LB('9',4,62,LI,.7,28))},
+ {dur:4.0,cap:L2("في عمره، أقل من إحدى عشرة تعني أقل من المتوسط.","At his age, fewer than eleven means below average."),art:l=>SV(MID('Men, 75 to 79',16,7.6,'#fff')+`<rect x="14" y="42" width="84" height="16" rx="3" style="fill:${CO};fill-opacity:.4"/><rect x="99" y="42" width="47" height="16" rx="3" style="fill:${GR};fill-opacity:.5"/>`+F(1,TX('Below average',44,52.6,6.4,'#fff','middle',800)+TX('11',99,70,10,'#fff','middle',800)+`<path d="M98.5 39V61" style="stroke:#fff;stroke-width:1.2"/>`)+F(.3,`<circle cx="84" cy="50" r="3" style="fill:${LI};stroke:#fff;stroke-width:.8"/>`+TX('9',84,36,10,LI,'middle',800)))},
+ {dur:2.3,cap:L2("ابدأ معه بقوة الساقين.","Start with his leg strength."),art:l=>VD('rt-p16/2chair')+SV(LB('Start with',4,40,'#fff',.2,8.4)+LB('leg strength',4,53,LI,.9,9))},
+ {dur:3.2,cap:L2("جهاز صغير، ومعلومة كبيرة.","A small device, with a lot of information."),art:l=>IM(ZG)+SV(LB('Handgrip',4,38,LI,.2,10)+LB('Dynamometer',4,50,'#fff',1,7.8))},
+ {dur:3.7,cap:L2("اجلس، والمرفق مثني تسعين درجة.","Sit down, with the elbow bent to ninety degrees."),art:l=>SV(SI(ZG)+LB('Sit down',4,36,'#fff',.2,8.6)+LB('90°',4,55,LI,1.6,16)+F(1.6,`<path d="M137 40V54H122" style="fill:none;stroke:${LI};stroke-width:1.6"/>`))},
+ {dur:6.0,cap:L2("اضغط بأقصى قوة. ثلاث محاولات لكل يد. وسجل الأفضل.","Squeeze as hard as you can. Three tries for each hand. And record the best one."),art:l=>IM(ZG)+SV(ST(28,['Squeeze hard',LI,.3,8.4],['3 tries',YE,1.8,8.4],['Each hand','#fff',2.6,8.4],['Best one',GR,4,8.4]))},
+ {dur:5.7,cap:L2("في دراسة على نحو مئة وأربعين ألف شخص، من سبع عشرة دولة.","One study followed about one hundred and forty thousand people, in seventeen countries."),art:l=>SV(BXS(26,42,12,7,['140,000','people',LI,1.4],['17','countries',YE,3.6]))},
+ {dur:6.6,cap:L2("كل خمسة كيلوجرامات أقل في القبضة، ارتبطت بخطر وفاة أعلى بستة عشر في المئة.","Every five kilograms less in grip strength was linked to a sixteen percent higher risk of death."),art:l=>SV(MID('A link',14,8,'#fff')+BXS(26,42,14,7,['−5 kg','grip strength',YE,.6],['+16%','risk of death',CO,3.4]))},
+ {dur:4.6,cap:L2("هل تمرين القبضة يطيل العمر؟ الدراسة لا تقول ذلك.","Does grip training make you live longer? The study does not say that."),art:l=>IM(ZG)+SV(LB('Grip training =',4,32,'#fff',.3,7)+LB('longer life?',4,42,'#fff',1.2,7)+NO(9,57,2.8,1.1)+LB('Not shown',18,61,CO,2.8,8))},
+ {dur:4.9,cap:L2("القبضة مرآة لقوة الجسم وصحته، وليست السبب.","Grip is a mirror of the body's strength and health, not the cause."),art:l=>IM(ZG)+SV(TK(38,8.8,[1,'A mirror',.8],[0,'The cause',3]))},
+ {dur:5.2,cap:L2("أقصى وزن لمرة واحدة هو المقياس المعروف للقوة القصوى.","The heaviest weight you can lift once is the well-known measure of maximum strength."),art:l=>IM(ZMX)+SV(LB('1RM',4,40,LI,.6,18)+LB('Maximum strength',4,53,'#fff',3,6.4))},
+ {dur:3.1,cap:L2("شرحنا خطواته في موديول سابق.","We explained its steps in an earlier module."),art:l=>IM(ZBE)+SV(LB('Steps:',4,38,'#fff',.4,9)+LB('earlier module',4,50,LI,1.4,7.6))},
+ {dur:3.5,cap:L2("هنا نسأل: كم نثق في الرقم؟","Here we ask: how much can we trust the number?"),art:l=>IM(ZMX)+SV(LB('How much',4,34,'#fff',.8,8.6)+LB('can we trust',4,46,'#fff',1.3,8.6)+LB('the number?',4,58,YE,1.8,8.6))},
+ {dur:4.9,cap:L2("عند إعادة الاختبار، يختلف الرقم عادة بنحو أربعة في المئة.","When the test is repeated, the number usually varies by about four percent."),art:l=>SV(MID('Repeat the test',24,8.4,'#fff')+F(2.6,TX('± 4%',80,60,28,YE,'middle',800)))},
+ {dur:6.5,cap:L2("من يرفع مئة كيلوجرام اليوم، قد يرفع ستة وتسعين أو مئة وأربعة غدًا.","Someone who lifts one hundred kilograms today may lift ninety-six or one hundred and four tomorrow."),art:l=>SV(MID('Today and tomorrow',18,7.8,'#fff')+REP(1,[.9,3,4]))},
+ {dur:3.5,cap:L2("ومع المبتدئ، لا نحتاج إليه في أول يوم.","And with a beginner, we do not need it on the first day."),art:l=>IM('pp-p1/2meet')+SV(LB('Beginner',4,34,'#fff',.3,9)+NO(9,47,1.6,1.1)+LB('1RM on day 1',18,51,CO,1.6,7))},
+ {dur:5.4,cap:L2("قدره من خمس تكرارات، أو تابع الأوزان في سجل التدريب.","Estimate it from five repetitions, or follow the weights in the training log."),art:l=>IM(ZLG)+SV(TK(36,7.6,[1,'5 reps, estimate',.6],[1,'Training log',2.6]))},
+ {dur:7.1,cap:L2("هذه إحدى المعادلات: الوزن في ستة وثلاثين، على سبعة وثلاثين ناقص التكرارات.","Here is one equation: the weight, times thirty-six, divided by thirty-seven minus the reps."),art:l=>SV(MID('Estimated 1RM =',18,8,'#fff')+F(1.6,TX('Weight × 36',80,38,12,YE,'middle',800))+F(3.4,`<path d="M36 44H124" style="stroke:#fff;stroke-width:1.2"/>`+TX('37 − reps',80,60,12,LI,'middle',800)))},
+ {dur:4.5,cap:L2("ثمانون كيلوجرامًا لخمسة تكرارات تعطي نحو تسعين كيلوجرامًا.","Eighty kilograms for five reps gives about ninety kilograms."),art:l=>SV(F(.2,TX('80 × 36',50,36,11,YE,'middle',800))+F(1,`<path d="M22 42H78" style="stroke:#fff;stroke-width:1.2"/>`+TX('37 − 5',50,57,11,LI,'middle',800))+F(2.4,TX('=',90,46.6,12,'#fff','middle',800)+TX('90 kg',124,48,17,LI,'middle',800)))},
+ {dur:3.4,cap:L2("التقدير أدق مع أقل من عشرة تكرارات.","The estimate is better with fewer than ten reps."),art:l=>SV(BXS(28,40,10,7,['Under 10 reps','better estimate',GR,.8]))},
+],
+quiz:[
+{q:L2("ماذا يقيس اختبار الضغط أساسًا؟","What does the push-up test mainly measure?"),o:[L2("القوة القصوى","Maximum strength"),L2("مرونة الكتف","Shoulder flexibility"),L2("التحمل العضلي","Endurance of the muscles"),L2("نسبة الدهون","Body fat percentage")],a:2,w:L2("نعد كم مرة تتكرر الحركة، وليس أقصى وزن.","We count how many times the movement is repeated, not the heaviest weight.")},
+{q:L2("هبط حوض المتدرب في تكرارين متتاليين. ماذا تفعل؟","The client’s hips sag in two repetitions in a row. What do you do?"),o:[L2("تنهي العد","End the count"),L2("تكمل العد","Keep counting"),L2("تعطيه دقيقة راحة ثم يكمل","Give one minute of rest and go on"),L2("تضيف وزنًا","Add weight")],a:0,w:L2("العد ينتهي عندما يختل الشكل مرتين متتاليتين.","The count ends when the form breaks twice in a row.")},
+{q:L2("سيدة عمرها 45 سنة أدت 12 تكرارًا على الركبتين. ما فئتها في الجدول؟","A 45-year-old woman did 12 push-ups on her knees. Which category is she in?"),o:[L2("ممتاز","Excellent"),L2("مقبول","Fair"),L2("يحتاج إلى تحسين","Needs improvement"),L2("جيد","Good")],a:3,w:L2("لسن 40 إلى 49، من 11 إلى 14 تكرارًا فئة «جيد».","For ages 40 to 49, 11 to 14 repetitions is “good”.")},
+{q:L2("احتاج متدرب إلى دفع الكرسي بيديه ليقف. ما النتيجة؟","A client had to push on the chair with the hands to stand up. What is the score?"),o:[L2("نصف العدد","Half the count"),L2("صفر","Zero"),L2("العدد كاملًا","The full count"),L2("يعيد في نفس الدقيقة","A repeat in the same minute")],a:1,w:L2("وهذا يخبرك أن قوة الساقين أولوية في برنامجه.","This tells you that leg strength is a priority in the program.")},
+{q:L2("رجل عمره 66 سنة أدى 11 مرة في اختبار الكرسي. ماذا يقول الجدول؟","A 66-year-old man did 11 chair stands. What does the table say?"),o:[L2("أقل من المتوسط","Below average"),L2("ليس أقل من المتوسط","Not below average"),L2("ممتاز","Excellent"),L2("لا يوجد عمره في الجدول","His age is not in the table")],a:0,w:L2("لرجال 65 إلى 69، أقل من 12 تعني أقل من المتوسط.","For men aged 65 to 69, fewer than 12 is below average.")},
+{q:L2("ما الاستنتاج الصحيح من دراسة قوة القبضة؟","What is the correct conclusion from the grip strength study?"),o:[L2("تمرين القبضة يطيل العمر","Grip training makes you live longer"),L2("القبضة تشخص المرض","Grip diagnoses disease"),L2("القبضة الأضعف مرتبطة بخطر أعلى، وليست السبب","A weaker grip is linked to higher risk, but is not the cause"),L2("القبضة بلا أهمية","Grip does not matter")],a:2,w:L2("الدراسة رصدت ارتباطًا، ولم تختبر أثر تدريب القبضة.","The study observed a link. It did not test grip training.")},
+{q:L2("رفع المتدرب 100 كجم في يناير، و102 كجم في فبراير. ما الأدق؟","A client lifted 100 kg in January and 102 kg in February. What is most accurate?"),o:[L2("قوته زادت بالتأكيد","Strength certainly increased"),L2("قد يكون اختلافًا طبيعيًا بين اختبارين","It may be normal variation between two tests"),L2("قوته قلت","Strength decreased"),L2("الأوزان مزيفة","The weights are fake")],a:1,w:L2("الفرق 2%، والاختلاف المعتاد نحو 4%.","The difference is 2%, and the usual variation is about 4%.")},
+{q:L2("متدربة جديدة لم تتدرب من قبل. كيف تعرف قوتها في أول يوم؟","A new client has never trained. How do you learn about her strength on day one?"),o:[L2("أقصى تكرار واحد في القرفصاء","A 1RM squat"),L2("أقصى تكرار واحد في كل تمرين","A 1RM in every exercise"),L2("لا تقيس شيئًا أبدًا","Never measure anything"),L2("وزن خفيف وتسجيل ما تؤديه، ثم المتابعة","A light weight, record what she does, then follow it")],a:3,w:L2("المبتدئة تتعلم الحركة أولًا، وسجل التدريب يكفي للمتابعة.","A beginner learns the movement first, and a training log is enough to follow progress.")}
+],
+match:{prompt:L2("اضغط على المفهوم، ثم اضغط على ما يطابقه.","Tap a concept, then tap its match."),left:[{t:L2("القوة العضلية (Muscular strength)","Muscular strength"),c:0},{t:L2("التحمل العضلي (Muscular endurance)","Muscular endurance"),c:1},{t:L2("الوقوف من الكرسي (Chair stand)","Chair stand test"),c:2},{t:L2("جهاز القبضة (Dynamometer)","Dynamometer"),c:3},{t:L2("ارتباط (Association)","Association"),c:4}],right:[L2("أثقل وزن لمرة واحدة","The heaviest weight, one time"),L2("تكرار حركة أخف مرات كثيرة","Repeating a lighter movement many times"),L2("قوة وتحمل ساقي كبار السن","Leg strength and endurance in older adults"),L2("يقيس قوة اليد بالكيلوجرام","Measures hand strength in kilograms"),L2("شيئان يتغيران معًا دون إثبات السبب","Two things change together, with no proof of cause")],order:[3, 0, 4, 2, 1],doneMsg:L2("أحسنت، كل مفهوم مع ما يطابقه.","Well done, every concept is matched.")},
+cards:[{f:L2("متى ينتهي العد في اختبار الضغط؟","When does the push-up count end?"),b:L2("عندما يختل الشكل مرتين متتاليتين، أو يتوقف المتدرب.","When the form breaks twice in a row, or the client stops.")},{f:L2("ما ارتفاع كرسي الاختبار؟","How high is the test chair?"),b:L2("نحو 43 سم، بلا ذراعين، وعلى حائط.","About 43 cm, without arms, against a wall.")},{f:L2("كم محاولة في اختبار القبضة؟","How many tries are there in the grip test?"),b:L2("ثلاث لكل يد، ونسجل الأفضل.","Three for each hand, and we record the best.")},{f:L2("كم يختلف أقصى تكرار واحد عادة؟","How much does a 1RM usually vary?"),b:L2("نحو 4% بين اختبارين.","About 4% between two tests.")},{f:L2("لماذا نكتب وضعية اختبار الضغط؟","Why do we write down the push-up position?"),b:L2("لأن المقارنة لا تصح إلا بنفس الوضعية.","Because a comparison is fair only with the same position.")},{f:L2("كيف تقف أثناء اختبار الكرسي؟","Where do you stand during the chair test?"),b:L2("بجوار المتدرب مباشرة، مستعدًا للمساعدة.","Right next to the client, ready to help.")}],
+activity:{tab:L2("مهمة تطبيقية","Practical task"),doneLabel:L2("أنجزت المهمة","Task done"),init(H){const t=document.getElementById('task');t.value=H.store.get('task','');const c=()=>{H.store.set('task',t.value);if(t.value.trim().length>=20)H.done()};t.addEventListener('input',c);c()}}
+};
+</script>
+<script src="assets/lesson.js"></script>
+</body>
+</html>
